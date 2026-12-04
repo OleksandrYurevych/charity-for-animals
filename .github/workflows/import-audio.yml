@@ -1,0 +1,24 @@
+name: Import licensed audio library
+on:
+  push:
+    paths:
+      - 'scripts/import_audio.py'
+      - '.github/workflows/import-audio.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import and verify licenses
+        run: python3 scripts/import_audio.py
+      - name: Commit local audio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/
+          git diff --cached --quiet || git commit -m "Add fifteen licensed full-length MP3 recordings"
+          git push
