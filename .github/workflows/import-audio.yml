@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Import and verify licenses
         run: python3 scripts/import_audio.py
       - name: Commit local audio
@@ -21,4 +23,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add audio/
           git diff --cached --quiet || git commit -m "Add fifteen licensed full-length MP3 recordings"
+          git pull --rebase origin main
           git push
