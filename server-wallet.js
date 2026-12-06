@@ -1,0 +1,11 @@
+/* Server wallet adapter. No local balances are imported. */
+(()=>{'use strict';
+let client=null,uid=null,epoch=0,seq=0;
+const project='charity-for-animals';
+let state={status:'loading',balance:null,owned:[],expiresAt:null};
+function publish(next){state=next;window.dispatchEvent(new Event('cfa-server-wallet'));}
+async function refresh(){if(!client)return;const e=epoch,n=++seq,u=uid;if(!u)return;try{const [b,o,p]=await Promise.all([client.from('sunpoints_balances').select('balance').eq('user_id',u).eq('project_id',project).maybeSingle(),client.from('sunpoints_unlocks').select('reward_id').eq('user_id',u).eq('project_id',project),client.rpc('animals_premium_status')]);if(e!==epoch||n!==seq)return;if(b.error||o.error||p.error)throw Error('Wallet unavailable');const balance=Number(b.data?.balance??0);if(!Number.isSafeInteger(balance)||balance<0)throw Error('Invalid balance');publish({status:'ok',balance,owned:(o.data||[]).map(x=>x.reward_id),expiresAt:p.data?.expires_at||null,serverNow:p.data?.server_now||null});}catch{if(e===epoch&&n===seq)publish({status:'error',balance:null,owned:[],expiresAt:null});}}
+function auth(s){const next=s?.user?.id||null;if(next===uid&&state.status!=='loading')return;uid=next;epoch++;seq++;publish({status:uid?'loading':'guest',balance:null,owned:[],expiresAt:null});if(uid)refresh();}
+async function request(name,args){if(!client||!uid)return {status:'guest'};const e=epoch,u=uid;try{const {data:a,error:ae}=await client.auth.getSession();if(ae||a.session?.user?.id!==u||epoch!==e)return {status:'guest'};const {data,error}=await client.rpc(name,args);if(epoch!==e)return {status:'stale'};if(error)throw error;await refresh();return epoch===e?data:{status:'stale'};}catch{return {status:'error'};}}
+window.cfaServerWallet={attach(c){if(client)return;client=c;c.auth.onAuthStateChange((_event,s)=>setTimeout(()=>auth(s),0));c.auth.getSession().then(({data,error})=>{if(!error)auth(data.session);});setInterval(()=>{if(!document.hidden)refresh();},20000);window.addEventListener('focus',refresh);},state:()=>({...state,owned:[...state.owned]}),refresh,purchase:id=>request('animals_purchase',{p_reward_id:id}),answer:(id,answer)=>request('submit_learning_answer',{p_project_id:project,p_question_id:id,p_answer:answer})};
+})();
