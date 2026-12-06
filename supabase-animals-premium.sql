@@ -50,4 +50,34 @@ REVOKE ALL ON FUNCTION public.animals_premium_status() FROM PUBLIC,anon,authenti
 REVOKE ALL ON FUNCTION public.animals_purchase(text) FROM PUBLIC,anon,authenticated;
 GRANT EXECUTE ON FUNCTION public.animals_premium_status() TO authenticated;
 GRANT EXECUTE ON FUNCTION public.animals_purchase(text) TO authenticated;
+CREATE OR REPLACE FUNCTION public.unlock_sunpoints_reward(p_project_id text, p_reward_id text)
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+DECLARE
+ v_user_id uuid := auth.uid();
+ v_cost bigint;
+ v_balance bigint;
+BEGIN
+ IF v_user_id IS NULL THEN RAISE EXCEPTION 'Authentication required'; END IF;
+ IF p_project_id='charity-for-animals' THEN RETURN public.animals_purchase(p_reward_id); END IF;
+ SELECT cost INTO v_cost FROM public.sunpoints_reward_catalog
+ WHERE project_id=p_project_id AND reward_id=p_reward_id AND active;
+ IF NOT FOUND THEN RETURN jsonb_build_object('status','unavailable'); END IF;
+ INSERT INTO public.sunpoints_balances(user_id,project_id,balance)
+ VALUES(v_user_id,p_project_id,0) ON CONFLICT(user_id,project_id) DO NOTHING;
+ SELECT balance INTO v_balance FROM public.sunpoints_balances
+ WHERE user_id=v_user_id AND project_id=p_project_id FOR UPDATE;
+ IF EXISTS(SELECT 1 FROM public.sunpoints_unlocks WHERE user_id=v_user_id AND project_id=p_project_id AND reward_id=p_reward_id) THEN
+ RETURN jsonb_build_object('status','owned','balance',v_balance);
+ END IF;
+ IF v_balance<v_cost THEN RETURN jsonb_build_object('status','funds','balance',v_balance); END IF;
+ v_balance:=public.change_sunpoints(v_user_id,p_project_id,-v_cost,'Unlock: '||p_reward_id);
+ INSERT INTO public.sunpoints_unlocks(user_id,project_id,reward_id,cost) VALUES(v_user_id,p_project_id,p_reward_id,v_cost);
+ RETURN jsonb_build_object('status','ok','balance',v_balance);
+END;
+$function$
+;
 COMMIT;
