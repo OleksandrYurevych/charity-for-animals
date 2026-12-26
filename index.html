@@ -109,7 +109,7 @@ const target=anchor&&document.querySelector(anchor);
 if(project==='sunlight-driving'){const home=document.querySelector('#home');if(home)home.prepend(root);else document.body.prepend(root);}
 else if(project==='sunlight-lifehack'){document.body.append(root);root.style.cssText='position:fixed;bottom:12px;right:12px;z-index:1000;background:#18251f;border-radius:20px;padding:4px';}
 else if(target)target.insertAdjacentElement('beforebegin',root);else document.body.prepend(root);
-if(project==='extreme-sport'){points.hidden=true;points.style.display='none';}
+if(project==='extreme-sport'||project==='charity-for-animals'){points.hidden=true;points.style.display='none';}
 const dialog=document.createElement('dialog');dialog.id='lp-shared-dialog';dialog.innerHTML='<h2>SunPoints notifications</h2><div class="lp-toolbar"><button type="button" data-read>Mark all as read</button><button type="button" data-close>Close</button></div><p data-status role="status"></p><div data-list></div>';document.body.append(dialog);
 const list=dialog.querySelector('[data-list]'),status=dialog.querySelector('[data-status]'),read=dialog.querySelector('[data-read]');const names={'sunlight-languages':'Sunlight Languages','sunlight-driving':'Sunlight Driving','charity-for-animals':'Charity for Animals','sunlight-elegance-etiquette':'Elegance & Etiquette','sunlight-lifehack':'Lifehack & Inventions','extreme-sport':'Extreme Sport','sunlight-points':'SunPoints Center'};
 let current=null,epoch=0,timer=null,busy=false,signature='';
