@@ -1,0 +1,29 @@
+/* Cozy woodland default. Purchased gemstone themes preserve their own colors. */
+html[data-cfa-theme="forest"] body{background:radial-gradient(ellipse at 12% 7%,#6c803b33,transparent 43%),radial-gradient(ellipse at 90% 35%,#577b4d30,transparent 55%),linear-gradient(160deg,#172c23,#0c2018 65%);color:#f4efdd;background-attachment:fixed}
+html[data-cfa-theme="forest"] body .topbar{background:linear-gradient(110deg,#11291ff7,#243b2cf5);border-bottom-color:#c7a86366}
+html[data-cfa-theme="forest"] body>header{isolation:isolate;background:linear-gradient(0deg,#10271f 1%,#10271f33 48%,#0d241b36 100%),radial-gradient(ellipse at 17% 15%,#ffe2a637,transparent 50%),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=85') center/cover}
+html[data-cfa-theme="forest"] body>header::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(circle at 16% 24%,#ffefb98a 0 2px,transparent 5px),
+ radial-gradient(circle at 29% 65%,#ffe69b8a 0 1px,transparent 5px),
+ radial-gradient(circle at 73% 26%,#ffe69ba0 0 2px,transparent 6px),
+ radial-gradient(circle at 89% 53%,#ffefb980 0 1px,transparent 5px),
+ radial-gradient(circle at 57% 11%,#fff0bf77 0 2px,transparent 6px),
+ radial-gradient(circle at 9% 76%,#fff0bf77 0 2px,transparent 5px);animation:cfa-forest-glow 9s ease-in-out infinite alternate}
+@keyframes cfa-forest-glow{0%{opacity:.35;transform:translateY(0)}100%{opacity:.85;transform:translateY(-12px)}}
+html[data-cfa-theme="forest"] .heroCopy{padding:clamp(16px,2.5vw,32px);background:linear-gradient(135deg,#162e24c9,#14251db3);border:1px solid #e7ca7f45;border-radius:26px;box-shadow:0 12px 40px #060e0a70;backdrop-filter:blur(3px)}
+html[data-cfa-theme="forest"] .heroCopy h1{color:#ffe5ad;letter-spacing:-.015em}
+html[data-cfa-theme="forest"] .heroCopy p{color:#f4efdd}
+html[data-cfa-theme="forest"] .heroCopy a,html[data-cfa-theme="forest"] #heroCatalogue{background:linear-gradient(145deg,#936d31,#3e3220);border-color:#edd18b;color:#fff3d5;box-shadow:0 4px 18px #0a190c99,inset 0 0 8px #edc97722}
+html[data-cfa-theme="forest"] #globalCatalog,html[data-cfa-theme="forest"] #animalQuiz,html[data-cfa-theme="forest"] article{background:linear-gradient(145deg,#274537,#142f25);border-color:#7d94614f;border-radius:20px;box-shadow:0 8px 22px #07190d75}
+html[data-cfa-theme="forest"] article section{padding:18px;line-height:1.5}
+html[data-cfa-theme="forest"] article h2{color:#f6dba3;overflow-wrap:anywhere}
+html[data-cfa-theme="forest"] .placeholder{background:radial-gradient(ellipse at center,#4b69433b,transparent 65%),linear-gradient(145deg,#2c4c36,#163426);color:#d2dfca}
+html[data-cfa-theme="forest"] .detailOpen{background:#2c4735;border-color:#d3b66b55;color:#f7dfaa}
+html[data-cfa-theme="forest"] .heroTile{border-color:#e2bd7380;border-radius:15px;box-shadow:0 3px 13px #091e1166}
+html[data-cfa-theme="forest"] .heroTile span:last-child{background:linear-gradient(transparent,#0c2117f0 46%)}
+html[data-cfa-theme="forest"] #globalCatalog select,html[data-cfa-theme="forest"] #globalCatalog input,html[data-cfa-theme="forest"] main>input{background:#254434;border-color:#73905e;color:#f8eed6}
+html[data-cfa-theme="forest"] #filters button.active{background:#e1c27d;color:#142a1d}
+#heroCategories{grid-template-columns:repeat(9,minmax(0,1fr));gap:8px}
+@media(max-width:1100px){#heroCategories{grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px}}
+@media(max-width:580px){#heroCategories{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}html[data-cfa-theme="forest"] .heroCopy{width:100%;padding:14px 10px;border-radius:18px}html[data-cfa-theme="forest"] article section{padding:14px}}
+@media(prefers-reduced-motion:reduce){html[data-cfa-theme="forest"] body>header::before{animation:none;transform:none;opacity:.65}}
