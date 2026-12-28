@@ -91,3 +91,25 @@ html body .topbar.cfa-unified-toolbar :is(button,a[href]):not([hidden]):disabled
  html body .topbar.cfa-unified-toolbar .brandGroup>.brand{font-size:clamp(22px,6vw,30px)!important}
 }
 @media(prefers-reduced-motion:reduce){html body .topbar.cfa-unified-toolbar :is(button,a[href]){transition:none!important}}
+
+/* Preserve the app's guest-only visibility rules; the wallet only appears after sign-in. */
+html:not(.lp-signed-in) body .topbar.cfa-unified-toolbar #walletOpen{display:none!important}
+html body .topbar.cfa-unified-toolbar :is(button,a[href],select,[data-lp-status],[data-lp-vip-wallet])[hidden]{display:none!important}
+html body .topbar.cfa-unified-toolbar :is(#navHome,#navEncyclopedia):not(#walletOpen):not(#premiumOpen),
+html body .topbar.cfa-unified-toolbar>.quickNav>a[href]:not(#walletOpen):not(#premiumOpen):not(#navHome){
+ border:1px solid var(--cfa-control-border)!important;background:var(--cfa-control-bg)!important;
+ color:var(--cfa-control-color)!important;box-shadow:inset 0 1px 0 rgba(246,223,173,.1),0 2px 5px rgba(0,0,0,.22)!important;
+ font:600 clamp(11px,.83vw,13px)/1.16 system-ui,"Noto Sans",sans-serif!important;padding:5px 9px!important
+}
+@media(min-width:1050px) and (max-width:1550px){
+ html body .topbar.cfa-unified-toolbar{--cfa-control-gap:4px;justify-content:center!important;padding-inline:7px!important}
+ html body .topbar.cfa-unified-toolbar>.brandGroup{margin-right:0!important}
+ html body .topbar.cfa-unified-toolbar .brandGroup>.brand{font-size:20px!important}
+ html body .topbar.cfa-unified-toolbar :is(#navHome,#navEncyclopedia,#walletOpen,#premiumOpen,#playOpen,#themesOpen,#companionOpen,#soundOpen,#cfaLightpointLogin,.sl-full-language-button,[data-lp-status],[data-lp-vip-wallet]):not(#soundMute):not(#sl-project-refresh-button):not([hidden]),
+ html body .topbar.cfa-unified-toolbar>.quickNav>a[href]:not(#walletOpen):not(#premiumOpen):not(#navHome){
+  padding-inline:7px!important;letter-spacing:0!important
+ }
+ html body .topbar.cfa-unified-toolbar #premiumOpen{max-width:153px!important;gap:3px!important;font-size:11px!important}
+ html body .topbar.cfa-unified-toolbar #premiumName{min-width:0;white-space:normal!important}
+ html.lp-signed-in body .topbar.cfa-unified-toolbar #cfaLightpointLogin:not([hidden]){padding:0!important}
+}
