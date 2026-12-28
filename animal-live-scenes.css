@@ -24,7 +24,9 @@ body>header.cfa-scene-ready .heroCopy p{color:#fff8e8;text-shadow:0 2px 6px #000
  body>header.cfa-live-hero{min-height:max(510px,calc(100vh - var(--cfa-topbar-height,90px) - var(--cfa-ticker-height,0px)));min-height:max(510px,calc(100svh - var(--cfa-topbar-height,90px) - var(--cfa-ticker-height,0px)));padding:clamp(18px,3vh,42px) 3% clamp(12px,2vh,24px);grid-template-rows:minmax(0,1fr) auto auto;gap:10px}
  body>header.cfa-live-hero #heroCategories{max-width:1600px;margin:4px auto 0}
  body>header.cfa-live-hero .heroTile{min-height:clamp(76px,12vh,132px)}
- body>header.cfa-live-hero #wolfCompanion{max-width:min(410px,100%);max-height:31vh}
+ body>header.cfa-live-hero #wolfCompanion{max-width:min(360px,100%);max-height:none}
+ body>header.cfa-live-hero #cfaAnimalImage{height:clamp(145px,27vh,295px);max-height:27vh}
+ body>header.cfa-live-hero #wolfCompanion>span{max-width:100%;overflow-wrap:anywhere}
  body>header.cfa-live-hero .heroCopy h1{font-size:clamp(32px,4.1vw,62px);line-height:1.08}
  body>header.cfa-live-hero .heroCopy p{margin:8px auto;line-height:1.45}
  body>header.cfa-live-hero .heroCopy a,body>header.cfa-live-hero #heroCatalogue{padding:9px 18px}
