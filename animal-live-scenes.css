@@ -6,7 +6,7 @@ body>header.cfa-live-hero{isolation:isolate;position:relative;overflow:hidden}
 .cfa-scene-deck::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,16,10,.30),rgba(4,16,10,.09) 55%,rgba(4,16,10,.12)),linear-gradient(0deg,rgba(4,14,10,.78),rgba(4,14,10,.13) 29%,transparent 67%,rgba(4,14,10,.42));pointer-events:none}
 @keyframes cfa-wildlife-drift{from{transform:scale(1)}to{transform:scale(1.037)}}
 body>header.cfa-live-hero.cfa-scene-ready::before{display:none!important}
-body>header.cfa-scene-ready .heroCopy{padding:clamp(13px,1.7vw,24px);max-width:740px;background:linear-gradient(135deg,#0d261eb8,#10291e94)!important;border:1px solid #e7ca7f60;border-radius:23px;color:#fff3dc;box-shadow:0 9px 30px #03110b58;backdrop-filter:blur(2px)}
+body>header.cfa-scene-ready .heroCopy{padding:clamp(13px,1.7vw,24px);max-width:660px;background:linear-gradient(135deg,#0d261e9c,#10291e70)!important;border:1px solid #e7ca7f60;border-radius:23px;color:#fff3dc;box-shadow:0 9px 30px #03110b58;backdrop-filter:blur(2px)}
 body>header.cfa-scene-ready .heroCopy h1{color:#ffe5ad;text-shadow:0 3px 9px #000}
 body>header.cfa-scene-ready .heroCopy p{color:#fff8e8;text-shadow:0 2px 6px #000}
 .cfa-scene-control{position:absolute;right:12px;top:12px;z-index:2;display:inline-grid;place-items:center;min-width:32px;min-height:32px;padding:4px 8px;border:1px solid #edd18b96;border-radius:50%;font:600 15px/1 system-ui,sans-serif;background:#10271fb8;color:#ffe4a8;box-shadow:none}
@@ -44,3 +44,10 @@ body>header.cfa-scene-ready .heroCopy p{color:#fff8e8;text-shadow:0 2px 6px #000
 @media(prefers-reduced-motion:reduce){.cfa-scene-deck img,.cfa-scene-deck img.is-visible{transition:none;animation:none;transform:none}}
 body>header.cfa-static-scene .cfa-scene-deck img{transition:none;animation:none;transform:none}
 body>header.cfa-paused-scene .cfa-scene-deck img{animation-play-state:paused}
+
+/* Keep the site's existing information strip visible without hiding catalogue content. */
+@media(min-width:601px){
+ body:has(#sl-project-knowledge-ticker){padding-bottom:34px}
+ body:has(#sl-project-knowledge-ticker)>header.cfa-live-hero{--cfa-ticker-height:34px}
+ body #sl-project-knowledge-ticker{position:fixed!important;inset:auto 0 0 0!important;width:100%!important;max-width:100vw!important;height:34px!important;max-height:34px!important;margin:0!important;box-sizing:border-box;z-index:25;background:#10231a}
+}
