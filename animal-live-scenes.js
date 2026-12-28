@@ -23,17 +23,15 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)'),
  portrait=matchMedia('(orientation: portrait)'),
  conn=navigator.connection;
 const limited=()=>reduced.matches||conn?.saveData===true||/^(slow-2g|2g)$/.test(conn?.effectiveType||'');
-let scenes=[],index=-1,front=0,paused=false,timer=0,busy=false,nextImg=null,currentURL='';
+let scenes=[],index=-1,front=0,timer=0,busy=false,nextImg=null,currentURL='';
 const PERIOD=28000,BASE=new URL('./',location.href);
-const control=document.createElement('button');control.type='button';control.className='cfa-scene-control';control.hidden=true;hero.append(control);
 const translated={
  en:['Pause backgrounds','Resume backgrounds','Image credits','Close'],uk:['Призупинити фони','Відновити фони','Джерела зображень','Закрити'],ru:['Приостановить фоны','Продолжить фоны','Источники изображений','Закрыть'],pl:['Wstrzymaj tła','Wznów tła','Źródła zdjęć','Zamknij'],ro:['Oprește fundalurile','Reia fundalurile','Sursele imaginilor','Închide'],de:['Hintergründe pausieren','Hintergründe fortsetzen','Bildnachweise','Schließen'],fr:['Mettre en pause','Reprendre les arrière-plans','Crédits des images','Fermer'],es:['Pausar fondos','Reanudar fondos','Créditos de imágenes','Cerrar'],it:['Sospendi sfondi','Riprendi sfondi','Crediti immagini','Chiudi'],pt:['Pausar fundos','Retomar fundos','Créditos das imagens','Fechar'],ja:['背景を一時停止','背景を再開','画像提供','閉じる'],zh:['暂停背景','继续背景','图片来源','关闭'],ko:['배경 일시 정지','배경 다시 시작','이미지 출처','닫기'],ar:['إيقاف الخلفيات مؤقتًا','استئناف الخلفيات','مصادر الصور','إغلاق'],hi:['पृष्ठभूमि रोकें','पृष्ठभूमि फिर शुरू करें','चित्र स्रोत','बंद करें'],tr:['Arka planları duraklat','Arka planları sürdür','Görsel kaynakları','Kapat'],nl:['Achtergronden pauzeren','Achtergronden hervatten','Afbeeldingsbronnen','Sluiten'],ka:['ფონის შეჩერება','ფონის გაგრძელება','სურათების წყაროები','დახურვა'],hy:['Դադարեցնել ֆոնը','Շարունակել ֆոնը','Պատկերների աղբյուրներ','Փակել'],el:["Παύση φόντων","Συνέχιση φόντων","Πηγές εικόνων","Κλείσιμο"],cs:["Pozastavit pozadí","Obnovit pozadí","Zdroje obrázků","Zavřít"],sk:["Pozastaviť pozadia","Obnoviť pozadia","Zdroje obrázkov","Zavrieť"],hu:["Hátterek szüneteltetése","Hátterek folytatása","Képforrások","Bezárás"],bg:["Пауза на фона","Възобновяване на фона","Източници на изображенията","Затвори"],sr:["Пауза позадине","Настави позадине","Извори слика","Затвори"],hr:["Pauziraj pozadine","Nastavi pozadine","Izvori slika","Zatvori"],sv:["Pausa bakgrunder","Återuppta bakgrunder","Bildkällor","Stäng"],no:["Sett bakgrunner på pause","Fortsett bakgrunner","Bildekilder","Lukk"],da:["Sæt baggrunde på pause","Genoptag baggrunde","Billedkilder","Luk"],fi:["Keskeytä taustat","Jatka taustoja","Kuvalähteet","Sulje"],lt:["Sustabdyti fonus","Tęsti fonus","Vaizdų šaltiniai","Uždaryti"],lv:["Apturēt fonus","Turpināt fonus","Attēlu avoti","Aizvērt"],et:["Peata taustad","Jätka taustu","Piltide allikad","Sulge"],bn:["পটভূমি থামান","পটভূমি আবার চালু করুন","ছবির উৎস","বন্ধ করুন"],ur:["پس منظر روکیں","پس منظر دوبارہ چلائیں","تصاویر کے ذرائع","بند کریں"],id:["Jeda latar belakang","Lanjutkan latar belakang","Sumber gambar","Tutup"],vi:["Tạm dừng hình nền","Tiếp tục hình nền","Nguồn ảnh","Đóng"],th:["หยุดภาพพื้นหลังชั่วคราว","เล่นภาพพื้นหลังต่อ","ที่มาของภาพ","ปิด"],tl:["I-pause ang mga background","Ipagpatuloy ang mga background","Mga pinagmulan ng larawan","Isara"],sw:["Sitisha mandharinyuma","Endelea na mandharinyuma","Vyanzo vya picha","Funga"]
 };
 const lang=()=>translated[(document.querySelector('#language')?.value||document.documentElement.lang||'en').slice(0,2)]||translated.en;
 let creditsButton,creditsHeading,creditsClose;
 function labels(){
- const t=lang();control.textContent=paused?'▶':'Ⅱ';
- control.setAttribute('aria-label',paused?t[1]:t[0]);control.title=paused?t[1]:t[0];control.setAttribute('aria-pressed',String(paused));
+ const t=lang();
  if(creditsButton){creditsButton.textContent='ⓘ '+t[2];creditsHeading.textContent=t[2];creditsClose.textContent='✕';creditsClose.setAttribute('aria-label',t[3]);}
 }
 document.querySelector('#language')?.addEventListener('change',()=>setTimeout(labels,0));
@@ -49,14 +47,14 @@ function prepare(s){
  return new Promise(resolve=>{const img=new Image();img.decoding='async';let finished=false;const done=ok=>{if(finished)return;finished=true;clearTimeout(timeout);img.onload=img.onerror=null;resolve(ok?{url,s}:null)};const timeout=setTimeout(()=>done(false),12000);img.onload=()=>done(true);img.onerror=()=>done(false);img.src=url;if(img.complete)done(img.naturalWidth>0)});
 }
 function stopTimer(){clearTimeout(timer);timer=0}
-function schedule(){stopTimer();if(!paused&&!limited()&&!document.hidden&&!busy&&scenes.length>1)timer=setTimeout(advance,PERIOD)}
+function schedule(){stopTimer();if(!limited()&&!document.hidden&&!busy&&scenes.length>1)timer=setTimeout(advance,PERIOD)}
 function setPref(){
- const still=limited();hero.classList.toggle('cfa-static-scene',still);hero.classList.toggle('cfa-paused-scene',paused||document.hidden);
- control.hidden=still||scenes.length<2;labels();
+ const still=limited();hero.classList.toggle('cfa-static-scene',still);hero.classList.toggle('cfa-paused-scene',document.hidden);
+ labels();
  if(still){stopTimer();nextImg=null}else{prefetch();schedule()}
 }
 function prefetch(){
- if(limited()||paused||document.hidden||index<0||scenes.length<2||nextImg)return;
+ if(limited()||document.hidden||index<0||scenes.length<2||nextImg)return;
  const i=(index+1)%scenes.length;nextImg={i,promise:prepare(scenes[i])};
 }
 function reveal(candidate,i){
@@ -66,17 +64,16 @@ function reveal(candidate,i){
  hero.dataset.cfaScene=candidate.s.id;try{localStorage.setItem('cfa-last-wildlife-scene',candidate.s.id)}catch{}
 }
 async function advance(){
- if(busy||paused||limited()||document.hidden)return;
+ if(busy||limited()||document.hidden)return;
  busy=true;stopTimer();let found=false;
  for(let n=1;n<scenes.length;n++){
    const i=(index+n)%scenes.length;
    const item=nextImg?.i===i?await nextImg.promise:await prepare(scenes[i]);nextImg=null;
-   if(item&&asset(item.s)===item.url&&!paused&&!limited()&&!document.hidden){reveal(item,i);found=true;break}
-   if(paused||limited()||document.hidden)break;
+   if(item&&asset(item.s)===item.url&&!limited()&&!document.hidden){reveal(item,i);found=true;break}
+   if(limited()||document.hidden)break;
  }
- busy=false;if(!found&&scenes.length>1&&!paused)nextImg=null;prefetch();schedule();
+ busy=false;if(!found&&scenes.length>1)nextImg=null;prefetch();schedule();
 }
-control.addEventListener('click',()=>{paused=!paused;setPref()});
 document.addEventListener('visibilitychange',setPref);
 reduced.addEventListener?.('change',setPref);conn?.addEventListener?.('change',setPref);
 portrait.addEventListener?.('change',async()=>{
