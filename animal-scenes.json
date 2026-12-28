@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "scenes": [
     {
       "id": "african-threatened",
@@ -303,6 +303,63 @@
       "mobileWidth": 529,
       "mobileHeight": 941,
       "changes": "European bison moved to Near Threatened in 2020 IUCN assessment. Original representative habitat montage, not documentary co-occurrence. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "extra-wild-andes",
+      "title": "Andean highlands — condors, vicuñas and viscachas",
+      "desktop": "assets/animal-scenes/extra-wild-andes.webp",
+      "mobile": "assets/animal-scenes/extra-wild-andes-mobile.webp",
+      "position": "50% 50%",
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original representative habitat montage, not a documentary photograph or claim of exact co-occurrence; native-size landscape and responsive portrait WebP, no upscaling."
+    },
+    {
+      "id": "extra-wild-mainlandasia",
+      "title": "Mainland Southeast Asian monsoon forest — elephants, gibbon and deer",
+      "desktop": "assets/animal-scenes/extra-wild-mainlandasia.webp",
+      "mobile": "assets/animal-scenes/extra-wild-mainlandasia-mobile.webp",
+      "position": "50% 50%",
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original representative habitat montage, not a documentary photograph or claim of exact co-occurrence; native-size landscape and responsive portrait WebP, no upscaling."
+    },
+    {
+      "id": "extra-wild-nocturnal",
+      "title": "Nocturnal African woodland — aardvark, nocturnal carnivore, bushbaby and bats",
+      "desktop": "assets/animal-scenes/extra-wild-nocturnal.webp",
+      "mobile": "assets/animal-scenes/extra-wild-nocturnal-mobile.webp",
+      "position": "50% 50%",
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 940,
+      "mobileWidth": 528,
+      "mobileHeight": 940,
+      "changes": "Original representative habitat montage, not a documentary photograph or claim of exact co-occurrence; native-size landscape and responsive portrait WebP, no upscaling."
     }
   ]
 }
