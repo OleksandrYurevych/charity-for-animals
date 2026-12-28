@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "african-threatened",
+      "title": "African threatened wildlife — forest elephant, savanna elephant and black rhinoceros",
+      "desktop": "assets/animal-scenes/african-threatened.webp",
+      "mobile": "assets/animal-scenes/african-threatened-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "https://nrl.iucnredlist.org/news",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Illustrative habitat montage, not an actual photograph of cohabitation. IUCN: African forest elephant and black rhino Critically Endangered; African savanna elephant Endangered. Separate forest/savanna backgrounds. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "museum-ice-age",
+      "title": "Extinct Ice Age mammals — imaginary natural history museum",
+      "desktop": "assets/animal-scenes/museum-ice-age.webp",
+      "mobile": "assets/animal-scenes/museum-ice-age-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "https://www.nhm.ac.uk/discover/news/2022/february/woolly-mammoth-rhino-among-ice-age-animals-discovered-devon-cave.html",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Original imagined museum dioramas inspired by extinct woolly mammoth, woolly rhinoceros and prehistoric lion. Not a photograph of an actual museum or confirmed exact anatomical reconstructions. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "sumatra-rainforest",
+      "title": "Sumatran rainforest conservation — orangutan, tiger and rhinoceros",
+      "desktop": "assets/animal-scenes/sumatra-rainforest.webp",
+      "mobile": "assets/animal-scenes/sumatra-rainforest-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "https://iucn.org/press-release/202508/poaching-african-rhinos-down-drought-and-other-threats-drive-losses-globally?language=fr",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Symbolic habitat montage, not documentary image. Sumatran rhinoceros and Sumatran orangutan are Critically Endangered (see IUCN https://iucn.org/content/extinction-crisis-escalates-red-list-shows-apes-corals-vultures-dolphins-all-danger); tiger included as regional wildlife. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "museum-lost-birds",
+      "title": "Extinct birds — dodo, great auk and passenger pigeon in museum dioramas",
+      "desktop": "assets/animal-scenes/museum-lost-birds.webp",
+      "mobile": "assets/animal-scenes/museum-lost-birds-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/birds.html",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Original imagined museum exhibit, not a real museum photograph. Extinction references: NHM dodo https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html and NHM passenger pigeon/great auk gallery. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "ocean-wildlife",
+      "title": "Ocean conservation — hawksbill turtle, whale shark and whale",
+      "desktop": "assets/animal-scenes/ocean-wildlife.webp",
+      "mobile": "assets/animal-scenes/ocean-wildlife-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "https://iucn.org/story/202603/guardians-reef-protecting-hawksbill-turtle-arnavon",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Original symbolic marine montage, not documentary co-occurrence. Hawksbill turtle Critically Endangered; whale shark Endangered (IUCN https://iucn.org/news/secretariat/201607/whale-sharks-winghead-sharks-and-bornean-orangutans-slide-towards-extinction). Whale included as general ocean wildlife. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "museum-lost-mammals",
+      "title": "Extinct wildlife in museum dioramas — thylacine, quagga and giant ground sloth",
+      "desktop": "assets/animal-scenes/museum-lost-mammals.webp",
+      "mobile": "assets/animal-scenes/museum-lost-mammals-portrait.webp",
+      "position": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "author": "Light of the Sun · AI-generated natural history illustration",
+      "license": "Original generated illustration",
+      "source": "https://www.nmbs.ch/en/exhibitions/permanent-exhibitions/quagga-und-dodo.html",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 529,
+      "mobileHeight": 941,
+      "changes": "Original imagined museum display, not a real museum photograph. Extinct taxa references: NHM thylacine https://www.nhm.ac.uk/discover/remembering-tasmanian-tiger-thylacine.html and giant ground sloth https://www.nhm.ac.uk/discover/what-was-megatherium.html; Basel quagga exhibit. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    }
+  ]
+}
