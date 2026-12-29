@@ -100,13 +100,14 @@ function addCredits(){
 }
 (async()=>{
  try{
-   const response=await fetch(new URL('animal-scenes.json?v=20261228-wildlife2',BASE),{cache:'no-store'});if(!response.ok)return;
+   const response=await fetch(new URL('animal-scenes.json?v=20261229-ecology',BASE),{cache:'no-store'});if(!response.ok)return;
    const manifest=await response.json();
    const unique=new Set();
    scenes=(Array.isArray(manifest.scenes)?manifest.scenes:[]).filter(s=>s&&typeof s.id==='string'&&safeURL(s.desktop)&&!unique.has(s.id)&&unique.add(s.id));
    if(!scenes.length)return;
    let previous='';try{previous=localStorage.getItem('cfa-last-wildlife-scene')}catch{}
-   const start=limited()?0:(()=>{const x=Math.floor(Math.random()*scenes.length);return scenes.length>1&&scenes[x].id===previous?(x+1)%scenes.length:x})();
+   const selected=scenes.findIndex(s=>s.id===new URLSearchParams(location.search).get('scene'));
+   const start=selected>=0?selected:limited()?0:(()=>{const x=Math.floor(Math.random()*scenes.length);return scenes.length>1&&scenes[x].id===previous?(x+1)%scenes.length:x})();
    for(let n=0;n<scenes.length;n++){
      const i=(start+n)%scenes.length,p=await prepare(scenes[i]);if(p&&asset(p.s)===p.url){reveal(p,i);break}
    }

@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "scenes": [
     {
       "id": "african-threatened",
@@ -66,6 +66,26 @@
       "mobileWidth": 529,
       "mobileHeight": 941,
       "changes": "Symbolic habitat montage, not documentary image. Sumatran rhinoceros and Sumatran orangutan are Critically Endangered (see IUCN https://iucn.org/content/extinction-crisis-escalates-red-list-shows-apes-corals-vultures-dolphins-all-danger); tiger included as regional wildlife. Original image converted to native WebP; responsive portrait crop, no upscaling."
+    },
+    {
+      "id": "eco-earth",
+      "title": "Ecology — one planet, wildlife and our shared responsibility",
+      "desktop": "assets/animal-scenes/eco-earth.webp",
+      "mobile": "assets/animal-scenes/eco-earth-portrait.webp",
+      "position": "50% 50%",
+      "mobilePosition": "50% 50%",
+      "author": "Light of the Sun · AI-generated ecology illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 800,
+      "mobileHeight": 1422,
+      "changes": "Original conservation-themed symbolic montage, not a documentary photograph; separately composed landscape and portrait WebP images."
     },
     {
       "id": "museum-lost-birds",
@@ -305,6 +325,26 @@
       "changes": "European bison moved to Near Threatened in 2020 IUCN assessment. Original representative habitat montage, not documentary co-occurrence. Original image converted to native WebP; responsive portrait crop, no upscaling."
     },
     {
+      "id": "eco-ocean",
+      "title": "Ecology — clean oceans, rivers and marine wildlife",
+      "desktop": "assets/animal-scenes/eco-ocean.webp",
+      "mobile": "assets/animal-scenes/eco-ocean-portrait.webp",
+      "position": "50% 50%",
+      "mobilePosition": "50% 50%",
+      "author": "Light of the Sun · AI-generated ecology illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 800,
+      "mobileHeight": 1422,
+      "changes": "Original conservation-themed symbolic montage, not a documentary photograph; separately composed landscape and portrait WebP images."
+    },
+    {
       "id": "extra-wild-andes",
       "title": "Andean highlands — condors, vicuñas and viscachas",
       "desktop": "assets/animal-scenes/extra-wild-andes.webp",
@@ -531,6 +571,26 @@
       "mobileWidth": 528,
       "mobileHeight": 940,
       "changes": "Original representative habitat montage, not a documentary photograph or claim of exact co-occurrence; native-size landscape and responsive portrait WebP, no upscaling."
+    },
+    {
+      "id": "eco-rewild",
+      "title": "Ecology — planting trees, pollinators and habitat restoration",
+      "desktop": "assets/animal-scenes/eco-rewild.webp",
+      "mobile": "assets/animal-scenes/eco-rewild-portrait.webp",
+      "position": "50% 50%",
+      "mobilePosition": "50% 50%",
+      "author": "Light of the Sun · AI-generated ecology illustration",
+      "license": "Original generated illustration",
+      "source": "",
+      "licenseUrl": "",
+      "kind": "illustration",
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "width": 1672,
+      "height": 941,
+      "mobileWidth": 800,
+      "mobileHeight": 1422,
+      "changes": "Original conservation-themed symbolic montage, not a documentary photograph; separately composed landscape and portrait WebP images."
     },
     {
       "id": "extra-wild-wetlands",
