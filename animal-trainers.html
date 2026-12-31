@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#112c20"><meta name="description" content="Charity for Animals — animal trainers and behavior professionals by country"><title>Animal trainers | Charity for Animals</title>
+<style>
+:root{color-scheme:dark;--gold:#efcb7d;--muted:#b8c8b8;--line:#77673f;--panel:#14271e}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#294535,#091811 65%);color:#f4ebd7;font:16px/1.5 system-ui,sans-serif}
+main{width:min(100%,1000px);margin:auto;padding:max(16px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(36px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));min-width:0}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:20px}
+h1{margin:8px 0;color:var(--gold);font-size:clamp(22px,4vw,34px);line-height:1.2;overflow-wrap:anywhere}h2{font-size:19px;color:var(--gold);margin:20px 0 0;padding:7px 0;border-bottom:1px solid var(--line)}
+a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}a:hover{color:#fff1c8}
+a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #fff0ba;outline-offset:3px}
+.back,select,input{min-height:44px;max-width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#14271e;color:inherit;font:inherit;min-width:0}
+.back{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;color:var(--gold);gap:6px}
+header select{flex:0 1 180px}#filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:15px 0 4px}
+input::placeholder{color:#c2cdbf}#summary,#note,footer{color:var(--muted);font-size:13px}#summary{margin:7px 0;font-variant-numeric:tabular-nums}
+section{min-width:0}ul{list-style:none;padding:0;margin:0}li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #b1a16b22;min-width:0}li span,li a{min-width:0;overflow-wrap:anywhere}li small{color:var(--muted);display:block;font-size:12px}li a{justify-self:end;text-align:end;font-size:14px}
+footer{margin-top:28px;border-top:1px solid var(--line);padding-top:10px}footer a{display:inline-block;margin-inline-end:12px;min-height:36px;padding-block:8px}
+[dir=rtl] li a{direction:ltr}a[dir=ltr]{unicode-bidi:isolate}
+@media(max-width:560px){#filters{grid-template-columns:minmax(0,1fr)}li{grid-template-columns:minmax(0,1fr);gap:2px;padding:9px 0}li a{justify-self:start;text-align:start;min-height:34px;padding-block:6px}header select{flex:1 1 auto}}
+</style></head><body><main>
+<header><a class="back" id="back" href="addresses.html">← Addresses</a><select id="language" aria-label="Language"></select></header>
+<h1 id="title">Animal trainers</h1><p id="note">Selected websites, not a complete register or endorsement. Choose humane reward-based training.</p>
+<div id="filters"><input type="search" id="search" autocomplete="off" aria-label="Search" placeholder="Search by country, name or website"><select id="country" aria-label="Country"></select><select id="discipline" aria-label="Discipline"></select></div>
+<p id="summary" role="status" aria-live="polite"></p><div id="results"></div>
+<noscript><p>Please enable JavaScript.</p></noscript>
+<footer><p id="review"></p><span id="source-label">Sources:</span> <a href="https://iaabc.org/certs/members" target="_blank" rel="noopener noreferrer">IAABC directory</a> <a href="https://www.ccpdt.org/dog-owners/certified-dog-trainer-directory/" target="_blank" rel="noopener noreferrer">CCPDT directory</a> <a href="https://iaate.org/about-iaate/" target="_blank" rel="noopener noreferrer">IAATE</a> <a href="https://www.equitationscience.com/" target="_blank" rel="noopener noreferrer">ISES</a> <a href="https://www.forcefree-dogtraining.org/force-free-trainers/" target="_blank" rel="noopener noreferrer">Force-free dog training</a></footer>
+</main><script src="./animal-trainers-data.js?v=global1"></script><script>
+(()=>{
+'use strict';
+const D=window.CFATrainersData,rows=D.rows,labels=D.labels,langs=D.languages,$=id=>document.getElementById(id);
+const aliases={ua:'uk','zh-Hans':'zh',nb:'no',fil:'tl'},canonical={zh:'zh-Hans',no:'nb',tl:'fil'},normalize=k=>aliases[k]||k;
+const safeGet=k=>{try{return localStorage.getItem(k)}catch{return null}},safeSet=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const allowed=k=>Object.hasOwn(labels,k);const choose=(...a)=>a.map(normalize).find(allowed)||'en';
+let lang=choose(new URLSearchParams(location.search).get('lang'),safeGet('sl-global-interface-language-v1'),safeGet('cfa-language'),'en');
+let region='',discipline='';const flags=cc=>cc==='ZZ'?'🌐':String.fromCodePoint(...[...cc].map(c=>0x1f1e6+c.charCodeAt(0)-65));
+for(const v of langs){const o=document.createElement('option');o.value=v[0];o.textContent=v[1]+' '+v[2];$('language').append(o)}
+const groups=[...new Set(rows.map(x=>x[0]))];
+const nrm=s=>String(s).normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase();
+function dn(cc,lc){try{return new Intl.DisplayNames([lc],{type:'region'}).of(cc)||cc}catch{return cc}}
+function countryName(cc){return cc==='ZZ'?labels[lang][17]:dn(cc,lang)}
+const species={D:12,C:13,H:14,E:15,O:16};function speciesText(x){return [...x[3]].map(s=>labels[lang][species[s]]).join(' · ')}
+function rowLabel(x){return labels[lang][{P:4,O:5,D:6}[x[2]]]}
+function render(){
+ const q=nrm($('search').value.trim());
+ const sorted=groups.slice().sort((a,b)=>(a==='ZZ'?-1:b==='ZZ'?1:countryName(a).localeCompare(countryName(b),lang)));
+ const frag=document.createDocumentFragment();let count=0,countries=0;
+ for(const cc of sorted){
+  if(region&&cc!==region)continue;
+  const list=rows.filter(x=>x[0]===cc&&(!discipline||x[3].includes(discipline))&&(!q||nrm([x[1],x[4],cc,countryName(cc),dn(cc,'en'),dn(cc,'uk'),dn(cc,'ru'),rowLabel(x),speciesText(x)].join(' ')).includes(q))).sort((a,b)=>(a[2]==='D')-(b[2]==='D')||a[1].localeCompare(b[1],lang));
+  if(!list.length)continue;
+  countries++;count+=list.length;
+  const section=document.createElement('section'),h=document.createElement('h2'),ul=document.createElement('ul');h.textContent=flags(cc)+' '+countryName(cc)+' · '+list.length;section.append(h,ul);
+  for(const x of list){const li=document.createElement('li'),name=document.createElement('span'),small=document.createElement('small'),a=document.createElement('a');name.textContent=x[1];small.textContent=rowLabel(x)+' · '+speciesText(x);name.append(small);const u=new URL(x[4]);if(u.protocol!=='https:')continue;a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.dir='ltr';a.textContent=u.hostname.replace(/^www\./,'')+' ↗';a.setAttribute('aria-label',labels[lang][7]+': '+x[1]);li.append(name,a);ul.append(li)}
+  frag.append(section)
+ }
+ $('results').replaceChildren(frag);$('summary').textContent=count+' / '+rows.length+' · 🌍 '+countries+' / '+groups.length;
+}
+function localize(updateUrl=false){const t=labels[lang];document.documentElement.lang=lang;document.documentElement.dir=['ar','ur'].includes(lang)?'rtl':'ltr';document.title=t[0]+' | Charity for Animals';$('title').textContent=t[0];$('note').textContent=t[10];$('back').textContent=(document.documentElement.dir==='rtl'?'→ ':'← ')+t[1];$('back').href='addresses.html?lang='+encodeURIComponent(lang);$('search').placeholder=t[2];$('search').setAttribute('aria-label',t[2]);$('language').value=lang;$('language').setAttribute('aria-label',langs.find(x=>x[0]===lang)[3]);$('country').setAttribute('aria-label',t[3]);$('source-label').textContent=t[8]+':';$('review').textContent=t[9]+': '+new Intl.DateTimeFormat(lang,{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(D.checked+'T12:00:00Z'));
+ $('country').replaceChildren(new Option(t[3],''));for(const cc of groups.slice().sort((a,b)=>countryName(a).localeCompare(countryName(b),lang))){$('country').append(new Option(flags(cc)+' '+countryName(cc),cc))}$('country').value=region;$('discipline').setAttribute('aria-label',t[11]);$('discipline').replaceChildren(new Option(t[11],''));for(const s of Object.keys(species))$('discipline').append(new Option(t[species[s]],s));$('discipline').value=discipline;
+ if(updateUrl){const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}
+ render();
+}
+$('language').addEventListener('change',()=>{lang=choose($('language').value);safeSet('cfa-language',lang);safeSet('sl-global-interface-language-v1',canonical[lang]||lang);localize(true)});
+$('search').addEventListener('input',render);$('country').addEventListener('change',()=>{region=$('country').value;render()});$('discipline').addEventListener('change',()=>{discipline=$('discipline').value;render()});localize();
+})();
+</script></body></html>
