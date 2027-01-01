@@ -94,6 +94,18 @@ window.CFAAnimalStories = {
             "Coada lungă îl ajută să-și păstreze echilibrul.",
             "Trăiește în munții stâncoși ai Asiei Centrale."
           ]
+        },
+        "es": {
+          "title": "Leopardo de las nieves",
+          "summary": "Un viajero silencioso entre montañas.",
+          "story": [
+            "Imagina una ladera nevada donde un felino gris y moteado casi desaparece entre las piedras. El leopardo de las nieves usa su extraordinaria cola como una pértiga de equilibrio en los senderos empinados.",
+            "Su pelaje espeso le permite soportar el frío de las tierras altas de Asia Central. Proteger los hábitats montañosos conectados ayuda a estos felinos esquivos y a los animales silvestres de su entorno a prosperar."
+          ],
+          "facts": [
+            "Su larga cola le ayuda a mantener el equilibrio.",
+            "Vive en montañas abruptas de Asia Central."
+          ]
         }
       },
       "classification": {
@@ -196,6 +208,18 @@ window.CFAAnimalStories = {
             "Blana de pe labe îl izolează de frig.",
             "Coada lungă îl ajută să se echilibreze în copaci."
           ]
+        },
+        "es": {
+          "title": "Panda rojo",
+          "summary": "Un pequeño acróbata en el bosque de bambú.",
+          "story": [
+            "En lo alto de un bosque fresco, un panda rojo recorre las ramas con asombrosa seguridad. Su espeso pelaje rojizo y su cola esponjosa le resultan útiles cuando se enfría el aire de las montañas.",
+            "El bambú es una parte importante de su dieta. Un bosque conectado, con árboles y bambú, le proporciona refugio, alimento y espacio para moverse. Admíralo en libertad o mediante una observación respetuosa, nunca como mascota."
+          ],
+          "facts": [
+            "El pelo de sus patas lo aísla del frío.",
+            "Su larga cola le ayuda a mantener el equilibrio en los árboles."
+          ]
         }
       },
       "classification": {
@@ -294,6 +318,18 @@ window.CFAAnimalStories = {
             "Blana îi acoperă labele iarna.",
             "Multe exemplare își schimbă culoarea blănii în funcție de anotimp."
           ]
+        },
+        "es": {
+          "title": "Zorro ártico",
+          "summary": "Un pequeño zorro vestido para el invierno del norte.",
+          "story": [
+            "En la tundra sin árboles, un pequeño zorro camina sobre la nieve con las patas cubiertas de pelo. Muchos zorros árticos desarrollan un pelaje invernal claro que se vuelve gris o marrón en verano.",
+            "Las familias pueden refugiarse en madrigueras utilizadas durante generaciones. Los cambios del Ártico afectan al alimento y al hábitat de estos animales adaptables. Observar desde lejos permite dejar sus hogares en paz."
+          ],
+          "facts": [
+            "Sus patas están cubiertas de pelo en invierno.",
+            "Muchos ejemplares cambian de color con las estaciones."
+          ]
         }
       },
       "classification": {
@@ -391,6 +427,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Este cel mai mare pinguin care trăiește astăzi.",
             "Membrii familiei se recunosc după glas."
+          ]
+        },
+        "es": {
+          "title": "Pingüino emperador",
+          "summary": "Juntos, incluso en el frío antártico.",
+          "story": [
+            "Sobre el hielo antártico, los pingüinos emperador se agrupan para conservar el calor. El padre mantiene el huevo caliente encima de sus patas, protegido bajo un pliegue de piel, mientras la madre regresa al mar para alimentarse.",
+            "Más tarde, entre miles de aves, los padres se reconocen entre sí y reconocen a su cría mediante llamadas. El hielo marino estable es crucial para su reproducción, por lo que el cambio climático es una preocupación importante."
+          ],
+          "facts": [
+            "Es el pingüino vivo más grande.",
+            "Reconocen a los miembros de su familia por sus voces."
           ]
         }
       },
@@ -494,6 +542,18 @@ window.CFAAnimalStories = {
             "Forma discului facial ajută la captarea sunetelor.",
             "Structura penelor reduce zgomotul zborului."
           ]
+        },
+        "es": {
+          "title": "Lechuza común",
+          "summary": "La visitante de alas silenciosas al anochecer.",
+          "story": [
+            "Al caer la tarde, una lechuza clara aparece sobre una pradera. Su cara en forma de corazón ayuda a dirigir el sonido hacia los oídos, y sus suaves plumas de vuelo hacen que cada aleteo sea especialmente silencioso.",
+            "La lechuza encuentra alimento gracias a su notable oído incluso con poca luz. Las praderas y los lugares seguros para anidar le ayudan a sobrevivir. Evitar molestias innecesarias cerca del nido permite que estas vecinas nocturnas tengan espacio para vivir."
+          ],
+          "facts": [
+            "Su disco facial ayuda a recoger sonidos.",
+            "La estructura de sus plumas reduce el ruido del vuelo."
+          ]
         }
       },
       "classification": {
@@ -591,6 +651,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Este cel mai mare animal cunoscut.",
             "Hrana sa principală este krillul."
+          ]
+        },
+        "es": {
+          "title": "Ballena azul",
+          "summary": "Una gigante que se alimenta de diminutos animales oceánicos.",
+          "story": [
+            "Por el océano abierto viaja el animal más grande conocido en la historia de la Tierra. A pesar de su extraordinario tamaño, la ballena azul se alimenta principalmente de kril, que filtra del agua con sus barbas.",
+            "Las ballenas azules recorren distancias enormes y se comunican mediante sonidos graves. Su hogar oceánico está lleno de conexiones entre criaturas grandes y pequeñas. Mantener los mares limpios y mejorar la seguridad de la navegación ayuda a proteger a este mamífero excepcional."
+          ],
+          "facts": [
+            "Es el animal más grande conocido.",
+            "Su alimento principal es el kril."
           ]
         }
       },
@@ -694,6 +766,18 @@ window.CFAAnimalStories = {
             "Lucrătoarele pot comunica prin dans locul hranei.",
             "Numeroase tipuri de insecte polenizează plantele."
           ]
+        },
+        "es": {
+          "title": "Abeja melífera",
+          "summary": "Una diminuta bailarina con un mapa de flores.",
+          "story": [
+            "Cuando una abeja obrera descubre un lugar lleno de flores prometedoras, puede regresar a la colonia y realizar una danza. La dirección y duración de sus movimientos ayudan a otras obreras a localizar el alimento.",
+            "Las abejas transportan polen de una flor a otra. No son las únicas polinizadoras: las abejas silvestres, las mariposas y otros insectos también importan. Plantar flores adecuadas al lugar y limitar los pesticidas dañinos ayuda a todos."
+          ],
+          "facts": [
+            "Las obreras pueden comunicar la ubicación del alimento mediante danzas.",
+            "Muchos tipos de insectos polinizan plantas."
+          ]
         }
       },
       "classification": {
@@ -796,6 +880,18 @@ window.CFAAnimalStories = {
             "Păstrează branhii externe la maturitate.",
             "Este un amfibian, nu un pește."
           ]
+        },
+        "es": {
+          "title": "Ajolote",
+          "summary": "Una salamandra de aspecto risueño de las aguas mexicanas.",
+          "story": [
+            "Imagina un canal tranquilo con una salamandra cuyas branquias plumosas sobresalen a los lados de la cabeza. A diferencia de muchas salamandras, el ajolote suele conservar características acuáticas juveniles durante la edad adulta.",
+            "Su hábitat original de agua dulce en los alrededores de Ciudad de México se ha reducido mucho. Restaurar los canales y mejorar la calidad del agua es clave para salvar a los ajolotes silvestres; los ejemplares de acuario no sustituyen una población salvaje sana."
+          ],
+          "facts": [
+            "Conserva branquias externas en la edad adulta.",
+            "Es un anfibio, no un pez."
+          ]
         }
       },
       "classification": {
@@ -893,6 +989,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Este cel mai mare rozător în viață.",
             "Trăiește de obicei în grupuri, lângă apă."
+          ]
+        },
+        "es": {
+          "title": "Capibara",
+          "summary": "Una nadadora sociable de los humedales sudamericanos.",
+          "story": [
+            "Junto a un río de Sudamérica, las capibaras pastan en grupo antes de deslizarse al agua. Los ojos, las orejas y las fosas nasales están situados en la parte alta de la cabeza, lo que permite mantener gran parte del cuerpo sumergido.",
+            "Estos grandes roedores dependen de la proximidad del agua y del pasto adecuado. Aunque parecen tranquilos, son animales salvajes con necesidades sociales y de hábitat complejas. Proteger los humedales protege sus familias y muchas otras especies."
+          ],
+          "facts": [
+            "Es el roedor vivo más grande.",
+            "Suele vivir en grupos cerca del agua."
           ]
         }
       },
@@ -992,6 +1100,18 @@ window.CFAAnimalStories = {
             "Labele din spate au membrane înotătoare.",
             "Barajele lor pot forma zone umede."
           ]
+        },
+        "es": {
+          "title": "Castor europeo",
+          "summary": "Un ingeniero que contribuye a moldear los ríos.",
+          "story": [
+            "Al anochecer, un castor lleva ramas hacia el agua. Al construir presas donde las condiciones son adecuadas, los castores pueden ralentizar los arroyos y formar zonas húmedas que dan refugio a numerosos seres vivos.",
+            "Las nuevas charcas pueden atraer ranas, insectos y aves. La actividad de los castores también afecta al terreno próximo, por lo que a veces es necesario buscar formas de convivencia. Proteger los arroyos y dar espacio a los procesos naturales puede beneficiar a ecosistemas enteros."
+          ],
+          "facts": [
+            "Tiene las patas traseras palmeadas.",
+            "Sus presas pueden formar humedales."
+          ]
         }
       },
       "classification": {
@@ -1089,6 +1209,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Este un marsupial, nu un urs.",
             "Se hrănește mai ales cu frunze de eucalipt."
+          ]
+        },
+        "es": {
+          "title": "Koala",
+          "summary": "Un habitante de aspecto soñoliento de los bosques de eucalipto.",
+          "story": [
+            "En un eucalipto australiano, un koala se agarra a una rama con sus fuertes extremidades y descansa. Es un marsupial con una dieta especializada basada en hojas de eucalipto.",
+            "Como necesita árboles y hojas adecuados, la pérdida y fragmentación de los bosques pueden dificultar su vida. Proteger el hábitat y reconectar áreas de bosque ayuda a estos magníficos habitantes de los árboles a encontrar alimento y desplazarse con seguridad."
+          ],
+          "facts": [
+            "Es un marsupial, no un oso.",
+            "Su dieta se compone principalmente de hojas de eucalipto."
           ]
         }
       },
@@ -1200,6 +1332,18 @@ window.CFAAnimalStories = {
             "Este erbivor.",
             "Puiul se dezvoltă în marsupiul mamei."
           ]
+        },
+        "es": {
+          "title": "Cuoca",
+          "summary": "Un pequeño walabí australiano de rostro amistoso.",
+          "story": [
+            "En las islas y el continente del suroeste de Australia, un pequeño walabí come hojas y hierbas. Su boca puede parecer sonriente, pero es la forma de su rostro, no una invitación a tocarlo.",
+            "Las cuocas son marsupiales salvajes que necesitan un hábitat natural seguro. Si encuentras una, obsérvala tranquilamente, no le des tu comida y deja que elija adónde ir."
+          ],
+          "facts": [
+            "Es herbívora.",
+            "Su cría se desarrolla en la bolsa de la madre."
+          ]
         }
       }
     },
@@ -1302,6 +1446,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Are trei gheare pe fiecare membru anterior.",
             "Își petrece mare parte din viață în copaci."
+          ]
+        },
+        "es": {
+          "title": "Perezoso de garganta marrón",
+          "summary": "Un viajero tranquilo por las copas de los árboles.",
+          "story": [
+            "Entre las hojas de un bosque tropical americano, un perezoso avanza lentamente por una rama. Sus garras curvadas le permiten permanecer suspendido con seguridad incluso mientras descansa.",
+            "La vida en las copas es adecuada para un animal que ahorra energía y come hojas. Conectar fragmentos de bosque permite a los perezosos desplazarse por los árboles sin atravesar peligrosos espacios abiertos."
+          ],
+          "facts": [
+            "Tiene tres garras en cada extremidad delantera.",
+            "Pasa gran parte de su vida en los árboles."
           ]
         }
       }
@@ -1406,6 +1562,18 @@ window.CFAAnimalStories = {
             "Este cea mai mică specie de vulpe.",
             "Urechile îl ajută atât să audă, cât și să se răcorească."
           ]
+        },
+        "es": {
+          "title": "Fénec",
+          "summary": "Un pequeño zorro del desierto con unas orejas extraordinarias.",
+          "story": [
+            "Cuando el desierto se enfría tras la puesta del sol, un fénec sale de su madriguera. Sus enormes orejas le ayudan a oír animales pequeños y a liberar calor, mientras el pelo le protege las patas sobre la arena caliente.",
+            "Su modo de vida está adaptado a los paisajes áridos del norte de África. Los desiertos no están vacíos: son ecosistemas vivos que merecen protección. Los fénecs necesitan hábitats salvajes adecuados, no hogares corrientes."
+          ],
+          "facts": [
+            "Es la especie de zorro más pequeña.",
+            "Sus orejas le ayudan a oír y a refrescarse."
+          ]
         }
       }
     },
@@ -1508,6 +1676,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Se hrănește în principal cu vegetație acvatică.",
             "Comunică prin sunete și mișcări ale corpului."
+          ]
+        },
+        "es": {
+          "title": "Cisne vulgar",
+          "summary": "Un visitante elegante de las aguas tranquilas.",
+          "story": [
+            "Un cisne blanco se desliza sobre un estanque y después introduce su largo cuello bajo el agua para buscar plantas. A pesar de su otro nombre, cisne mudo, puede emitir siseos y otros sonidos.",
+            "Una pareja puede construir un nido entre los juncos y defender a sus polluelos. Mantén una distancia respetuosa, no molestes cerca de los nidos y llévate la basura. Las aguas limpias benefician a los cisnes y a toda la vida que los rodea."
+          ],
+          "facts": [
+            "Se alimenta principalmente de vegetación acuática.",
+            "Se comunica mediante sonidos y movimientos del cuerpo."
           ]
         }
       }
@@ -1612,6 +1792,18 @@ window.CFAAnimalStories = {
             "Masculul are un penaj nupțial deosebit de colorat.",
             "Cuibărește adesea în scorbura unui arbore."
           ]
+        },
+        "es": {
+          "title": "Pato mandarín",
+          "summary": "Un ave acuática vestida con los colores festivos de la naturaleza.",
+          "story": [
+            "En estanques tranquilos rodeados de árboles, el macho del pato mandarín luce un plumaje naranja y crema intenso, mientras la hembra se confunde con el paisaje gracias a colores más suaves.",
+            "Estos patos anidan a menudo en cavidades de árboles, por lo que los árboles sanos cerca del agua dulce son especialmente valiosos. Observa las aves sin perseguirlas y deja que los estanques y los árboles sigan siendo su hogar."
+          ],
+          "facts": [
+            "El macho tiene un plumaje nupcial especialmente colorido.",
+            "Suele anidar en huecos de árboles."
+          ]
         }
       }
     },
@@ -1714,6 +1906,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Are un creștet albastru caracteristic.",
             "Folosește adesea scorburi sau cuiburi artificiale."
+          ]
+        },
+        "es": {
+          "title": "Herrerillo común",
+          "summary": "Una diminuta ave cantora azul y amarilla del jardín.",
+          "story": [
+            "Al borde de la copa de un árbol, una pequeña ave con capirote azul y pecho amarillo busca alimento. Se mueve con destreza por las ramas finas y, en primavera, puede recoger musgo para un nido escondido en una cavidad.",
+            "Los herrerillos visitan tanto los jardines como los bosques. Las plantas autóctonas, los lugares para anidar y el agua limpia les ayudan a encontrar lo que necesitan. Escucha en silencio y disfruta de las muchas voces de un jardín sano."
+          ],
+          "facts": [
+            "Tiene un distintivo capirote azul.",
+            "Utiliza a menudo huecos de árboles o cajas nido."
           ]
         }
       }
