@@ -402,6 +402,54 @@ window.CFAAnimalStories2 = {
             "Njegove bodlje su preobražene dlake.",
             "Uglavnom je aktivan noću."
           ]
+        },
+        "vi": {
+          "title": "Nhím gai châu Âu",
+          "summary": "Vị khách nhỏ lặng lẽ của khu vườn về đêm.",
+          "story": [
+            "Lúc chạng vạng, một con nhím nhỏ khám phá đám lá rụng để tìm động vật không xương sống. Khi sợ hãi, nó có thể cuộn tròn như quả bóng, để lộ những chiếc gai bảo vệ.",
+            "Khu vườn có các không gian xanh liền kề, đống lá và lối đi an toàn giúp nhím di chuyển. Tránh làm phiền chúng và liên hệ dịch vụ cứu hộ động vật hoang dã nếu gặp cá thể bị thương."
+          ],
+          "facts": [
+            "Gai của nó là lông biến đổi.",
+            "Nó hoạt động chủ yếu vào ban đêm."
+          ]
+        },
+        "th": {
+          "title": "เม่นแคระยุโรป",
+          "summary": "ผู้มาเยือนตัวน้อยเงียบ ๆ ของสวนยามค่ำคืน",
+          "story": [
+            "ยามพลบค่ำ เม่นตัวเล็กสำรวจใบไม้ร่วงเพื่อหาสัตว์ไม่มีกระดูกสันหลัง เมื่อกลัว มันขดเป็นลูกบอลเผยหนามป้องกันตัว",
+            "สวนที่มีพื้นที่สีเขียวเชื่อมกัน กองใบไม้ และทางผ่านปลอดภัยช่วยให้เม่นเดินทาง อย่ารบกวนมัน และหากพบตัวบาดเจ็บให้ติดต่อหน่วยกู้ภัยสัตว์ป่า"
+          ],
+          "facts": [
+            "หนามของมันคือขนที่ดัดแปลง",
+            "ออกหากินตอนกลางคืนเป็นส่วนใหญ่"
+          ]
+        },
+        "ur": {
+          "title": "یورپی خارپشت",
+          "summary": "رات کو باغوں میں آنے والا خاموش ننھا مہمان۔",
+          "story": [
+            "شام کے وقت چھوٹا خارپشت گرے ہوئے پتوں میں بے ریڑھ جانور تلاش کرتا ہے۔ خوف زدہ ہونے پر یہ خود کو گیند کی طرح لپیٹ لیتا ہے اور اس کے حفاظتی کانٹے باہر ہو جاتے ہیں۔",
+            "باہم جڑی سبز جگہوں، پتوں کے ڈھیروں اور محفوظ راستوں والا باغ خارپشتوں کو گھومنے میں مدد دے سکتا ہے۔ انہیں پریشان نہ کریں اور اگر کوئی زخمی ہو تو جنگلی حیات کی امدادی خدمت سے رابطہ کریں۔"
+          ],
+          "facts": [
+            "اس کے کانٹے تبدیل شدہ بال ہیں۔",
+            "یہ زیادہ تر رات کو سرگرم ہوتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Landak mini Eropa",
+          "summary": "Pengunjung kecil yang tenang di kebun pada malam hari.",
+          "story": [
+            "Saat senja, seekor landak mini menjelajahi dedaunan gugur untuk mencari invertebrata. Ketika takut, ia dapat menggulung tubuhnya menjadi bola sehingga duri pelindungnya tampak.",
+            "Kebun dengan ruang hijau yang terhubung, tumpukan daun dan jalur yang aman dapat membantu hewan ini bergerak. Hindari mengganggunya dan hubungi layanan penyelamatan satwa liar jika menemukan yang terluka."
+          ],
+          "facts": [
+            "Durinya adalah rambut yang termodifikasi.",
+            "Ia terutama aktif pada malam hari."
+          ]
         }
       }
     },
@@ -804,6 +852,54 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Njezin poznati zov podsjeća na ljudski smijeh.",
             "Može se razmnožavati uz pomoć starijih potomaka."
+          ]
+        },
+        "vi": {
+          "title": "Chim bói cá cười Kookaburra",
+          "summary": "Loài chim có tiếng gọi như tiếng cười.",
+          "story": [
+            "Lúc bình minh trong rừng cây thưa của Úc, một tiếng gọi vang giống tiếng cười truyền qua các thân cây. Đó là tiếng của kookaburra, một thành viên lớn trong họ bói cá.",
+            "Kookaburra có thể làm tổ trong hốc cây, và con lớn đôi khi giúp nuôi lứa con tiếp theo. Giữ gìn các cây trưởng thành mang lại nơi ở và tụ tập cho những chú chim đặc biệt này."
+          ],
+          "facts": [
+            "Tiếng gọi nổi tiếng của nó giống tiếng cười người.",
+            "Nó có thể sinh sản với sự giúp đỡ của những con lớn hơn."
+          ]
+        },
+        "th": {
+          "title": "นกคูคาบูร์ราหัวเราะ",
+          "summary": "นกที่เสียงร้องคล้ายเสียงหัวเราะ",
+          "story": [
+            "รุ่งเช้าในป่าโปร่งออสเตรเลีย เสียงดังคล้ายเสียงหัวเราะลอยผ่านต้นไม้ เป็นเสียงนกคูคาบูร์รา สมาชิกขนาดใหญ่ของวงศ์นกกระเต็น",
+            "คูคาบูร์ราทำรังในโพรงต้นไม้ ลูกที่โตแล้วบางครั้งช่วยเลี้ยงลูกครอกถัดไป การรักษาต้นไม้โตเต็มวัยมอบบ้านและที่ชุมนุมให้นกอันน่าทึ่งนี้"
+          ],
+          "facts": [
+            "เสียงร้องที่มีชื่อเสียงคล้ายเสียงหัวเราะของมนุษย์",
+            "อาจสืบพันธุ์โดยมีลูกที่โตแล้วช่วยเลี้ยง"
+          ]
+        },
+        "ur": {
+          "title": "قہقہہ لگانے والا کوکابرا",
+          "summary": "وہ پرندہ جس کی آواز ہنسی جیسی ہے۔",
+          "story": [
+            "صبح سویرے آسٹریلیا کے جنگل میں قہقہے جیسی بلند آواز درختوں کے بیچ گونجتی ہے۔ یہ کوکابرا کی آواز ہے جو ماہی خور پرندوں کے خاندان کا ایک بڑا رکن ہے۔",
+            "کوکابرا درختوں کے کھوکھلے حصوں میں گھونسلے بنا سکتے ہیں اور بڑی عمر کے بچے کبھی اگلی نسل کو پالنے میں مدد دیتے ہیں۔ بالغ درختوں کی حفاظت ان حیرت انگیز پرندوں کو گھر اور جمع ہونے کی جگہ دیتی ہے۔"
+          ],
+          "facts": [
+            "اس کی مشہور آواز انسان کی ہنسی جیسی ہے۔",
+            "افزائش میں بڑی عمر کی اولاد مدد کر سکتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Kukabura tertawa",
+          "summary": "Burung yang panggilannya terdengar seperti tawa.",
+          "story": [
+            "Saat fajar di hutan Australia, seruan keras yang menyerupai tawa terdengar di antara pepohonan. Suara itu milik kukabura, anggota besar keluarga burung raja-udang.",
+            "Kukabura dapat bersarang di rongga pohon. Anak yang lebih tua terkadang membantu membesarkan anak-anak berikutnya. Melestarikan pohon dewasa memberi burung unik ini rumah dan tempat berkumpul."
+          ],
+          "facts": [
+            "Panggilannya yang terkenal menyerupai tawa manusia.",
+            "Ia dapat membesarkan anak dengan bantuan keturunan yang lebih tua."
           ]
         }
       }
@@ -1208,6 +1304,54 @@ window.CFAAnimalStories2 = {
             "Odrasli imaju prepoznatljiva narančastocrvena prsa.",
             "Mlade ptice imaju pjegavo smeđe perje."
           ]
+        },
+        "vi": {
+          "title": "Chim cổ đỏ châu Âu",
+          "summary": "Ca sĩ nhỏ có ngực đỏ cam.",
+          "story": [
+            "Một chú chim cổ đỏ nhỏ đậu trên cành, cất tiếng hót khắp vườn. Nó tìm giun và côn trùng trong đất và lớp lá mục; ngực sáng màu giúp dễ nhận ra.",
+            "Chim non chưa có ngực đỏ cam. Hãy giữ nguyên hàng rào cây và góc kín gió trong mùa sinh sản để chúng làm tổ không bị quấy rầy."
+          ],
+          "facts": [
+            "Chim trưởng thành có ngực đỏ cam đặc trưng.",
+            "Chim non có bộ lông nâu lốm đốm."
+          ]
+        },
+        "th": {
+          "title": "นกโรบินยุโรป",
+          "summary": "นักร้องตัวเล็กอกสีแดงส้ม",
+          "story": [
+            "โรบินตัวเล็กเกาะกิ่งไม้ร้องเพลงก้องสวน มันสำรวจดินและเศษใบไม้หาไส้เดือนและแมลง อกสีสดทำให้จำได้ง่าย",
+            "นกโรบินวัยอ่อนยังไม่มีอกสีแดงส้ม จงคงแนวพุ่มไม้และมุมกำบังไว้ในฤดูผสมพันธุ์ เพื่อให้นกทำรังโดยไม่ถูกรบกวน"
+          ],
+          "facts": [
+            "ตัวเต็มวัยมีอกสีแดงส้มเด่นชัด",
+            "วัยอ่อนมีขนสีน้ำตาลเป็นลายด่าง"
+          ]
+        },
+        "ur": {
+          "title": "یورپی رابن",
+          "summary": "نارنجی سرخ سینے والا چھوٹا گلوکار۔",
+          "story": [
+            "ننھا رابن شاخ پر بیٹھ کر باغ میں گاتا ہے۔ یہ کیڑوں اور کینچوؤں کے لیے مٹی اور گرے پتوں میں تلاش کرتا ہے، اور اس کا چمکیلا سینہ پہچان آسان بناتا ہے۔",
+            "کم عمر رابن میں ابھی نارنجی سرخ سینہ نہیں ہوتا۔ افزائش کے موسم میں جھاڑیوں کی باڑ اور محفوظ گوشوں کو برقرار رہنے دیں تاکہ پرندے بے خلل گھونسلے بنا سکیں۔"
+          ],
+          "facts": [
+            "بالغ پرندوں کے سینے مخصوص نارنجی سرخ ہوتے ہیں۔",
+            "کم عمر پرندوں کے پر بھورے دھبے دار ہوتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Robin Eropa",
+          "summary": "Penyanyi mungil berdada jingga kemerahan.",
+          "story": [
+            "Seekor robin kecil bertengger di dahan dan menyanyi di kebun. Ia menjelajahi tanah serta serasah daun untuk mencari cacing dan serangga; dada cerahnya membuatnya mudah dikenali.",
+            "Robin muda belum memiliki dada jingga kemerahan. Biarkan pagar tanaman dan sudut yang terlindung tetap utuh selama musim berkembang biak agar burung bisa bersarang tanpa gangguan."
+          ],
+          "facts": [
+            "Burung dewasa memiliki dada jingga kemerahan yang khas.",
+            "Burung muda memiliki bulu cokelat berbintik."
+          ]
         }
       }
     },
@@ -1610,6 +1754,54 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Odrasli mužjaci uglavnom su crni sa žutonarančastim kljunom.",
             "Ženke su uglavnom smeđe."
+          ]
+        },
+        "vi": {
+          "title": "Chim hoét đen",
+          "summary": "Tiếng hát du dương quen thuộc buổi chiều.",
+          "story": [
+            "Chim hoét đen nhảy qua những chiếc lá rụng, tìm côn trùng và giun. Khi chạng vạng đến gần, chim đực có thể hót từ chỗ đậu cao với chuỗi câu hót phong phú, uyển chuyển.",
+            "Chim hoét đen cũng ăn quả và thăm công viên, vườn, bìa rừng. Hàng rào cây dày và cây bụi bản địa có quả cung cấp thức ăn, nơi trú ẩn."
+          ],
+          "facts": [
+            "Chim đực trưởng thành thường đen với mỏ vàng cam.",
+            "Chim cái thường có màu nâu."
+          ]
+        },
+        "th": {
+          "title": "นกแบล็กเบิร์ด",
+          "summary": "เสียงไพเราะคุ้นเคยในยามเย็น",
+          "story": [
+            "นกแบล็กเบิร์ดกระโดดผ่านใบไม้ร่วง หาแมลงและไส้เดือน เมื่อใกล้พลบค่ำ ตัวผู้อาจร้องจากที่เกาะสูงด้วยท่วงทำนองต่อเนื่องที่ไพเราะหลากหลาย",
+            "นกชนิดนี้กินผลไม้ด้วย และมาเยือนสวนสาธารณะ สวน และชายป่า แนวพุ่มหนาและไม้พุ่มพื้นถิ่นที่ให้ผลเป็นแหล่งหลบภัยและอาหาร"
+          ],
+          "facts": [
+            "ตัวผู้โตเต็มวัยส่วนใหญ่มีสีดำและจะงอยปากเหลืองส้ม",
+            "ตัวเมียส่วนใหญ่มีสีน้ำตาล"
+          ]
+        },
+        "ur": {
+          "title": "عام بلیک برڈ",
+          "summary": "شام کی جانی پہچانی سریلی آواز۔",
+          "story": [
+            "بلیک برڈ گرے ہوئے پتوں میں پھدک کر کیڑے اور کینچوے تلاش کرتا ہے۔ شام قریب آئے تو نر کسی اونچی جگہ سے بھرپور، رواں اور سریلے بول گا سکتا ہے۔",
+            "یہ پرندے پھل بھی کھاتے ہیں اور پارکوں، باغوں اور جنگل کے کناروں پر آتے ہیں۔ گھنی جھاڑیوں کی باڑ اور پھل دینے والی مقامی جھاڑیاں انہیں خوراک اور پناہ دیتی ہیں۔"
+          ],
+          "facts": [
+            "بالغ نر عموماً کالے اور ان کی چونچ پیلی نارنجی ہوتی ہے۔",
+            "مادہ عموماً بھوری ہوتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Anis hitam",
+          "summary": "Suara merdu yang akrab di petang hari.",
+          "story": [
+            "Seekor anis hitam melompat di antara dedaunan gugur untuk mencari serangga dan cacing. Saat senja mendekat, seekor jantan dapat menyanyi dari tempat tinggi dengan rangkaian melodi yang kaya dan mengalir.",
+            "Anis hitam juga memakan buah dan mengunjungi taman, kebun serta tepi hutan. Pagar tanaman yang rimbun dan semak asli penghasil buah menyediakan perlindungan dan makanan."
+          ],
+          "facts": [
+            "Jantan dewasa umumnya hitam dengan paruh kuning jingga.",
+            "Betina umumnya berwarna cokelat."
           ]
         }
       }
@@ -2014,6 +2206,54 @@ window.CFAAnimalStories2 = {
             "Mužjaci imaju prelijevajuće rubinsko grlo.",
             "Može lebdjeti i letjeti unatrag."
           ]
+        },
+        "vi": {
+          "title": "Chim ruồi họng hồng ngọc",
+          "summary": "Chú chim tí hon có đôi cánh như biến mất.",
+          "story": [
+            "Gần một bông hoa hình ống, chim ruồi dừng giữa không trung và hút mật. Đôi cánh đập nhanh cho phép nó lơ lửng, thậm chí bay lùi với độ chính xác đáng kinh ngạc.",
+            "Nó cũng bắt côn trùng nhỏ. Một khu vườn đầy hoa bản địa có thể cung cấp thức ăn dọc hành trình của nó. Hãy ngắm chú chim bay độc đáo này mà không quấy rầy."
+          ],
+          "facts": [
+            "Chim đực có cổ họng hồng ngọc ánh sắc.",
+            "Nó có thể bay tại chỗ và bay lùi."
+          ]
+        },
+        "th": {
+          "title": "นกฮัมมิงเบิร์ดคอทับทิม",
+          "summary": "นกตัวจิ๋วที่ปีกดูเหมือนหายไป",
+          "story": [
+            "ใกล้ดอกไม้ทรงหลอด นกฮัมมิงเบิร์ดหยุดกลางอากาศและดูดน้ำหวาน ปีกที่กระพือเร็วช่วยให้มันลอยนิ่งหรือบินถอยหลังได้อย่างแม่นยำน่าทึ่ง",
+            "มันยังจับแมลงตัวเล็กกิน สวนที่เต็มไปด้วยไม้ดอกพื้นถิ่นให้อาหารระหว่างการเดินทาง ชื่นชมนักบินพิเศษนี้โดยไม่รบกวน"
+          ],
+          "facts": [
+            "ตัวผู้มีคอสีทับทิมเหลือบประกาย",
+            "มันลอยตัวนิ่งและบินถอยหลังได้"
+          ]
+        },
+        "ur": {
+          "title": "یاقوتی گلے والا ہمنگ برڈ",
+          "summary": "ننھا پرندہ جس کے پر گویا غائب ہو جاتے ہیں۔",
+          "story": [
+            "نلکی نما پھول کے قریب ہمنگ برڈ ہوا میں رک کر رس پیتا ہے۔ تیز پر اسے ہوا میں معلق رہنے اور حیرت انگیز درستگی سے پیچھے کی طرف حرکت کرنے کے قابل بناتے ہیں۔",
+            "یہ ننھے حشرات بھی پکڑتا ہے۔ مقامی پھولدار پودوں سے بھرا باغ اس کے سفر میں خوراک فراہم کر سکتا ہے۔ اس غیر معمولی اڑنے والے پرندے کو پریشان کیے بغیر دیکھیں۔"
+          ],
+          "facts": [
+            "نر کا گلا چمک دار یاقوتی رنگ کا ہوتا ہے۔",
+            "یہ ہوا میں رک سکتا اور الٹا اڑ سکتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Kolibri tenggorokan rubi",
+          "summary": "Burung mungil yang sayapnya seolah menghilang.",
+          "story": [
+            "Di dekat bunga berbentuk tabung, kolibri berhenti di udara untuk minum nektar. Kepakan sayapnya yang cepat membuatnya dapat melayang dan bahkan bergerak mundur dengan sangat tepat.",
+            "Ia juga menangkap serangga kecil. Kebun dengan banyak tumbuhan berbunga asli dapat menyediakan makanan sepanjang perjalanannya. Kagumi penerbang luar biasa ini tanpa mengganggunya."
+          ],
+          "facts": [
+            "Jantan memiliki tenggorokan merah rubi berkilau.",
+            "Ia dapat melayang di udara dan terbang mundur."
+          ]
         }
       }
     },
@@ -2416,6 +2656,54 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Njezino prirodno područje obuhvaća atol Aldabra.",
             "Jedna je od najvećih vrsta kopnenih kornjača."
+          ]
+        },
+        "vi": {
+          "title": "Rùa cạn khổng lồ Aldabra",
+          "summary": "Gã khổng lồ trên đảo sống với nhịp điệu thong thả.",
+          "story": [
+            "Trên một đảo san hô vòng ở Ấn Độ Dương, một con rùa khổng lồ bước chậm đều qua thảm thực vật, gặm cây. Mai lớn và chân chắc khỏe khiến nó trở thành cư dân đảo đặc biệt.",
+            "Những con rùa này sống được nhiều thập kỷ và làm thay đổi thảm thực vật khi kiếm ăn. Bảo vệ các đảo khỏi phá hủy sinh cảnh và động vật ngoại lai có hại giúp gìn giữ tương lai của chúng."
+          ],
+          "facts": [
+            "Nơi cư trú bản địa bao gồm đảo san hô vòng Aldabra.",
+            "Đây là một trong các loài rùa cạn lớn nhất."
+          ]
+        },
+        "th": {
+          "title": "เต่ายักษ์อัลดาบรา",
+          "summary": "ยักษ์แห่งเกาะที่ใช้ชีวิตอย่างมั่นคง",
+          "story": [
+            "บนเกาะปะการังวงแหวนในมหาสมุทรอินเดีย เต่ายักษ์เดินอย่างมั่นคงผ่านพืชพรรณและกินพืช กระดองใหญ่กับขาแข็งแรงทำให้มันเป็นผู้อาศัยโดดเด่นของเกาะ",
+            "เต่าเหล่านี้มีอายุได้หลายสิบปี และเปลี่ยนแปลงพืชพรรณเมื่อกินอาหาร การคุ้มครองเกาะจากความเสียหายของถิ่นอาศัยและสัตว์ต่างถิ่นที่เป็นอันตรายช่วยรักษาอนาคตของมัน"
+          ],
+          "facts": [
+            "ถิ่นกำเนิดรวมถึงเกาะปะการังอัลดาบรา",
+            "เป็นเต่าบกชนิดหนึ่งที่ใหญ่ที่สุด"
+          ]
+        },
+        "ur": {
+          "title": "ایلڈابرا کا دیوقامت کچھوا",
+          "summary": "جزیرے کا دیوقامت باسی جو زندگی ٹھہراؤ سے گزارتا ہے۔",
+          "story": [
+            "بحر ہند کے ایک مرجانی جزیرے پر دیوقامت کچھوا پودوں کے درمیان مستقل رفتار سے چلتے ہوئے انہیں چرتا ہے۔ اس کا بہت بڑا خول اور مضبوط ٹانگیں اسے جزیرے کا منفرد باسی بناتی ہیں۔",
+            "یہ کچھوے کئی دہائیوں تک جی سکتے ہیں اور خوراک کھاتے ہوئے نباتات کو بدل دیتے ہیں۔ جزیروں کو مسکن کی تباہی اور باہر سے متعارف نقصان دہ جانوروں سے بچانا ان کے مستقبل کی حفاظت کرتا ہے۔"
+          ],
+          "facts": [
+            "اس کے اصل وطن میں ایلڈابرا مرجانی جزیرہ شامل ہے۔",
+            "یہ زمینی کچھووں کی سب سے بڑی انواع میں سے ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Kura-kura raksasa Aldabra",
+          "summary": "Raksasa pulau yang menjalani hidup dengan langkah tenang.",
+          "story": [
+            "Di sebuah atol di Samudra Hindia, kura-kura raksasa berjalan mantap melalui tumbuhan sambil merumput. Tempurung yang sangat besar dan kaki yang kuat membuatnya menjadi penghuni pulau yang khas.",
+            "Kura-kura ini dapat hidup selama beberapa dasawarsa dan mengubah vegetasi ketika mencari makanan. Melindungi pulau dari kerusakan habitat dan hewan pendatang yang merugikan membantu menjamin masa depan mereka."
+          ],
+          "facts": [
+            "Habitat aslinya mencakup atol Aldabra.",
+            "Ia merupakan salah satu spesies kura-kura darat terbesar."
           ]
         }
       }
@@ -2820,6 +3108,54 @@ window.CFAAnimalStories2 = {
             "To je gmaz koji živi na drveću.",
             "Prehrana joj je uglavnom biljna."
           ]
+        },
+        "vi": {
+          "title": "Cự đà xanh",
+          "summary": "Loài thằn lằn ăn lá nghỉ ngơi dưới nắng.",
+          "story": [
+            "Một con cự đà xanh nghỉ trên cành phía trên mặt nước, sưởi ấm dưới mặt trời. Móng vuốt chắc giúp nó di chuyển qua cây và đuôi dài giúp giữ thăng bằng.",
+            "Nó chủ yếu ăn lá và vật liệu thực vật khác, đồng thời bơi giỏi. Đừng thả cự đà nuôi không còn muốn giữ ra ngoài; nó có thể chịu khổ hoặc gây hại động vật hoang dã địa phương."
+          ],
+          "facts": [
+            "Đây là loài bò sát sống trên cây.",
+            "Chế độ ăn chủ yếu là thực vật."
+          ]
+        },
+        "th": {
+          "title": "อีกัวนาสีเขียว",
+          "summary": "กิ้งก่ากินใบไม้ที่พักตากแดด",
+          "story": [
+            "อีกัวนาสีเขียวพักบนกิ่งไม้เหนือน้ำ รับความอบอุ่นจากแสงอาทิตย์ กรงเล็บแข็งแรงช่วยให้เคลื่อนไปตามต้นไม้ และหางยาวช่วยทรงตัว",
+            "มันกินใบไม้และส่วนอื่นของพืชเป็นหลักและว่ายน้ำเก่ง อย่าปล่อยอีกัวนาที่ไม่ต้องการเลี้ยงออกสู่ธรรมชาติ เพราะมันอาจทุกข์ทรมานหรือทำอันตรายสัตว์ป่าท้องถิ่น"
+          ],
+          "facts": [
+            "เป็นสัตว์เลื้อยคลานที่อาศัยบนต้นไม้",
+            "อาหารส่วนใหญ่เป็นพืช"
+          ]
+        },
+        "ur": {
+          "title": "سبز ایگوانا",
+          "summary": "دھوپ میں آرام کرنے والی پتے کھانے کی عادی چھپکلی۔",
+          "story": [
+            "سبز ایگوانا پانی کے اوپر شاخ پر آرام کرتے ہوئے دھوپ میں خود کو گرم کرتا ہے۔ اس کے مضبوط پنجے درختوں میں چلنے اور لمبی دم توازن برقرار رکھنے میں مدد دیتی ہے۔",
+            "یہ زیادہ تر پتے اور دوسرے پودوں کے اجزا کھاتا ہے اور اچھا تیراک ہے۔ غیر مطلوب پالتو ایگوانا کو کبھی باہر آزاد نہ کریں؛ اسے تکلیف ہو سکتی ہے یا مقامی جنگلی حیات کو نقصان پہنچ سکتا ہے۔"
+          ],
+          "facts": [
+            "یہ درختوں پر رہنے والا رینگنے والا جانور ہے۔",
+            "اس کی خوراک بنیادی طور پر نباتاتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Iguana hijau",
+          "summary": "Kadal pemakan daun yang bersantai di bawah sinar matahari.",
+          "story": [
+            "Seekor iguana hijau beristirahat di dahan di atas air sambil menghangatkan tubuh di bawah sinar matahari. Cakar kuat membantunya bergerak di pepohonan dan ekor panjang membantu menjaga keseimbangan.",
+            "Ia terutama memakan daun dan materi tumbuhan lainnya serta pandai berenang. Jangan pernah melepaskan iguana peliharaan yang tidak diinginkan ke alam; ia dapat menderita atau merugikan satwa liar setempat."
+          ],
+          "facts": [
+            "Ia adalah reptil penghuni pohon.",
+            "Makanannya terutama berasal dari tumbuhan."
+          ]
         }
       }
     },
@@ -3222,6 +3558,54 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Ribe klaunovi žive uz određene moruzgve domaćine.",
             "Njihov je odnos primjer mutualizma."
+          ]
+        },
+        "vi": {
+          "title": "Cá hề Ocellaris",
+          "summary": "Cá nhỏ có tình bạn khác thường ở rạn san hô.",
+          "story": [
+            "Giữa các xúc tu đung đưa của hải quỳ, một con cá hề màu cam trắng tìm nơi trú ẩn. Lớp nhầy bảo vệ giúp nó sống gần vật chủ mà không bị chích như nhiều cá khác.",
+            "Cá và hải quỳ có thể cùng hưởng lợi từ mối quan hệ này, một ví dụ về cộng sinh tương hỗ. Rạn san hô khỏe mạnh là nhà của cả hai, vì vậy hãy bảo vệ đại dương khỏi rác và tránh làm hỏng rạn."
+          ],
+          "facts": [
+            "Cá hề sống với những loài hải quỳ chủ nhất định.",
+            "Mối quan hệ của chúng là ví dụ về tương hỗ."
+          ]
+        },
+        "th": {
+          "title": "ปลาการ์ตูนส้มขาว",
+          "summary": "ปลาตัวเล็กกับมิตรภาพแปลก ๆ ในแนวปะการัง",
+          "story": [
+            "ท่ามกลางหนวดดอกไม้ทะเลที่โบกไหว ปลาการ์ตูนสีส้มขาวพบที่หลบภัย เมือกป้องกันช่วยให้มันอยู่ใกล้เจ้าบ้านโดยไม่ถูกต่อยเหมือนปลาอื่นหลายชนิด",
+            "ปลาและดอกไม้ทะเลต่างอาจได้ประโยชน์จากความสัมพันธ์นี้ ซึ่งเป็นภาวะพึ่งพาอาศัยกัน แนวปะการังสุขภาพดีเป็นบ้านของทั้งคู่ จงปกป้องทะเลจากขยะและหลีกเลี่ยงการทำลายแนวปะการัง"
+          ],
+          "facts": [
+            "ปลาการ์ตูนอาศัยร่วมกับดอกไม้ทะเลเจ้าบ้านบางชนิด",
+            "ความสัมพันธ์นี้เป็นตัวอย่างการได้ประโยชน์ร่วมกัน"
+          ]
+        },
+        "ur": {
+          "title": "اوسیلیارس کلاؤن فش",
+          "summary": "مرجانی چٹان کی انوکھی دوستی والی ننھی مچھلی۔",
+          "story": [
+            "سمندری اینیمونی کے لہراتے ہوئے مسوں کے درمیان نارنجی اور سفید کلاؤن فش کو پناہ ملتی ہے۔ اس کا حفاظتی لیس دار مادہ اسے میزبان کے قریب دوسری کئی مچھلیوں کی طرح ڈنک کھائے بغیر رہنے دیتا ہے۔",
+            "مچھلی اور اینیمونی دونوں اس رشتے سے فائدہ اٹھا سکتے ہیں جو باہمی منفعت کی مثال ہے۔ صحت مند مرجانی چٹانیں دونوں کے گھر ہیں، اس لیے سمندر کو کوڑے سے بچائیں اور چٹانوں کو نقصان نہ دیں۔"
+          ],
+          "facts": [
+            "کلاؤن فش مخصوص میزبان اینیمونیوں کے ساتھ رہتی ہیں۔",
+            "ان کا رشتہ باہمی منفعت کی مثال ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Ikan badut ocellaris",
+          "summary": "Ikan kecil dengan persahabatan unik di terumbu karang.",
+          "story": [
+            "Di antara tentakel anemon laut yang bergoyang, ikan badut jingga-putih menemukan perlindungan. Lendir pelindung membantunya tinggal di dekat inangnya tanpa tersengat seperti banyak ikan lainnya.",
+            "Ikan dan anemon bisa sama-sama memperoleh manfaat dari hubungan tersebut, suatu contoh mutualisme. Terumbu karang yang sehat menyediakan rumah bagi keduanya, jadi lindungi lautan dari sampah dan hindari merusak terumbu."
+          ],
+          "facts": [
+            "Ikan badut hidup bersama anemon inang tertentu.",
+            "Hubungan mereka adalah contoh mutualisme."
           ]
         }
       }
@@ -3626,6 +4010,54 @@ window.CFAAnimalStories2 = {
             "Pripada porodici riba kirurga.",
             "Živi u tropskim morskim grebenskim staništima."
           ]
+        },
+        "vi": {
+          "title": "Cá đuôi gai xanh",
+          "summary": "Một mảng xanh nổi bật giữa các rạn nhiệt đới.",
+          "story": [
+            "Trong các rạn san hô nhiệt đới Ấn Độ Dương–Thái Bình Dương, cá xanh rực rỡ với vệt tối và đuôi vàng bơi qua dòng nước. Cá đuôi gai xanh ăn tảo và các thức ăn nhỏ khác.",
+            "Rạn san hô cung cấp các ngóc ngách và không gian mà nhiều loài cá cần. Nơi tốt nhất để chiêm ngưỡng chúng là các thước phim dưới nước quay có trách nhiệm hoặc thủy cung quản lý tốt; đừng chạm hay lấy sinh vật khỏi rạn."
+          ],
+          "facts": [
+            "Nó thuộc họ cá đuôi gai.",
+            "Nó sống tại các sinh cảnh rạn san hô biển nhiệt đới."
+          ]
+        },
+        "th": {
+          "title": "ปลาขี้ตังเบ็ดฟ้า",
+          "summary": "สีน้ำเงินสดในแนวปะการังเขตร้อน",
+          "story": [
+            "ในแนวปะการังเขตร้อนของอินโด-แปซิฟิก ปลาสีน้ำเงินสดมีลายเข้มและหางเหลืองเคลื่อนผ่านกระแสน้ำ มันกินสาหร่ายและอาหารขนาดเล็กอื่น ๆ",
+            "แนวปะการังมีซอกและพื้นที่ที่ปลาหลายชนิดต้องการ วิธีชื่นชมที่ดีคือชมภาพใต้น้ำที่ถ่ายอย่างเคารพหรือพิพิธภัณฑ์สัตว์น้ำที่จัดการอย่างรับผิดชอบ อย่าสัมผัสหรือเก็บสัตว์จากแนวปะการัง"
+          ],
+          "facts": [
+            "อยู่ในวงศ์ปลาขี้ตังเบ็ด",
+            "อาศัยในแนวปะการังทะเลเขตร้อน"
+          ]
+        },
+        "ur": {
+          "title": "شاہی نیلی ٹینگ",
+          "summary": "گرم خطوں کی مرجانی چٹانوں کے درمیان نیلا رنگ۔",
+          "story": [
+            "انڈو پیسفک کی گرم مرجانی چٹانوں میں ایک چمک دار نیلی مچھلی گہرے نشانات اور پیلی دم کے ساتھ پانی کی رو میں چلتی ہے۔ شاہی نیلی ٹینگ کائی اور دوسری چھوٹی خوراک کھاتی ہے۔",
+            "مرجانی چٹانیں کونے اور خالی جگہیں فراہم کرتی ہیں جن کی بہت سی مچھلیوں کو ضرورت ہے۔ انہیں دیکھنے کا بہترین طریقہ محتاط انداز سے بنائی گئی زیر آب ویڈیو یا ذمہ داری سے چلائی جانے والی آبی نمائش ہے؛ مرجانی حیات کو چھوئیں یا وہاں سے نکالیں نہیں۔"
+          ],
+          "facts": [
+            "یہ سرجن فش کے خاندان سے تعلق رکھتی ہے۔",
+            "یہ گرم خطوں کے سمندری مرجانی مسکنوں میں رہتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Ikan botana biru",
+          "summary": "Percikan warna biru di antara terumbu tropis.",
+          "story": [
+            "Di terumbu tropis Indo-Pasifik, ikan biru cerah bercorak gelap dan berekor kuning bergerak mengikuti arus. Ikan botana biru memakan alga dan makanan kecil lainnya.",
+            "Terumbu karang menyediakan celah dan ruang yang dibutuhkan banyak ikan. Tempat terbaik untuk mengaguminya adalah melalui rekaman bawah air yang menghormati satwa atau akuarium yang dikelola secara bertanggung jawab; jangan menyentuh atau mengambil satwa terumbu."
+          ],
+          "facts": [
+            "Ia termasuk keluarga ikan botana.",
+            "Ia hidup di habitat terumbu laut tropis."
+          ]
         }
       }
     },
@@ -4028,6 +4460,54 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Beskralježnjak je, a ne riba.",
             "Životni ciklus uključuje faze polipa i meduze."
+          ]
+        },
+        "vi": {
+          "title": "Sứa mặt trăng",
+          "summary": "Chiếc chuông trong mờ trôi theo thủy triều.",
+          "story": [
+            "Sứa mặt trăng nhẹ nhàng co bóp thân chuông trong suốt trong nước. Xúc tu gom con mồi nhỏ do dòng nước mang đến, và cơ thể như thạch của nó chủ yếu là nước.",
+            "Sứa mặt trăng có nhiều giai đoạn sống, gồm polyp nhỏ bám vào nền và con trưởng thành bơi tự do. Túi nhựa có thể giống sứa đối với loài ăn sứa, nên giữ rác khỏi biển giúp bảo vệ sự sống biển."
+          ],
+          "facts": [
+            "Đây là động vật không xương sống, không phải cá.",
+            "Vòng đời có giai đoạn polyp và sứa."
+          ]
+        },
+        "th": {
+          "title": "แมงกะพรุนพระจันทร์",
+          "summary": "กระดิ่งโปร่งใสที่ลอยตามกระแสน้ำ",
+          "story": [
+            "แมงกะพรุนพระจันทร์ค่อย ๆ หดและคลายลำตัวรูปกระดิ่งใสในน้ำ หนวดรวบรวมเหยื่อตัวเล็กที่กระแสน้ำพัดมา ร่างกายคล้ายวุ้นประกอบด้วยน้ำเป็นส่วนใหญ่",
+            "แมงกะพรุนชนิดนี้มีหลายระยะชีวิต รวมถึงระยะโพลิปขนาดเล็กที่ยึดเกาะและตัวเต็มวัยที่ว่ายน้ำอิสระ ถุงพลาสติกอาจดูเหมือนแมงกะพรุนสำหรับสัตว์ที่กินมัน การไม่ทิ้งขยะลงทะเลจึงช่วยปกป้องชีวิตทางทะเล"
+          ],
+          "facts": [
+            "เป็นสัตว์ไม่มีกระดูกสันหลัง ไม่ใช่ปลา",
+            "วงจรชีวิตรวมระยะโพลิปและเมดูซา"
+          ]
+        },
+        "ur": {
+          "title": "چاند جیلی فش",
+          "summary": "شفاف سی گھنٹی جو مدوجزر کے ساتھ بہتی ہے۔",
+          "story": [
+            "چاند جیلی فش پانی میں اپنی شفاف گھنٹی کو نرمی سے سکیڑتی اور پھیلاتی ہے۔ اس کے مس پانی کی رو میں آنے والے چھوٹے شکار کو پکڑتے ہیں جبکہ اس کا جیلی سا جسم زیادہ تر پانی ہے۔",
+            "چاند جیلی فش کی زندگی کے کئی مراحل ہیں، جن میں کسی سطح سے چپکا چھوٹا پولپ اور آزاد تیرنے والا بالغ شامل ہیں۔ پلاسٹک کی تھیلیاں جیلی فش کھانے والے جانوروں کو ان جیسی لگ سکتی ہیں؛ کوڑا سمندر سے دور رکھنا سمندری حیات کو بچاتا ہے۔"
+          ],
+          "facts": [
+            "یہ بے ریڑھ جانور ہے، مچھلی نہیں۔",
+            "اس کے دور حیات میں پولپ اور میڈوسا کے مراحل شامل ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Ubur-ubur bulan",
+          "summary": "Lonceng tembus cahaya yang hanyut bersama pasang surut.",
+          "story": [
+            "Ubur-ubur bulan dengan lembut menggerakkan lonceng transparannya di dalam air. Tentakelnya menangkap mangsa kecil yang terbawa arus dan sebagian besar tubuh kenyalnya terdiri dari air.",
+            "Ubur-ubur bulan memiliki beberapa tahap kehidupan, termasuk polip kecil yang menempel dan fase dewasa yang berenang bebas. Kantong plastik dapat menyerupai ubur-ubur bagi pemangsanya; menjaga sampah agar tidak masuk laut membantu melindungi kehidupan laut."
+          ],
+          "facts": [
+            "Ia merupakan invertebrata, bukan ikan.",
+            "Siklus hidupnya meliputi tahap polip dan medusa."
           ]
         }
       }
@@ -4432,6 +4912,54 @@ window.CFAAnimalStories2 = {
             "To je društvena pčela.",
             "Posjećuje mnoge vrste cvjetnica."
           ]
+        },
+        "vi": {
+          "title": "Ong nghệ đuôi vàng nhạt",
+          "summary": "Vị khách phủ lông mang sức sống đến hoa.",
+          "story": [
+            "Một con ong nghệ tròn, phủ lông ghé hết hoa này đến hoa khác tìm mật và phấn. Phấn hoa dính lên thân nó và có thể được mang đến bông kế tiếp.",
+            "Ong nghệ này có thể là loài thụ phấn quan trọng trong vườn và đất nông nghiệp. Nhiều loại hoa bản địa nở qua các mùa giúp chúng tìm thức ăn; tránh quấy rầy tổ hoặc phun hóa chất có hại lên hoa."
+          ],
+          "facts": [
+            "Đây là loài ong sống theo xã hội.",
+            "Nó ghé thăm nhiều loại cây có hoa."
+          ]
+        },
+        "th": {
+          "title": "ผึ้งบัมเบิลบีหางสีนวล",
+          "summary": "ผู้มาเยือนขนฟูที่นำชีวิตสู่ดอกไม้",
+          "story": [
+            "ผึ้งบัมเบิลบีตัวกลมขนฟูบินจากดอกหนึ่งไปอีกดอกหนึ่งหาเรณูและน้ำหวาน ละอองเรณูติดร่างกายและถูกพาไปยังดอกถัดไป",
+            "ผึ้งเหล่านี้เป็นผู้ผสมเกสรสำคัญในสวนและพื้นที่เกษตรได้ ดอกไม้พื้นถิ่นหลากชนิดที่บานตลอดฤดูช่วยให้หาอาหาร อย่ารบกวนรังหรือฉีดสารอันตรายบนดอกไม้"
+          ],
+          "facts": [
+            "เป็นผึ้งที่อยู่รวมสังคม",
+            "มาเยือนไม้ดอกหลายชนิด"
+          ]
+        },
+        "ur": {
+          "title": "ہلکی دم والی بھونرا مکھی",
+          "summary": "پھولوں کو زندگی بخشنے والا بالوں دار مہمان۔",
+          "story": [
+            "ایک گول، بالوں دار بھونرا مکھی پھول سے پھول تک رس اور زرگل کی تلاش میں جاتی ہے۔ زرگل اس کے جسم سے چپک جاتا ہے اور اگلے پھول تک پہنچ سکتا ہے۔",
+            "یہ بھونرا مکھیاں باغوں اور کھیتوں میں اہم زیرہ افشاں ہو سکتی ہیں۔ مقامی پھولوں کی مختلف اقسام جو الگ موسموں میں کھلتی ہیں انہیں خوراک تلاش کرنے میں مدد دیتی ہیں؛ گھونسلوں کو پریشان نہ کریں اور پھولوں پر نقصان دہ کیمیکل نہ چھڑکیں۔"
+          ],
+          "facts": [
+            "یہ سماجی مکھی ہے۔",
+            "یہ کئی طرح کے پھولدار پودوں پر جاتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Lebah bumbel ekor krem",
+          "summary": "Tamu berbulu yang membawa kehidupan ke bunga.",
+          "story": [
+            "Seekor lebah bumbel bulat dan berbulu mengunjungi bunga demi bunga, mencari nektar dan serbuk sari. Serbuk sari menempel di tubuhnya dan dapat terbawa ke bunga berikutnya.",
+            "Lebah ini dapat menjadi penyerbuk penting di kebun dan lahan pertanian. Bunga asli yang beragam dan mekar pada berbagai musim membantunya menemukan makanan; jangan ganggu sarangnya atau semprot bunga dengan bahan kimia berbahaya."
+          ],
+          "facts": [
+            "Ia adalah lebah sosial.",
+            "Ia mengunjungi banyak jenis tumbuhan berbunga."
+          ]
         }
       }
     },
@@ -4835,6 +5363,54 @@ window.CFAAnimalStories2 = {
             "Pripada porodici vrana.",
             "Tamno perje može pokazivati prelijevajuće boje."
           ]
+        },
+        "vi": {
+          "title": "Chim ác là Á-Âu",
+          "summary": "Người hàng xóm đen trắng tò mò.",
+          "story": [
+            "Trên cành cao, chim ác là nhìn khu vườn bằng đôi mắt cảnh giác. Đuôi dài và bộ lông tương phản dễ nhận ra, còn lông tối có thể ánh xanh lam và xanh lục.",
+            "Ác là là động vật ăn tạp dễ thích nghi, thuộc họ quạ. Chúng làm tổ phức tạp và sử dụng nhiều sinh cảnh. Hãy quan sát mà không cho rằng loài chim nào là tốt hay xấu: mỗi loài có một vai trò trong tự nhiên."
+          ],
+          "facts": [
+            "Nó thuộc họ quạ.",
+            "Lông tối có thể ánh nhiều màu."
+          ]
+        },
+        "th": {
+          "title": "นกสาลิกายูเรเชีย",
+          "summary": "เพื่อนบ้านสีดำขาวผู้ใคร่รู้",
+          "story": [
+            "บนกิ่งสูง นกสาลิกามองสวนด้วยดวงตาตื่นตัว หางยาวและขนสีตัดกันจำได้ง่าย ขนสีเข้มอาจสะท้อนประกายสีน้ำเงินและเขียว",
+            "นกสาลิกาเป็นสัตว์กินทั้งพืชและสัตว์ที่ปรับตัวเก่ง เป็นสมาชิกวงศ์กา มันสร้างรังซับซ้อนและใช้ถิ่นอาศัยหลายแบบ จงสังเกตโดยไม่ตัดสินว่านกดีหรือร้าย ทุกชนิดมีบทบาทในธรรมชาติ"
+          ],
+          "facts": [
+            "อยู่ในวงศ์กา",
+            "ขนสีเข้มอาจแสดงสีเหลือบรุ้ง"
+          ]
+        },
+        "ur": {
+          "title": "یوریشیائی میگ پائی",
+          "summary": "جستجو کرنے والا سیاہ و سفید پڑوسی۔",
+          "story": [
+            "ایک اونچی شاخ پر میگ پائی چوکنی آنکھوں سے باغ دیکھتی ہے۔ اس کی لمبی دم اور متضاد رنگت کے پر پہچانے جا سکتے ہیں، جبکہ گہرے پر نیلے اور سبز رنگ میں چمک سکتے ہیں۔",
+            "میگ پائی حالات سے مطابقت رکھنے والی ہمہ خور اور کوے کے خاندان کی رکن ہے۔ یہ پیچیدہ گھونسلے بناتی ہے اور طرح طرح کے مسکن استعمال کرتی ہے۔ کسی پرندے کو اچھا یا برا کہے بغیر اس کی سرگرمیاں دیکھیں؛ ہر پرندے کا قدرت میں کردار ہے۔"
+          ],
+          "facts": [
+            "یہ کوے کے خاندان سے تعلق رکھتی ہے۔",
+            "اس کے گہرے پروں پر قوس قزح جیسی چمک دکھائی دے سکتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Murai Eurasia",
+          "summary": "Tetangga hitam-putih yang penuh rasa ingin tahu.",
+          "story": [
+            "Di dahan tinggi, seekor murai mengamati kebun dengan mata waspada. Ekornya yang panjang dan warna bulu yang kontras mudah dikenali, sementara bulu gelapnya dapat berkilau biru dan hijau.",
+            "Murai adalah omnivora yang mudah beradaptasi dan anggota keluarga gagak. Mereka membuat sarang rumit dan memanfaatkan banyak habitat. Amati aktivitasnya tanpa menganggap seekor burung baik atau buruk: masing-masing memiliki peran di alam."
+          ],
+          "facts": [
+            "Ia termasuk keluarga gagak.",
+            "Bulu gelapnya dapat menampilkan warna-warni berkilau."
+          ]
         }
       }
     },
@@ -5237,6 +5813,54 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Živi duž obale južne Afrike.",
             "Krila su mu prilagođena plivanju."
+          ]
+        },
+        "vi": {
+          "title": "Chim cánh cụt châu Phi",
+          "summary": "Loài chim cánh cụt sinh sống ở vùng đất ấm hơn.",
+          "story": [
+            "Không phải chim cánh cụt nào cũng sống trên băng. Chim cánh cụt châu Phi sống dọc bờ biển miền nam châu Phi, nơi các dòng biển lạnh duy trì nguồn thức ăn đại dương. Chúng dùng cánh như vây để bơi đuổi theo cá.",
+            "Chúng lên bờ để nghỉ, thay lông và sinh sản. Bảo vệ nơi làm tổ và quần thể cá khỏe mạnh, giảm ô nhiễm đại dương và tôn trọng khu vực hoang dã có thể giúp tương lai của chúng."
+          ],
+          "facts": [
+            "Nó sống dọc bờ biển miền nam châu Phi.",
+            "Cánh thích nghi để bơi."
+          ]
+        },
+        "th": {
+          "title": "เพนกวินแอฟริกา",
+          "summary": "เพนกวินที่สร้างบ้านในดินแดนอบอุ่นกว่า",
+          "story": [
+            "ไม่ใช่เพนกวินทุกชนิดที่อยู่บนหิมะ เพนกวินแอฟริกาอาศัยตามชายฝั่งตอนใต้ของแอฟริกา ที่ซึ่งกระแสน้ำเย็นหล่อเลี้ยงแหล่งอาหารทะเล มันใช้ปีกเหมือนครีบว่ายตามปลา",
+            "มันขึ้นฝั่งเพื่อพัก ผลัดขน และสืบพันธุ์ การคุ้มครองแหล่งทำรังและประชากรปลาที่สมบูรณ์ ลดมลพิษทะเล และเคารพเขตสัตว์ป่าช่วยอนาคตของมันได้"
+          ],
+          "facts": [
+            "อาศัยตามชายฝั่งตอนใต้ของแอฟริกา",
+            "ปีกปรับตัวเพื่อการว่ายน้ำ"
+          ]
+        },
+        "ur": {
+          "title": "افریقی پینگوئن",
+          "summary": "وہ پینگوئن جو گرم تر خطے میں گھر بناتا ہے۔",
+          "story": [
+            "ہر پینگوئن برف پر نہیں رہتا۔ افریقی پینگوئن جنوبی افریقہ کی ساحلی پٹی میں رہتے ہیں جہاں سرد سمندری رو ان کی سمندری خوراک کو برقرار رکھتی ہے۔ یہ مچھلی کے پیچھے تیرنے کے لیے اپنے پر پنکھوں کی طرح استعمال کرتے ہیں۔",
+            "یہ آرام کرنے، پر بدلنے اور افزائش کے لیے ساحل پر آتے ہیں۔ گھونسلوں اور صحت مند مچھلیوں کی آبادی کی حفاظت، سمندری آلودگی میں کمی اور جنگلی حیات کے علاقوں کا احترام ان کے مستقبل میں مدد دے سکتا ہے۔"
+          ],
+          "facts": [
+            "یہ جنوبی افریقہ کی ساحلی پٹی کے ساتھ رہتا ہے۔",
+            "اس کے پر تیرنے کے لیے موزوں ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Penguin Afrika",
+          "summary": "Penguin yang tinggal di wilayah yang lebih hangat.",
+          "story": [
+            "Tidak semua penguin hidup di es. Penguin Afrika hidup di sepanjang pesisir Afrika bagian selatan, tempat arus laut dingin mendukung ketersediaan makanan lautnya. Mereka menggunakan sayap seperti sirip untuk berenang mengejar ikan.",
+            "Mereka naik ke darat untuk beristirahat, berganti bulu dan berkembang biak. Melindungi lokasi sarang dan populasi ikan yang sehat, mengurangi pencemaran laut dan menghormati kawasan satwa liar dapat membantu masa depan mereka."
+          ],
+          "facts": [
+            "Ia hidup di sepanjang pantai Afrika bagian selatan.",
+            "Sayapnya beradaptasi untuk berenang."
           ]
         }
       }

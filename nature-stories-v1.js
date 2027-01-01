@@ -392,6 +392,54 @@ window.CFANatureStories = {
             "Glavica suncokreta sadrži mnogo pojedinačnih cvjetića.",
             "Dnevno kretanje mladog suncokreta naziva se heliotropizam."
           ]
+        },
+        "vi": {
+          "title": "Mặt trời nhỏ của hoa hướng dương",
+          "summary": "Một bông hoa là khu phố của vô số hoa nhỏ.",
+          "story": [
+            "Hãy nhìn kỹ hoa hướng dương vào một sáng mùa hè. Vành vàng giống một bông hoa duy nhất, nhưng trong tâm sẫm màu có hàng trăm hoa tí hon xếp dày đặc. Ong ghé tới lấy phấn và mật, rồi chim tìm thấy hạt.",
+            "Hoa hướng dương non có thể xoay theo ánh sáng ban ngày; nhiều đầu hoa trưởng thành ổn định quay về đông. Hãy thử quan sát một bông từ cửa sổ vào cùng giờ trong vài ngày. Nếu trồng hướng dương, hãy chọn giống tạo phấn hoa và để lại một số đầu hạt cho động vật hoang dã khi phù hợp."
+          ],
+          "facts": [
+            "Đầu hoa hướng dương chứa nhiều hoa nhỏ riêng lẻ.",
+            "Sự chuyển động hằng ngày của hướng dương non gọi là tính hướng nhật."
+          ]
+        },
+        "th": {
+          "title": "ดวงอาทิตย์ดวงน้อยของทานตะวัน",
+          "summary": "ดอกเดียวคือชุมชนดอกไม้จิ๋ว",
+          "story": [
+            "ลองมองดอกทานตะวันอย่างใกล้ชิดในเช้าวันฤดูร้อน ขอบสีทองดูเหมือนดอกเดียว แต่ตรงกลางสีเข้มมีดอกเล็กหลายร้อยดอกเบียดกันอยู่ ผึ้งมาเก็บเรณูและน้ำหวาน ต่อมานกมาพบเมล็ด",
+            "ทานตะวันวัยอ่อนหมุนตามแสงกลางวันได้ ดอกโตเต็มวัยจำนวนมากหันไปทางตะวันออก ลองสังเกตจากหน้าต่างในเวลาเดียวกันหลายวัน หากปลูกทานตะวัน เลือกพันธุ์ที่ให้เรณูและเหลือช่อเมล็ดให้สัตว์ป่าบ้างเมื่อเหมาะสม"
+          ],
+          "facts": [
+            "หนึ่งช่อทานตะวันมีดอกย่อยจำนวนมาก",
+            "การเคลื่อนไหวรายวันของทานตะวันวัยอ่อนเรียกว่าการหันตามดวงอาทิตย์"
+          ]
+        },
+        "ur": {
+          "title": "سورج مکھی کا ننھا سورج",
+          "summary": "ایک پھول بے شمار ننھے پھولوں کی بستی ہے۔",
+          "story": [
+            "گرمیوں کی کسی صبح سورج مکھی کو غور سے دیکھیں۔ اس کا سنہرا کنارہ ایک پھول جیسا لگتا ہے لیکن گہرے مرکز میں سینکڑوں ننھے پھول جمع ہیں۔ مکھیاں زرگل اور رس کے لیے وہاں آتی ہیں اور بعد میں پرندے بیج ڈھونڈ لیتے ہیں۔",
+            "نوجوان سورج مکھیاں دن کی روشنی کے ساتھ رخ بدل سکتی ہیں؛ بہت سے بالغ پھول بالآخر مشرق کی طرف رخ کر لیتے ہیں۔ ایک پودے کو کئی دن ایک ہی وقت کھڑکی سے دیکھنے کی کوشش کریں۔ اگر سورج مکھی اگائیں تو زرگل بنانے والی قسم منتخب کریں اور مناسب ہو تو کچھ بیجوں والے پھول جنگلی حیات کے لیے چھوڑ دیں۔"
+          ],
+          "facts": [
+            "سورج مکھی کے پھول میں کئی الگ الگ ننھے پھول ہوتے ہیں۔",
+            "نوجوان سورج مکھی کی روزانہ حرکت کو شمسی میلان کہتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Matahari kecil bunga matahari",
+          "summary": "Sekuntum bunga adalah lingkungan bagi bunga-bunga kecil.",
+          "story": [
+            "Amati bunga matahari dengan saksama pada suatu pagi musim panas. Tepi keemasannya tampak seperti satu bunga, tetapi di bagian tengah gelap ratusan bunga kecil berhimpitan. Lebah mengunjunginya untuk serbuk sari dan nektar, lalu burung menemukan bijinya.",
+            "Bunga matahari muda dapat berputar mengikuti sinar matahari; banyak kepala bunga dewasa akhirnya menghadap timur. Cobalah mengamati satu tanaman dari jendela pada jam yang sama selama beberapa hari. Jika menanam bunga matahari, pilih varietas penghasil serbuk sari dan sisakan beberapa kepala berbiji untuk satwa liar jika sesuai."
+          ],
+          "facts": [
+            "Kepala bunga matahari mengandung banyak bunga kecil individual.",
+            "Gerakan harian bunga matahari muda disebut heliotropisme."
+          ]
         }
       }
     },
@@ -775,6 +823,54 @@ window.CFANatureStories = {
             "Paprati su vaskularne biljke.",
             "Razmnožavaju se sporama, a ne sjemenom."
           ]
+        },
+        "vi": {
+          "title": "Cây dương xỉ mở cuộn",
+          "summary": "Cây rừng có cách phát triển đáng kinh ngạc.",
+          "story": [
+            "Trên nền rừng ẩm, lá dương xỉ xanh cuộn tròn trông như xoắn ốc nhỏ. Khi lớn lên, cuộn ấy mở ra thành lá rộng. Khác thực vật có hoa, dương xỉ không cần hoa hay hạt để sinh sản. Nhìn mặt dưới nhiều lá trưởng thành, bạn có thể thấy các cụm cấu trúc tạo bào tử.",
+            "Dương xỉ có mô bên trong dẫn nước và chất dinh dưỡng. Một số sống trên cây mà không lấy trực tiếp thức ăn từ cây chủ. Ảnh chụp lá có thể cho thấy hoa văn tinh tế; hãy để cây hoang dã tại chỗ và quan sát không hái."
+          ],
+          "facts": [
+            "Dương xỉ là thực vật có mạch.",
+            "Chúng sinh sản bằng bào tử thay vì hạt."
+          ]
+        },
+        "th": {
+          "title": "เฟินที่คลี่ใบ",
+          "summary": "พืชป่าที่มีวิธีเติบโตอันน่าทึ่ง",
+          "story": [
+            "บนพื้นป่าชื้น ใบเฟินสีเขียวที่ม้วนอยู่ดูเหมือนเกลียวเล็ก เมื่อเติบโต เกลียวนั้นคลี่เป็นใบกว้าง ต่างจากพืชดอก เฟินไม่ต้องมีดอกหรือเมล็ดเพื่อสืบพันธุ์ ลองดูใต้ใบเฟินโตเต็มวัยหลายชนิด คุณอาจเห็นกลุ่มโครงสร้างสร้างสปอร์",
+            "เฟินมีเนื้อเยื่อภายในลำเลียงน้ำและสารอาหาร บางชนิดเติบโตบนต้นไม้โดยไม่ดึงอาหารจากต้นที่อาศัยโดยตรง ภาพถ่ายใบเฟินช่วยเห็นลวดลายซับซ้อน จงปล่อยพืชป่าไว้ที่เดิมและสังเกตโดยไม่เด็ด"
+          ],
+          "facts": [
+            "เฟินเป็นพืชมีท่อลำเลียง",
+            "สืบพันธุ์ด้วยสปอร์แทนเมล็ด"
+          ]
+        },
+        "ur": {
+          "title": "کھلتا ہوا فرن",
+          "summary": "نشوونما کے حیرت انگیز انداز والا جنگلی پودا۔",
+          "story": [
+            "نم جنگلی زمین پر سبز فرن کا لپٹا پتا ننھی پیچ دار شکل جیسا لگ سکتا ہے۔ بڑھنے پر لپٹی ہوئی ساخت کھل کر چوڑے پتے میں بدل جاتی ہے۔ پھولدار پودوں کے برعکس فرن کو افزائش کے لیے پھول یا بیج درکار نہیں۔ بالغ پتوں کی نچلی سطح دیکھیں تو شاید تخمک بنانے والی ساختوں کے جھنڈ نظر آئیں۔",
+            "فرن کے اندر پانی اور غذائی اجزا پہنچانے والے بافتے ہیں۔ بعض درختوں پر اگتے ہیں مگر میزبان سے براہ راست خوراک نہیں لیتے۔ پتے کی تصویر اس کا پیچیدہ نقش دکھا سکتی ہے؛ جنگلی پودوں کو وہیں رہنے دیں اور توڑے بغیر مشاہدہ کریں۔"
+          ],
+          "facts": [
+            "فرن نالی دار نباتات ہیں۔",
+            "یہ بیج کے بجائے تخمک سے افزائش کرتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Paku yang membentangkan daunnya",
+          "summary": "Tumbuhan hutan dengan cara tumbuh yang menakjubkan.",
+          "story": [
+            "Di lantai hutan yang lembap, daun paku hijau tergulung tampak seperti spiral mungil. Saat tumbuh, gulungan itu terbuka menjadi daun lebar. Berbeda dengan tumbuhan berbunga, paku tidak memerlukan bunga atau biji untuk berkembang biak. Lihat bagian bawah banyak daun dewasa dan Anda mungkin menemukan kumpulan struktur penghasil spora.",
+            "Paku memiliki jaringan dalam yang membawa air dan nutrisi. Beberapa tumbuh di pohon tanpa mengambil makanan langsung dari inangnya. Foto daun paku dapat memperlihatkan pola rumitnya; biarkan tumbuhan liar tetap di tempat dan amati tanpa memetiknya."
+          ],
+          "facts": [
+            "Paku merupakan tumbuhan berpembuluh.",
+            "Mereka berkembang biak dengan spora, bukan biji."
+          ]
         }
       }
     },
@@ -1157,6 +1253,54 @@ window.CFANatureStories = {
           "facts": [
             "Mahovine stvaraju spore, a ne sjeme.",
             "Mogu pomagati zadržavanju vode i stabilizirati tlo."
+          ]
+        },
+        "vi": {
+          "title": "Khu rừng rêu thu nhỏ",
+          "summary": "Những cây xanh tí hon xây dựng thế giới riêng.",
+          "story": [
+            "Sau mưa, tảng đá phủ rêu trông như tấm chăn nhung xanh. Nhìn kỹ hơn, tấm chăn ấy gồm nhiều cây nhỏ. Rêu hấp thụ ẩm qua bề mặt; khác đa số cây có hoa quen thuộc, rêu không có mô mạch chuyên biệt dẫn nước đi xa.",
+            "Một đám rêu có thể giữ nước mưa, bảo vệ đất và tạo nơi trú ẩn ẩm cho sinh vật nhỏ. Vẻ ngoài của nó cũng thay đổi khi ướt hoặc khô. Bạn có thể nghiên cứu rêu bằng kính lúp hoặc ảnh phóng to. Hãy giữ nguyên cả thảm rêu cho cư dân tí hon."
+          ],
+          "facts": [
+            "Rêu tạo bào tử thay vì hạt.",
+            "Chúng có thể giữ nước và ổn định đất."
+          ]
+        },
+        "th": {
+          "title": "ป่ามอสขนาดจิ๋ว",
+          "summary": "พืชสีเขียวตัวน้อยสร้างโลกของตัวเอง",
+          "story": [
+            "หลังฝนตก ก้อนหินที่คลุมด้วยมอสดูเหมือนผ้าห่มกำมะหยี่สีเขียว มองให้ใกล้จะเห็นว่าผ้าห่มประกอบด้วยพืชเล็กมากมาย มอสดูดความชื้นผ่านพื้นผิว ต่างจากพืชดอกคุ้นเคยส่วนใหญ่ มอสไม่มีเนื้อเยื่อลำเลียงเฉพาะที่ขนน้ำไปไกล",
+            "แผ่นมอสกักน้ำฝน ปกป้องดิน และสร้างที่หลบภัยชื้นให้สัตว์ตัวเล็กได้ รูปลักษณ์ยังเปลี่ยนเมื่อเปียกหรือแห้ง คุณศึกษามอสด้วยแว่นขยายหรือภาพถ่ายซูมได้ จงคงพรมมอสทั้งหมดไว้ให้ผู้อาศัยตัวจิ๋ว"
+          ],
+          "facts": [
+            "มอสสร้างสปอร์แทนเมล็ด",
+            "ช่วยกักน้ำและทำให้ดินมั่นคงได้"
+          ]
+        },
+        "ur": {
+          "title": "کائی کا ننھا جنگل",
+          "summary": "چھوٹے سبز پودے اپنی دنیا بناتے ہیں۔",
+          "story": [
+            "بارش کے بعد کائی سے ڈھکی چٹان سبز مخملی کمبل جیسی لگتی ہے۔ قریب سے دیکھیں تو اس کمبل میں بہت سے چھوٹے پودے ہوتے ہیں۔ کائی اپنی سطح سے نمی جذب کرتی ہے؛ زیادہ تر مانوس پھولدار پودوں کے برعکس اس میں پانی دور تک پہنچانے والے مخصوص نالی دار بافتے نہیں ہوتے۔",
+            "کائی کی تہہ بارش کا پانی روک سکتی ہے، مٹی کی حفاظت کر سکتی ہے اور چھوٹے جانداروں کو نم پناہ دے سکتی ہے۔ گیلی یا خشک ہو کر اس کی شکل بھی بدل جاتی ہے۔ عدسے یا بڑی کی گئی تصویر سے کائی کا مطالعہ کریں۔ اس کے ننھے باسیوں کے لیے پوری تہہ برقرار رکھیں۔"
+          ],
+          "facts": [
+            "کائی بیج کے بجائے تخمک بناتی ہے۔",
+            "یہ پانی روکنے اور مٹی کو مستحکم رکھنے میں مدد دے سکتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Hutan miniatur lumut",
+          "summary": "Tumbuhan hijau kecil membangun dunianya sendiri.",
+          "story": [
+            "Setelah hujan, batu yang tertutup lumut tampak seperti selimut beludru hijau. Perhatikan lebih dekat dan selimut itu terdiri dari banyak tumbuhan kecil. Lumut menyerap kelembapan melalui permukaannya; berbeda dari kebanyakan tumbuhan berbunga yang kita kenal, lumut tidak memiliki jaringan pembuluh khusus yang mengangkut air dalam jarak jauh.",
+            "Petak lumut dapat menahan air hujan, melindungi tanah dan menciptakan perlindungan lembap bagi makhluk kecil. Penampilannya berubah saat basah atau kering. Anda dapat mempelajari lumut dengan kaca pembesar atau foto yang diperbesar. Biarkan seluruh hamparan utuh bagi para penghuni mungilnya."
+          ],
+          "facts": [
+            "Lumut menghasilkan spora, bukan biji.",
+            "Lumut dapat membantu menahan air dan menstabilkan tanah."
           ]
         }
       }
@@ -1547,6 +1691,54 @@ window.CFANatureStories = {
             "Vjetar, voda i životinje mogu raspršivati sjeme.",
             "Uvjeti klijanja razlikuju se među vrstama."
           ]
+        },
+        "vi": {
+          "title": "Những hạt giống lên đường",
+          "summary": "Cây di chuyển thế nào khi không có chân.",
+          "story": [
+            "Cây không thể bước qua đồng cỏ, nhưng hậu duệ đôi khi mọc ở rất xa. Gió cuốn những sợi lông mềm hay cánh của hạt. Chim mang hạt sau khi ăn quả; nước có thể đưa hạt trôi xuôi dòng. Những hạt khác đơn giản rơi cạnh cây mẹ.",
+            "Khi hạt tới nơi phù hợp, nước và nhiệt độ thích hợp có thể đánh thức nhiều loài khỏi trạng thái ngủ. Rễ đầu tiên thường xuất hiện trước mầm. Hãy thử quan sát hạt nảy mầm trong hộp ẩm bằng hạt quen thuộc, an toàn từ cửa hàng làm vườn. Đừng đưa loài lạ vào sinh cảnh hoang dã."
+          ],
+          "facts": [
+            "Gió, nước và động vật có thể phát tán hạt.",
+            "Điều kiện nảy mầm khác nhau theo loài."
+          ]
+        },
+        "th": {
+          "title": "เมล็ดที่ออกเดินทาง",
+          "summary": "พืชเดินทางได้อย่างไรเมื่อไม่มีเท้า",
+          "story": [
+            "พืชเดินข้ามทุ่งหญ้าไม่ได้ แต่ลูกหลานบางครั้งงอกอยู่ไกลมาก ลมพัดขนนุ่มหรือปีกของเมล็ดได้ นกอาจพาเมล็ดไปหลังจากกินผลไม้ และน้ำพาเมล็ดบางชนิดลอยลงตามกระแส เมล็ดอื่นตกอยู่ข้างต้นแม่",
+            "เมื่อเมล็ดถึงที่เหมาะสม น้ำและอุณหภูมิพอดีปลุกพืชหลายชนิดจากภาวะพักตัวได้ รากแรกมักงอกก่อนยอด ลองสังเกตเมล็ดงอกในภาชนะชื้น โดยใช้เมล็ดคุ้นเคยและปลอดภัยจากร้านสวน อย่าปล่อยสายพันธุ์ไม่คุ้นเคยเข้าสู่ถิ่นธรรมชาติ"
+          ],
+          "facts": [
+            "ลม น้ำ และสัตว์ช่วยกระจายเมล็ดได้",
+            "สภาพการงอกแตกต่างตามชนิด"
+          ]
+        },
+        "ur": {
+          "title": "سفر پر روانہ بیج",
+          "summary": "پودے پیروں کے بغیر کیسے سفر کرتے ہیں۔",
+          "story": [
+            "پودا گھاس کے میدان میں چل نہیں سکتا، پھر بھی اس کی اولاد کبھی بہت دور اگتی ہے۔ ہوا بیج کے نرم بالوں یا پروں کو اڑا سکتی ہے۔ پرندے پھل کھانے کے بعد بیج لے جا سکتے ہیں اور پانی بعض بیجوں کو نیچے کی سمت بہا سکتا ہے۔ دوسرے بیج بس والدینی پودے کے قریب گر جاتے ہیں۔",
+            "جب بیج موزوں جگہ پہنچتا ہے تو پانی اور مناسب درجہ حرارت کئی انواع کو حالت سکون سے جگا سکتے ہیں۔ پہلی جڑ اکثر کونپل سے پہلے نکلتی ہے۔ باغبانی کے سامان کی دکان سے مانوس اور محفوظ بیج لے کر نم برتن میں اگتے ہوئے مشاہدہ کریں۔ انجان انواع کو جنگلی مسکنوں میں نہ چھوڑیں۔"
+          ],
+          "facts": [
+            "ہوا، پانی اور جانور بیج پھیلا سکتے ہیں۔",
+            "انکرن کے حالات مختلف انواع میں مختلف ہوتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Biji dalam perjalanan",
+          "summary": "Bagaimana tumbuhan bepergian tanpa kaki.",
+          "story": [
+            "Tumbuhan tidak dapat berjalan melintasi padang rumput, namun keturunannya terkadang tumbuh jauh. Angin dapat menangkap rambut halus atau sayap sebuah biji. Burung dapat membawa biji setelah memakan buah, sedangkan air dapat menghanyutkan beberapa biji ke hilir. Biji lainnya jatuh begitu saja di dekat tanaman induk.",
+            "Ketika biji mencapai tempat yang sesuai, air dan suhu yang tepat dapat membangunkan banyak spesies dari dormansi. Akar pertama sering muncul sebelum tunas. Cobalah mengamati perkecambahan biji dalam wadah lembap menggunakan biji yang aman dan umum dari pemasok tanaman kebun. Jangan melepaskan spesies yang tidak dikenal ke habitat liar."
+          ],
+          "facts": [
+            "Angin, air dan hewan dapat menyebarkan biji.",
+            "Kondisi perkecambahan berbeda-beda menurut spesies."
+          ]
         }
       }
     },
@@ -1936,6 +2128,54 @@ window.CFANatureStories = {
             "Kelp je smeđa alga, a ne kopnena biljka.",
             "Pričvrsna struktura sidri kelp za tvrdu podlogu."
           ]
+        },
+        "vi": {
+          "title": "Khu rừng dưới sóng",
+          "summary": "Rừng tảo bẹ là một cộng đồng sống dưới nước.",
+          "story": [
+            "Hãy hình dung một khu rừng không bao giờ trực tiếp thấy bầu trời. Tảo nâu cao đung đưa trong đại dương, vươn về phía ánh sáng. Tảo bẹ không phải cây gỗ hoặc thực vật có hoa; bộ phận bám giữ nó vào đá còn các phiến dài trải ra trong nước. Cá, cua và rái cá biển dùng môi trường này để ẩn náu, kiếm ăn hoặc nghỉ.",
+            "Rừng tảo bẹ phát triển trong nước mát gần bờ. Nước ấm, ô nhiễm và biến đổi quần thể nhím biển có thể đe dọa chúng. Hãy xem các phim NOAA tại nhà và để ý các hình dạng khác nhau của cư dân dưới nước. Giữ nước ven bờ sạch giúp bảo vệ thế giới của chúng."
+          ],
+          "facts": [
+            "Tảo bẹ là tảo nâu, không phải cây trên cạn.",
+            "Bộ phận bám neo tảo bẹ vào bề mặt cứng."
+          ]
+        },
+        "th": {
+          "title": "ป่าใต้เกลียวคลื่น",
+          "summary": "ป่าเคลป์เป็นชุมชนมีชีวิตใต้น้ำ",
+          "story": [
+            "ลองนึกถึงป่าที่ไม่เคยเห็นท้องฟ้าโดยตรง สาหร่ายสีน้ำตาลสูงแกว่งไปตามทะเล เอื้อมสู่แสง เคลป์ไม่ใช่ต้นไม้หรือพืชดอก อวัยวะยึดเกาะจับหิน ขณะที่แผ่นยาวแผ่ออกในน้ำ ปลา ปู และนากทะเลใช้ถิ่นนี้ซ่อนตัว หาอาหาร หรือพัก",
+            "ป่าเคลป์เติบโตดีในน้ำเย็นใกล้ชายฝั่ง น้ำอุ่น มลพิษ และการเปลี่ยนแปลงประชากรเม่นทะเลอาจคุกคามป่าเหล่านี้ ชมภาพยนตร์ของ NOAA จากบ้านแล้วสังเกตรูปร่างหลากหลายของผู้อาศัยใต้น้ำ การปกป้องน้ำชายฝั่งให้สะอาดช่วยรักษาโลกของมัน"
+          ],
+          "facts": [
+            "เคลป์เป็นสาหร่ายสีน้ำตาล ไม่ใช่พืชบก",
+            "อวัยวะยึดเกาะตรึงเคลป์กับพื้นผิวแข็ง"
+          ]
+        },
+        "ur": {
+          "title": "لہروں کے نیچے جنگل",
+          "summary": "کیلپ کے جنگلات سمندر کے اندر زندہ بستیاں ہیں۔",
+          "story": [
+            "ایک ایسا جنگل تصور کریں جسے آسمان براہ راست دکھائی نہیں دیتا۔ لمبی بھوری کائی سمندر کے ساتھ لہراتی ہوئی روشنی کی طرف بڑھتی ہے۔ کیلپ درخت یا پھولدار پودا نہیں؛ اس کا گرفت کرنے والا حصہ چٹان کو پکڑتا ہے جبکہ لمبے پتے نما حصے پانی میں پھیلتے ہیں۔ مچھلیاں، کیکڑے اور سمندری اُدبلاؤ اس مسکن میں چھپتے، خوراک کھاتے یا آرام کرتے ہیں۔",
+            "کیلپ کے جنگل ساحلوں کے قریب ٹھنڈے پانی میں خوب پھلتے پھولتے ہیں۔ گرم پانی، آلودگی اور سمندری خارپشتوں کی آبادی میں تبدیلی انہیں خطرے میں ڈال سکتی ہے۔ گھر بیٹھے NOAA کی فلمیں دیکھیں اور زیرآب باسیوں کی مختلف شکلوں پر غور کریں۔ صاف ساحلی پانی کی حفاظت ان کی دنیا بچاتی ہے۔"
+          ],
+          "facts": [
+            "کیلپ بھوری کائی ہے، زمینی پودا نہیں۔",
+            "گرفت کرنے والی ساخت اسے سخت سطح سے جوڑتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Hutan di bawah ombak",
+          "summary": "Hutan kelp adalah lingkungan bawah laut yang hidup.",
+          "story": [
+            "Bayangkan hutan yang tidak pernah melihat langit secara langsung. Alga cokelat yang tinggi bergoyang bersama lautan dan menjangkau cahaya. Kelp bukan pohon atau tumbuhan berbunga; alat pelekatnya mencengkeram batu sementara helaian panjangnya membentang di air. Ikan, kepiting dan berang-berang laut menggunakan habitat ini untuk bersembunyi, mencari makan atau beristirahat.",
+            "Hutan kelp tumbuh subur di air dingin dekat pesisir. Air hangat, pencemaran serta perubahan populasi bulu babi laut dapat mengancamnya. Jelajahi film NOAA dari rumah dan perhatikan beragam bentuk penghuni bawah laut. Melindungi kebersihan air pesisir membantu melindungi dunia mereka."
+          ],
+          "facts": [
+            "Kelp adalah alga cokelat, bukan tumbuhan darat.",
+            "Alat pelekat menambatkan kelp ke permukaan keras."
+          ]
         }
       }
     },
@@ -2324,6 +2564,54 @@ window.CFANatureStories = {
           "facts": [
             "Koralji su životinje, a ne biljke.",
             "Izbjeljivanje koralja znak je stresa, ne nužno smrti."
+          ]
+        },
+        "vi": {
+          "title": "Thành phố san hô sống",
+          "summary": "Động vật tí hon xây nên sinh cảnh rạn kỳ diệu.",
+          "story": [
+            "Rạn san hô giống khu vườn đá, nhưng phần lớn do động vật sống tạo nên. Các polyp san hô nhỏ tạo bộ xương cứng bằng canxi cacbonat. Trong nhiều loài tạo rạn, tảo hiển vi sống trong san hô cung cấp năng lượng từ ánh sáng mặt trời, còn san hô cho chúng ngôi nhà an toàn.",
+            "Khi nước quá ấm, san hô bị căng thẳng có thể mất tảo và trở nên nhợt nhạt. Nếu điều kiện cải thiện, một số có thể phục hồi. Rạn che chở nhiều loài cá và động vật khác, giảm sức sóng gần bờ. Chúng ta có thể giúp bằng cách không xả rác xuống nước, không chạm san hô sống và tôn trọng khu bảo tồn."
+          ],
+          "facts": [
+            "San hô là động vật, không phải thực vật.",
+            "San hô tẩy trắng là dấu hiệu căng thẳng, không nhất thiết là chết."
+          ]
+        },
+        "th": {
+          "title": "เมืองมีชีวิตของปะการัง",
+          "summary": "สัตว์ตัวจิ๋วสร้างถิ่นอาศัยแนวปะการังอันมหัศจรรย์",
+          "story": [
+            "แนวปะการังดูเหมือนสวนหิน แต่ส่วนใหญ่สร้างโดยสัตว์มีชีวิต โพลิปปะการังตัวเล็กสร้างโครงกระดูกแข็งจากแคลเซียมคาร์บอเนต ในปะการังที่สร้างแนวหลายชนิด สาหร่ายจุลทรรศน์ที่อยู่ภายในให้พลังงานจากแสงอาทิตย์ ขณะที่ปะการังมอบบ้านที่กำบัง",
+            "เมื่อน้ำอุ่นเกินไป ปะการังที่เครียดอาจสูญเสียสาหร่ายและซีดลง หากสภาพดีขึ้น บางส่วนฟื้นได้ แนวปะการังให้ที่พักแก่ปลาและสัตว์อื่นมากมาย และลดแรงคลื่นใกล้ฝั่งได้ เราช่วยได้ด้วยการไม่ทิ้งขยะลงน้ำ ไม่แตะปะการังมีชีวิต และเคารพพื้นที่คุ้มครอง"
+          ],
+          "facts": [
+            "ปะการังเป็นสัตว์ ไม่ใช่พืช",
+            "ปะการังฟอกขาวแสดงภาวะเครียด ไม่ได้หมายถึงตายเสมอไป"
+          ]
+        },
+        "ur": {
+          "title": "مرجان کا زندہ شہر",
+          "summary": "ننھے جانور حیرت انگیز مرجانی مسکن بناتے ہیں۔",
+          "story": [
+            "مرجانی چٹان پتھر کے باغ جیسی نظر آتی ہے مگر اس کا بیشتر حصہ زندہ جانوروں نے بنایا ہے۔ چھوٹے مرجانی پولپ کیلشیم کاربونیٹ کے سخت ڈھانچے بناتے ہیں۔ چٹان بنانے والی بہت سی انواع میں مرجان کے اندر رہنے والی خردبینی کائی سورج کی روشنی سے توانائی دیتی ہے اور مرجان اسے محفوظ گھر فراہم کرتا ہے۔",
+            "پانی حد سے زیادہ گرم ہو تو دباؤ میں آنے والے مرجان اپنی کائی کھو کر پھیکے پڑ سکتے ہیں۔ حالات بہتر ہوں تو بعض صحت یاب ہو جاتے ہیں۔ چٹانیں کئی مچھلیوں اور دوسرے جانوروں کو پناہ دیتی اور ساحل کے قریب لہروں کی شدت کم کر سکتی ہیں۔ ہم پانی کو کوڑے سے محفوظ رکھ کر، زندہ مرجان نہ چھو کر اور محفوظ علاقوں کا احترام کر کے مدد کر سکتے ہیں۔"
+          ],
+          "facts": [
+            "مرجان جانور ہیں، پودے نہیں۔",
+            "مرجان کا سفید ہونا دباؤ کی علامت ہے، لازماً موت نہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Kota karang yang hidup",
+          "summary": "Hewan kecil membangun habitat terumbu yang menakjubkan.",
+          "story": [
+            "Terumbu karang terlihat seperti taman yang terbuat dari batu, padahal sebagian besarnya dibangun oleh hewan hidup. Polip karang kecil membentuk kerangka keras kalsium karbonat. Pada banyak spesies pembentuk terumbu, alga mikroskopis yang hidup di dalam karang menyediakan energi dari sinar matahari, sementara karang memberikan tempat berlindung.",
+            "Ketika air menjadi terlalu hangat, karang yang mengalami stres dapat kehilangan alganya dan memucat. Jika kondisi membaik, sebagian bisa pulih. Terumbu melindungi banyak ikan dan hewan lain serta dapat meredam gelombang dekat pesisir. Kita dapat membantu dengan menjauhkan sampah dari air, tidak menyentuh karang hidup dan menghormati kawasan lindung."
+          ],
+          "facts": [
+            "Karang adalah hewan, bukan tumbuhan.",
+            "Pemutihan karang merupakan tanda stres, bukan selalu kematian."
           ]
         }
       }
@@ -2719,6 +3007,54 @@ window.CFANatureStories = {
             "Vlažna staništa mogu zadržavati poplavnu vodu i filtrirati otjecanje.",
             "Mnoge životinje ovise o njima radi hrane ili skloništa."
           ]
+        },
+        "vi": {
+          "title": "Nơi nước gặp đất",
+          "summary": "Đất ngập nước là miếng bọt biển sống của tự nhiên.",
+          "story": [
+            "Đầm lầy có vẻ yên tĩnh, nhưng lau sậy che cả một cộng đồng động vật. Đất ngập nước đủ ướt để một số thực vật và loại đất đặc biệt phát triển. Một số vùng hấp thụ nước lũ, làm chậm xói mòn và giữ trầm tích; số khác là nơi cá con lớn lên hay chim di cư kiếm ăn.",
+            "Không phải mọi vùng đất ngập nước đều giống nhau hay ngập vĩnh viễn. Thoát nước hoặc lát phủ có thể xóa bỏ sinh cảnh quý giá. Từ lối đi gỗ hoặc video, hãy tìm các loại thực vật và động vật ưa nước. Hãy ở trên đường đã đánh dấu để ngôi nhà chúng an toàn."
+          ],
+          "facts": [
+            "Đất ngập nước có thể giữ nước lũ và lọc nước chảy tràn.",
+            "Nhiều động vật dựa vào chúng để kiếm ăn hoặc trú ẩn."
+          ]
+        },
+        "th": {
+          "title": "ที่ซึ่งน้ำบรรจบแผ่นดิน",
+          "summary": "พื้นที่ชุ่มน้ำคือฟองน้ำมีชีวิตของธรรมชาติ",
+          "story": [
+            "บึงอาจดูเงียบ แต่กกซ่อนชุมชนสัตว์ทั้งชุมชน พื้นที่ชุ่มน้ำมีความเปียกเพียงพอให้พืชและดินเฉพาะชนิดพัฒนา บางแห่งดูดซับน้ำท่วม ชะลอการกัดเซาะ และดักตะกอน บางแห่งเป็นแหล่งอนุบาลปลาและแหล่งอาหารนกอพยพ",
+            "พื้นที่ชุ่มน้ำไม่เหมือนกันทุกแห่ง และไม่ได้ถูกน้ำท่วมตลอดเวลา การระบายน้ำออกหรือปูพื้นอาจทำลายถิ่นอาศัยสำคัญ จากทางเดินไม้หรือวิดีโอ ลองมองหาพืชและสัตว์ชอบน้ำหลากชนิด จงอยู่บนทางที่กำหนดเพื่อให้บ้านของมันปลอดภัย"
+          ],
+          "facts": [
+            "พื้นที่ชุ่มน้ำช่วยหน่วงน้ำท่วมและกรองน้ำไหลบ่า",
+            "สัตว์หลายชนิดพึ่งพาที่นี่เพื่ออาหารหรือที่หลบภัย"
+          ]
+        },
+        "ur": {
+          "title": "جہاں پانی زمین سے ملتا ہے",
+          "summary": "دلدلی زمینیں قدرت کا زندہ اسفنج ہیں۔",
+          "story": [
+            "دلدل پرسکون دکھائی دے سکتی ہے لیکن سرکنڈوں میں جانوروں کی پوری بستی چھپی ہوتی ہے۔ دلدلی زمین اتنی نم رہتی ہے کہ مخصوص پودے اور مٹی بن سکیں۔ بعض سیلابی پانی جذب کرتی، کٹاؤ کم کرتی اور تلچھٹ روک لیتی ہیں؛ دیگر مچھلیوں کی افزائش گاہ یا مہاجر پرندوں کے لیے خوراک کی جگہ بنتی ہیں۔",
+            "ہر دلدلی زمین ایک سی نہیں ہوتی اور نہ ہر جگہ مستقل پانی بھرا ہوتا ہے۔ دلدل خشک کر دینے یا اس پر پختہ فرش بنانے سے قیمتی مسکن ختم ہو سکتا ہے۔ لکڑی کی پگڈنڈی سے یا ویڈیو میں مختلف نباتات اور پانی پسند جانور تلاش کریں۔ نشان زدہ راستوں پر رہیں تاکہ ان کا گھر محفوظ رہے۔"
+          ],
+          "facts": [
+            "دلدلی زمین سیلابی پانی روک اور بہتے پانی کو چھان سکتی ہے۔",
+            "بہت سے جانور خوراک یا پناہ کے لیے اس پر انحصار کرتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Tempat air bertemu daratan",
+          "summary": "Lahan basah adalah spons hidup alam.",
+          "story": [
+            "Rawa tampak tenang, tetapi gelagah menyembunyikan komunitas hewan yang utuh. Lahan basah tetap cukup basah bagi tumbuhan serta tanah tertentu untuk berkembang. Sebagian lahan basah menyerap air banjir, memperlambat erosi dan menahan sedimen; sebagian lain menjadi tempat pembesaran ikan atau mencari makan burung migran.",
+            "Tidak semua lahan basah tampak sama atau selalu tergenang. Mengeringkan atau menutup lahan basah dengan perkerasan dapat menghilangkan habitat berharga. Dari jalur papan atau video, carilah berbagai tumbuhan dan hewan penyuka air. Tetap berada di jalur yang ditandai agar rumah mereka aman."
+          ],
+          "facts": [
+            "Lahan basah dapat menahan air banjir dan menyaring limpasan.",
+            "Banyak hewan mengandalkannya untuk makanan atau perlindungan."
+          ]
         }
       }
     },
@@ -3112,6 +3448,54 @@ window.CFANatureStories = {
             "Isparavanje, kondenzacija i oborine dijelovi su kruženja vode.",
             "Podzemne vode pohranjene su i kreću se ispod Zemljine površine."
           ]
+        },
+        "vi": {
+          "title": "Chuyến phiêu lưu dài của giọt mưa",
+          "summary": "Nước luôn di chuyển khắp Trái Đất.",
+          "story": [
+            "Hãy hình dung giọt mưa rơi trên lá. Nó có thể thấm vào đất và được rễ hấp thụ, nhỏ xuống sông hoặc bốc hơi vào không khí. Hơi nước nguội đi và ngưng tụ thành giọt trong mây. Sau đó nước có thể trở về mặt đất dưới dạng mưa hoặc tuyết.",
+            "Một phần nước đi lâu dưới lòng đất trước khi trồi lên ở suối hoặc vào sông. Con người khai thác nước cho nhà cửa và nông nghiệp, làm thay đổi đường đi và đôi khi chất lượng. Ở nhà, sửa chỗ rò rỉ và không đổ chất lỏng có hại xuống cống là những cách hữu ích. Mỗi dòng sông đều bắt đầu từ một nguồn nước nào đó."
+          ],
+          "facts": [
+            "Bốc hơi, ngưng tụ và giáng thủy là các phần của chu trình nước.",
+            "Nước ngầm là nước tích trữ và di chuyển dưới bề mặt Trái Đất."
+          ]
+        },
+        "th": {
+          "title": "การผจญภัยอันยาวนานของหยดฝน",
+          "summary": "น้ำเคลื่อนที่ผ่านโลกอยู่เสมอ",
+          "story": [
+            "ลองนึกถึงหยดฝนที่ตกบนใบไม้ มันอาจซึมลงดินและถูกรากดูด หยดลงแม่น้ำ หรือระเหยสู่บรรยากาศ ไอน้ำเย็นตัวและควบแน่นเป็นหยดในเมฆ ต่อมาน้ำอาจกลับลงพื้นเป็นฝนหรือหิมะ",
+            "น้ำบางส่วนเดินทางใต้ดินอยู่นานก่อนผุดเป็นน้ำพุหรือไหลเข้าแม่น้ำ มนุษย์นำน้ำมาใช้ในบ้านและเกษตรกรรม ทำให้การเคลื่อนที่และบางครั้งคุณภาพเปลี่ยนไป ที่บ้าน การซ่อมรอยรั่วและไม่เทของเหลวอันตรายลงท่อช่วยได้ แม่น้ำทุกสายเริ่มต้นจากน้ำที่มาจากที่ใดสักแห่ง"
+          ],
+          "facts": [
+            "การระเหย การควบแน่น และหยาดน้ำฟ้าเป็นส่วนของวัฏจักรน้ำ",
+            "น้ำใต้ดินคือน้ำที่เก็บและเคลื่อนตัวใต้พื้นผิวโลก"
+          ]
+        },
+        "ur": {
+          "title": "بارش کے قطرے کا طویل سفر",
+          "summary": "پانی زمین میں مسلسل حرکت میں رہتا ہے۔",
+          "story": [
+            "ایک قطرہ بارش کا تصور کریں جو پتے پر گرتا ہے۔ یہ مٹی میں جذب ہو کر جڑوں میں جا سکتا ہے، دریا میں ٹپک سکتا ہے یا بخارات بن کر ہوا میں مل سکتا ہے۔ آبی بخارات ٹھنڈے ہو کر بادلوں میں قطروں میں تبدیل ہوتے ہیں۔ بعد میں پانی بارش یا برف بن کر واپس زمین پر آ سکتا ہے۔",
+            "کچھ پانی چشمے کی شکل میں نکلنے یا ندی میں جانے سے پہلے زمین کے اندر طویل وقت سفر کرتا ہے۔ انسان گھر اور زراعت کے لیے پانی لیتے ہیں، جس سے اس کی حرکت اور کبھی معیار بدلتا ہے۔ گھر میں رساؤ درست کرنا اور نالیوں میں نقصان دہ مائع نہ بہانا مددگار ہو سکتا ہے۔ ہر دریا کہیں سے آنے والے پانی سے شروع ہوتا ہے۔"
+          ],
+          "facts": [
+            "تبخیر، تکثیف اور بارش یا برف کی صورت میں نزول آبی چکر کے اجزا ہیں۔",
+            "زیر زمین پانی زمین کی سطح کے نیچے ذخیرہ ہوتا اور حرکت کرتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Petualangan panjang setetes hujan",
+          "summary": "Air senantiasa bergerak mengelilingi Bumi.",
+          "story": [
+            "Bayangkan setetes hujan jatuh ke atas daun. Ia dapat meresap ke tanah dan diserap akar, menetes ke sungai atau menguap ke udara. Uap air mendingin dan mengembun menjadi butiran air dalam awan. Kemudian air dapat kembali ke permukaan sebagai hujan atau salju.",
+            "Sebagian air bergerak lama di bawah tanah sebelum muncul sebagai mata air atau memasuki sungai. Manusia mengambil air untuk rumah dan pertanian sehingga mengubah pergerakannya serta kadang kualitasnya. Di rumah, memperbaiki kebocoran dan tidak menuangkan cairan berbahaya ke saluran pembuangan dapat membantu. Setiap sungai bermula dari air yang berasal dari suatu tempat."
+          ],
+          "facts": [
+            "Penguapan, pengembunan dan presipitasi adalah bagian siklus air.",
+            "Air tanah tersimpan dan bergerak di bawah permukaan Bumi."
+          ]
         }
       }
     },
@@ -3494,6 +3878,54 @@ window.CFANatureStories = {
           "facts": [
             "Kompost nastaje biološkom razgradnjom.",
             "Mikroorganizmima trebaju zrak i primjerena vlaga."
+          ]
+        },
+        "vi": {
+          "title": "Từ rác bếp đến đất vườn",
+          "summary": "Ủ phân biến vỏ hôm qua thành vườn ngày mai.",
+          "story": [
+            "Vỏ chuối trông như rác nhưng với vi sinh vật đó là một bữa ăn. Trong đống ủ đúng cách, thức ăn thừa và lá khô phân hủy nhờ độ ẩm và không khí. Theo thời gian, hỗn hợp thành phân ủ sẫm màu, tơi xốp, có thể cải thiện đất và giúp giữ nước.",
+            "Bắt đầu nhỏ: giữ phần rau thừa, trộn với lá khô hoặc bìa carton thường xé vụn trong thùng phù hợp. Tránh thịt, sữa, chất béo, phân thú nuôi và nhựa trong đống ủ vườn thông thường. Nếu không có vườn, hãy tìm chương trình thu gom tại địa phương. Mỗi chiếc vỏ tách khỏi rác chung là thử nghiệm nhỏ để sống nhẹ nhàng với môi trường hơn."
+          ],
+          "facts": [
+            "Phân ủ được tạo ra bằng phân hủy sinh học.",
+            "Vi sinh vật cần không khí và độ ẩm thích hợp."
+          ]
+        },
+        "th": {
+          "title": "จากเศษอาหารสู่ดินในสวน",
+          "summary": "การทำปุ๋ยหมักเปลี่ยนเปลือกเมื่อวานให้เป็นสวนวันพรุ่งนี้",
+          "story": [
+            "เปลือกกล้วยอาจดูเป็นขยะ แต่จุลินทรีย์มองเป็นอาหาร ในกองปุ๋ยหมักที่ทำดี เศษอาหารและใบไม้แห้งย่อยสลายด้วยความชื้นและอากาศ เมื่อเวลาผ่านไป ส่วนผสมกลายเป็นปุ๋ยหมักสีเข้มร่วนที่ปรับปรุงดินและช่วยกักน้ำได้",
+            "เริ่มเล็ก ๆ เก็บเศษผักและผสมใบไม้แห้งหรือกระดาษแข็งธรรมดาที่ฉีกแล้วในถังเหมาะสม หลีกเลี่ยงเนื้อสัตว์ ผลิตภัณฑ์นม ไขมัน มูลสัตว์เลี้ยง และพลาสติกในปุ๋ยหมักสวนทั่วไป หากไม่มีสวน ให้หาโครงการเก็บรวบรวมในท้องถิ่น การเก็บเปลือกแต่ละชิ้นจากขยะทั่วไปเป็นการทดลองเล็ก ๆ ในการใช้ชีวิตที่กระทบธรรมชาติน้อยลง"
+          ],
+          "facts": [
+            "ปุ๋ยหมักเกิดจากการย่อยสลายทางชีวภาพ",
+            "จุลินทรีย์ต้องการอากาศและความชื้นที่เหมาะสม"
+          ]
+        },
+        "ur": {
+          "title": "باورچی خانے کے بچے مواد سے باغ کی مٹی تک",
+          "summary": "کھاد بنانا کل کے چھلکے کو آنے والے کل کے باغ میں بدل دیتا ہے۔",
+          "story": [
+            "کیلے کا چھلکا کوڑا لگ سکتا ہے لیکن خرد جانداروں کے لیے یہ کھانا ہے۔ اچھی طرح بنائے گئے کھاد کے ڈھیر میں کھانے کے بچے حصے اور خشک پتے نمی اور ہوا کی مدد سے گل سڑ جاتے ہیں۔ وقت کے ساتھ یہ آمیزہ گہری رنگت کی بھربھری کھاد بن جاتا ہے جو مٹی بہتر کر کے پانی روکنے میں مدد دیتی ہے۔",
+            "چھوٹے پیمانے پر شروع کریں: سبزیوں کے بچے حصے خشک پتوں یا بغیر چھپائی کے کٹے گتے کے ساتھ مناسب ڈبے میں رکھیں۔ عام گھریلو باغ کی کھاد میں گوشت، دودھ کی مصنوعات، چکنائی، پالتو جانوروں کا فضلہ اور پلاسٹک نہ ڈالیں۔ باغ نہ ہو تو مقامی جمع آوری کا پروگرام تلاش کریں۔ عام کوڑے سے بچایا گیا ہر چھلکا ماحول پر کم بوجھ ڈالنے کا ننھا تجربہ ہے۔"
+          ],
+          "facts": [
+            "کھاد حیاتیاتی تحلیل سے بنتی ہے۔",
+            "خرد جانداروں کو ہوا اور مناسب نمی چاہیے۔"
+          ]
+        },
+        "id": {
+          "title": "Dari sisa dapur menjadi tanah kebun",
+          "summary": "Pembuatan kompos mengubah kulit buah kemarin menjadi kebun esok hari.",
+          "story": [
+            "Kulit pisang mungkin tampak sebagai sampah, tetapi bagi mikroorganisme itu adalah santapan. Dalam tumpukan kompos yang dibuat dengan baik, sisa makanan dan daun kering terurai dengan bantuan kelembapan dan udara. Seiring waktu, campuran menjadi kompos gelap dan gembur yang memperbaiki tanah serta membantunya menahan air.",
+            "Mulailah dari yang kecil: simpan sisa sayur dan campurkan dengan daun kering atau kardus polos yang disobek ke dalam wadah sesuai. Hindari daging, produk susu, lemak, kotoran hewan peliharaan dan plastik dalam kompos pekarangan biasa. Jika tidak memiliki kebun, carilah program pengumpulan setempat. Setiap kulit buah yang diselamatkan dari sampah umum adalah eksperimen kecil untuk hidup lebih ramah lingkungan."
+          ],
+          "facts": [
+            "Kompos dihasilkan melalui penguraian biologis.",
+            "Mikroorganisme memerlukan udara dan kelembapan yang sesuai."
           ]
         }
       }
@@ -3884,6 +4316,54 @@ window.CFANatureStories = {
             "Morski otpad može putovati vodotokovima.",
             "Spriječiti otpad često je lakše nego ga ukloniti iz oceana."
           ]
+        },
+        "vi": {
+          "title": "Dòng sông sạch bắt đầu từ nhà",
+          "summary": "Lựa chọn hằng ngày có thể giúp bảo vệ biển.",
+          "story": [
+            "Hãy hình dung một vỏ giấy bị gió cuốn từ vỉa hè xuống suối. Nước mang nó về sông và có thể ra biển. Rác nhân tạo ở đại dương và đường thủy gọi là rác biển; dụng cụ đánh cá thất lạc và mảnh nhựa có thể quấn vào hoặc bị động vật nuốt.",
+            "Bước đầu tốt nhất là ngăn rác: mang chai và túi tái sử dụng, dùng lại những gì có thể và phân loại theo quy định địa phương. Dọn rác cộng đồng hữu ích, nhưng đừng tự nhặt kim tiêm, hóa chất hoặc vật sắc nhọn. Nếu không thể tới bờ biển, chia sẻ thông tin đáng tin hoặc tổ chức dọn rác địa phương từ nhà cũng tạo khác biệt."
+          ],
+          "facts": [
+            "Rác biển có thể di chuyển qua các đường thủy.",
+            "Ngăn rác thường dễ hơn vớt rác khỏi đại dương."
+          ]
+        },
+        "th": {
+          "title": "แม่น้ำสะอาดเริ่มจากบ้าน",
+          "summary": "การเลือกในชีวิตประจำวันช่วยปกป้องทะเลได้",
+          "story": [
+            "ลองนึกถึงกระดาษห่อของที่ลมพัดจากทางเท้าลงลำธาร น้ำพาไปสู่แม่น้ำและอาจถึงทะเล ขยะที่มนุษย์สร้างในมหาสมุทรและทางน้ำเรียกว่าขยะทะเล อุปกรณ์ประมงที่สูญหายและเศษพลาสติกอาจพันสัตว์หรือถูกสัตว์กลืน",
+            "ขั้นแรกที่ดีที่สุดคือป้องกันขยะ พกขวดและถุงใช้ซ้ำ ใช้สิ่งของซ้ำเท่าที่ได้ และแยกขยะตามกฎท้องถิ่น การเก็บขยะในชุมชนช่วยได้ แต่อย่าหยิบเข็ม สารเคมี หรือของมีคมด้วยตนเอง หากไปชายฝั่งไม่ได้ การแชร์ข้อมูลน่าเชื่อถือหรือจัดเก็บขยะในท้องถิ่นจากบ้านก็สร้างความเปลี่ยนแปลง"
+          ],
+          "facts": [
+            "ขยะทะเลเดินทางผ่านทางน้ำได้",
+            "ป้องกันขยะมักง่ายกว่ากำจัดออกจากมหาสมุทร"
+          ]
+        },
+        "ur": {
+          "title": "صاف دریا کی ابتدا گھر سے ہوتی ہے",
+          "summary": "روزانہ کے انتخاب سمندر کی حفاظت میں مدد دے سکتے ہیں۔",
+          "story": [
+            "تصور کریں کہ کاغذ کا غلاف ہوا سے فٹ پاتھ سے اڑ کر ندی میں جا گرتا ہے۔ پانی اسے دریاؤں اور شاید سمندر تک لے جاتا ہے۔ سمندروں اور آبی گزرگاہوں میں انسان کا بنایا کوڑا سمندری ملبہ کہلاتا ہے؛ گم شدہ ماہی گیری کے آلات اور پلاسٹک کے ٹکڑے جانوروں کو الجھا سکتے ہیں یا ان کے پیٹ میں جا سکتے ہیں۔",
+            "پہلا بہترین قدم کوڑا بننے سے روکنا ہے: دوبارہ استعمال کی بوتل اور تھیلی رکھیں، ممکنہ چیزوں کو دوبارہ استعمال کریں اور مقامی ضابطوں کے مطابق فضلہ الگ کریں۔ اجتماعی صفائی مدد دے سکتی ہے لیکن سوئیاں، کیمیکل یا تیز دھار چیزیں خود نہ اٹھائیں۔ اگر ساحل نہیں پہنچ سکتے تو مستند معلومات بانٹنا یا گھر سے مقامی صفائی کا انتظام کرنا بھی فرق ڈالتا ہے۔"
+          ],
+          "facts": [
+            "سمندری ملبہ آبی گزرگاہوں میں سفر کر سکتا ہے۔",
+            "فضلہ روکنا اکثر اسے سمندر سے نکالنے کے مقابلے میں زیادہ آسان ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Sungai yang bersih bermula di rumah",
+          "summary": "Pilihan sehari-hari dapat membantu melindungi laut.",
+          "story": [
+            "Bayangkan bungkus kertas tertiup dari trotoar ke aliran sungai. Air membawanya ke sungai dan mungkin ke laut. Sampah buatan manusia di lautan dan perairan disebut sampah laut; alat tangkap yang hilang dan potongan plastik dapat menjerat satwa atau tertelan oleh hewan.",
+            "Langkah pertama terbaik adalah mencegah sampah: bawa botol dan tas yang dapat dipakai kembali, gunakan kembali barang yang bisa dipakai, dan pilah sampah sesuai peraturan setempat. Pembersihan bersama dapat membantu, tetapi jangan mengambil jarum, bahan kimia atau benda tajam sendiri. Jika tidak dapat mencapai pantai, berbagi informasi tepercaya atau mengatur pembersihan lokal dari rumah juga berdampak."
+          ],
+          "facts": [
+            "Sampah laut dapat berpindah melalui perairan.",
+            "Mencegah sampah sering lebih mudah daripada mengangkatnya dari laut."
+          ]
         }
       }
     },
@@ -4273,6 +4753,54 @@ window.CFANatureStories = {
             "Kišni vrtovi skupljaju i filtriraju otjecanje.",
             "Odabir biljaka i drenaža ovise o lokalnim uvjetima."
           ]
+        },
+        "vi": {
+          "title": "Vườn hoa đón mưa",
+          "summary": "Vườn mưa có thể bảo vệ suối và làm đẹp phố.",
+          "story": [
+            "Sau bão, nước chảy ào khỏi mái nhà và đường lát. Vườn mưa là khu trồng cây nông trũng, nơi một phần nước có thể tập lại, chảy chậm và lọc qua đất thay vì đổ ngay xuống cống. Hoa và cỏ khiến nó hấp dẫn cả với côn trùng lẫn con người.",
+            "Vườn mưa thiết kế tốt dùng cây thích hợp với đất, thời tiết và điều kiện nước địa phương. Nó cần nơi an toàn và thoát nước đúng cách, không chỉ là một hố đất. Bạn có thể tìm hiểu ví dụ địa phương và hỏi nhóm làm vườn cộng đồng có chuyên môn hoặc chính quyền về địa điểm phù hợp. Một vườn nhỏ có thể thuộc mạng lưới nước sạch lớn hơn nhiều."
+          ],
+          "facts": [
+            "Vườn mưa thu gom và lọc nước chảy tràn.",
+            "Chọn cây và thoát nước phụ thuộc điều kiện địa phương."
+          ]
+        },
+        "th": {
+          "title": "สวนดอกไม้ที่รองรับฝน",
+          "summary": "สวนรับน้ำฝนช่วยปกป้องลำธารและแต่งถนนให้งาม",
+          "story": [
+            "หลังพายุ น้ำไหลเร็วจากหลังคาและถนนปูพื้น สวนรับน้ำฝนคือพื้นที่ปลูกพืชแบบตื้นที่รวบรวมน้ำบางส่วน ชะลอและกรองผ่านดินแทนการพุ่งลงท่อระบายโดยตรง ดอกไม้และหญ้าทำให้สวนดึงดูดทั้งแมลงและคน",
+            "สวนรับน้ำฝนที่ออกแบบดีใช้พืชที่เหมาะกับดิน อากาศ และสภาพน้ำท้องถิ่น ต้องมีตำแหน่งปลอดภัยและการระบายน้ำที่ถูกต้อง ไม่ใช่เพียงหลุมในดิน เรียนรู้ตัวอย่างในชุมชนและสอบถามกลุ่มจัดสวนที่มีความรู้หรือเทศบาลเรื่องสถานที่เหมาะสมได้ สวนเล็ก ๆ เป็นส่วนหนึ่งของเครือข่ายน้ำสะอาดที่ใหญ่กว่ามากได้"
+          ],
+          "facts": [
+            "สวนรับน้ำฝนรวบรวมและกรองน้ำไหลบ่า",
+            "การเลือกพืชและการระบายน้ำขึ้นอยู่กับสภาพท้องถิ่น"
+          ]
+        },
+        "ur": {
+          "title": "بارش کو سمیٹنے والا پھولوں کا باغ",
+          "summary": "بارانی باغ ندیوں کو محفوظ اور سڑکوں کو خوبصورت بنا سکتے ہیں۔",
+          "story": [
+            "طوفان کے بعد پانی چھتوں اور پختہ سڑکوں سے تیزی سے بہتا ہے۔ بارانی باغ پودے لگا ہوا ایک اتھلا علاقہ ہے جہاں کچھ پانی جمع ہو کر سست پڑ سکتا اور سیدھا نالی میں جانے کے بجائے مٹی سے چھن سکتا ہے۔ پھول اور گھاس اسے حشرات اور انسانوں دونوں کے لیے دلکش بنا سکتے ہیں۔",
+            "اچھی طرح بنایا گیا بارانی باغ مقامی مٹی، موسم اور پانی کے حالات کے موزوں پودے استعمال کرتا ہے۔ اس میں محفوظ مقام اور درست نکاسی چاہیے، محض زمین میں سوراخ نہیں۔ مقامی مثالوں کے بارے میں جانیں اور موزوں جگہوں کے لیے اہل اجتماعی باغبانی گروہ یا بلدیہ سے پوچھیں۔ ایک چھوٹا باغ صاف پانی کے کہیں بڑے سلسلے کا حصہ بن سکتا ہے۔"
+          ],
+          "facts": [
+            "بارانی باغ بہتے پانی کو جمع اور صاف کرتے ہیں۔",
+            "پودوں کا انتخاب اور نکاسی مقامی حالات پر منحصر ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Taman bunga yang menampung hujan",
+          "summary": "Taman hujan dapat melindungi sungai dan mempercantik jalan.",
+          "story": [
+            "Setelah badai, air mengalir cepat dari atap dan jalan berlapis perkerasan. Taman hujan adalah area tanam dangkal tempat sebagian air dapat terkumpul, melambat dan disaring melalui tanah, bukan langsung meluncur ke saluran pembuangan. Bunga dan rumput membuatnya menarik bagi serangga maupun manusia.",
+            "Taman hujan yang dirancang baik menggunakan tumbuhan sesuai tanah, cuaca dan kondisi air setempat. Ia memerlukan lokasi aman dan drainase yang benar, bukan sekadar lubang di tanah. Anda dapat mempelajari contoh lokal dan bertanya pada kelompok berkebun masyarakat yang kompeten atau pemerintah kota tentang lokasi sesuai. Sebuah taman kecil dapat menjadi bagian dari jaringan air bersih yang jauh lebih besar."
+          ],
+          "facts": [
+            "Taman hujan mengumpulkan dan menyaring limpasan.",
+            "Pemilihan tanaman dan drainase bergantung pada kondisi setempat."
+          ]
         }
       }
     },
@@ -4661,6 +5189,54 @@ window.CFANatureStories = {
           "facts": [
             "Sjena i transpiracija mogu smanjiti lokalnu toplinu.",
             "Gradsko drveće pruža stanište i pomaže upravljanju kišnicom."
+          ]
+        },
+        "vi": {
+          "title": "Cây xanh: hàng xóm thầm lặng của thành phố",
+          "summary": "Một con phố có lá xanh có thể mát mẻ và dễ chịu hơn.",
+          "story": [
+            "Vào buổi chiều nóng, bóng cây mở ra một thế giới khác hẳn vỉa hè nắng. Lá che bóng bề mặt và thoát hơi nước, giúp làm mát xung quanh. Rễ và đất hấp thụ một phần nước mưa. Cành che chở chim, hoa hay hạt cung cấp thức ăn cho động vật.",
+            "Cây đô thị cần không gian, giống phù hợp, nước khi mới trồng và chăm sóc cẩn thận. Cây đường phố khỏe mạnh không chỉ trang trí: nó giúp tuyến đường dễ chịu hơn cho người đi bộ, người dùng xe lăn và người đợi phương tiện. Hãy ủng hộ dự án trồng cây địa phương tạo bóng mát cho các khu cần, với quy hoạch chuyên môn và chăm sóc cây hiện có."
+          ],
+          "facts": [
+            "Bóng mát và thoát hơi nước có thể giảm nóng tại chỗ.",
+            "Cây đô thị tạo sinh cảnh và giúp quản lý nước mưa."
+          ]
+        },
+        "th": {
+          "title": "ต้นไม้: เพื่อนบ้านเงียบ ๆ ของเมือง",
+          "summary": "ถนนร่มรื่นอาจเย็นและน่าเดินยิ่งขึ้น",
+          "story": [
+            "ในบ่ายร้อน เงาต้นไม้มอบโลกที่ต่างจากทางเท้าแดดจัด ใบไม้ให้ร่มและปล่อยไอน้ำซึ่งช่วยทำให้รอบข้างเย็นลง รากและดินดูดซับฝนได้บางส่วน กิ่งไม้เป็นที่พักของนก ดอกและเมล็ดเป็นอาหารสัตว์ป่า",
+            "ต้นไม้เมืองต้องมีพื้นที่ ชนิดที่เหมาะสม น้ำช่วงตั้งตัว และการดูแลระมัดระวัง ต้นไม้ริมถนนสุขภาพดีไม่ใช่เพียงของประดับ แต่ช่วยให้เส้นทางสบายสำหรับคนเดินเท้า ผู้ใช้รถเข็น และผู้รอรถโดยสาร สนับสนุนโครงการปลูกต้นไม้ท้องถิ่นให้ร่มเงาแก่ย่านที่ต้องการ โดยมีผู้เชี่ยวชาญวางแผนและดูแลต้นไม้เดิม"
+          ],
+          "facts": [
+            "ร่มเงาและการคายน้ำช่วยลดความร้อนในพื้นที่ได้",
+            "ต้นไม้เมืองสร้างถิ่นอาศัยและช่วยจัดการน้ำฝนได้"
+          ]
+        },
+        "ur": {
+          "title": "درخت: شہر کے ہمارے خاموش پڑوسی",
+          "summary": "پتوں والی سڑک زیادہ ٹھنڈی اور دلکش ہو سکتی ہے۔",
+          "story": [
+            "گرم دوپہر میں درخت کی چھاؤں دھوپ میں تپتے فٹ پاتھ سے الگ دنیا پیش کرتی ہے۔ پتے سطحوں پر سایہ کرتے اور آبی بخارات چھوڑتے ہیں جو گرد و پیش ٹھنڈا کرنے میں مدد دے سکتے ہیں۔ جڑیں اور مٹی کچھ بارش جذب کر سکتی ہیں۔ شاخیں پرندوں کو پناہ دیتی ہیں اور پھول یا بیج جنگلی حیات کی خوراک بنتے ہیں۔",
+            "شہری درختوں کو جگہ، مناسب نوع، جڑ پکڑنے کے دوران پانی اور محتاط دیکھ بھال چاہیے۔ صحت مند سڑک کنارے درخت محض سجاوٹ نہیں؛ یہ پیدل چلنے والوں، وہیل چیئر استعمال کرنے والوں اور سواری کے منتظر لوگوں کے لیے راستہ زیادہ آرام دہ کر سکتا ہے۔ ایسے مقامی شجرکاری منصوبوں کی حمایت کریں جو ضرورت مند محلوں کو ماہرین کی منصوبہ بندی اور موجودہ درختوں کی نگہداشت کے ساتھ سایہ فراہم کریں۔"
+          ],
+          "facts": [
+            "سایہ اور پودوں سے پانی کے بخارات کا اخراج مقامی گرمی کم کر سکتے ہیں۔",
+            "شہری درخت مسکن فراہم کر سکتے ہیں اور بارش کے پانی کو سنبھالنے میں مدد دیتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Pohon: tetangga kota yang tenang",
+          "summary": "Jalan yang rindang dapat terasa lebih sejuk dan menyenangkan.",
+          "story": [
+            "Pada siang yang panas, bayangan pohon menawarkan dunia berbeda dari trotoar yang terpapar matahari. Daun menaungi permukaan dan melepaskan uap air sehingga dapat mendinginkan lingkungan. Akar dan tanah dapat menyerap sebagian curah hujan. Dahan melindungi burung, sementara bunga atau biji menjadi makanan satwa liar.",
+            "Pohon kota membutuhkan ruang, spesies yang sesuai, air selama masa pertumbuhan awal dan pemeliharaan yang cermat. Pohon jalanan yang sehat lebih dari sekadar hiasan: ia dapat membuat perjalanan lebih nyaman bagi pejalan kaki, pengguna kursi roda dan orang yang menunggu transportasi. Dukung proyek penanaman lokal yang memberi naungan di lingkungan yang memerlukannya, dengan perencanaan ahli serta perawatan pohon yang sudah ada."
+          ],
+          "facts": [
+            "Naungan dan transpirasi dapat mengurangi panas setempat.",
+            "Pohon perkotaan dapat menyediakan habitat dan membantu mengelola air hujan."
           ]
         }
       }

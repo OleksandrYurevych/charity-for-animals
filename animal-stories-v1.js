@@ -394,6 +394,54 @@ window.CFAAnimalStories = {
             "Dug rep pomaže pri održavanju ravnoteže.",
             "Živi u krševitim planinama diljem srednje Azije."
           ]
+        },
+        "vi": {
+          "title": "Báo tuyết",
+          "summary": "Vị lữ khách lặng lẽ giữa núi non.",
+          "story": [
+            "Hãy hình dung một sườn núi phủ tuyết, nơi một con mèo xám có đốm gần như hòa lẫn vào đá. Báo tuyết dùng chiếc đuôi đặc biệt của mình như cây sào giữ thăng bằng trên những lối núi dốc.",
+            "Bộ lông dày giúp nó sống sót trong vùng cao lạnh giá của Trung Á. Bảo vệ những sinh cảnh núi liền kề giúp loài mèo kín đáo này và các động vật hoang dã xung quanh phát triển."
+          ],
+          "facts": [
+            "Đuôi dài giúp giữ thăng bằng.",
+            "Nó sống ở những vùng núi hiểm trở khắp Trung Á."
+          ]
+        },
+        "th": {
+          "title": "เสือดาวหิมะ",
+          "summary": "นักเดินทางเงียบ ๆ ท่ามกลางภูเขา",
+          "story": [
+            "ลองนึกถึงไหล่เขาที่ปกคลุมด้วยหิมะ แมวใหญ่สีเทาลายจุดแทบกลืนหายไปกับก้อนหิน เสือดาวหิมะใช้หางอันพิเศษของมันเหมือนไม้ช่วยทรงตัวบนเส้นทางภูเขาที่ลาดชัน",
+            "ขนหนาช่วยให้มันรอดชีวิตในที่ราบสูงหนาวเย็นของเอเชียกลาง การคุ้มครองถิ่นอาศัยบนภูเขาที่เชื่อมต่อกันช่วยให้แมวที่พบเห็นยากชนิดนี้และสัตว์ป่ารอบตัวดำรงชีวิตได้ดี"
+          ],
+          "facts": [
+            "หางยาวช่วยในการทรงตัว",
+            "มันอาศัยอยู่ตามภูเขาขรุขระทั่วเอเชียกลาง"
+          ]
+        },
+        "ur": {
+          "title": "برفانی چیتا",
+          "summary": "پہاڑوں کا خاموش مسافر۔",
+          "story": [
+            "ایک برف پوش ڈھلوان کا تصور کریں جہاں بھورے دھبوں والی سرمئی بلی پتھروں کے درمیان تقریباً غائب ہو جاتی ہے۔ برفانی چیتا کھڑی پہاڑی پگڈنڈیوں پر اپنی غیر معمولی دم کو توازن قائم رکھنے کے لیے چھڑی کی طرح استعمال کرتا ہے۔",
+            "اس کی گھنی کھال وسطی ایشیا کے سرد بلند علاقوں میں زندہ رہنے میں مدد دیتی ہے۔ باہم جڑے پہاڑی مسکنوں کی حفاظت اس کم دکھائی دینے والے جانور اور آس پاس کے جنگلی جانوروں کی بقا میں مدد کرتی ہے۔"
+          ],
+          "facts": [
+            "لمبی دم توازن قائم رکھنے میں مدد کرتی ہے۔",
+            "یہ وسطی ایشیا کے ناہموار پہاڑوں میں رہتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Macan tutul salju",
+          "summary": "Pengembara sunyi di pegunungan.",
+          "story": [
+            "Bayangkan lereng bersalju tempat kucing abu-abu berbintik hampir tak terlihat di antara bebatuan. Macan tutul salju menggunakan ekornya yang luar biasa seperti tongkat penyeimbang di jalur pegunungan yang curam.",
+            "Bulu tebalnya membantu bertahan hidup di dataran tinggi Asia Tengah yang dingin. Melindungi habitat pegunungan yang saling terhubung memungkinkan kucing yang sulit dijumpai ini dan satwa liar di sekitarnya berkembang."
+          ],
+          "facts": [
+            "Ekor panjang membantu menjaga keseimbangan.",
+            "Ia hidup di pegunungan terjal di seluruh Asia Tengah."
+          ]
         }
       },
       "classification": {
@@ -796,6 +844,54 @@ window.CFAAnimalStories = {
             "Krznena stopala pomažu u toplinskoj izolaciji.",
             "Dug rep pomaže joj održavati ravnotežu na drveću."
           ]
+        },
+        "vi": {
+          "title": "Gấu trúc đỏ",
+          "summary": "Nghệ sĩ nhào lộn nhỏ trong rừng tre.",
+          "story": [
+            "Trên cao trong một khu rừng mát mẻ, gấu trúc đỏ di chuyển trên các cành cây với sự tự tin đáng kinh ngạc. Bộ lông đỏ dày và đuôi xù rất hữu ích khi không khí miền núi trở lạnh.",
+            "Tre là phần quan trọng trong thức ăn của nó. Một khu rừng có cây và tre kết nối mang đến nơi trú ẩn, thức ăn và không gian di chuyển cho loài nhút nhát này. Hãy chiêm ngưỡng nó ngoài tự nhiên hoặc quan sát một cách tôn trọng, không nuôi làm thú cưng."
+          ],
+          "facts": [
+            "Bàn chân phủ lông giúp cách nhiệt.",
+            "Đuôi dài giúp nó giữ thăng bằng trên cây."
+          ]
+        },
+        "th": {
+          "title": "แพนด้าแดง",
+          "summary": "นักกายกรรมตัวน้อยในป่าไผ่",
+          "story": [
+            "ในป่าสูงอากาศเย็น แพนด้าแดงเคลื่อนไปตามกิ่งไม้ด้วยความมั่นใจอย่างน่าทึ่ง ขนสีแดงหนาและหางฟูมีประโยชน์เมื่ออากาศบนภูเขาหนาวลง",
+            "ไผ่เป็นส่วนสำคัญของอาหาร ป่าที่มีต้นไม้และไผ่เชื่อมถึงกันให้ที่หลบภัย อาหาร และพื้นที่เดินทางแก่สัตว์ขี้อายชนิดนี้ จงชื่นชมมันในธรรมชาติหรือสังเกตอย่างเคารพ ไม่เลี้ยงเป็นสัตว์เลี้ยง"
+          ],
+          "facts": [
+            "ขนที่เท้าช่วยป้องกันความหนาว",
+            "หางยาวช่วยให้ทรงตัวบนต้นไม้"
+          ]
+        },
+        "ur": {
+          "title": "سرخ پانڈا",
+          "summary": "بانس کے جنگل کا چھوٹا کرتب باز۔",
+          "story": [
+            "ایک ٹھنڈے بلند جنگل میں سرخ پانڈا حیرت انگیز اعتماد سے شاخوں پر چلتا ہے۔ جب پہاڑی ہوا سرد ہو جائے تو اس کی گھنی سرخی مائل کھال اور پھولی ہوئی دم کام آتی ہیں۔",
+            "بانس اس کی خوراک کا اہم حصہ ہے۔ درختوں اور بانس سے جڑا جنگل اس شرمیلے جانور کو پناہ، خوراک اور چلنے پھرنے کی جگہ دیتا ہے۔ اسے جنگل میں یا احترام سے مشاہدے کے ذریعے دیکھیں، پالتو جانور نہ بنائیں۔"
+          ],
+          "facts": [
+            "اس کے بالوں والے پاؤں سردی سے بچاتے ہیں۔",
+            "لمبی دم درختوں میں توازن رکھنے میں مدد دیتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Panda merah",
+          "summary": "Akrobat kecil di hutan bambu.",
+          "story": [
+            "Di hutan pegunungan yang sejuk, panda merah bergerak di sepanjang dahan dengan sangat percaya diri. Bulu kemerahan yang tebal dan ekornya yang lebat berguna ketika udara pegunungan menjadi dingin.",
+            "Bambu merupakan bagian penting dari makanannya. Hutan dengan pepohonan dan bambu yang saling terhubung memberi hewan pemalu ini tempat berlindung, makanan dan ruang untuk bergerak. Kagumi di alam liar atau melalui pengamatan yang penuh hormat, bukan sebagai peliharaan."
+          ],
+          "facts": [
+            "Kaki berbulu membantu melindunginya dari dingin.",
+            "Ekor panjang membantu menjaga keseimbangan di pepohonan."
+          ]
         }
       },
       "classification": {
@@ -1194,6 +1290,54 @@ window.CFAAnimalStories = {
             "Zimi joj krzno prekriva stopala.",
             "Mnoge jedinke sezonski mijenjaju boju krzna."
           ]
+        },
+        "vi": {
+          "title": "Cáo Bắc Cực",
+          "summary": "Chú cáo nhỏ khoác áo cho mùa đông phương Bắc.",
+          "story": [
+            "Trên vùng lãnh nguyên không cây, một chú cáo nhỏ có thể bước trên tuyết bằng bàn chân phủ lông. Nhiều cá thể mọc bộ lông nhạt màu vào mùa đông, rồi chuyển xám hoặc nâu khi hè đến.",
+            "Các gia đình có thể trú trong hang đã được nhiều thế hệ sử dụng. Sự biến đổi ở Bắc Cực ảnh hưởng đến thức ăn và sinh cảnh mà loài thích nghi tốt này phụ thuộc. Quan sát từ xa giúp tổ ấm của chúng không bị xáo trộn."
+          ],
+          "facts": [
+            "Lông phủ bàn chân của nó vào mùa đông.",
+            "Nhiều cá thể thay màu lông theo mùa."
+          ]
+        },
+        "th": {
+          "title": "สุนัขจิ้งจอกอาร์กติก",
+          "summary": "สุนัขจิ้งจอกตัวเล็กที่สวมเสื้อสำหรับฤดูหนาวทางเหนือ",
+          "story": [
+            "บนทุ่งทุนดราที่ไร้ต้นไม้ สุนัขจิ้งจอกตัวเล็กเดินบนหิมะด้วยเท้าที่มีขนปกคลุม หลายตัวมีขนสีอ่อนในฤดูหนาวแล้วเปลี่ยนเป็นสีเทาหรือน้ำตาลเมื่อถึงฤดูร้อน",
+            "ครอบครัวอาจหลบภัยในโพรงที่ใช้สืบต่อกันหลายรุ่น การเปลี่ยนแปลงของอาร์กติกกระทบอาหารและถิ่นอาศัยที่สัตว์ซึ่งปรับตัวเก่งเหล่านี้พึ่งพา การชมจากระยะไกลไม่รบกวนบ้านของพวกมัน"
+          ],
+          "facts": [
+            "ฤดูหนาวมีขนปกคลุมเท้า",
+            "หลายตัวเปลี่ยนสีขนตามฤดูกาล"
+          ]
+        },
+        "ur": {
+          "title": "قطبی لومڑی",
+          "summary": "شمالی سردیوں کے لیے تیار چھوٹی لومڑی۔",
+          "story": [
+            "بے درخت ٹنڈرا پر یہ چھوٹی لومڑی بالوں سے ڈھکے پاؤں کے ساتھ برف پر چل سکتی ہے۔ بہت سی قطبی لومڑیوں کی سردیوں میں کھال ہلکی رنگت کی ہو جاتی ہے اور گرمیوں میں سرمئی یا بھوری ہو جاتی ہے۔",
+            "ان کے خاندان کئی نسلوں سے استعمال ہونے والے بلوں میں پناہ لے سکتے ہیں۔ بدلتا ہوا قطبی خطہ ان لچک دار جانوروں کی خوراک اور مسکن کو متاثر کرتا ہے۔ دور سے دیکھنے سے ان کے گھر محفوظ اور پرسکون رہتے ہیں۔"
+          ],
+          "facts": [
+            "سردیوں میں اس کے پاؤں بالوں سے ڈھکے ہوتے ہیں۔",
+            "بہت سی لومڑیوں کی کھال کا رنگ موسم کے ساتھ بدلتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Rubah Arktik",
+          "summary": "Rubah kecil berpakaian untuk musim dingin utara.",
+          "story": [
+            "Di tundra tanpa pohon, rubah kecil dapat berjalan di atas salju dengan kaki tertutup bulu. Banyak rubah Arktik menumbuhkan bulu musim dingin berwarna pucat, lalu berubah menjadi abu-abu atau cokelat ketika musim panas datang.",
+            "Keluarga rubah dapat berlindung di liang yang dipakai banyak generasi. Perubahan Arktik memengaruhi makanan dan habitat yang dibutuhkan hewan yang mudah beradaptasi ini. Mengamati dari kejauhan membuat rumah mereka tetap tidak terganggu."
+          ],
+          "facts": [
+            "Bulu menutupi kakinya pada musim dingin.",
+            "Banyak individu berganti warna bulu sesuai musim."
+          ]
         }
       },
       "classification": {
@@ -1591,6 +1735,54 @@ window.CFAAnimalStories = {
           "facts": [
             "Carski pingvini najveći su živući pingvini.",
             "Članove obitelji prepoznaju po jedinstvenim glasovima."
+          ]
+        },
+        "vi": {
+          "title": "Chim cánh cụt hoàng đế",
+          "summary": "Cùng nhau, ngay cả trong giá lạnh Nam Cực.",
+          "story": [
+            "Trên băng Nam Cực, chim cánh cụt hoàng đế tụ sát nhau để giữ ấm. Chim bố giữ quả trứng ấm trên bàn chân, dưới nếp da che chở, trong khi chim mẹ trở ra biển kiếm ăn.",
+            "Sau đó bố mẹ nhận ra nhau và con non nhờ tiếng gọi giữa hàng nghìn con chim. Băng biển ổn định rất quan trọng với chu kỳ sinh sản, vì vậy biến đổi khí hậu là mối lo lớn."
+          ],
+          "facts": [
+            "Đây là loài chim cánh cụt còn sống lớn nhất.",
+            "Chúng nhận ra các thành viên gia đình qua tiếng gọi riêng."
+          ]
+        },
+        "th": {
+          "title": "เพนกวินจักรพรรดิ",
+          "summary": "อยู่ด้วยกันแม้ในความหนาวของแอนตาร์กติกา",
+          "story": [
+            "บนผืนน้ำแข็งแอนตาร์กติกา เพนกวินจักรพรรดิรวมตัวเบียดชิดเพื่อรักษาความอบอุ่น พ่อประคองไข่ไว้บนเท้าเหนือพื้นน้ำแข็ง ใต้รอยพับของผิวหนัง ขณะที่แม่กลับลงทะเลหาอาหาร",
+            "ต่อมาพ่อแม่จำกันและลูกได้ด้วยเสียงร้องท่ามกลางนกนับพันตัว น้ำแข็งทะเลที่มั่นคงสำคัญต่อวงจรการสืบพันธุ์ การเปลี่ยนแปลงสภาพภูมิอากาศจึงเป็นเรื่องน่ากังวล"
+          ],
+          "facts": [
+            "เป็นเพนกวินที่มีชีวิตขนาดใหญ่ที่สุด",
+            "พวกมันจำสมาชิกครอบครัวจากเสียงร้องเฉพาะตัว"
+          ]
+        },
+        "ur": {
+          "title": "شہنشاہ پینگوئن",
+          "summary": "انٹارکٹکا کی سردی میں بھی ایک ساتھ۔",
+          "story": [
+            "انٹارکٹکا کی برف پر شہنشاہ پینگوئن گرمی برقرار رکھنے کے لیے قریب قریب جمع ہوتے ہیں۔ نر اپنے پاؤں پر جلد کی تہہ کے نیچے انڈے کو برف سے اوپر گرم رکھتا ہے جبکہ مادہ خوراک کے لیے سمندر میں واپس جاتی ہے۔",
+            "بعد میں والدین ہزاروں پرندوں کے درمیان اپنی مخصوص آوازوں سے ایک دوسرے کو اور اپنے بچے کو پہچانتے ہیں۔ ان کی افزائش کے لیے مستحکم سمندری برف بہت اہم ہے، اس لیے بدلتی آب و ہوا ایک اہم تشویش ہے۔"
+          ],
+          "facts": [
+            "شہنشاہ پینگوئن موجودہ پینگوئنوں میں سب سے بڑے ہیں۔",
+            "یہ انفرادی آوازوں سے خاندان کے افراد کو پہچانتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Penguin kaisar",
+          "summary": "Bersama, bahkan dalam dinginnya Antarktika.",
+          "story": [
+            "Di atas es Antarktika, penguin kaisar berkumpul rapat untuk mempertahankan panas. Sang ayah menghangatkan telur di atas kakinya, terlindung lipatan kulit dan jauh dari es, sementara sang ibu kembali ke laut untuk mencari makanan.",
+            "Kemudian kedua induk mengenali satu sama lain dan anaknya melalui panggilan di tengah ribuan burung. Es laut yang stabil sangat penting bagi siklus perkembangbiakan mereka, sehingga perubahan iklim menjadi perhatian penting."
+          ],
+          "facts": [
+            "Penguin kaisar adalah penguin terbesar yang masih hidup.",
+            "Mereka mengenali anggota keluarga melalui panggilan khas masing-masing."
           ]
         }
       },
@@ -1994,6 +2186,54 @@ window.CFAAnimalStories = {
             "Lice joj pomaže prikupljati zvuk.",
             "Građa perja smanjuje buku leta."
           ]
+        },
+        "vi": {
+          "title": "Cú lợn",
+          "summary": "Vị khách đôi cánh mềm lúc chạng vạng.",
+          "story": [
+            "Khi trời nhá nhem, một con cú nhạt màu bay ra trên đồng cỏ. Khuôn mặt hình trái tim giúp hướng âm thanh đến tai, còn lông cánh mềm khiến mỗi nhịp vỗ cánh yên lặng khác thường.",
+            "Cú tìm thức ăn nhờ thính giác đáng kinh ngạc ngay cả khi ánh sáng yếu. Đồng cỏ và nơi làm tổ an toàn giúp nó tồn tại. Tránh quấy rầy không cần thiết quanh tổ để những người hàng xóm về đêm có không gian sống."
+          ],
+          "facts": [
+            "Khuôn mặt giúp thu nhận âm thanh.",
+            "Cấu trúc lông giảm tiếng động khi bay."
+          ]
+        },
+        "th": {
+          "title": "นกแสก",
+          "summary": "ผู้มาเยือนยามโพล้เพล้ด้วยปีกแผ่วนุ่ม",
+          "story": [
+            "ยามพลบค่ำ นกฮูกสีอ่อนบินออกมาเหนือทุ่งหญ้า ใบหน้ารูปหัวใจช่วยนำเสียงเข้าหาหู และขนปีกอ่อนนุ่มทำให้การกระพือปีกแต่ละครั้งเงียบเป็นพิเศษ",
+            "นกฮูกหาอาหารด้วยการได้ยินอันยอดเยี่ยมแม้แสงน้อย ทุ่งหญ้าและแหล่งทำรังที่ปลอดภัยช่วยให้มันอยู่รอด การไม่รบกวนรังโดยไม่จำเป็นทำให้เพื่อนบ้านยามค่ำคืนเหล่านี้มีพื้นที่อยู่อาศัย"
+          ],
+          "facts": [
+            "ใบหน้าช่วยรวบรวมเสียง",
+            "โครงสร้างขนช่วยลดเสียงขณะบิน"
+          ]
+        },
+        "ur": {
+          "title": "بارن الو",
+          "summary": "شام ڈھلے نرم پروں والا مہمان۔",
+          "story": [
+            "شام کے وقت ایک ہلکے رنگ کا الو گھاس کے میدان کے اوپر نمودار ہوتا ہے۔ اس کا دل کی شکل والا چہرہ آواز کو کانوں کی طرف پہنچاتا ہے اور نرم پر اس کے پروں کی ہر جنبش کو غیر معمولی خاموش بناتے ہیں۔",
+            "ہلکی روشنی میں بھی الو اپنی حیرت انگیز سماعت سے خوراک تلاش کرتا ہے۔ گھاس کے میدان اور محفوظ گھونسلے اس کی بقا میں مدد کرتے ہیں۔ گھونسلوں کے قریب غیر ضروری مداخلت سے بچ کر ہم ان رات کے پڑوسیوں کو جینے کی جگہ دے سکتے ہیں۔"
+          ],
+          "facts": [
+            "اس کا چہرہ آواز جمع کرنے میں مدد دیتا ہے۔",
+            "اس کے پروں کی بناوٹ پرواز کی آواز کم کرتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Burung hantu serak",
+          "summary": "Si pengunjung bersayap lembut saat senja.",
+          "story": [
+            "Saat senja, burung hantu pucat muncul di atas padang rumput. Wajah berbentuk hati membantu mengarahkan suara ke telinganya, sementara bulu terbang yang lembut membuat kepakan sayapnya sangat senyap.",
+            "Burung hantu menemukan makanan dengan pendengaran luar biasa meski cahaya redup. Padang rumput dan lokasi bersarang yang aman membantunya bertahan hidup. Dengan menghindari gangguan yang tidak perlu di dekat sarang, kita memberi tetangga malam ini ruang untuk hidup."
+          ],
+          "facts": [
+            "Wajahnya membantu menangkap suara.",
+            "Struktur bulunya mengurangi suara saat terbang."
+          ]
         }
       },
       "classification": {
@@ -2391,6 +2631,54 @@ window.CFAAnimalStories = {
           "facts": [
             "To je najveća poznata životinja.",
             "Glavna hrana mu je kril."
+          ]
+        },
+        "vi": {
+          "title": "Cá voi xanh",
+          "summary": "Gã khổng lồ ăn các sinh vật biển tí hon.",
+          "story": [
+            "Giữa đại dương bao la là loài động vật lớn nhất từng được biết trên Trái Đất. Dù có kích thước phi thường, cá voi xanh chủ yếu ăn nhuyễn thể krill, lọc chúng từ nước biển bằng tấm sừng hàm.",
+            "Cá voi xanh đi rất xa và giao tiếp bằng những tiếng gọi trầm. Ngôi nhà đại dương của chúng đầy những liên kết giữa sinh vật nhỏ và lớn. Giữ biển sạch và tăng an toàn hàng hải giúp bảo vệ loài thú đặc biệt này."
+          ],
+          "facts": [
+            "Đây là động vật lớn nhất được biết đến.",
+            "Thức ăn chính của nó là krill."
+          ]
+        },
+        "th": {
+          "title": "วาฬสีน้ำเงิน",
+          "summary": "ยักษ์ใหญ่ที่กินสัตว์ทะเลขนาดจิ๋ว",
+          "story": [
+            "กลางมหาสมุทรคือสัตว์ใหญ่ที่สุดเท่าที่ทราบว่าเคยมีชีวิตบนโลก แม้ตัวใหญ่เป็นพิเศษ วาฬสีน้ำเงินกินเคยเป็นหลัก โดยกรองจากน้ำทะเลด้วยแผ่นบาลีน",
+            "วาฬสีน้ำเงินเดินทางไกลมากและสื่อสารด้วยเสียงทุ้ม บ้านในมหาสมุทรของมันเต็มไปด้วยความเชื่อมโยงของสิ่งมีชีวิตเล็กและใหญ่ การรักษาทะเลให้สะอาดและการเดินเรือให้ปลอดภัยขึ้นช่วยคุ้มครองสัตว์เลี้ยงลูกด้วยนมอันน่าทึ่งนี้"
+          ],
+          "facts": [
+            "เป็นสัตว์ใหญ่ที่สุดที่รู้จัก",
+            "อาหารหลักคือเคย"
+          ]
+        },
+        "ur": {
+          "title": "نیلی وہیل",
+          "summary": "ایک دیوقامت جانور جو ننھے سمندری جانور کھاتا ہے۔",
+          "story": [
+            "کھلے سمندر میں زمین پر رہنے والا سب سے بڑا معلوم جانور تیرتا ہے۔ اس غیر معمولی جسامت کے باوجود نیلی وہیل بنیادی طور پر کرل کھاتی ہے جنہیں وہ بیلین کی تختیوں سے سمندری پانی میں سے چھانتی ہے۔",
+            "نیلی وہیلیں طویل فاصلے طے کرتی ہیں اور گہری آوازوں سے رابطہ کرتی ہیں۔ ان کے سمندری گھر میں چھوٹی اور بڑی مخلوقات کے بیچ بہت سے تعلق ہیں۔ سمندروں کو صاف رکھنے اور جہاز رانی کو زیادہ محفوظ بنانے سے اس حیرت انگیز ممالیہ کی حفاظت ہوتی ہے۔"
+          ],
+          "facts": [
+            "یہ سب سے بڑا معلوم جانور ہے۔",
+            "اس کی اہم خوراک کرل ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Paus biru",
+          "summary": "Raksasa yang memakan hewan laut mungil.",
+          "story": [
+            "Di lautan terbuka bergerak hewan terbesar yang diketahui pernah hidup di Bumi. Meski berukuran luar biasa, paus biru terutama memakan kril, yang disaringnya dari air laut menggunakan lempengan balin.",
+            "Paus biru menempuh jarak sangat jauh dan berkomunikasi dengan suara dalam. Rumahnya di lautan penuh hubungan antara makhluk kecil dan besar. Menjaga laut bersih dan pelayaran lebih aman membantu melindungi mamalia ini."
+          ],
+          "facts": [
+            "Ia adalah hewan terbesar yang diketahui.",
+            "Makanan utamanya adalah kril."
           ]
         }
       },
@@ -2794,6 +3082,54 @@ window.CFAAnimalStories = {
             "Radilice plesom mogu priopćiti položaj hrane.",
             "Mnoge vrste kukaca oprašuju biljke."
           ]
+        },
+        "vi": {
+          "title": "Ong mật phương Tây",
+          "summary": "Vũ công nhỏ có bản đồ các loài hoa.",
+          "story": [
+            "Khi ong thợ tìm được một vùng hoa đầy triển vọng, nó có thể về tổ và thực hiện một điệu nhảy. Hướng và thời gian của động tác giúp các ong thợ khác tìm tới nguồn thức ăn.",
+            "Khi di chuyển giữa các hoa, ong mang theo phấn. Ong mật không phải loài thụ phấn duy nhất: ong hoang dã, bướm và các côn trùng khác cũng quan trọng. Trồng hoa phù hợp địa phương và hạn chế thuốc trừ sâu có hại giúp tất cả chúng."
+          ],
+          "facts": [
+            "Ong thợ có thể truyền đạt vị trí bằng điệu nhảy.",
+            "Nhiều loại côn trùng thụ phấn cho cây."
+          ]
+        },
+        "th": {
+          "title": "ผึ้งน้ำผึ้งตะวันตก",
+          "summary": "นักเต้นตัวจิ๋วที่มีแผนที่ดอกไม้",
+          "story": [
+            "เมื่อผึ้งงานพบแหล่งดอกไม้ที่น่าสนใจ มันจะกลับรังและเต้น ทิศทางและระยะเวลาของการเคลื่อนไหวช่วยให้ผึ้งงานตัวอื่นหาอาหารพบ",
+            "เมื่อผึ้งบินระหว่างดอกไม้ มันจะพาละอองเรณูไปด้วย ผึ้งน้ำผึ้งไม่ใช่ผู้ผสมเกสรเพียงชนิดเดียว ผึ้งป่า ผีเสื้อ และแมลงอื่นก็สำคัญ การปลูกดอกไม้เหมาะกับท้องถิ่นและลดสารกำจัดศัตรูพืชที่เป็นอันตรายช่วยพวกมันทั้งหมด"
+          ],
+          "facts": [
+            "ผึ้งงานสื่อสารตำแหน่งได้ด้วยการเต้น",
+            "แมลงหลายชนิดช่วยผสมเกสรพืช"
+          ]
+        },
+        "ur": {
+          "title": "مغربی شہد کی مکھی",
+          "summary": "پھولوں کے نقشے کے ساتھ ننھی رقاصہ۔",
+          "story": [
+            "جب ایک کارکن مکھی کو پھولوں کا اچھا میدان ملتا ہے، وہ چھتے میں لوٹ کر رقص کر سکتی ہے۔ اس کی حرکت کی سمت اور دورانیہ دوسری کارکن مکھیوں کو خوراک تلاش کرنے میں مدد دیتا ہے۔",
+            "مکھیاں پھولوں کے درمیان جاتے ہوئے زرگل منتقل کرتی ہیں۔ شہد کی مکھیاں واحد زیرہ افشاں نہیں ہیں؛ جنگلی مکھیاں، تتلیاں اور دوسرے حشرات بھی اہم ہیں۔ مقامی ماحول کے مطابق پھول لگانا اور نقصان دہ حشرہ کش ادویات کا استعمال محدود کرنا ان سب کی مدد کرتا ہے۔"
+          ],
+          "facts": [
+            "کارکن مکھیاں رقص کے ذریعے مقام بتا سکتی ہیں۔",
+            "بہت سے حشرات پودوں میں زیرہ افشانی کرتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Lebah madu barat",
+          "summary": "Penari kecil dengan peta bunga.",
+          "story": [
+            "Ketika lebah pekerja menemukan kumpulan bunga yang menjanjikan, ia dapat kembali ke koloni dan menari. Arah dan durasi gerakannya membantu pekerja lain menemukan makanan.",
+            "Saat lebah berpindah antarbunga, mereka membawa serbuk sari. Lebah madu bukan satu-satunya penyerbuk: lebah liar, kupu-kupu dan serangga lain juga penting. Menanam bunga yang sesuai dengan lingkungan setempat dan membatasi pestisida berbahaya membantu semuanya."
+          ],
+          "facts": [
+            "Lebah pekerja dapat menyampaikan lokasi melalui tarian.",
+            "Banyak jenis serangga menyerbuki tumbuhan."
+          ]
         }
       },
       "classification": {
@@ -3196,6 +3532,54 @@ window.CFAAnimalStories = {
             "Vanjske škrge zadržava i kao odrasla životinja.",
             "Vodozemac je, a ne riba."
           ]
+        },
+        "vi": {
+          "title": "Kỳ giông Axolotl",
+          "summary": "Loài kỳ giông có vẻ đang mỉm cười ở vùng nước Mexico.",
+          "story": [
+            "Hãy hình dung một con kênh yên tĩnh có loài kỳ giông với mang như lông vũ nhô ra hai bên đầu. Khác nhiều kỳ giông, Axolotl thường giữ các đặc điểm sống dưới nước của tuổi non đến khi trưởng thành.",
+            "Sinh cảnh nước ngọt nguyên thủy quanh Thành phố Mexico đã thu hẹp đáng kể. Khôi phục kênh và nâng cao chất lượng nước là yếu tố cốt lõi để cứu Axolotl hoang dã; những con trong bể cá không thể thay thế một quần thể hoang dã khỏe mạnh."
+          ],
+          "facts": [
+            "Nó giữ mang ngoài khi trưởng thành.",
+            "Nó là động vật lưỡng cư, không phải cá."
+          ]
+        },
+        "th": {
+          "title": "แอกโซลอเติล",
+          "summary": "ซาลาแมนเดอร์หน้าคล้ายยิ้มจากแหล่งน้ำเม็กซิโก",
+          "story": [
+            "นึกถึงคลองเงียบ ๆ ที่มีซาลาแมนเดอร์ซึ่งเหงือกคล้ายขนนกยื่นจากสองข้างศีรษะ ต่างจากซาลาแมนเดอร์หลายชนิด แอกโซลอเติลมักคงลักษณะอาศัยในน้ำของวัยเยาว์ไว้จนโตเต็มวัย",
+            "ถิ่นน้ำจืดดั้งเดิมรอบเม็กซิโกซิตีลดลงอย่างมาก การฟื้นฟูคลองและปรับคุณภาพน้ำเป็นหัวใจของการช่วยแอกโซลอเติลป่า สัตว์ในตู้ปลาไม่อาจแทนประชากรป่าที่แข็งแรงได้"
+          ],
+          "facts": [
+            "มันคงเหงือกภายนอกเมื่อโตเต็มวัย",
+            "เป็นสัตว์สะเทินน้ำสะเทินบก ไม่ใช่ปลา"
+          ]
+        },
+        "ur": {
+          "title": "ایکسلولٹل",
+          "summary": "میکسیکو کی آبی گزرگاہوں کا مسکراتا سا سیلامینڈر۔",
+          "story": [
+            "ایک پرسکون نہر کا تصور کریں جہاں سیلامینڈر کے سر کے دونوں طرف پر جیسی گلپھڑیاں نکلی ہیں۔ بہت سے سیلامینڈروں کے برعکس ایکسلولٹل عموماً بالغ ہونے تک اپنی کم عمری کی آبی خصوصیات برقرار رکھتا ہے۔",
+            "میکسیکو سٹی کے آس پاس میٹھے پانی کا اس کا اصل مسکن بہت کم ہو گیا ہے۔ نہروں کی بحالی اور پانی کے معیار میں بہتری جنگلی ایکسلولٹل کو بچانے کے لیے بنیادی اہمیت رکھتے ہیں؛ شیشے کے حوضوں کے جانور صحت مند جنگلی آبادی کا نعم البدل نہیں۔"
+          ],
+          "facts": [
+            "بالغ ہونے پر بھی اس کی بیرونی گلپھڑیاں موجود رہتی ہیں۔",
+            "یہ جل تھلی جانور ہے، مچھلی نہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Aksolotl",
+          "summary": "Salamander yang tampak tersenyum dari perairan Meksiko.",
+          "story": [
+            "Bayangkan kanal yang tenang dengan salamander berinsang menyerupai bulu di kedua sisi kepalanya. Berbeda dari banyak salamander, aksolotl umumnya mempertahankan ciri akuatik masa mudanya hingga dewasa.",
+            "Habitat air tawar aslinya di sekitar Kota Meksiko telah sangat menyusut. Pemulihan kanal dan peningkatan kualitas air penting untuk menyelamatkan aksolotl liar; hewan di akuarium tidak dapat menggantikan populasi liar yang sehat."
+          ],
+          "facts": [
+            "Ia mempertahankan insang luar setelah dewasa.",
+            "Ia adalah amfibi, bukan ikan."
+          ]
         }
       },
       "classification": {
@@ -3593,6 +3977,54 @@ window.CFAAnimalStories = {
           "facts": [
             "Najveći je živući glodavac.",
             "Obično živi u društvenim skupinama blizu vode."
+          ]
+        },
+        "vi": {
+          "title": "Chuột lang nước capybara",
+          "summary": "Vận động viên bơi có tính xã hội tại vùng đất ngập nước Nam Mỹ.",
+          "story": [
+            "Bên một dòng sông ở Nam Mỹ, capybara gặm cỏ theo nhóm trước khi trượt xuống nước. Mắt, tai và lỗ mũi nằm cao trên đầu, cho phép phần lớn cơ thể ngập dưới nước.",
+            "Loài gặm nhấm lớn này phụ thuộc nguồn nước gần và bãi cỏ phù hợp. Dù trông điềm tĩnh, chúng vẫn là động vật hoang dã có nhu cầu xã hội và sinh cảnh phức tạp. Bảo vệ đất ngập nước là bảo vệ gia đình chúng và vô số loài khác."
+          ],
+          "facts": [
+            "Đây là loài gặm nhấm lớn nhất còn sống.",
+            "Nó thường sống theo nhóm xã hội gần nước."
+          ]
+        },
+        "th": {
+          "title": "คาปิบารา",
+          "summary": "นักว่ายน้ำรักสังคมแห่งพื้นที่ชุ่มน้ำอเมริกาใต้",
+          "story": [
+            "ริมแม่น้ำในอเมริกาใต้ คาปิบารากินหญ้ารวมกลุ่มก่อนเลื่อนตัวลงน้ำ ตา หู และรูจมูกอยู่สูงบนศีรษะ ทำให้ร่างกายส่วนใหญ่อยู่ใต้น้ำได้",
+            "สัตว์ฟันแทะขนาดใหญ่ชนิดนี้พึ่งพาน้ำใกล้ตัวและพื้นที่หญ้าที่เหมาะสม แม้ดูสงบ แต่เป็นสัตว์ป่าที่มีความต้องการด้านสังคมและถิ่นอาศัยซับซ้อน การคุ้มครองพื้นที่ชุ่มน้ำช่วยครอบครัวของมันและสัตว์อีกนับไม่ถ้วน"
+          ],
+          "facts": [
+            "เป็นสัตว์ฟันแทะที่มีชีวิตขนาดใหญ่ที่สุด",
+            "มักอยู่รวมกลุ่มใกล้น้ำ"
+          ]
+        },
+        "ur": {
+          "title": "کیپی بارا",
+          "summary": "جنوبی امریکا کی دلدلی زمینوں کا ملنسار تیراک۔",
+          "story": [
+            "جنوبی امریکا کے ایک دریا کے کنارے کیپی بارا گروہ میں گھاس چرتے ہیں پھر پانی میں اتر جاتے ہیں۔ ان کی آنکھیں، کان اور نتھنے سر پر اونچے واقع ہیں، اس لیے جسم کا بیشتر حصہ پانی کے اندر رہ سکتا ہے۔",
+            "یہ بڑے کترنے والے جانور قریبی پانی اور مناسب چراگاہوں پر انحصار کرتے ہیں۔ پُرسکون دکھائی دینے کے باوجود یہ پیچیدہ سماجی اور مسکنی ضروریات والے جنگلی جانور ہیں۔ دلدلی زمینوں کی حفاظت ان کے خاندانوں کے ساتھ بے شمار دوسری انواع کو بھی محفوظ رکھتی ہے۔"
+          ],
+          "facts": [
+            "یہ سب سے بڑا زندہ کترنے والا جانور ہے۔",
+            "یہ عام طور پر پانی کے قریب سماجی گروہوں میں رہتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Kapibara",
+          "summary": "Perenang sosial dari lahan basah Amerika Selatan.",
+          "story": [
+            "Di tepi sungai Amerika Selatan, sekelompok kapibara merumput sebelum menyelinap ke air. Mata, telinga dan lubang hidungnya terletak tinggi di kepala, memungkinkan sebagian besar tubuh tetap terendam.",
+            "Hewan pengerat besar ini bergantung pada air terdekat dan tempat merumput yang sesuai. Meski tampak tenang, mereka satwa liar dengan kebutuhan sosial dan habitat yang kompleks. Melindungi lahan basah melindungi keluarga mereka dan spesies lainnya yang tak terhitung jumlahnya."
+          ],
+          "facts": [
+            "Ia adalah hewan pengerat terbesar yang masih hidup.",
+            "Ia biasa hidup dalam kelompok sosial dekat air."
           ]
         }
       },
@@ -3992,6 +4424,54 @@ window.CFAAnimalStories = {
             "Dabrovi imaju plivaće kožice na stražnjim stopalima.",
             "Njihove brane mogu stvoriti močvare."
           ]
+        },
+        "vi": {
+          "title": "Hải ly Á-Âu",
+          "summary": "Kỹ sư giúp định hình dòng sông.",
+          "story": [
+            "Khi chiều xuống, hải ly mang những cành cây về phía nước. Bằng cách xây đập ở nơi có điều kiện thích hợp, hải ly có thể làm chậm dòng chảy và tạo vùng ẩm thành nơi trú ẩn của nhiều sinh vật.",
+            "Các ao mới có thể thu hút ếch, côn trùng và chim. Hoạt động của hải ly cũng có thể ảnh hưởng đất gần đó, nên con người đôi khi cần cách chung sống chu đáo. Bảo vệ các dòng suối và dành chỗ cho quá trình tự nhiên có thể mang lợi ích cho cả hệ sinh thái."
+          ],
+          "facts": [
+            "Hải ly có chân sau có màng.",
+            "Đập của chúng có thể tạo vùng đất ngập nước."
+          ]
+        },
+        "th": {
+          "title": "บีเวอร์ยูเรเชีย",
+          "summary": "วิศวกรที่ช่วยปรับรูปแม่น้ำ",
+          "story": [
+            "เมื่อเย็นลง บีเวอร์ขนกิ่งไม้ไปทางน้ำ การสร้างเขื่อนในที่ที่เหมาะสมช่วยชะลอกระแสน้ำและสร้างพื้นที่ชื้นที่เป็นที่หลบภัยของสิ่งมีชีวิตมากมาย",
+            "บ่อน้ำใหม่ดึงดูดกบ แมลง และนก กิจกรรมของบีเวอร์อาจกระทบที่ดินใกล้เคียง มนุษย์จึงอาจต้องหาวิธีอยู่ร่วมอย่างรอบคอบ การคุ้มครองลำธารและเปิดพื้นที่ให้กระบวนการธรรมชาติเป็นประโยชน์ต่อระบบนิเวศทั้งระบบ"
+          ],
+          "facts": [
+            "เท้าหลังของบีเวอร์มีพังผืด",
+            "เขื่อนของมันสร้างพื้นที่ชุ่มน้ำได้"
+          ]
+        },
+        "ur": {
+          "title": "یوریشیائی بیور",
+          "summary": "دریا کی شکل بنانے میں مدد کرنے والا معمار۔",
+          "story": [
+            "شام ڈھلے بیور شاخیں اٹھا کر پانی کی طرف لے جاتا ہے۔ مناسب جگہوں پر بند بنا کر بیور ندیوں کے بہاؤ کو سست کر سکتے ہیں اور نم علاقے بنا سکتے ہیں جو بہت سے جانداروں کی پناہ گاہ بنتے ہیں۔",
+            "نئے تالاب مینڈکوں، حشرات اور پرندوں کو متوجہ کر سکتے ہیں۔ بیور کی سرگرمی قریبی زمین پر بھی اثر ڈال سکتی ہے، اس لیے لوگوں کو کبھی سمجھ داری سے ساتھ رہنے کے طریقے اختیار کرنے پڑتے ہیں۔ ندیوں کی حفاظت اور قدرتی عمل کے لیے جگہ چھوڑنے سے پورے ماحولیاتی نظام کو فائدہ ہو سکتا ہے۔"
+          ],
+          "facts": [
+            "بیور کے پچھلے پاؤں جھلی دار ہوتے ہیں۔",
+            "ان کے بند دلدلی علاقے بنا سکتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Berang-berang Eurasia",
+          "summary": "Insinyur yang membantu membentuk sungai.",
+          "story": [
+            "Seekor berang-berang membawa ranting ke arah air saat petang tiba. Dengan membangun bendungan di tempat yang sesuai, hewan ini dapat memperlambat aliran sungai dan menciptakan daerah basah yang menjadi tempat berlindung banyak makhluk.",
+            "Kolam baru dapat menarik katak, serangga dan burung. Aktivitas berang-berang juga dapat memengaruhi lahan sekitar, sehingga terkadang manusia perlu mencari cara bijaksana untuk hidup berdampingan. Melindungi aliran sungai dan memberi ruang bagi proses alami dapat menguntungkan seluruh ekosistem."
+          ],
+          "facts": [
+            "Berang-berang memiliki kaki belakang berselaput.",
+            "Bendungannya dapat menciptakan lahan basah."
+          ]
         }
       },
       "classification": {
@@ -4389,6 +4869,54 @@ window.CFAAnimalStories = {
           "facts": [
             "Tobolčar je, a ne medvjed.",
             "Hrani se uglavnom lišćem eukaliptusa."
+          ]
+        },
+        "vi": {
+          "title": "Koala",
+          "summary": "Cư dân trông buồn ngủ của rừng bạch đàn.",
+          "story": [
+            "Trên một cây bạch đàn ở Úc, koala dùng các chi khỏe bám vào cành và nghỉ ngơi. Nó là động vật có túi với chế độ ăn chuyên biệt dựa trên lá bạch đàn.",
+            "Vì cần lá và cây phù hợp, rừng bị mất hoặc chia cắt có thể gây khó khăn cho koala. Bảo vệ sinh cảnh và nối lại các mảng rừng giúp những cư dân trên cây này tìm thức ăn và di chuyển an toàn."
+          ],
+          "facts": [
+            "Nó là động vật có túi, không phải gấu.",
+            "Thức ăn chủ yếu là lá bạch đàn."
+          ]
+        },
+        "th": {
+          "title": "โคอาลา",
+          "summary": "ผู้อาศัยหน้าตาง่วงนอนแห่งป่ายูคาลิปตัส",
+          "story": [
+            "บนต้นยูคาลิปตัสในออสเตรเลีย โคอาลาใช้แขนขาแข็งแรงเกาะกิ่งและพักผ่อน เป็นสัตว์มีกระเป๋าหน้าท้องที่มีอาหารเฉพาะจากใบยูคาลิปตัส",
+            "เพราะต้นไม้และใบที่เหมาะสมจำเป็นต่อชีวิต การสูญเสียหรือการแตกกระจายของป่าทำให้โคอาลาอยู่ยาก การคุ้มครองถิ่นอาศัยและเชื่อมผืนป่ากลับเข้าด้วยกันช่วยให้สัตว์บนต้นไม้ชนิดนี้หาอาหารและเดินทางปลอดภัย"
+          ],
+          "facts": [
+            "เป็นสัตว์มีกระเป๋าหน้าท้อง ไม่ใช่หมี",
+            "อาหารส่วนใหญ่เป็นใบยูคาลิปตัส"
+          ]
+        },
+        "ur": {
+          "title": "کوآلا",
+          "summary": "یوکلپٹس کے جنگلات کا اونگھتا سا باسی۔",
+          "story": [
+            "آسٹریلیا کے یوکلپٹس کے درخت میں کوآلا اپنے مضبوط اعضا سے شاخ پکڑ کر آرام کرتا ہے۔ یہ تھیلی دار ممالیہ ہے جس کی خاص خوراک یوکلپٹس کے پتے ہیں۔",
+            "چونکہ مناسب پتے اور درخت ضروری ہیں، جنگلات کا ختم یا ٹکڑوں میں تقسیم ہونا کوآلا کی زندگی دشوار بنا سکتا ہے۔ مسکن کی حفاظت اور جنگل کے حصوں کو دوبارہ ملانے سے یہ درختوں میں رہنے والے حیرت انگیز جانور خوراک تلاش کر سکتے ہیں اور محفوظ طور پر چل پھر سکتے ہیں۔"
+          ],
+          "facts": [
+            "یہ تھیلی دار ممالیہ ہے، ریچھ نہیں۔",
+            "اس کی خوراک زیادہ تر یوکلپٹس کے پتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Koala",
+          "summary": "Penghuni hutan eukaliptus yang tampak mengantuk.",
+          "story": [
+            "Di pohon eukaliptus Australia, koala mencengkeram dahan dengan anggota tubuhnya yang kuat dan beristirahat. Ia adalah marsupial dengan makanan khusus berupa daun eukaliptus.",
+            "Karena daun dan pohon yang sesuai sangat penting, hilangnya atau terpecahnya hutan dapat mempersulit kehidupan koala. Melindungi habitat dan menyambung kembali petak hutan membantu penghuni pohon yang menakjubkan ini mencari makanan dan bergerak dengan aman."
+          ],
+          "facts": [
+            "Ia adalah marsupial, bukan beruang.",
+            "Makanannya terutama terdiri dari daun eukaliptus."
           ]
         }
       },
@@ -4800,6 +5328,54 @@ window.CFAAnimalStories = {
             "Kvokke su biljojedi.",
             "Mlada kvoka razvija se u majčinu tobolcu."
           ]
+        },
+        "vi": {
+          "title": "Quokka",
+          "summary": "Loài chuột túi nhỏ của Úc với khuôn mặt thân thiện.",
+          "story": [
+            "Trên các đảo và đất liền phía tây nam Úc, loài wallaby nhỏ này ăn lá và cỏ. Miệng nó trông như đang mỉm cười, nhưng đó là hình dạng khuôn mặt, không có nghĩa là nó muốn được chạm vào.",
+            "Quokka là động vật có túi hoang dã cần sinh cảnh tự nhiên an toàn. Nếu gặp chúng, hãy lặng lẽ quan sát, giữ thức ăn cho mình và để chúng tự chọn đường đi."
+          ],
+          "facts": [
+            "Quokka là động vật ăn thực vật.",
+            "Quokka non phát triển trong túi của mẹ."
+          ]
+        },
+        "th": {
+          "title": "ควอกกา",
+          "summary": "วอลลาบีออสเตรเลียตัวเล็กที่หน้าตาดูเป็นมิตร",
+          "story": [
+            "บนเกาะและแผ่นดินทางตะวันตกเฉียงใต้ของออสเตรเลีย วอลลาบีตัวเล็กกินใบไม้และหญ้า ปากดูเหมือนยิ้ม แต่นั่นเป็นเพียงรูปหน้าของมัน ไม่ใช่สัญญาว่าอยากให้สัมผัส",
+            "ควอกกาเป็นสัตว์ป่ามีกระเป๋าหน้าท้องที่ต้องการถิ่นธรรมชาติปลอดภัย หากพบมัน จงชมอย่างเงียบ ๆ เก็บอาหารไว้กับตัว และปล่อยให้มันเลือกทางเดินเอง"
+          ],
+          "facts": [
+            "ควอกกาเป็นสัตว์กินพืช",
+            "ลูกควอกกาเติบโตในกระเป๋าหน้าท้องของแม่"
+          ]
+        },
+        "ur": {
+          "title": "کوکا",
+          "summary": "دوستانہ شکل والا چھوٹا آسٹریلوی والابی۔",
+          "story": [
+            "جنوب مغربی آسٹریلیا کے جزائر اور سرزمین پر ایک چھوٹا والابی پتے اور گھاس کھاتا ہے۔ اس کا منہ مسکراتا سا دکھائی دے سکتا ہے مگر یہ اس کے چہرے کی بناوٹ ہے، چھوئے جانے کی خواہش نہیں۔",
+            "کوکا جنگلی تھیلی دار ممالیہ ہیں جنہیں محفوظ قدرتی مسکن چاہیے۔ اگر ان میں سے کسی سے ملاقات ہو تو خاموشی سے مشاہدہ کریں، اپنا کھانا اپنے پاس رکھیں اور اسے اپنی مرضی سے جانے دیں۔"
+          ],
+          "facts": [
+            "کوکا سبزی خور ہیں۔",
+            "کوکا کا بچہ ماں کی تھیلی میں نشوونما پاتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Kuoka",
+          "summary": "Walabi Australia kecil dengan wajah ramah.",
+          "story": [
+            "Di pulau-pulau dan daratan utama Australia barat daya, walabi kecil mencari makan berupa daun dan rumput. Mulutnya tampak tersenyum, tetapi itu hanya bentuk wajahnya, bukan tanda ia ingin disentuh.",
+            "Kuoka adalah marsupial liar yang membutuhkan habitat alami yang aman. Jika bertemu dengannya, nikmati pengamatan dengan tenang, simpan makanan Anda sendiri dan biarkan ia menentukan arah."
+          ],
+          "facts": [
+            "Kuoka adalah herbivora.",
+            "Anak kuoka berkembang di dalam kantong induknya."
+          ]
         }
       }
     },
@@ -5202,6 +5778,54 @@ window.CFAAnimalStories = {
           "facts": [
             "Ima tri kandže na svakom prednjem stopalu.",
             "Velik dio života provodi na drveću."
+          ]
+        },
+        "vi": {
+          "title": "Lười họng nâu",
+          "summary": "Lữ khách yên bình qua các ngọn cây.",
+          "story": [
+            "Giữa tán lá rừng nhiệt đới châu Mỹ, một con lười chậm rãi di chuyển dọc cành cây. Móng vuốt cong cho phép nó treo mình vững chắc ngay cả khi nghỉ.",
+            "Đời sống trong tán cây phù hợp với loài tiết kiệm năng lượng và ăn lá. Nối các mảng rừng giúp lười di chuyển qua cây thay vì băng qua vùng đất trống nguy hiểm."
+          ],
+          "facts": [
+            "Mỗi bàn chân trước có ba móng vuốt.",
+            "Nó dành phần lớn cuộc đời trên cây."
+          ]
+        },
+        "th": {
+          "title": "สลอธคอสีน้ำตาล",
+          "summary": "นักเดินทางสงบสุขผ่านยอดไม้",
+          "story": [
+            "ท่ามกลางใบไม้ในป่าเขตร้อนของทวีปอเมริกา สลอธเคลื่อนช้า ๆ ไปตามกิ่งไม้ กรงเล็บโค้งช่วยให้มันห้อยตัวได้มั่นคงแม้กำลังพัก",
+            "ชีวิตบนเรือนยอดไม้เหมาะกับสัตว์ที่ประหยัดพลังงานและกินใบไม้ การเชื่อมผืนป่าช่วยให้สลอธเดินทางผ่านต้นไม้แทนการข้ามพื้นที่โล่งอันตราย"
+          ],
+          "facts": [
+            "เท้าหน้าแต่ละข้างมีสามกรงเล็บ",
+            "ใช้ชีวิตส่วนใหญ่อยู่บนต้นไม้"
+          ]
+        },
+        "ur": {
+          "title": "بھورے گلے والا سلاتھ",
+          "summary": "درختوں کی چوٹیوں میں پرسکون مسافر۔",
+          "story": [
+            "امریکی گرم مرطوب جنگل کے پتوں کے بیچ ایک سلاتھ آہستگی سے شاخ پر حرکت کرتا ہے۔ اس کے مڑے ہوئے پنجے اسے آرام کے دوران بھی محفوظ طریقے سے لٹکے رہنے دیتے ہیں۔",
+            "پتوں کی چھتری میں زندگی توانائی بچانے اور پتے کھانے والے جانور کے لیے موزوں ہے۔ جنگل کے حصوں کو جوڑنے سے سلاتھ خطرناک کھلی زمین پار کرنے کے بجائے درختوں کے ذریعے سفر کر سکتے ہیں۔"
+          ],
+          "facts": [
+            "اس کے ہر اگلے پاؤں میں تین پنجے ہیں۔",
+            "یہ زندگی کا بڑا حصہ درختوں میں گزارتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Kungkang tenggorokan cokelat",
+          "summary": "Pengembara damai di tajuk pohon.",
+          "story": [
+            "Di antara dedaunan hutan tropis Amerika, kungkang bergerak perlahan di sepanjang dahan. Cakar melengkungnya membuatnya dapat bergantung dengan aman, bahkan ketika beristirahat.",
+            "Kehidupan di tajuk cocok bagi hewan yang menghemat energi dan memakan daun. Menghubungkan petak hutan membantu kungkang bergerak melalui pepohonan daripada menyeberangi tanah terbuka yang berbahaya."
+          ],
+          "facts": [
+            "Ia memiliki tiga cakar pada setiap kaki depan.",
+            "Ia menghabiskan sebagian besar hidupnya di pepohonan."
           ]
         }
       }
@@ -5606,6 +6230,54 @@ window.CFAAnimalStories = {
             "Najmanja je vrsta lisice.",
             "Uši pomažu i pri slušanju i pri hlađenju."
           ]
+        },
+        "vi": {
+          "title": "Cáo tai to Fennec",
+          "summary": "Chú cáo sa mạc nhỏ với đôi tai đáng kinh ngạc.",
+          "story": [
+            "Khi sa mạc dịu mát sau hoàng hôn, cáo Fennec rời hang. Đôi tai khổng lồ giúp nó nghe các động vật nhỏ và tỏa nhiệt thừa, còn lông bảo vệ bàn chân trên cát nóng.",
+            "Lối sống của Fennec rất phù hợp với phong cảnh khô hạn Bắc Phi. Sa mạc không phải chốn trống rỗng mà là hệ sinh thái sống đáng được bảo vệ. Fennec thuộc về môi trường hoang dã phù hợp, không phải nhà ở thông thường."
+          ],
+          "facts": [
+            "Đây là loài cáo nhỏ nhất.",
+            "Tai giúp cả nghe và làm mát."
+          ]
+        },
+        "th": {
+          "title": "สุนัขจิ้งจอกเฟนเนก",
+          "summary": "สุนัขจิ้งจอกทะเลทรายตัวเล็กที่มีหูโดดเด่น",
+          "story": [
+            "เมื่อทะเลทรายเย็นหลังตะวันตกดิน เฟนเนกออกจากโพรง หูขนาดใหญ่ช่วยให้ได้ยินสัตว์ตัวเล็กและระบายความร้อนส่วนเกิน ส่วนขนปกป้องเท้าจากทรายร้อน",
+            "วิถีของเฟนเนกเหมาะอย่างยิ่งกับภูมิประเทศแห้งแล้งของแอฟริกาเหนือ ทะเลทรายไม่ใช่ที่ว่างเปล่า แต่เป็นระบบนิเวศมีชีวิตที่ควรปกป้อง เฟนเนกควรอยู่ในถิ่นธรรมชาติที่เหมาะสม ไม่ใช่บ้านทั่วไป"
+          ],
+          "facts": [
+            "เป็นชนิดสุนัขจิ้งจอกที่เล็กที่สุด",
+            "หูช่วยทั้งการได้ยินและระบายความร้อน"
+          ]
+        },
+        "ur": {
+          "title": "فینک لومڑی",
+          "summary": "حیرت انگیز کانوں والی چھوٹی صحرائی لومڑی۔",
+          "story": [
+            "سورج ڈوبنے کے بعد صحرا ٹھنڈا ہوتا ہے تو فینک لومڑی اپنے بل سے نکلتی ہے۔ اس کے بہت بڑے کان چھوٹے جانوروں کی آواز سننے اور زائد گرمی خارج کرنے میں مدد دیتے ہیں، جبکہ بال گرم ریت سے پاؤں کی حفاظت کرتے ہیں۔",
+            "فینک کا طرز زندگی شمالی افریقہ کے خشک مناظر کے لیے بالکل موزوں ہے۔ صحرا خالی جگہیں نہیں، تحفظ کے مستحق زندہ ماحولیاتی نظام ہیں۔ فینک مناسب جنگلی مسکن میں رہنے کے لیے ہیں، عام گھروں میں نہیں۔"
+          ],
+          "facts": [
+            "یہ لومڑی کی سب سے چھوٹی نوع ہے۔",
+            "اس کے کان سننے اور ٹھنڈا رہنے دونوں میں مدد دیتے ہیں۔"
+          ]
+        },
+        "id": {
+          "title": "Rubah fennec",
+          "summary": "Rubah gurun kecil bertelinga luar biasa.",
+          "story": [
+            "Ketika gurun mendingin setelah matahari terbenam, rubah fennec meninggalkan liangnya. Telinga yang sangat besar membantunya mendengar hewan kecil dan melepaskan panas berlebih, sementara bulu melindungi kakinya dari pasir panas.",
+            "Cara hidup fennec sangat sesuai dengan lanskap kering Afrika Utara. Gurun bukan tempat kosong, tetapi ekosistem hidup yang patut dilindungi. Fennec seharusnya berada di habitat liar yang sesuai, bukan rumah biasa."
+          ],
+          "facts": [
+            "Ia adalah spesies rubah terkecil.",
+            "Telinganya membantu pendengaran dan pendinginan."
+          ]
         }
       }
     },
@@ -6008,6 +6680,54 @@ window.CFAAnimalStories = {
           "facts": [
             "Hrani se uglavnom vodenim biljem.",
             "Komunicira zvukovima i pokretima tijela."
+          ]
+        },
+        "vi": {
+          "title": "Thiên nga trắng",
+          "summary": "Vị khách duyên dáng của vùng nước yên bình.",
+          "story": [
+            "Một con thiên nga trắng lướt qua ao, rồi vươn cổ dài xuống nước tìm cây thủy sinh. Dù tên gọi tiếng Anh là thiên nga câm, nó vẫn có thể phát ra tiếng rít và tiếng khục.",
+            "Một đôi có thể làm tổ giữa lau sậy và bảo vệ con non. Hãy giữ khoảng cách tôn trọng, không quấy rầy nơi làm tổ và mang rác về nhà. Nguồn nước sạch tốt cho thiên nga và toàn bộ cộng đồng sinh vật quanh chúng."
+          ],
+          "facts": [
+            "Nó chủ yếu ăn thực vật thủy sinh.",
+            "Nó giao tiếp bằng âm thanh và cử động cơ thể."
+          ]
+        },
+        "th": {
+          "title": "หงส์ใบ้",
+          "summary": "ผู้มาเยือนสง่างามแห่งแหล่งน้ำสงบ",
+          "story": [
+            "หงส์สีขาวลอยผ่านบ่อน้ำ แล้วเหยียดคอยาวลงไปใต้ผิวน้ำหาอาหารจากพืช แม้ชื่อว่าหงส์ใบ้ แต่มันส่งเสียงขู่และเสียงครางต่ำ ๆ ได้",
+            "หงส์คู่หนึ่งอาจทำรังท่ามกลางกกและปกป้องลูก รักษาระยะอย่างเคารพ ไม่รบกวนแหล่งทำรัง และนำขยะกลับบ้าน แหล่งน้ำสะอาดดีต่อหงส์และชุมชนสิ่งมีชีวิตรอบตัวทั้งหมด"
+          ],
+          "facts": [
+            "กินพืชน้ำเป็นหลัก",
+            "สื่อสารได้ด้วยเสียงและการเคลื่อนไหวร่างกาย"
+          ]
+        },
+        "ur": {
+          "title": "خاموش راج ہنس",
+          "summary": "پرسکون آبی گزرگاہوں کا باوقار مہمان۔",
+          "story": [
+            "ایک سفید راج ہنس تالاب پر تیرتا ہے، پھر پودے تلاش کرنے کے لیے اپنی لمبی گردن پانی کے اندر لے جاتا ہے۔ نام کے باوجود یہ پھنکار اور غرغر کی آوازیں نکال سکتا ہے۔",
+            "جوڑا سرکنڈوں کے درمیان گھونسلہ بنا کر بچوں کی حفاظت کر سکتا ہے۔ مناسب فاصلہ رکھیں، گھونسلوں کو نہ چھیڑیں اور کوڑا اپنے گھر لے جائیں۔ صاف آبی گزرگاہیں راج ہنسوں اور ان کے آس پاس کے تمام جانداروں کے لیے اچھی ہیں۔"
+          ],
+          "facts": [
+            "اس کی اہم خوراک آبی نباتات ہیں۔",
+            "یہ آواز اور جسمانی حرکات سے بات چیت کر سکتا ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Angsa bisu",
+          "summary": "Pengunjung anggun perairan yang damai.",
+          "story": [
+            "Seekor angsa putih meluncur di atas kolam lalu menjulurkan leher panjangnya ke dalam air untuk mencari tumbuhan. Meski bernama demikian, ia dapat mendesis dan menggerutu.",
+            "Sepasang angsa dapat membangun sarang di antara gelagah dan melindungi anaknya. Jagalah jarak, jangan ganggu lokasi sarang dan bawa pulang sampah. Perairan yang bersih baik untuk angsa serta seluruh komunitas makhluk hidup di sekitarnya."
+          ],
+          "facts": [
+            "Makanannya terutama tanaman air.",
+            "Ia dapat berkomunikasi melalui suara dan gerakan tubuh."
           ]
         }
       }
@@ -6412,6 +7132,54 @@ window.CFAAnimalStories = {
             "Mužjak ima osobito šareno svadbeno perje.",
             "Često se gnijezdi u duplji drveta."
           ]
+        },
+        "vi": {
+          "title": "Vịt uyên ương",
+          "summary": "Loài chim nước diện bộ áo lễ hội rực rỡ của thiên nhiên.",
+          "story": [
+            "Giữa các ao yên tĩnh có cây cối, vịt uyên ương đực khoe bộ lông cam và kem rực rỡ, còn con cái hòa vào cảnh vật bằng màu sắc dịu hơn.",
+            "Những con vịt này thường làm tổ trong hốc cây, nên cây khỏe gần nước ngọt đặc biệt quý giá. Hãy quan sát chim mà không đuổi theo, để ao và cây vẫn là ngôi nhà của chúng."
+          ],
+          "facts": [
+            "Chim đực có bộ lông mùa sinh sản đặc biệt sặc sỡ.",
+            "Nó thường làm tổ trong hốc cây."
+          ]
+        },
+        "th": {
+          "title": "เป็ดแมนดาริน",
+          "summary": "นกน้ำที่สวมชุดงานฉลองหลากสีจากธรรมชาติ",
+          "story": [
+            "ท่ามกลางบ่อน้ำเงียบสงบในป่า เป็ดแมนดารินตัวผู้แสดงขนสีส้มและครีมสดใส ส่วนตัวเมียกลมกลืนกับสิ่งแวดล้อมด้วยสีอ่อนกว่า",
+            "เป็ดเหล่านี้มักทำรังในโพรงต้นไม้ ต้นไม้แข็งแรงใกล้น้ำจืดจึงมีคุณค่าเป็นพิเศษ สังเกตนกโดยไม่ไล่ตาม และปล่อยให้บ่อน้ำกับต้นไม้เป็นบ้านของมัน"
+          ],
+          "facts": [
+            "ตัวผู้มีขนช่วงผสมพันธุ์สีสันสดใสเป็นพิเศษ",
+            "มักทำรังในโพรงต้นไม้"
+          ]
+        },
+        "ur": {
+          "title": "مینڈرن بطخ",
+          "summary": "قدرت کے رنگین تہوار کا لباس پہنے آبی پرندہ۔",
+          "story": [
+            "پرسکون جنگلاتی تالابوں کے درمیان نر مینڈرن بطخ شوخ نارنجی اور کریمی پر دکھاتی ہے جبکہ مادہ اپنے مدھم رنگوں سے ماحول میں گھل مل جاتی ہے۔",
+            "یہ بطخیں اکثر درختوں کے کھوکھلے حصوں میں گھونسلے بناتی ہیں اس لیے میٹھے پانی کے قریب صحت مند درخت خاص طور پر قیمتی ہیں۔ ان کا پیچھا کیے بغیر مشاہدہ کریں اور تالابوں اور درختوں کو ان کا گھر رہنے دیں۔"
+          ],
+          "facts": [
+            "نر کے افزائش کے موسم کے پر بہت رنگین ہوتے ہیں۔",
+            "یہ اکثر درخت کے کھوکھلے حصے میں گھونسلہ بناتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Bebek mandarin",
+          "summary": "Burung air berbaju pesta warna-warni alam.",
+          "story": [
+            "Di kolam tenang yang dikelilingi pepohonan, bebek mandarin jantan memamerkan bulu jingga serta krem yang mencolok, sedangkan betinanya menyatu dengan lingkungan melalui warna lebih lembut.",
+            "Bebek ini sering bersarang di rongga pohon, sehingga pepohonan sehat di dekat air tawar sangat berharga. Amati tanpa mengejar dan biarkan kolam serta pohon tetap menjadi rumah mereka."
+          ],
+          "facts": [
+            "Bulu jantan saat musim kawin sangat berwarna.",
+            "Ia sering bersarang di rongga pohon."
+          ]
         }
       }
     },
@@ -6814,6 +7582,54 @@ window.CFAAnimalStories = {
           "facts": [
             "Ima prepoznatljivu plavu kapu.",
             "Često koristi duplje ili kućice za gniježđenje."
+          ]
+        },
+        "vi": {
+          "title": "Chim bạc má xanh Á-Âu",
+          "summary": "Chim hót xanh vàng nhỏ xíu trong vườn.",
+          "story": [
+            "Ở rìa tán cây, một con chim nhỏ đội mũ xanh và ngực vàng tìm thức ăn. Nó di chuyển điêu luyện trên cành mảnh và vào mùa xuân có thể thu rêu làm tổ kín trong hốc.",
+            "Bạc má xanh đến thăm cả vườn lẫn rừng. Cây bản địa, hốc làm tổ và nước sạch giúp chim tìm những gì cần thiết. Hãy yên lặng lắng nghe và tận hưởng nhiều tiếng ca của một khu vườn khỏe mạnh."
+          ],
+          "facts": [
+            "Nó có đỉnh đầu xanh đặc trưng.",
+            "Nó thường dùng hốc cây hoặc hộp làm tổ."
+          ]
+        },
+        "th": {
+          "title": "นกบลูทิตยูเรเชีย",
+          "summary": "นกขับขานตัวจิ๋วสีน้ำเงินเหลืองในสวน",
+          "story": [
+            "ที่ริมต้นไม้ นกตัวเล็กหัวสีน้ำเงินและอกสีเหลืองหาอาหาร มันเคลื่อนไหวตามกิ่งเล็กอย่างชำนาญ ในฤดูใบไม้ผลิอาจเก็บมอสไปทำรังซ่อนในโพรง",
+            "นกบลูทิตมาเยือนสวนและป่า พืชพื้นถิ่น โพรงทำรัง และน้ำสะอาดช่วยให้นกหาสิ่งจำเป็นได้ ฟังอย่างสงบและเพลิดเพลินกับเสียงหลากหลายของสวนที่สมบูรณ์"
+          ],
+          "facts": [
+            "มีกระหม่อมสีน้ำเงินเด่นชัด",
+            "มักใช้โพรงต้นไม้หรือกล่องรัง"
+          ]
+        },
+        "ur": {
+          "title": "یوریشیائی نیلی ٹِٹ",
+          "summary": "باغ کا ننھا نیلا اور پیلا گانے والا پرندہ۔",
+          "story": [
+            "درخت کے کنارے نیلی ٹوپی اور پیلے سینے والا ایک چھوٹا پرندہ خوراک ڈھونڈتا ہے۔ یہ باریک شاخوں پر مہارت سے چلتا ہے اور بہار میں کھوکھلی جگہ کے اندر چھپے گھونسلے کے لیے کائی جمع کر سکتا ہے۔",
+            "نیلی ٹِٹ باغات اور جنگلات دونوں میں آتی ہیں۔ مقامی پودے، گھونسلے کے لیے کھوکھلی جگہیں اور صاف پانی ان کی ضروریات پوری کرنے میں مدد دیتے ہیں۔ خاموشی سے سنیں اور صحت مند باغ کی بہت سی آوازوں سے لطف اندوز ہوں۔"
+          ],
+          "facts": [
+            "اس کے سر پر مخصوص نیلی ٹوپی ہوتی ہے۔",
+            "یہ اکثر درختوں کے سوراخ یا گھونسلے کے ڈبے استعمال کرتی ہے۔"
+          ]
+        },
+        "id": {
+          "title": "Gelatik batu biru Eurasia",
+          "summary": "Burung penyanyi kecil biru-kuning di kebun.",
+          "story": [
+            "Di tepi pohon, burung kecil dengan mahkota biru dan dada kuning mencari makanan. Ia lincah di sepanjang ranting halus dan pada musim semi dapat mengumpulkan lumut untuk sarang tersembunyi di dalam rongga.",
+            "Burung ini mengunjungi kebun maupun hutan. Tumbuhan asli, rongga sarang dan air bersih dapat membantunya menemukan kebutuhan hidup. Dengarkan dengan tenang dan nikmati banyak suara kebun yang sehat."
+          ],
+          "facts": [
+            "Ia memiliki mahkota biru yang khas.",
+            "Ia sering memanfaatkan lubang pohon atau kotak sarang."
           ]
         }
       }
