@@ -80,6 +80,18 @@ window.CFANatureStories = {
             "Koszyczek słonecznika zawiera wiele pojedynczych kwiatów.",
             "Ruch młodego słonecznika za słońcem nazywa się heliotropizmem."
           ]
+        },
+        "ro": {
+          "title": "Micul soare al florii-soarelui",
+          "summary": "O inflorescență este un mic cartier de flori.",
+          "story": [
+            "Privește cu atenție o floarea-soarelui într-o dimineață de vară. Marginea aurie pare o singură floare, dar în centrul întunecat sunt înghesuite sute de flori mici. Albinele le vizitează pentru polen și nectar, iar mai târziu păsările descoperă semințele.",
+            "Florile-soarelui tinere se pot întoarce după lumină, iar multe capitule mature rămân orientate spre est. Încearcă să observi una de la fereastră la aceeași oră câteva zile. Dacă le cultivi, alege soiuri care produc polen și, unde este potrivit, lasă câteva capitule cu semințe pentru fauna sălbatică."
+          ],
+          "facts": [
+            "Un capitul conține multe flori individuale.",
+            "Mișcarea zilnică a unei plante tinere se numește heliotropism."
+          ]
         }
       }
     },
@@ -151,6 +163,18 @@ window.CFANatureStories = {
             "Paprocie są roślinami naczyniowymi.",
             "Rozmnażają się przez zarodniki, a nie przez nasiona."
           ]
+        },
+        "ro": {
+          "title": "Feriga care se desfășoară",
+          "summary": "O plantă de pădure cu un mod remarcabil de creștere.",
+          "story": [
+            "Pe solul umed al pădurii, o frunză tânără de ferigă poate arăta ca o mică spirală verde. Pe măsură ce crește, spirala se desfășoară într-o frunză lată. Spre deosebire de plantele cu flori, ferigile nu au nevoie de flori sau semințe pentru reproducere. Pe dosul multor frunze mature poți vedea grupuri de structuri producătoare de spori.",
+            "Ferigile au țesuturi interne care transportă apa și substanțele nutritive. Unele cresc pe arbori fără să se hrănească direct din gazdă. O fotografie a frunzei poate dezvălui modelul complex; lasă plantele sălbatice la locul lor și observă-le fără a le culege."
+          ],
+          "facts": [
+            "Ferigile sunt plante vasculare.",
+            "Se reproduc prin spori, nu prin semințe."
+          ]
         }
       }
     },
@@ -221,6 +245,18 @@ window.CFANatureStories = {
           "facts": [
             "Mchy wytwarzają zarodniki, a nie nasiona.",
             "Pomagają zatrzymywać wodę i stabilizować glebę."
+          ]
+        },
+        "ro": {
+          "title": "O pădure în miniatură de mușchi",
+          "summary": "Plante verzi minuscule își construiesc propria lume.",
+          "story": [
+            "După ploaie, o stâncă acoperită de mușchi arată ca o pătură de catifea verde. Privind mai atent vei vedea că pătura este formată din numeroase plante mici. Mușchii absorb umezeala prin suprafața lor; spre deosebire de majoritatea plantelor cu flori, nu au țesuturile vasculare specializate care transportă apa la distanțe mari.",
+            "Un covor de mușchi poate reține apa de ploaie, proteja solul și crea adăpost umed pentru viețuitoare mici. Își schimbă și aspectul când se umezește sau se usucă. Studiază-l cu o lupă sau o fotografie mărită și lasă covorul întreg pentru micii săi locuitori."
+          ],
+          "facts": [
+            "Mușchii produc spori, nu semințe.",
+            "Pot reține apa și stabiliza solul."
           ]
         }
       }
@@ -299,6 +335,18 @@ window.CFANatureStories = {
             "Wiatr, woda i zwierzęta mogą rozsiewać nasiona.",
             "Warunki kiełkowania zależą od gatunku."
           ]
+        },
+        "ro": {
+          "title": "Semințe în călătorie",
+          "summary": "Cum călătoresc plantele fără picioare.",
+          "story": [
+            "O plantă nu poate merge printr-o pajiște, totuși urmașii ei cresc uneori departe. Vântul poate purta perișorii moi sau aripioarele semințelor. Păsările pot transporta semințe după ce consumă fructe, iar apa le poate duce pe unele în aval. Altele cad pur și simplu lângă planta-mamă.",
+            "Când o sămânță ajunge într-un loc potrivit, apa și temperatura adecvată pot trezi multe specii din repaus. Prima rădăcină apare adesea înaintea lăstarului. Observă germinarea într-un recipient umed, folosind semințe cunoscute și sigure de la un furnizor de grădinărit. Nu elibera specii necunoscute în habitate sălbatice."
+          ],
+          "facts": [
+            "Vântul, apa și animalele pot răspândi semințe.",
+            "Condițiile de germinare diferă între specii."
+          ]
         }
       }
     },
@@ -376,6 +424,18 @@ window.CFANatureStories = {
             "Listownice są brunatnicami, a nie roślinami lądowymi.",
             "Chwytnik mocuje glon do twardego podłoża."
           ]
+        },
+        "ro": {
+          "title": "O pădure sub valuri",
+          "summary": "Pădurile de alge brune sunt cartiere subacvatice vii.",
+          "story": [
+            "Imaginează-ți o pădure care nu vede direct cerul. Alge brune înalte se leagănă în ocean, întinzându-se spre lumină. Kelpul nu este un arbore sau o plantă cu flori; structura sa de fixare se prinde de stâncă, iar lamele lungi se răspândesc în apă. Peștii, crabii și vidrele de mare folosesc acest habitat pentru adăpost, hrană sau odihnă.",
+            "Pădurile de kelp prosperă în apele reci din apropierea coastelor. Apa caldă, poluarea și schimbările populațiilor de arici-de-mare le pot amenința. Explorează filmele NOAA de acasă și observă formele locuitorilor subacvatici. Protejarea apelor costiere curate ajută la protejarea lumii lor."
+          ],
+          "facts": [
+            "Kelpul este o algă brună, nu o plantă terestră.",
+            "Structura de fixare ancorează alga de o suprafață dură."
+          ]
         }
       }
     },
@@ -452,6 +512,18 @@ window.CFANatureStories = {
           "facts": [
             "Koralowce to zwierzęta, nie rośliny.",
             "Bielenie świadczy o stresie, lecz nie zawsze o śmierci koralowca."
+          ]
+        },
+        "ro": {
+          "title": "Orașul viu al coralilor",
+          "summary": "Animale minuscule construiesc habitate uimitoare.",
+          "story": [
+            "Un recif de corali arată ca o grădină din piatră, însă mare parte din el a fost construită de animale vii. Polipii coralilor produc schelete dure de carbonat de calciu. La multe specii care formează recife, algele microscopice din interior furnizează energie din lumină, iar coralii le oferă o locuință protejată.",
+            "Când apa se încălzește prea mult, coralii stresați își pot pierde algele și se deschid la culoare. Dacă se îmbunătățesc condițiile, unii se refac. Recifele adăpostesc numeroși pești și alte animale și pot atenua valurile lângă țărm. Ajutăm dacă nu aruncăm deșeuri în apă, nu atingem coralii vii și respectăm zonele protejate."
+          ],
+          "facts": [
+            "Coralii sunt animale, nu plante.",
+            "Albirea coralilor indică stres, nu neapărat moartea."
           ]
         }
       }
@@ -535,6 +607,18 @@ window.CFANatureStories = {
             "Mokradła mogą ograniczać powodzie i filtrować spływ.",
             "Wiele zwierząt znajduje tam pokarm lub schronienie."
           ]
+        },
+        "ro": {
+          "title": "Acolo unde apa întâlnește pământul",
+          "summary": "Zonele umede sunt bureții vii ai naturii.",
+          "story": [
+            "O mlaștină poate părea liniștită, dar stuful ascunde o comunitate întreagă de animale. O zonă umedă rămâne suficient de umedă pentru dezvoltarea anumitor plante și soluri. Unele rețin apa inundațiilor, încetinesc eroziunea și captează sedimente; altele oferă adăpost peștilor tineri sau locuri de hrănire păsărilor migratoare.",
+            "Zonele umede nu arată toate la fel și nu sunt neapărat inundate permanent. Drenarea sau asfaltarea lor poate distruge habitate valoroase. De pe o pasarelă sau dintr-un videoclip, caută diverse tipuri de vegetație și animale iubitoare de apă. Rămâi pe traseele marcate, pentru ca locuința lor să fie în siguranță."
+          ],
+          "facts": [
+            "Zonele umede pot reține apele inundațiilor și filtra scurgerile.",
+            "Multe animale depind de ele pentru hrană sau adăpost."
+          ]
         }
       }
     },
@@ -616,6 +700,18 @@ window.CFANatureStories = {
             "Parowanie, skraplanie i opady są częściami obiegu wody.",
             "Woda gruntowa gromadzi się i płynie pod powierzchnią Ziemi."
           ]
+        },
+        "ro": {
+          "title": "Lunga aventură a unei picături de ploaie",
+          "summary": "Apa se mișcă permanent prin sistemul Pământului.",
+          "story": [
+            "Imaginează-ți o picătură de ploaie căzând pe o frunză. Ea se poate infiltra în sol și fi absorbită de rădăcini, poate ajunge într-un râu sau se poate evapora în aer. Vaporii de apă se răcesc și se condensează în picături în nori. Ulterior apa poate reveni pe sol ca ploaie sau zăpadă.",
+            "O parte din apă călătorește mult timp sub pământ înainte de a ieși în izvoare sau de a ajunge în râuri. Oamenii folosesc apa în gospodării și agricultură, schimbându-i mișcarea și uneori calitatea. Acasă, repararea scurgerilor și evitarea lichidelor nocive în canalizare pot ajuta. Fiecare râu începe cu apă venită de undeva."
+          ],
+          "facts": [
+            "Evaporarea, condensarea și precipitațiile fac parte din circuitul apei.",
+            "Apa subterană este apa stocată și în mișcare sub suprafața Pământului."
+          ]
         }
       }
     },
@@ -686,6 +782,18 @@ window.CFANatureStories = {
           "facts": [
             "Kompost powstaje przez biologiczny rozkład.",
             "Mikroorganizmy potrzebują powietrza i odpowiedniej wilgotności."
+          ]
+        },
+        "ro": {
+          "title": "De la resturi de bucătărie la sol de grădină",
+          "summary": "Compostarea transformă coaja de ieri în grădina de mâine.",
+          "story": [
+            "O coajă de banană poate părea gunoi, însă pentru microorganisme este hrană. Într-un compost bine pregătit, resturile alimentare și frunzele uscate se descompun cu ajutorul umezelii și aerului. Cu timpul, amestecul devine compost închis la culoare, sfărâmicios, care poate îmbunătăți solul și reținerea apei.",
+            "Începe cu puțin: adună resturi vegetale și combină-le cu frunze uscate sau carton simplu mărunțit într-un recipient adecvat. Evită carnea, lactatele, grăsimile, excrementele animalelor și plasticul în compostul obișnuit de grădină. Dacă nu ai grădină, caută un program local de colectare."
+          ],
+          "facts": [
+            "Compostul rezultă din descompunere biologică.",
+            "Microorganismele au nevoie de aer și umezeală potrivită."
           ]
         }
       }
@@ -764,6 +872,18 @@ window.CFANatureStories = {
             "Odpady morskie mogą przemieszczać się drogami wodnymi.",
             "Zapobieganie odpadom jest często łatwiejsze niż usuwanie ich z oceanu."
           ]
+        },
+        "ro": {
+          "title": "Un râu curat începe acasă",
+          "summary": "Alegerile zilnice pot ajuta la protejarea mării.",
+          "story": [
+            "Imaginează-ți un ambalaj de hârtie purtat de vânt de pe trotuar într-un pârâu. Apa îl poate duce în râuri și apoi în mare. Deșeurile produse de oameni din oceane și cursuri de apă sunt numite deșeuri marine; uneltele de pescuit pierdute și bucățile de plastic pot prinde animalele sau pot fi înghițite de acestea.",
+            "Primul pas este prevenirea deșeurilor: folosește sticle și pungi reutilizabile, refolosește ce poți și sortează conform regulilor locale. O acțiune de curățenie ajută, dar nu ridica singur ace, substanțe chimice sau obiecte ascuțite. Dacă nu poți ajunge la mal, distribuirea informațiilor sigure sau coordonarea unei acțiuni de acasă contează și ea."
+          ],
+          "facts": [
+            "Deșeurile marine se pot deplasa prin cursurile de apă.",
+            "Prevenirea deșeurilor este adesea mai ușoară decât îndepărtarea lor din ocean."
+          ]
         }
       }
     },
@@ -841,6 +961,18 @@ window.CFANatureStories = {
             "Ogrody deszczowe zbierają i filtrują spływ.",
             "Wybór roślin i drenaż zależą od warunków lokalnych."
           ]
+        },
+        "ro": {
+          "title": "O grădină cu flori care prinde ploaia",
+          "summary": "Grădinile de ploaie pot proteja pâraiele și înfrumuseța străzile.",
+          "story": [
+            "După furtună, apa curge repede de pe acoperișuri și străzi pavate. O grădină de ploaie este o zonă plantată și ușor adâncită, unde o parte din apă se poate aduna, încetini și filtra prin sol în loc să curgă direct în canalizare. Florile și ierburile o pot face atractivă atât pentru insecte, cât și pentru oameni.",
+            "O grădină de ploaie bine proiectată folosește plante potrivite solului, climei și apei locale. Are nevoie de un loc sigur și drenaj corespunzător, nu doar de o groapă. Află despre exemple locale și întreabă o echipă calificată de grădinărit comunitar sau primăria despre locurile potrivite. O grădină mică poate face parte dintr-o rețea de apă curată mult mai mare."
+          ],
+          "facts": [
+            "Grădinile de ploaie colectează și filtrează apa scursă.",
+            "Alegerea plantelor și drenajul depind de condițiile locale."
+          ]
         }
       }
     },
@@ -917,6 +1049,18 @@ window.CFANatureStories = {
           "facts": [
             "Cień i transpiracja mogą obniżać lokalną temperaturę.",
             "Drzewa miejskie tworzą siedliska i pomagają gospodarować deszczówką."
+          ]
+        },
+        "ro": {
+          "title": "Arborii, vecinii noștri liniștiți din oraș",
+          "summary": "O stradă cu frunziș poate fi mai răcoroasă și primitoare.",
+          "story": [
+            "Într-o după-amiază fierbinte, umbra unui arbore oferă o lume diferită de trotuarul însorit. Frunzele umbresc suprafețele și eliberează vapori de apă, ajutând uneori la răcorirea împrejurimilor. Rădăcinile și solul pot absorbi o parte din ploaie. Ramurile adăpostesc păsări, iar florile și semințele hrănesc animale sălbatice.",
+            "Arborii urbani au nevoie de spațiu, specii potrivite, apă în perioada de prindere și întreținere atentă. Un arbore stradal sănătos nu este doar decor: face traseul mai confortabil pentru pietoni, utilizatorii de scaune rulante și persoanele care așteaptă transportul. Sprijină plantarea locală în cartierele care au nevoie de umbră, cu planificare profesionistă și grijă față de arborii existenți."
+          ],
+          "facts": [
+            "Umbra și transpirația pot reduce căldura locală.",
+            "Arborii urbani pot oferi habitate și ajuta la gestionarea ploii."
           ]
         }
       }
