@@ -116,6 +116,18 @@ window.CFANatureStories = {
             "Un capolino contiene molti fiori individuali.",
             "Il movimento giornaliero di un girasole giovane si chiama eliotropismo."
           ]
+        },
+        "fr": {
+          "title": "Le petit soleil du tournesol",
+          "summary": "Un capitule est un quartier de minuscules fleurs.",
+          "story": [
+            "Observe attentivement un tournesol par un matin d'été. Sa bordure dorée semble former une seule fleur, mais au centre sombre s'entassent des centaines de petites fleurs. Les abeilles viennent chercher pollen et nectar, puis les oiseaux découvrent les graines.",
+            "Les jeunes tournesols peuvent suivre la lumière du jour et de nombreux capitules mûrs restent orientés vers l'est. Essaie d'en observer un depuis la fenêtre à la même heure pendant quelques jours. Si tu cultives des tournesols, choisis une variété qui produit du pollen et, lorsque cela convient, laisse quelques capitules pour la faune."
+          ],
+          "facts": [
+            "Un capitule de tournesol contient de nombreuses fleurs individuelles.",
+            "Le mouvement quotidien du jeune tournesol est appelé héliotropisme."
+          ]
         }
       }
     },
@@ -223,6 +235,18 @@ window.CFANatureStories = {
             "Le felci sono piante vascolari.",
             "Si riproducono per spore anziché per semi."
           ]
+        },
+        "fr": {
+          "title": "La fougère qui se déroule",
+          "summary": "Une plante forestière à la croissance remarquable.",
+          "story": [
+            "Sur le sol humide d'une forêt, une jeune fronde de fougère recourbée ressemble à une petite spirale verte. En grandissant, elle se déroule en une feuille large. Contrairement aux plantes à fleurs, les fougères n'ont pas besoin de fleurs ni de graines pour se reproduire. Sous de nombreuses frondes mûres, on peut voir des groupes de structures productrices de spores.",
+            "Les fougères possèdent des tissus internes qui transportent eau et nutriments. Certaines poussent sur les arbres sans se nourrir directement de leurs hôtes. Une photographie d'une fronde révèle son dessin complexe ; laisse les plantes sauvages en place et observe-les sans les cueillir."
+          ],
+          "facts": [
+            "Les fougères sont des plantes vasculaires.",
+            "Elles se reproduisent par des spores plutôt que par des graines."
+          ]
         }
       }
     },
@@ -329,6 +353,18 @@ window.CFANatureStories = {
           "facts": [
             "I muschi producono spore, non semi.",
             "Possono aiutare a trattenere l'acqua e stabilizzare il suolo."
+          ]
+        },
+        "fr": {
+          "title": "Une forêt miniature de mousse",
+          "summary": "De minuscules plantes vertes construisent leur propre monde.",
+          "story": [
+            "Après la pluie, un rocher couvert de mousse ressemble à une couverture de velours vert. En regardant de près, on voit qu'elle est formée de nombreuses petites plantes. Les mousses absorbent l'humidité à leur surface et, contrairement à la plupart des plantes à fleurs, ne possèdent pas de tissus vasculaires spécialisés qui transportent l'eau sur de longues distances.",
+            "Un tapis de mousse peut retenir l'eau de pluie, protéger le sol et créer un abri humide pour de petites créatures. Son aspect change également lorsqu'il est mouillé ou sec. Observe la mousse avec une loupe ou une photographie agrandie et laisse le tapis intact pour ses minuscules habitants."
+          ],
+          "facts": [
+            "Les mousses produisent des spores plutôt que des graines.",
+            "Elles peuvent retenir l'eau et stabiliser le sol."
           ]
         }
       }
@@ -443,6 +479,18 @@ window.CFANatureStories = {
             "Vento, acqua e animali possono disperdere i semi.",
             "Le condizioni di germinazione variano a seconda della specie."
           ]
+        },
+        "fr": {
+          "title": "Des graines en voyage",
+          "summary": "Comment les plantes voyagent sans pieds.",
+          "story": [
+            "Une plante ne peut pas marcher dans une prairie, pourtant sa descendance pousse parfois très loin. Le vent peut saisir les poils souples ou les ailes des graines. Les oiseaux peuvent transporter des graines après avoir mangé des fruits et l'eau peut en emporter certaines en aval. D'autres tombent simplement près de la plante mère.",
+            "Lorsqu'une graine atteint un endroit favorable, l'eau et une température appropriée peuvent sortir de nombreuses espèces de leur dormance. La première racine apparaît souvent avant la pousse. Observe une germination dans un récipient humide avec des graines familières et sûres d'un fournisseur de jardinage. Ne relâche pas d'espèces inconnues dans des milieux sauvages."
+          ],
+          "facts": [
+            "Le vent, l'eau et les animaux peuvent disperser les graines.",
+            "Les conditions de germination varient selon les espèces."
+          ]
         }
       }
     },
@@ -556,6 +604,18 @@ window.CFANatureStories = {
             "Il kelp è un'alga bruna, non una pianta terrestre.",
             "Un organo di ancoraggio lo fissa a una superficie dura."
           ]
+        },
+        "fr": {
+          "title": "Une forêt sous les vagues",
+          "summary": "Les forêts de laminaires sont des quartiers sous-marins vivants.",
+          "story": [
+            "Imagine une forêt qui ne voit jamais directement le ciel. De hautes algues brunes se balancent dans l'océan vers la lumière. Le kelp n'est ni un arbre ni une plante à fleurs ; son crampon s'agrippe aux rochers tandis que ses longues lames s'étendent dans l'eau. Poissons, crabes et loutres de mer utilisent ce milieu pour se cacher, se nourrir ou se reposer.",
+            "Les forêts de kelp prospèrent dans les eaux fraîches près des côtes. L'eau chaude, la pollution et les variations des populations d'oursins peuvent les menacer. Découvre les films de la NOAA depuis chez toi et observe les formes des habitants sous-marins. Protéger les eaux côtières propres contribue à préserver leur monde."
+          ],
+          "facts": [
+            "Le kelp est une algue brune, pas une plante terrestre.",
+            "Un crampon le fixe à une surface dure."
+          ]
         }
       }
     },
@@ -668,6 +728,18 @@ window.CFANatureStories = {
           "facts": [
             "I coralli sono animali, non piante.",
             "Lo sbiancamento è un segno di stress, non necessariamente di morte."
+          ]
+        },
+        "fr": {
+          "title": "La ville vivante des coraux",
+          "summary": "De minuscules animaux construisent d'extraordinaires récifs.",
+          "story": [
+            "Un récif corallien ressemble à un jardin de pierre, mais une grande partie a été bâtie par des animaux vivants. Les petits polypes de corail produisent des squelettes durs en carbonate de calcium. Chez de nombreuses espèces bâtisseuses de récifs, des algues microscopiques vivant dans le corail fournissent de l'énergie solaire, tandis que le corail leur offre un refuge.",
+            "Lorsque l'eau devient trop chaude, les coraux stressés peuvent perdre leurs algues et pâlir. Si les conditions s'améliorent, certains se rétablissent. Les récifs abritent poissons et autres animaux et peuvent atténuer les vagues près des côtes. Évitons les déchets dans l'eau, ne touchons pas les coraux vivants et respectons les zones protégées."
+          ],
+          "facts": [
+            "Les coraux sont des animaux, pas des plantes.",
+            "Le blanchissement signale un stress, pas nécessairement la mort."
           ]
         }
       }
@@ -787,6 +859,18 @@ window.CFANatureStories = {
             "Le zone umide possono trattenere le acque di piena e filtrare il deflusso.",
             "Molti animali dipendono da esse per il cibo o il riparo."
           ]
+        },
+        "fr": {
+          "title": "Là où l'eau rencontre la terre",
+          "summary": "Les zones humides sont les éponges vivantes de la nature.",
+          "story": [
+            "Un marais peut sembler calme, mais les roseaux cachent une communauté entière d'animaux. Une zone humide reste suffisamment humide pour que certaines plantes et certains sols se développent. Certaines absorbent les crues, ralentissent l'érosion et piègent les sédiments ; d'autres offrent des nurseries aux poissons ou des lieux d'alimentation aux oiseaux migrateurs.",
+            "Toutes les zones humides ne se ressemblent pas et elles ne sont pas toujours inondées. Les drainer ou les recouvrir peut supprimer des habitats précieux. Depuis une passerelle ou une vidéo, observe la végétation et les animaux liés à l'eau. Reste sur les chemins balisés pour préserver leur demeure."
+          ],
+          "facts": [
+            "Les zones humides peuvent retenir les crues et filtrer le ruissellement.",
+            "De nombreux animaux en dépendent pour leur nourriture ou leur refuge."
+          ]
         }
       }
     },
@@ -904,6 +988,18 @@ window.CFANatureStories = {
             "Evaporazione, condensazione e precipitazione fanno parte del ciclo dell'acqua.",
             "Le acque sotterranee si trovano e si muovono sotto la superficie terrestre."
           ]
+        },
+        "fr": {
+          "title": "La longue aventure d'une goutte de pluie",
+          "summary": "L'eau circule sans cesse sur la Terre.",
+          "story": [
+            "Imagine une goutte de pluie qui tombe sur une feuille. Elle peut s'infiltrer dans le sol et être absorbée par les racines, rejoindre une rivière ou s'évaporer dans l'air. La vapeur d'eau se refroidit et se condense en gouttelettes dans les nuages. Plus tard, l'eau peut revenir au sol sous forme de pluie ou de neige.",
+            "Une partie de l'eau voyage longtemps sous terre avant de ressortir dans des sources ou de rejoindre les rivières. Les humains prélèvent de l'eau pour les maisons et l'agriculture, modifiant ses déplacements et parfois sa qualité. À la maison, réparer les fuites et ne pas verser de liquides nocifs dans les évacuations peut aider. Toute rivière commence avec de l'eau venant de quelque part."
+          ],
+          "facts": [
+            "Évaporation, condensation et précipitations font partie du cycle de l'eau.",
+            "Les eaux souterraines sont stockées et se déplacent sous la surface de la Terre."
+          ]
         }
       }
     },
@@ -1010,6 +1106,18 @@ window.CFANatureStories = {
           "facts": [
             "Il compost deriva dalla decomposizione biologica.",
             "I microrganismi hanno bisogno di aria e umidità adeguata."
+          ]
+        },
+        "fr": {
+          "title": "Des restes de cuisine à la terre du jardin",
+          "summary": "Le compost transforme les épluchures d'hier en jardin de demain.",
+          "story": [
+            "Une peau de banane peut sembler être un déchet, mais c'est un repas pour les microorganismes. Dans un compost bien préparé, restes alimentaires et feuilles mortes se décomposent grâce à l'humidité et à l'air. Au fil du temps, le mélange devient un compost sombre et friable qui améliore le sol et l'aide à retenir l'eau.",
+            "Commence modestement : mets les restes de légumes avec des feuilles sèches ou du carton simple déchiqueté dans un récipient adapté. Évite viande, produits laitiers, graisses, déjections animales et plastique dans le compost domestique ordinaire. Sans jardin, cherche une collecte locale. Chaque épluchure détournée des ordures est une petite expérience de vie plus durable."
+          ],
+          "facts": [
+            "Le compost provient de la décomposition biologique.",
+            "Les microorganismes ont besoin d'air et d'une humidité adaptée."
           ]
         }
       }
@@ -1124,6 +1232,18 @@ window.CFANatureStories = {
             "I rifiuti marini possono spostarsi lungo i corsi d'acqua.",
             "Prevenire i rifiuti è spesso più semplice che rimuoverli dall'oceano."
           ]
+        },
+        "fr": {
+          "title": "Une rivière propre commence chez soi",
+          "summary": "Les choix quotidiens peuvent aider à protéger la mer.",
+          "story": [
+            "Imagine un emballage de papier emporté du trottoir dans un ruisseau. L'eau l'entraîne vers les rivières et peut-être la mer. Les déchets humains dans les océans et les voies d'eau sont appelés déchets marins ; le matériel de pêche perdu et les morceaux de plastique peuvent piéger les animaux ou être avalés.",
+            "Le premier pas est de prévenir les déchets : utilise une bouteille et un sac réutilisables, réemploie ce que tu peux et trie conformément aux règles locales. Un nettoyage collectif aide, mais ne ramasse pas seul des aiguilles, des produits chimiques ou des objets tranchants. Si tu ne peux aller au rivage, partager des informations fiables ou organiser un nettoyage local depuis chez toi compte aussi."
+          ],
+          "facts": [
+            "Les déchets marins peuvent circuler dans les cours d'eau.",
+            "Prévenir les déchets est souvent plus facile que les retirer de l'océan."
+          ]
         }
       }
     },
@@ -1237,6 +1357,18 @@ window.CFANatureStories = {
             "I giardini pluviali raccolgono e filtrano il deflusso.",
             "La scelta delle piante e il drenaggio dipendono dalle condizioni locali."
           ]
+        },
+        "fr": {
+          "title": "Un jardin fleuri qui recueille la pluie",
+          "summary": "Les jardins de pluie protègent les ruisseaux et embellissent les rues.",
+          "story": [
+            "Après un orage, l'eau s'écoule rapidement des toits et des rues pavées. Un jardin de pluie est une zone plantée peu profonde où une partie de cette eau peut s'accumuler, ralentir et s'infiltrer dans le sol au lieu de partir directement à l'égout. Fleurs et herbes peuvent plaire aux insectes autant qu'aux personnes.",
+            "Un jardin de pluie bien conçu utilise des plantes adaptées au sol, au climat et aux conditions hydriques locales. Il lui faut un emplacement sûr et un drainage approprié, pas seulement un trou. Renseigne-toi sur les exemples locaux et demande conseil à un groupe de jardinage qualifié ou à la municipalité. Un petit jardin peut faire partie d'un réseau d'eau propre beaucoup plus vaste."
+          ],
+          "facts": [
+            "Les jardins de pluie recueillent et filtrent le ruissellement.",
+            "Le choix des plantes et le drainage dépendent des conditions locales."
+          ]
         }
       }
     },
@@ -1349,6 +1481,18 @@ window.CFANatureStories = {
           "facts": [
             "Ombra e traspirazione possono ridurre il calore locale.",
             "Gli alberi urbani offrono habitat e aiutano a gestire la pioggia."
+          ]
+        },
+        "fr": {
+          "title": "Arbres : nos voisins urbains silencieux",
+          "summary": "Une rue verdoyante peut être plus fraîche et accueillante.",
+          "story": [
+            "Par un après-midi chaud, l'ombre d'un arbre offre un monde différent du trottoir ensoleillé. Les feuilles ombragent les surfaces et libèrent de la vapeur d'eau, ce qui peut rafraîchir les alentours. Les racines et le sol peuvent absorber une partie de la pluie. Les branches abritent les oiseaux, et les fleurs ou les graines nourrissent la faune.",
+            "Les arbres urbains ont besoin d'espace, d'espèces adaptées, d'eau pendant leur établissement et d'un entretien attentif. Un arbre sain dans une rue n'est pas une simple décoration : il peut rendre le trajet plus agréable aux piétons, aux personnes en fauteuil roulant et à celles qui attendent les transports. Soutiens des projets locaux d'ombrage dans les quartiers qui en ont besoin, avec une planification experte et des soins aux arbres existants."
+          ],
+          "facts": [
+            "L'ombre et la transpiration peuvent réduire la chaleur locale.",
+            "Les arbres urbains offrent des habitats et aident à gérer les eaux pluviales."
           ]
         }
       }
