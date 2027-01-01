@@ -368,6 +368,30 @@ window.CFANatureStories = {
             "সূর্যমুখীর একটি পুষ্পমুণ্ডে বহু পৃথক ছোট ফুল থাকে।",
             "তরুণ সূর্যমুখীর দৈনিক ঘোরাকে হেলিওট্রপিজম বলে।"
           ]
+        },
+        "sr": {
+          "title": "Мало сунце сунцокрета",
+          "summary": "Један цветни главичасти цват је насеље сићушних цветова.",
+          "story": [
+            "Пажљиво погледајте сунцокрет летњег јутра. Златни руб делује као један цвет, али у тамном средишту збијене су стотине малих цветова. Пчеле их посећују због полена и нектара, а касније птице откривају семенке.",
+            "Млади сунцокрети могу се окретати за сунцем; многе зреле главице остају окренуте ка истоку. Посматрајте једну с прозора у исто време неколико дана. Ако гајите сунцокрет, бирајте сорту која ствара полен и где је прикладно оставите неке главице са семеном дивљим животињама."
+          ],
+          "facts": [
+            "Главица сунцокрета садржи много појединачних цветића.",
+            "Дневно кретање младог сунцокрета назива се хелиотропизам."
+          ]
+        },
+        "hr": {
+          "title": "Malo sunce suncokreta",
+          "summary": "Jedan cvat je naselje sićušnih cvjetova.",
+          "story": [
+            "Pogledaj pažljivo suncokret ljetnog jutra. Zlatni rub izgleda kao jedan cvijet, ali u tamnom središtu zbijene su stotine malih cvjetova. Pčele ih posjećuju radi peludi i nektara, a kasnije ptice otkrivaju sjemenke.",
+            "Mladi suncokreti mogu se okretati prema suncu; mnoge zrele glavice ostaju okrenute istoku. Promatraj jednu s prozora u isti sat nekoliko dana. Uzgojiš li suncokrete, odaberi sortu koja stvara pelud i, gdje je prikladno, ostavi neke glavice sa sjemenom divljim životinjama."
+          ],
+          "facts": [
+            "Glavica suncokreta sadrži mnogo pojedinačnih cvjetića.",
+            "Dnevno kretanje mladog suncokreta naziva se heliotropizam."
+          ]
         }
       }
     },
@@ -727,6 +751,30 @@ window.CFANatureStories = {
             "ফার্ন সংবহন কলাযুক্ত উদ্ভিদ।",
             "বীজের বদলে স্পোর দ্বারা বংশবিস্তার করে।"
           ]
+        },
+        "sr": {
+          "title": "Папрат која се одмотава",
+          "summary": "Шумска биљка с необичним начином раста.",
+          "story": [
+            "На влажном шумском тлу увијен зелени лист папрати личи на сићушну спиралу. Растом се одмотава у широк лист. За разлику од цветница, папратима нису потребни цветови ни семе за размножавање. На наличју многих зрелих листова можете видети групе структура које стварају споре.",
+            "Папрати имају унутрашња ткива која преносе воду и хранљиве материје. Неке расту на дрвећу без директног узимања хране од домаћина. Фотографија листа открива сложен образац; дивље биљке оставите на месту и посматрајте их без брања."
+          ],
+          "facts": [
+            "Папрати су васкуларне биљке.",
+            "Размножавају се спорама, а не семеном."
+          ]
+        },
+        "hr": {
+          "title": "Paprat koja se odmata",
+          "summary": "Šumska biljka neobičnog načina rasta.",
+          "story": [
+            "Na vlažnom šumskom tlu savijeni zeleni list paprati izgleda poput sićušne spirale. Rastom se odmata u široki list. Za razliku od cvjetnica, paprati ne trebaju cvjetove ni sjeme za razmnožavanje. Na naličju mnogih zrelih listova možeš vidjeti skupine struktura koje stvaraju spore.",
+            "Paprati imaju unutarnja tkiva koja prenose vodu i hranjive tvari. Neke rastu na drveću ne uzimajući hranu izravno od domaćina. Fotografija lista može otkriti složen uzorak; ostavi divlje biljke gdje jesu i promatraj ih bez branja."
+          ],
+          "facts": [
+            "Paprati su vaskularne biljke.",
+            "Razmnožavaju se sporama, a ne sjemenom."
+          ]
         }
       }
     },
@@ -1085,6 +1133,30 @@ window.CFANatureStories = {
           "facts": [
             "মস বীজ নয়, স্পোর তৈরি করে।",
             "পানি ধরে রাখা ও মাটি স্থিতিশীল করতে সাহায্য করে।"
+          ]
+        },
+        "sr": {
+          "title": "Минијатурна шума маховине",
+          "summary": "Сићушне зелене биљке граде свој свет.",
+          "story": [
+            "После кише камен прекривен маховином личи на баршунасти зелени покривач. Приближите се и видећете да га чине многе мале биљке. Маховине упијају влагу површином; за разлику од већине познатих цветница, немају специјализована васкуларна ткива за пренос воде на велике удаљености.",
+            "Маховина може задржати кишницу, заштитити земљиште и створити влажно склониште ситним створењима. Изглед јој се мења када се овлажи или осуши. Проучавајте је лупом или увећаном фотографијом. Оставите цео тепих нетакнут због његових сићушних становника."
+          ],
+          "facts": [
+            "Маховине стварају споре, а не семе.",
+            "Помажу задржавању воде и стабилизацији земљишта."
+          ]
+        },
+        "hr": {
+          "title": "Minijaturna šuma mahovine",
+          "summary": "Sićušne zelene biljke grade vlastiti svijet.",
+          "story": [
+            "Nakon kiše kamen obrastao mahovinom izgleda poput baršunastog zelenog pokrivača. Pogledaj izbliza: pokrivač se sastoji od mnogih sitnih biljaka. Mahovine upijaju vlagu površinom; za razliku od većine poznatih cvjetnica, nemaju specijalizirana provodna tkiva koja prenose vodu na velike udaljenosti.",
+            "Mahovina može zadržavati kišnicu, štititi tlo i stvarati vlažno sklonište sitnim bićima. Izgled joj se mijenja dok se vlaži ili suši. Proučavaj je povećalom ili uvećanom fotografijom. Ostavi cijeli tepih netaknut njegovim sićušnim stanovnicima."
+          ],
+          "facts": [
+            "Mahovine stvaraju spore, a ne sjeme.",
+            "Mogu pomagati zadržavanju vode i stabilizirati tlo."
           ]
         }
       }
@@ -1451,6 +1523,30 @@ window.CFANatureStories = {
             "বাতাস, পানি ও প্রাণী বীজ ছড়াতে পারে।",
             "অঙ্কুরোদ্গমের শর্ত প্রজাতিভেদে ভিন্ন।"
           ]
+        },
+        "sr": {
+          "title": "Семе на путовању",
+          "summary": "Како биљке путују без ногу.",
+          "story": [
+            "Биљка не може ходати ливадом, али њени потомци понекад расту далеко. Ветар може захватити меке длачице или крилца семена. Птице могу пренети семе након што поједу плод, а вода неко семе носи низводно. Друго семе једноставно пада поред матичне биљке.",
+            "Када семе стигне на погодно место, вода и одговарајућа температура могу пробудити многе врсте из мировања. Први корен често се појави пре изданка. Посматрајте клијање у влажној посуди, користећи познато, безбедно семе из баштенске продавнице. Не пуштајте непознате врсте у дивља станишта."
+          ],
+          "facts": [
+            "Ветар, вода и животиње могу разноси семе.",
+            "Услови клијања разликују се међу врстама."
+          ]
+        },
+        "hr": {
+          "title": "Sjeme na putovanju",
+          "summary": "Kako biljke putuju bez nogu.",
+          "story": [
+            "Biljka ne može hodati livadom, ali njezini potomci ponekad rastu daleko. Vjetar može zahvatiti mekane dlačice ili krilca sjemena. Ptice mogu prenijeti sjeme nakon jedenja plodova, a voda neko sjeme nosi nizvodno. Drugo sjeme jednostavno pada pokraj matične biljke.",
+            "Kada sjeme stigne na prikladno mjesto, voda i odgovarajuća temperatura mogu probuditi mnoge vrste iz mirovanja. Prvi korijen često se pojavi prije izdanka. Promatraj klijanje u vlažnoj posudi koristeći poznato sigurno sjeme iz vrtnog centra. Ne ispuštaj nepoznate vrste u divlja staništa."
+          ],
+          "facts": [
+            "Vjetar, voda i životinje mogu raspršivati sjeme.",
+            "Uvjeti klijanja razlikuju se među vrstama."
+          ]
         }
       }
     },
@@ -1816,6 +1912,30 @@ window.CFANatureStories = {
             "কেল্প বাদামি শৈবাল, স্থলজ উদ্ভিদ নয়।",
             "আঁকড়ে ধরার অংশ কেল্পকে শক্ত পৃষ্ঠের সঙ্গে যুক্ত করে।"
           ]
+        },
+        "sr": {
+          "title": "Шума под таласима",
+          "summary": "Шуме келпа су живо подводно насеље.",
+          "story": [
+            "Замислите шуму која никада непосредно не види небо. Високе смеђе алге њишу се с океаном и пружају ка светлости. Келп није дрво нити цветница; његов причвршћивач држи се за стену, док се дуге лисне плоче шире водом. Рибе, ракови и морске видре овде се скривају, хране или одмарају.",
+            "Шуме келпа успевају у хладној води крај обала. Топла вода, загађење и промене бројности морских јежева могу их угрозити. Истражите филмове NOAA код куће и запазите разне облике подводних становника. Заштита чистих приобалних вода чува њихов свет."
+          ],
+          "facts": [
+            "Келп је смеђа алга, а не копнена биљка.",
+            "Причвршћивач сидри келп за тврду подлогу."
+          ]
+        },
+        "hr": {
+          "title": "Šuma ispod valova",
+          "summary": "Šume kelpa živo su podvodno naselje.",
+          "story": [
+            "Zamisli šumu koja nikada izravno ne vidi nebo. Visoke smeđe alge njišu se s oceanom i pružaju prema svjetlosti. Kelp nije stablo niti cvjetnica; pričvrsna struktura drži ga za stijenu, dok se dugi listoliki dijelovi šire vodom. Ribe, rakovi i morske vidre koriste to stanište za skrivanje, hranjenje ili odmor.",
+            "Šume kelpa uspijevaju u hladnoj vodi uz obale. Topla voda, onečišćenje i promjene brojnosti morskih ježinaca mogu ih ugroziti. Istraži filmove NOAA-e kod kuće i primijeti različite oblike podvodnih stanovnika. Zaštita čistih obalnih voda čuva njihov svijet."
+          ],
+          "facts": [
+            "Kelp je smeđa alga, a ne kopnena biljka.",
+            "Pričvrsna struktura sidri kelp za tvrdu podlogu."
+          ]
         }
       }
     },
@@ -2180,6 +2300,30 @@ window.CFANatureStories = {
           "facts": [
             "প্রবাল প্রাণী, উদ্ভিদ নয়।",
             "প্রবালের ব্লিচিং চাপের লক্ষণ, অগত্যা মৃত্যু নয়।"
+          ]
+        },
+        "sr": {
+          "title": "Живи град корала",
+          "summary": "Сићушне животиње граде невероватна гребенска станишта.",
+          "story": [
+            "Корални гребен личи на камени врт, али велики део изградиле су живе животиње. Мали корални полипи стварају тврде скелете од калцијум-карбоната. Код многих гребенских врста микроскопске алге у коралу обезбеђују енергију од сунчеве светлости, док им корал пружа заштићени дом.",
+            "Када вода постане превише топла, корали под стресом могу изгубити алге и побледети. Ако се услови побољшају, неки се опораве. Гребени штите многе рибе и друге животиње и могу ублажити таласе крај обале. Помажемо ако отпад не улази у воду, не дотичемо живе корале и поштујемо заштићена подручја."
+          ],
+          "facts": [
+            "Корали су животиње, а не биљке.",
+            "Бељење корала знак је стреса, не нужно смрти."
+          ]
+        },
+        "hr": {
+          "title": "Živi grad koralja",
+          "summary": "Sićušne životinje grade nevjerojatna grebenska staništa.",
+          "story": [
+            "Koraljni greben izgleda poput kamenog vrta, ali velik su dio izgradile žive životinje. Mali koraljni polipi stvaraju tvrde skelete od kalcijeva karbonata. U mnogim vrstama koje grade grebene mikroskopske alge unutar koralja daju energiju iz sunčeve svjetlosti, a koralj im pruža zaštićeni dom.",
+            "Kad voda postane pretopla, koralji pod stresom mogu izgubiti alge i poblijedjeti. Ako se uvjeti poboljšaju, neki se oporave. Grebeni pružaju zaklon mnogim ribama i drugim životinjama te mogu ublažiti valove uz obalu. Pomažemo držeći otpad izvan vode, ne dodirujući žive koralje i poštujući zaštićena područja."
+          ],
+          "facts": [
+            "Koralji su životinje, a ne biljke.",
+            "Izbjeljivanje koralja znak je stresa, ne nužno smrti."
           ]
         }
       }
@@ -2551,6 +2695,30 @@ window.CFANatureStories = {
             "জলাভূমি বন্যার পানি আটকাতে ও প্রবাহিত পানি ছাঁকতে পারে।",
             "বহু প্রাণী খাবার বা আশ্রয়ের জন্য এর ওপর নির্ভর করে।"
           ]
+        },
+        "sr": {
+          "title": "Где се вода и копно сусрећу",
+          "summary": "Мочваре су живи сунђер природе.",
+          "story": [
+            "Мочвара може деловати тихо, али трска крије читаву заједницу животиња. Влажно станиште остаје довољно влажно да се развију посебне биљке и земљишта. Нека задржавају поплавну воду, успоравају ерозију и хватају нанос; друга дају одгајалишта рибама или хранилишта птицама селицама.",
+            "Не изгледа свако влажно станиште исто нити је стално потопљено. Исушивање или поплочавање уклања вредна станишта. Са дрвене стазе или снимка потражите разне врсте вегетације и животиња које воле воду. Останите на означеним стазама да им дом буде безбедан."
+          ],
+          "facts": [
+            "Влажна станишта могу задржавати поплавну воду и филтрирати отицање.",
+            "Многе животиње зависе од њих због хране или склоништа."
+          ]
+        },
+        "hr": {
+          "title": "Gdje se voda susreće s kopnom",
+          "summary": "Močvarna područja živa su spužva prirode.",
+          "story": [
+            "Močvara može izgledati tiho, ali trska krije cijelu zajednicu životinja. Vlažno stanište ostaje dovoljno vlažno za razvoj posebnih biljaka i tala. Neka upijaju poplavnu vodu, usporavaju eroziju i zadržavaju nanos, a druga pružaju odgajališta ribama ili hranilišta pticama selicama.",
+            "Ne izgleda svako vlažno stanište isto niti je stalno poplavljeno. Isušivanje ili popločavanje može ukloniti vrijedno stanište. S drvene staze ili videosnimke potraži različite vrste raslinja i životinja koje vole vodu. Ostani na označenim putovima kako bi njihov dom ostao siguran."
+          ],
+          "facts": [
+            "Vlažna staništa mogu zadržavati poplavnu vodu i filtrirati otjecanje.",
+            "Mnoge životinje ovise o njima radi hrane ili skloništa."
+          ]
         }
       }
     },
@@ -2920,6 +3088,30 @@ window.CFANatureStories = {
             "বাষ্পীভবন, ঘনীভবন ও বৃষ্টিপাত জলচক্রের অংশ।",
             "ভূগর্ভস্থ পানি পৃথিবীর পৃষ্ঠের নিচে সঞ্চিত ও চলমান পানি।"
           ]
+        },
+        "sr": {
+          "title": "Дуга авантура кишне капи",
+          "summary": "Вода се стално креће кроз Земљу.",
+          "story": [
+            "Замислите кап кише која пада на лист. Може упити у земљиште и ући у корење, капнути у реку или испарити у ваздух. Водена пара се хлади и кондензује у капљице у облацима. Касније се вода може вратити на тло као киша или снег.",
+            "Део воде дуго путује под земљом пре него што избије у изворима или уђе у реке. Људи користе воду за домове и пољопривреду, мењајући њено кретање и понекад квалитет. Код куће помаже поправка цурења и неизливање штетних течности у одводе. Свака река почиње водом однекуд."
+          ],
+          "facts": [
+            "Испаравање, кондензација и падавине делови су кружења воде.",
+            "Подземна вода је вода која се складишти и креће испод Земљине површине."
+          ]
+        },
+        "hr": {
+          "title": "Duga pustolovina kišne kapi",
+          "summary": "Voda se neprestano kreće Zemljom.",
+          "story": [
+            "Zamisli kap kiše koja pada na list. Može se upiti u tlo i ući u korijenje, kapnuti u rijeku ili ispariti u zrak. Vodena para hladi se i kondenzira u kapljice u oblacima. Kasnije se voda može vratiti na tlo kao kiša ili snijeg.",
+            "Dio vode dugo putuje pod zemljom prije nego što izbije u izvorima ili uđe u rijeke. Ljudi crpe vodu za domove i poljoprivredu, mijenjajući kretanje i ponekad kakvoću vode. Kod kuće pomaže popravak curenja i neizlijevanje štetnih tekućina u odvode. Svaka rijeka započinje vodom s nekog mjesta."
+          ],
+          "facts": [
+            "Isparavanje, kondenzacija i oborine dijelovi su kruženja vode.",
+            "Podzemne vode pohranjene su i kreću se ispod Zemljine površine."
+          ]
         }
       }
     },
@@ -3278,6 +3470,30 @@ window.CFANatureStories = {
           "facts": [
             "কম্পোস্ট জৈবিক পচনের মাধ্যমে তৈরি হয়।",
             "অণুজীবের জন্য বাতাস ও উপযুক্ত আর্দ্রতা দরকার।"
+          ]
+        },
+        "sr": {
+          "title": "Од кухињских остатака до баштенске земље",
+          "summary": "Компостирање претвара јучерашњу кору у сутрашњу башту.",
+          "story": [
+            "Кора банане може изгледати као отпад, али микроорганизми у њој виде храну. У добро направљеној компостној гомили остаци хране и суво лишће се разграђују уз влагу и ваздух. Временом мешавина постаје таман, мрвичаст компост који побољшава земљиште и задржавање воде.",
+            "Почните мало: чувајте остатке поврћа и помешајте их са сувим лишћем или обичним исецканим картоном у погодној посуди. У обичном дворишном компосту избегавајте месо, млечне производе, масти, измет љубимаца и пластику. Ако немате башту, потражите локални програм прикупљања. Свака кора сачувана од мешаног отпада је мали оглед у животу са мањим утицајем."
+          ],
+          "facts": [
+            "Компост настаје биолошким разлагањем.",
+            "Микроорганизмима требају ваздух и одговарајућа влага."
+          ]
+        },
+        "hr": {
+          "title": "Od kuhinjskih ostataka do vrtnog tla",
+          "summary": "Kompostiranjem jučerašnja kora postaje sutrašnji vrt.",
+          "story": [
+            "Kora banane može izgledati kao otpad, ali mikroorganizmi u njoj vide obrok. U dobro napravljenoj kompostnoj hrpi ostaci hrane i suho lišće razgrađuju se uz vlagu i zrak. S vremenom smjesa postaje taman, mrvičast kompost koji poboljšava tlo i zadržavanje vode.",
+            "Počni skromno: čuvaj ostatke povrća i pomiješaj ih sa suhim lišćem ili običnim usitnjenim kartonom u prikladnoj posudi. U običnom vrtnom kompostu izbjegavaj meso, mliječne proizvode, masnoće, izmet ljubimaca i plastiku. Ako nemaš vrt, potraži lokalni program prikupljanja. Svaka kora spašena od miješanog otpada mali je pokus u životu s manjim otiskom."
+          ],
+          "facts": [
+            "Kompost nastaje biološkom razgradnjom.",
+            "Mikroorganizmima trebaju zrak i primjerena vlaga."
           ]
         }
       }
@@ -3644,6 +3860,30 @@ window.CFANatureStories = {
             "সামুদ্রিক বর্জ্য জলপথ দিয়ে চলাচল করতে পারে।",
             "আবর্জনা রোধ করা প্রায়ই সাগর থেকে তা সরানোর চেয়ে সহজ।"
           ]
+        },
+        "sr": {
+          "title": "Чиста река почиње код куће",
+          "summary": "Свакодневни избори помажу заштити мора.",
+          "story": [
+            "Замислите папирни омот који с тротоара ветар однесе у поток. Вода га носи ка рекама, можда и мору. Отпад људског порекла у океанима и водотоцима назива се морски отпад; изгубљена риболовна опрема и пластични делови могу заплести животиње или их оне прогутати.",
+            "Најбољи први корак је спречити отпад: носите вишекратну боцу и кесу, користите поново шта можете и разврставајте отпад према локалним правилима. Акција чишћења помаже, али сами не дирајте игле, хемикалије или оштре предмете. Ако не можете до обале, и дељење поузданих информација или организовање локалног чишћења од куће има значаја."
+          ],
+          "facts": [
+            "Морски отпад може путовати водотоцима.",
+            "Спречити отпад често је лакше него уклонити га из океана."
+          ]
+        },
+        "hr": {
+          "title": "Čista rijeka počinje kod kuće",
+          "summary": "Svakodnevni izbori pomažu zaštititi more.",
+          "story": [
+            "Zamisli papirnati omot koji vjetar s pločnika odnese u potok. Voda ga nosi prema rijekama, možda i moru. Otpad ljudskog podrijetla u oceanima i vodotokovima naziva se morski otpad; izgubljeni ribolovni pribor i komadi plastike mogu zaplesti životinje ili ih one progutati.",
+            "Najbolji prvi korak je spriječiti otpad: nosi višekratnu bocu i vrećicu, ponovno koristi što možeš i razvrstaj otpad prema lokalnim pravilima. Akcija čišćenja može pomoći, ali nikada sam ne podiži igle, kemikalije ili oštre predmete. Ako ne možeš do obale, i dijeljenje pouzdanih informacija ili organiziranje lokalnog čišćenja od kuće čini razliku."
+          ],
+          "facts": [
+            "Morski otpad može putovati vodotokovima.",
+            "Spriječiti otpad često je lakše nego ga ukloniti iz oceana."
+          ]
         }
       }
     },
@@ -4009,6 +4249,30 @@ window.CFANatureStories = {
             "রেইন গার্ডেন প্রবাহিত পানি সংগ্রহ ও ছাঁকতে পারে।",
             "উদ্ভিদের নির্বাচন ও নিষ্কাশন স্থানীয় অবস্থার ওপর নির্ভর করে।"
           ]
+        },
+        "sr": {
+          "title": "Цветна башта која хвата кишу",
+          "summary": "Кишне баште штите водотоке и улепшавају улице.",
+          "story": [
+            "После олује вода јури с кровова и поплочаних улица. Кишна башта је плитко засађено подручје где се део воде сакупља, успорава и филтрира кроз земљу уместо да одмах оде у одвод. Цвеће и траве чине је привлачном инсектима и људима.",
+            "Добро осмишљена кишна башта користи биљке прилагођене локалном тлу, времену и водним условима. Потребни су безбедно место и одговарајућа дренажа, а не само рупа у земљи. Упознајте локалне примере и питајте квалификовану баштенску групу или општину за погодна места. Мала башта може бити део велике мреже чисте воде."
+          ],
+          "facts": [
+            "Кишне баште сакупљају и филтрирају отицање.",
+            "Избор биљака и дренажа зависе од локалних услова."
+          ]
+        },
+        "hr": {
+          "title": "Cvjetni vrt koji hvata kišu",
+          "summary": "Kišni vrtovi štite vodotoke i uljepšavaju ulice.",
+          "story": [
+            "Nakon oluje voda juri s krovova i popločanih ulica. Kišni vrt je plitko zasađeno područje gdje se dio vode može skupiti, usporiti i filtrirati kroz tlo umjesto da odmah otječe u odvod. Cvijeće i trave čine ga privlačnim kukcima i ljudima.",
+            "Dobro osmišljen kišni vrt koristi biljke prilagođene lokalnom tlu, vremenu i vodnim uvjetima. Potrebno je sigurno mjesto i pravilna drenaža, ne samo rupa u tlu. Prouči lokalne primjere i upitaj stručnu vrtnu skupinu ili općinu o prikladnim lokacijama. Mali vrt može biti dio znatno veće mreže čiste vode."
+          ],
+          "facts": [
+            "Kišni vrtovi skupljaju i filtriraju otjecanje.",
+            "Odabir biljaka i drenaža ovise o lokalnim uvjetima."
+          ]
         }
       }
     },
@@ -4373,6 +4637,30 @@ window.CFANatureStories = {
           "facts": [
             "ছায়া ও বাষ্পমোচন স্থানীয় তাপ কমাতে পারে।",
             "শহুরে গাছ আবাস প্রদান এবং বৃষ্টির পানি ব্যবস্থাপনায় সাহায্য করতে পারে।"
+          ]
+        },
+        "sr": {
+          "title": "Дрвеће: наши тихи градски суседи",
+          "summary": "Озелењена улица може бити хладнија и пријатнија.",
+          "story": [
+            "Врелог поподнева сенка дрвета нуди другачији свет од осунчаног тротоара. Листови сенче површине и испуштају водену пару, што хлади околину. Корење и тло упијају део кише. Гране штите птице, а цветови и семе хране дивље животиње.",
+            "Градско дрвеће треба простор, одговарајуће врсте, воду при укорењавању и пажљиво одржавање. Здраво улично дрво је више од украса: чини пут пријатнијим пешацима, корисницима инвалидских колица и људима који чекају превоз. Подржите локалне садње које дају сенку насељима којима је потребна, уз стручни план и бригу за постојеће дрвеће."
+          ],
+          "facts": [
+            "Сенка и транспирација могу смањити локалну топлоту.",
+            "Градско дрвеће пружа станишта и помаже управљању кишницом."
+          ]
+        },
+        "hr": {
+          "title": "Drveće: naši tihi gradski susjedi",
+          "summary": "Zelena ulica može biti svježija i ugodnija.",
+          "story": [
+            "Vrućeg poslijepodneva sjena stabla pruža drukčiji svijet od osunčanog pločnika. Lišće zasjenjuje površine i ispušta vodenu paru, što može hladiti okolicu. Korijenje i tlo mogu upiti dio kiše. Grane skrivaju ptice, a cvjetovi i sjeme hrane divlje životinje.",
+            "Gradsko drveće treba prostor, prikladne vrste, vodu tijekom ukorjenjivanja i pažljivo održavanje. Zdravo ulično stablo više je od ukrasa: može učiniti put ugodnijim pješacima, korisnicima invalidskih kolica i ljudima koji čekaju prijevoz. Podrži lokalne projekte sadnje koji stvaraju sjenu u četvrtima kojima treba, uz stručno planiranje i brigu o postojećim stablima."
+          ],
+          "facts": [
+            "Sjena i transpiracija mogu smanjiti lokalnu toplinu.",
+            "Gradsko drveće pruža stanište i pomaže upravljanju kišnicom."
           ]
         }
       }

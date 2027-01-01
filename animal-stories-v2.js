@@ -378,6 +378,30 @@ window.CFAAnimalStories2 = {
             "এর কাঁটা পরিবর্তিত লোম।",
             "এটি মূলত রাতে সক্রিয়।"
           ]
+        },
+        "sr": {
+          "title": "Европски јеж",
+          "summary": "Тихи мали ноћни посетилац вртова.",
+          "story": [
+            "У сумрак мали јеж истражује опало лишће у потрази за бескичмењацима. Када се уплаши, може се склупчати у куглу, излажући заштитне бодље.",
+            "Врт са повезаним зеленим површинама, гомилицама лишћа и безбедним пролазима помаже јежевима да се крећу. Не узнемиравајте их и обратите се служби за спасавање дивљих животиња ако је неки повређен."
+          ],
+          "facts": [
+            "Његове бодље су преображене длаке.",
+            "Углавном је активан ноћу."
+          ]
+        },
+        "hr": {
+          "title": "Europski jež",
+          "summary": "Tihi mali noćni posjetitelj vrtova.",
+          "story": [
+            "U sumrak mali jež istražuje otpalo lišće u potrazi za beskralježnjacima. Kad se uplaši, može se sklupčati u kuglu i izložiti zaštitne bodlje.",
+            "Vrt s povezanim zelenim površinama, hrpama lišća i sigurnim prolazima pomaže ježevima putovati. Ne uznemiruj ih, a ako je neki ozlijeđen, obrati se službi za spašavanje divljih životinja."
+          ],
+          "facts": [
+            "Njegove bodlje su preobražene dlake.",
+            "Uglavnom je aktivan noću."
+          ]
         }
       }
     },
@@ -756,6 +780,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "এর বিখ্যাত ডাক মানুষের হাসির মতো।",
             "বড় ছানাদের সাহায্যে পরের ছানাগুলোকে পালন করতে পারে।"
+          ]
+        },
+        "sr": {
+          "title": "Смејућа кукабура",
+          "summary": "Птица чији позив звучи попут смеха.",
+          "story": [
+            "У зору у аустралијској шуми снажан зов налик смеху одјекује међу дрвећем. Припада кукабури, великом представнику породице водомара.",
+            "Кукабуре се могу гнездити у дупљама, а старији потомци понекад помажу при одгајању следећег легла. Очување зрелог дрвећа даје овим необичним птицама домове и места окупљања."
+          ],
+          "facts": [
+            "Познати зов подсећа на људски смех.",
+            "Може се размножавати уз помоћ старијих потомака."
+          ]
+        },
+        "hr": {
+          "title": "Smijajuća kukabura",
+          "summary": "Ptica čiji zov zvuči poput smijeha.",
+          "story": [
+            "U zoru u australskoj šumi snažan zov nalik smijehu odjekuje među stablima. Pripada kukaburi, velikom pripadniku porodice vodomara.",
+            "Kukabure se mogu gnijezditi u dupljama stabala, a stariji potomci ponekad pomažu odgojiti sljedeće leglo. Očuvanje zrelih stabala ovim neobičnim pticama pruža domove i okupljališta."
+          ],
+          "facts": [
+            "Njezin poznati zov podsjeća na ljudski smijeh.",
+            "Može se razmnožavati uz pomoć starijih potomaka."
           ]
         }
       }
@@ -1136,6 +1184,30 @@ window.CFAAnimalStories2 = {
             "পূর্ণবয়স্কদের বুক স্বতন্ত্র কমলা-লাল।",
             "অল্পবয়সীদের পালক ছোপছোপ বাদামি।"
           ]
+        },
+        "sr": {
+          "title": "Црвендаћ",
+          "summary": "Мали певач наранџастоцрвених груди.",
+          "story": [
+            "Мали црвендаћ седи на грани и пева по врту. Претражује земљу и опало лишће у потрази за црвима и инсектима, а јарке груди га чине лако препознатљивим.",
+            "Млади црвендаћи још немају наранџастоцрвене груди. Оставите живице и заклоњене углове нетакнутим у сезони размножавања да птице могу неометано да се гнезде."
+          ],
+          "facts": [
+            "Одрасле птице имају препознатљиве наранџастоцрвене груди.",
+            "Младе птице имају пегаво смеђе перје."
+          ]
+        },
+        "hr": {
+          "title": "Crvendać",
+          "summary": "Mali pjevač narančastocrvenih prsa.",
+          "story": [
+            "Mali crvendać sjedi na grani i pjeva kroz vrt. Istražuje tlo i otpalo lišće u potrazi za crvima i kukcima, a jarka prsa čine ga lako prepoznatljivim.",
+            "Mladi crvendaći još nemaju narančastocrvena prsa. Ostavi živice i zaklonjene kutke netaknutima u sezoni razmnožavanja kako bi se ptice gnijezdile neometano."
+          ],
+          "facts": [
+            "Odrasli imaju prepoznatljiva narančastocrvena prsa.",
+            "Mlade ptice imaju pjegavo smeđe perje."
+          ]
         }
       }
     },
@@ -1514,6 +1586,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "পূর্ণবয়স্ক পুরুষ সাধারণত কালো, ঠোঁট হলুদ-কমলা।",
             "স্ত্রী পাখি সাধারণত বাদামি।"
+          ]
+        },
+        "sr": {
+          "title": "Обични кос",
+          "summary": "Познати мелодични глас вечери.",
+          "story": [
+            "Кос скакуће кроз опало лишће тражећи инсекте и црве. Кад се приближи сумрак, мужјак може певати са високог места богатим, течним низом фраза.",
+            "Косови једу и воће и посећују паркове, вртове и рубове шума. Густе живице и домаће воћне жбунасте биљке дају им склониште и храну."
+          ],
+          "facts": [
+            "Одрасли мужјаци су углавном црни са жуто-наранџастим кљуном.",
+            "Женке су углавном смеђе."
+          ]
+        },
+        "hr": {
+          "title": "Obični kos",
+          "summary": "Poznati melodični glas večeri.",
+          "story": [
+            "Kos skakuće kroz otpalo lišće tražeći kukce i crve. Kako se približava sumrak, mužjak može pjevati s visokog mjesta bogatim, tečnim nizom fraza.",
+            "Kosovi jedu i voće te posjećuju parkove, vrtove i rubove šuma. Guste živice i autohtoni grmovi s plodovima pružaju zaklon i hranu."
+          ],
+          "facts": [
+            "Odrasli mužjaci uglavnom su crni sa žutonarančastim kljunom.",
+            "Ženke su uglavnom smeđe."
           ]
         }
       }
@@ -1894,6 +1990,30 @@ window.CFAAnimalStories2 = {
             "পুরুষদের গলা ঝিকমিক করা রুবি লাল।",
             "বাতাসে স্থির থাকতে এবং পেছন দিকে উড়তে পারে।"
           ]
+        },
+        "sr": {
+          "title": "Рубиногрли колибри",
+          "summary": "Сићушна птица чија крила као да нестају.",
+          "story": [
+            "Поред цевастог цвета колибри застаје у ваздуху и пије нектар. Брза крила омогућавају му да лебди и чак лети уназад са изузетном прецизношћу.",
+            "Лови и ситне инсекте. Врт пун домаћих цветница може му пружити храну на путовању. Дивите се овом необичном летачу без узнемиравања."
+          ],
+          "facts": [
+            "Мужјаци имају преливајуће рубинско грло.",
+            "Може лебдети и летети уназад."
+          ]
+        },
+        "hr": {
+          "title": "Rubinogrli kolibrić",
+          "summary": "Sićušna ptica čija krila kao da nestaju.",
+          "story": [
+            "Kraj cjevastog cvijeta kolibrić zastane u zraku i pije nektar. Brza krila omogućuju mu lebdjeti, pa i letjeti unatrag s iznimnom preciznošću.",
+            "Lovi i sitne kukce. Vrt pun autohtonih cvjetnica može mu pružiti hranu na putovanju. Divi se tom neobičnom letaču bez uznemiravanja."
+          ],
+          "facts": [
+            "Mužjaci imaju prelijevajuće rubinsko grlo.",
+            "Može lebdjeti i letjeti unatrag."
+          ]
         }
       }
     },
@@ -2272,6 +2392,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "এর প্রাকৃতিক আবাসের মধ্যে আলডাব্রা প্রবাল দ্বীপ রয়েছে।",
             "এটি স্থল কচ্ছপের বৃহত্তম প্রজাতিগুলোর একটি।"
+          ]
+        },
+        "sr": {
+          "title": "Алдабрска џиновска корњача",
+          "summary": "Острвски џин који живи у сталном ритму.",
+          "story": [
+            "На атолу у Индијском океану џиновска корњача равномерно хода кроз вегетацију пасући биљке. Огроман оклоп и снажне ноге чине је препознатљивим острвским становником.",
+            "Ове корњаче могу живети много деценија и мењати вегетацију исхраном. Заштита острва од уништавања станишта и штетних унетих животиња чува њихову будућност."
+          ],
+          "facts": [
+            "Њено природно станиште обухвата атол Алдабра.",
+            "Једна је од највећих врста копнених корњача."
+          ]
+        },
+        "hr": {
+          "title": "Aldabrska divovska kornjača",
+          "summary": "Otočni div koji živi u postojanom ritmu.",
+          "story": [
+            "Na atolu u Indijskom oceanu divovska kornjača ravnomjerno hoda kroz raslinje pasući biljke. Golem oklop i snažne noge čine je prepoznatljivim otočnim stanovnikom.",
+            "Te kornjače mogu živjeti mnogo desetljeća i hranjenjem mijenjati raslinje. Zaštita otoka od oštećivanja staništa i štetnih unesenih životinja pomaže sačuvati njihovu budućnost."
+          ],
+          "facts": [
+            "Njezino prirodno područje obuhvaća atol Aldabra.",
+            "Jedna je od najvećih vrsta kopnenih kornjača."
           ]
         }
       }
@@ -2652,6 +2796,30 @@ window.CFAAnimalStories2 = {
             "এটি বৃক্ষবাসী সরীসৃপ।",
             "এর খাদ্য মূলত উদ্ভিদভিত্তিক।"
           ]
+        },
+        "sr": {
+          "title": "Зелена игуана",
+          "summary": "Гуштер који једе лишће и одмара на сунцу.",
+          "story": [
+            "Зелена игуана одмара на грани над водом, грејући се на сунцу. Снажне канџе помажу јој да се креће кроз дрвеће, а дугачак реп одржава равнотежу.",
+            "Једе углавном лишће и други биљни материјал и вешто плива. Никада не пуштајте непожељну кућну игуану напоље; може страдати или нашкодити локалним дивљим животињама."
+          ],
+          "facts": [
+            "То је гмизавац који живи на дрвећу.",
+            "Исхрана јој је углавном биљна."
+          ]
+        },
+        "hr": {
+          "title": "Zelena iguana",
+          "summary": "Gušter koji jede lišće i odmara na suncu.",
+          "story": [
+            "Zelena iguana odmara na grani iznad vode, grijući se na suncu. Snažne kandže pomažu joj kretati se drvećem, a dugi rep održavati ravnotežu.",
+            "Jede uglavnom lišće i drugi biljni materijal te vješto pliva. Nikada ne puštaj neželjenu kućnu iguanu na otvoreno; može stradati ili naštetiti lokalnim divljim životinjama."
+          ],
+          "facts": [
+            "To je gmaz koji živi na drveću.",
+            "Prehrana joj je uglavnom biljna."
+          ]
         }
       }
     },
@@ -3030,6 +3198,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "ক্লাউনফিশ নির্দিষ্ট পোষক অ্যানিমোনের সঙ্গে থাকে।",
             "তাদের সম্পর্ক পারস্পরিক উপকারিতার উদাহরণ।"
+          ]
+        },
+        "sr": {
+          "title": "Оцеларис риба кловн",
+          "summary": "Мала риба с необичним гребенским пријатељством.",
+          "story": [
+            "Међу таласастим пипцима морске сасе наранџастобела риба кловн налази склониште. Заштитна слуз помаже јој да живи крај домаћина без жаока које погађају многе друге рибе.",
+            "Риба и саса могу имати корист од свог односа, што је пример мутуализма. Здрави корални гребени пружају дом обема, зато штитите океан од отпада и избегавајте оштећивање гребена."
+          ],
+          "facts": [
+            "Рибе кловнови живе уз одређене морске сасе домаћине.",
+            "Њихов однос је пример мутуализма."
+          ]
+        },
+        "hr": {
+          "title": "Ocellaris riba klaun",
+          "summary": "Mala riba s neobičnim grebenskim prijateljstvom.",
+          "story": [
+            "Među lelujavim lovkama moruzgve narančastobijela riba klaun nalazi zaklon. Zaštitna sluz pomaže joj živjeti uz domaćina bez uboda koji pogađaju mnoge druge ribe.",
+            "Riba i moruzgva mogu imati korist od svojeg odnosa, što je primjer mutualizma. Zdravi koraljni grebeni pružaju dom objema, zato štiti ocean od otpada i izbjegavaj oštećivanje grebena."
+          ],
+          "facts": [
+            "Ribe klaunovi žive uz određene moruzgve domaćine.",
+            "Njihov je odnos primjer mutualizma."
           ]
         }
       }
@@ -3410,6 +3602,30 @@ window.CFAAnimalStories2 = {
             "এটি সার্জনফিশ পরিবারের অন্তর্ভুক্ত।",
             "ক্রান্তীয় সামুদ্রিক প্রবালপ্রাচীরের আবাসে বাস করে।"
           ]
+        },
+        "sr": {
+          "title": "Краљевска плава хируршка риба",
+          "summary": "Налет плаветнила међу тропским гребенима.",
+          "story": [
+            "На тропским индопацифичким гребенима јарко плава риба са тамним шарама и жутим репом креће се кроз струју. Краљевска плава хируршка риба једе алге и другу ситну храну.",
+            "Корални гребени пружају закутке и просторе потребне многим рибама. Најбоље им се дивити путем обазриво снимљених подводних снимака или одговорно вођеног акваријума; никада не дирајте и не уклањајте гребенске животиње."
+          ],
+          "facts": [
+            "Припада породици хируршких риба.",
+            "Живи у тропским морским гребенским стаништима."
+          ]
+        },
+        "hr": {
+          "title": "Kraljevska plava riba kirurg",
+          "summary": "Bljesak plavetnila među tropskim grebenima.",
+          "story": [
+            "Na tropskim indopacifičkim grebenima jarko plava riba tamnih šara i žutog repa kreće se kroz struju. Kraljevska plava riba kirurg hrani se algama i drugom sitnom hranom.",
+            "Koraljni grebeni pružaju kutke i prostore potrebne mnogim ribama. Najbolje im se diviti putem obzirno snimljenih podvodnih snimki ili odgovorno vođenog akvarija; nikada ne diraj niti uklanjaj grebenske životinje."
+          ],
+          "facts": [
+            "Pripada porodici riba kirurga.",
+            "Živi u tropskim morskim grebenskim staništima."
+          ]
         }
       }
     },
@@ -3788,6 +4004,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "এটি অমেরুদণ্ডী প্রাণী, মাছ নয়।",
             "এর জীবনচক্রে পলিপ ও মেডুসা ধাপ আছে।"
+          ]
+        },
+        "sr": {
+          "title": "Месечева медуза",
+          "summary": "Прозирно звоно које плута са плимом.",
+          "story": [
+            "Месечева медуза благо пулсира прозирним звоном кроз воду. Њени пипци скупљају ситан плен који носи струја, а желатинасто тело углавном је вода.",
+            "Месечеве медузе имају више животних фаза, укључујући мали причвршћени полип и слободно пливајућу одраслу животињу. Пластичне кесе могу личити на медузе животињама које их једу, па спречавање отпада у мору штити морски живот."
+          ],
+          "facts": [
+            "Бескичмењак је, а не риба.",
+            "Животни циклус укључује фазе полипа и медузе."
+          ]
+        },
+        "hr": {
+          "title": "Morska mjesečina",
+          "summary": "Prozirno zvono koje pluta s morskim mijenama.",
+          "story": [
+            "Morska mjesečina nježno pulsira prozirnim zvonom kroz vodu. Lovke skupljaju sitan plijen koji nosi struja, a želatinozno tijelo većinom se sastoji od vode.",
+            "Ove meduze imaju više životnih faza, uključujući mali pričvršćeni polip i slobodno plivajuću odraslu jedinku. Plastične vrećice životinjama koje jedu meduze mogu izgledati slično meduzama, pa sprečavanje otpada u moru štiti morski život."
+          ],
+          "facts": [
+            "Beskralježnjak je, a ne riba.",
+            "Životni ciklus uključuje faze polipa i meduze."
           ]
         }
       }
@@ -4168,6 +4408,30 @@ window.CFAAnimalStories2 = {
             "এটি সামাজিক মৌমাছি।",
             "বহু ধরনের ফুলগাছে যায়।"
           ]
+        },
+        "sr": {
+          "title": "Земни бумбар",
+          "summary": "Длакави посетилац који оживљава цвеће.",
+          "story": [
+            "Округли, длакави бумбар посећује цвет за цветом у потрази за нектаром и поленом. Полен се лепи за тело и може се пренети до следећег цвета.",
+            "Ови бумбари могу бити важни опрашивачи у вртовима и пољопривредним подручјима. Разноврсно домаће цвеће које цвета током више сезона помаже им да нађу храну; не узнемиравајте гнезда и не прскајте цвеће штетним хемикалијама."
+          ],
+          "facts": [
+            "То је друштвена пчела.",
+            "Посећује многе врсте цветница."
+          ]
+        },
+        "hr": {
+          "title": "Zemni bumbar",
+          "summary": "Dlakavi posjetitelj koji cvijeću donosi život.",
+          "story": [
+            "Okrugli, dlakavi bumbar posjećuje cvijet za cvijetom tražeći nektar i pelud. Pelud se lijepi za tijelo i može biti prenesena do sljedećeg cvijeta.",
+            "Ti bumbari mogu biti važni oprašivači u vrtovima i na poljoprivrednim površinama. Raznoliko autohtono cvijeće koje cvate tijekom više sezona pomaže im pronaći hranu; izbjegavaj uznemiravanje gnijezda ili prskanje cvijeća štetnim kemikalijama."
+          ],
+          "facts": [
+            "To je društvena pčela.",
+            "Posjećuje mnoge vrste cvjetnica."
+          ]
         }
       }
     },
@@ -4547,6 +4811,30 @@ window.CFAAnimalStories2 = {
             "এটি কাক পরিবারের অন্তর্ভুক্ত।",
             "গাঢ় পালকে ঝিকমিক করা রং দেখা যেতে পারে।"
           ]
+        },
+        "sr": {
+          "title": "Сврака",
+          "summary": "Радознали црно-бели сусед.",
+          "story": [
+            "На високој грани сврака посматра врт будним очима. Дуг реп и контрастно перје су препознатљиви, а тамно перје може светлуцати плавим и зеленим бојама.",
+            "Свраке су прилагодљиви сваштоједи из породице врана. Граде сложена гнезда и користе многа станишта. Посматрајте њихове активности без претпоставке да је птица добра или лоша: свака има улогу у природи."
+          ],
+          "facts": [
+            "Припада породици врана.",
+            "Тамно перје може показивати преливајуће боје."
+          ]
+        },
+        "hr": {
+          "title": "Svraka",
+          "summary": "Znatiželjan crno-bijeli susjed.",
+          "story": [
+            "Na visokoj grani svraka budnim očima promatra vrt. Dugi rep i kontrastno perje prepoznatljivi su, a tamno perje može svjetlucati plavim i zelenim bojama.",
+            "Svrake su prilagodljivi svejedi iz porodice vrana. Grade složena gnijezda i koriste mnoga staništa. Promatraj ih bez pretpostavke da je ptica dobra ili loša: svaka ima ulogu u prirodi."
+          ],
+          "facts": [
+            "Pripada porodici vrana.",
+            "Tamno perje može pokazivati prelijevajuće boje."
+          ]
         }
       }
     },
@@ -4925,6 +5213,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "এটি আফ্রিকা মহাদেশের দক্ষিণ উপকূল বরাবর বাস করে।",
             "এর ডানা সাঁতারের উপযোগী।"
+          ]
+        },
+        "sr": {
+          "title": "Афрички пингвин",
+          "summary": "Пингвин који живи у топлијем крају.",
+          "story": [
+            "Не живи сваки пингвин на леду. Афрички пингвини живе дуж обале јужне Африке, где хладне морске струје подржавају њихову морску храну. Користе крила као пераја да пливају за рибом.",
+            "Излазе на обалу да одмарају, митаре се и размножавају. Заштита места гнежђења и здравих популација риба, смањење загађења океана и поштовање подручја дивљине помажу њиховој будућности."
+          ],
+          "facts": [
+            "Живи дуж обале јужне Африке.",
+            "Крила су му прилагођена пливању."
+          ]
+        },
+        "hr": {
+          "title": "Afrički pingvin",
+          "summary": "Pingvin koji živi u toplijem kraju.",
+          "story": [
+            "Ne živi svaki pingvin na ledu. Afrički pingvini žive duž obale južne Afrike, gdje hladne oceanske struje podupiru njihovu morsku hranu. Koriste krila poput peraja kako bi plivali za ribom.",
+            "Izlaze na obalu radi odmora, mitarenja i razmnožavanja. Zaštita gnijezdilišta i zdravih populacija riba, smanjenje onečišćenja oceana i poštovanje područja divljine mogu pomoći njihovoj budućnosti."
+          ],
+          "facts": [
+            "Živi duž obale južne Afrike.",
+            "Krila su mu prilagođena plivanju."
           ]
         }
       }

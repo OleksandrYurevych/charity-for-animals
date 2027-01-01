@@ -370,6 +370,30 @@ window.CFAAnimalStories = {
             "লম্বা লেজ ভারসাম্য রক্ষা করতে সাহায্য করে।",
             "এটি মধ্য এশিয়ার দুর্গম পাহাড়ে বাস করে।"
           ]
+        },
+        "sr": {
+          "title": "Снежни леопард",
+          "summary": "Тихи путник међу планинама.",
+          "story": [
+            "Замислите снежну падину где сива пегава мачка готово нестаје међу камењем. Снежни леопард користи свој изузетан реп као штап за равнотежу на стрмим планинским стазама.",
+            "Густо крзно му помаже да преживи хладноћу високих планина Централне Азије. Очување повезаних планинских станишта омогућава овим скровитим мачкама и околним дивљим животињама да напредују."
+          ],
+          "facts": [
+            "Дуг реп помаже у одржавању равнотеже.",
+            "Живи у кршевитим планинама широм Централне Азије."
+          ]
+        },
+        "hr": {
+          "title": "Snježni leopard",
+          "summary": "Tihi putnik među planinama.",
+          "story": [
+            "Zamisli snježnu padinu na kojoj siva pjegava mačka gotovo nestaje među kamenjem. Snježni leopard koristi svoj izvanredni rep poput štapa za ravnotežu na strmim planinskim stazama.",
+            "Gusto krzno pomaže mu preživjeti hladnoću srednjoazijskih visoravni. Zaštita povezanih planinskih staništa omogućuje ovim skrovitim mačkama i okolnim divljim životinjama da napreduju."
+          ],
+          "facts": [
+            "Dug rep pomaže pri održavanju ravnoteže.",
+            "Živi u krševitim planinama diljem srednje Azije."
+          ]
         }
       },
       "classification": {
@@ -748,6 +772,30 @@ window.CFAAnimalStories = {
             "তার লোমশ পা ঠান্ডা থেকে রক্ষা করে।",
             "লম্বা লেজ গাছে ভারসাম্য রাখতে সাহায্য করে।"
           ]
+        },
+        "sr": {
+          "title": "Црвена панда",
+          "summary": "Мали акробата у бамбусовој шуми.",
+          "story": [
+            "Високо у прохладној шуми црвена панда се креће по гранама са запањујућом сигурношћу. Густо црвенкасто крзно и пахуљаст реп помажу када планински ваздух постане хладан.",
+            "Бамбус је важан део њене исхране. Повезана шума дрвећа и бамбуса пружа овој стидљивој животињи склониште, храну и простор за кретање. Дивите јој се у дивљини или пажљивим посматрањем, никада као кућном љубимцу."
+          ],
+          "facts": [
+            "Крзнена стопала помажу у топлотној изолацији.",
+            "Дуг реп помаже јој да одржи равнотежу у крошњама."
+          ]
+        },
+        "hr": {
+          "title": "Crvena panda",
+          "summary": "Mali akrobat u bambusovoj šumi.",
+          "story": [
+            "Visoko u prohladnoj šumi crvena panda kreće se granama sa zapanjujućom sigurnošću. Gusto crvenkasto krzno i pahuljast rep korisni su kada planinski zrak postane hladan.",
+            "Bambus je važan dio njezine prehrane. Povezana šuma drveća i bambusa pruža toj sramežljivoj životinji sklonište, hranu i prostor za kretanje. Divi joj se u divljini ili obzirnim promatranjem, nikada kao kućnom ljubimcu."
+          ],
+          "facts": [
+            "Krznena stopala pomažu u toplinskoj izolaciji.",
+            "Dug rep pomaže joj održavati ravnotežu na drveću."
+          ]
         }
       },
       "classification": {
@@ -1122,6 +1170,30 @@ window.CFAAnimalStories = {
             "শীতে এর পা লোমে ঢাকা থাকে।",
             "অনেক শিয়ালের লোমের রং ঋতুভেদে বদলায়।"
           ]
+        },
+        "sr": {
+          "title": "Поларна лисица",
+          "summary": "Мала лисица одевена за северну зиму.",
+          "story": [
+            "У тундри без дрвећа мала лисица може ходати по снегу стопалима прекривеним крзном. Многе поларне лисице добијају светло зимско крзно, а с доласком лета оно постаје сиво или смеђе.",
+            "Породице могу живети у јазбинама које користе бројне генерације. Промене на Арктику утичу на храну и станишта од којих зависе ове прилагодљиве животиње. Посматрање са дистанце не узнемирава њихове домове."
+          ],
+          "facts": [
+            "Зими јој крзно покрива стопала.",
+            "Многе јединке сезонски мењају боју крзна."
+          ]
+        },
+        "hr": {
+          "title": "Polarna lisica",
+          "summary": "Mala lisica odjevena za sjevernu zimu.",
+          "story": [
+            "U tundri bez drveća mala lisica može hodati po snijegu stopalima prekrivenim krznom. Mnoge polarne lisice razviju svijetlo zimsko krzno, koje s dolaskom ljeta postaje sivo ili smeđe.",
+            "Obitelji se mogu skloniti u jazbine koje koriste mnogi naraštaji. Promjene na Arktiku utječu na hranu i staništa o kojima te prilagodljive životinje ovise. Promatranje izdaleka ostavlja njihove domove neometanima."
+          ],
+          "facts": [
+            "Zimi joj krzno prekriva stopala.",
+            "Mnoge jedinke sezonski mijenjaju boju krzna."
+          ]
         }
       },
       "classification": {
@@ -1495,6 +1567,30 @@ window.CFAAnimalStories = {
           "facts": [
             "সম্রাট পেঙ্গুইন বর্তমানে জীবিত পেঙ্গুইনগুলোর মধ্যে সবচেয়ে বড়।",
             "নিজস্ব ডাক শুনে তারা পরিবারের সদস্যদের চিনতে পারে।"
+          ]
+        },
+        "sr": {
+          "title": "Царски пингвин",
+          "summary": "Заједно, чак и на антарктичкој хладноћи.",
+          "story": [
+            "На антарктичком леду царски пингвини се збијају како би сачували топлоту. Отац греје јаје изнад леда на својим стопалима, заштићено кожним набором, док се мајка враћа у море да се храни.",
+            "Касније родитељи препознају једно друго и младунче по гласу међу хиљадама птица. Стабилан морски лед пресудан је за њихово размножавање, па су климатске промене важна брига."
+          ],
+          "facts": [
+            "Царски пингвини су највећи живи пингвини.",
+            "Чланове породице препознају по јединственим гласовима."
+          ]
+        },
+        "hr": {
+          "title": "Carski pingvin",
+          "summary": "Zajedno, čak i na antarktičkoj hladnoći.",
+          "story": [
+            "Na antarktičkom ledu carski pingvini zbijaju se kako bi sačuvali toplinu. Otac drži jaje toplim na stopalima iznad leda, zaštićeno kožnim naborom, dok se majka vraća u more hraniti se.",
+            "Poslije roditelji prepoznaju jedno drugo i svoje mladunče po glasovima među tisućama ptica. Stabilan morski led presudan je za njihov ciklus razmnožavanja, stoga su klimatske promjene važna briga."
+          ],
+          "facts": [
+            "Carski pingvini najveći su živući pingvini.",
+            "Članove obitelji prepoznaju po jedinstvenim glasovima."
           ]
         }
       },
@@ -1874,6 +1970,30 @@ window.CFAAnimalStories = {
             "মুখের আকৃতি শব্দ সংগ্রহ করতে সাহায্য করে।",
             "পালকের গঠন উড়ানের শব্দ কমায়।"
           ]
+        },
+        "sr": {
+          "title": "Кукувија",
+          "summary": "Посетилац меких крила у сумрак.",
+          "story": [
+            "У сумрак се бледа сова појављује над ливадом. Њено срцолико лице усмерава звук ка ушима, а меко летно перје чини сваки замах крила необично тихим.",
+            "Сова налази храну изванредним слухом чак и при слабом светлу. Ливаде и безбедна места за гнежђење помажу јој да преживи. Избегавањем непотребног узнемиравања око гнезда дајемо овим ноћним суседима простор за живот."
+          ],
+          "facts": [
+            "Лице јој помаже да прикупи звук.",
+            "Грађа перја умањује буку лета."
+          ]
+        },
+        "hr": {
+          "title": "Kukumavka drijemavica",
+          "summary": "Posjetitelj mekih krila u sumrak.",
+          "story": [
+            "U sumrak se blijeda sova pojavljuje nad livadom. Njezino srcoliko lice usmjerava zvuk prema ušima, a meka letna pera čine svaki zamah krila neobično tihim.",
+            "Sova pronalazi hranu izvanrednim sluhom čak i pri slabom svjetlu. Livade i sigurna mjesta za gniježđenje pomažu joj preživjeti. Izbjegavanjem nepotrebnog uznemiravanja oko gnijezda dajemo tim noćnim susjedima prostor za život."
+          ],
+          "facts": [
+            "Lice joj pomaže prikupljati zvuk.",
+            "Građa perja smanjuje buku leta."
+          ]
         }
       },
       "classification": {
@@ -2247,6 +2367,30 @@ window.CFAAnimalStories = {
           "facts": [
             "এটি সবচেয়ে বড় পরিচিত প্রাণী।",
             "এর প্রধান খাদ্য ক্রিল।"
+          ]
+        },
+        "sr": {
+          "title": "Плави кит",
+          "summary": "Див који се храни сићушним морским животињама.",
+          "story": [
+            "Отвореним океаном плови највећа животиња за коју се зна да је живела на Земљи. Упркос невероватној величини, плави кит се углавном храни крилом, који филтрира из морске воде усним плочама.",
+            "Плави китови прелазе огромне удаљености и комуницирају дубоким гласовима. Њихов океански дом пун је веза између малих и великих створења. Чиста мора и безбеднија пловидба помажу у заштити овог изузетног сисара."
+          ],
+          "facts": [
+            "То је највећа позната животиња.",
+            "Главна храна му је крил."
+          ]
+        },
+        "hr": {
+          "title": "Plavi kit",
+          "summary": "Div koji se hrani sićušnim oceanskim životinjama.",
+          "story": [
+            "Otvorenim oceanom kreće se najveća životinja za koju se zna da je živjela na Zemlji. Unatoč izvanrednoj veličini, plavi se kit uglavnom hrani krilom koji iz morske vode procjeđuje usima.",
+            "Plavi kitovi putuju golemim udaljenostima i komuniciraju dubokim glasovima. Njihov oceanski dom pun je veza između malih i velikih bića. Održavanje mora čistima i sigurnija plovidba pomažu zaštititi ovog izvanrednog sisavca."
+          ],
+          "facts": [
+            "To je najveća poznata životinja.",
+            "Glavna hrana mu je kril."
           ]
         }
       },
@@ -2626,6 +2770,30 @@ window.CFAAnimalStories = {
             "কর্মী মৌমাছি নাচের মাধ্যমে অবস্থান জানাতে পারে।",
             "বহু ধরনের কীটপতঙ্গ উদ্ভিদের পরাগায়ন করে।"
           ]
+        },
+        "sr": {
+          "title": "Западна медоносна пчела",
+          "summary": "Сићушна плесачица са мапом цвећа.",
+          "story": [
+            "Када пчела радилица открије обећавајуће цветно подручје, може се вратити у колонију и извести плес. Правац и трајање њеног кретања помажу другим радилицама да пронађу храну.",
+            "Док пчеле прелазе са цвета на цвет, преносе полен. Медоносне пчеле нису једини опрашивачи: важне су и дивље пчеле, лептири и други инсекти. Садња локално примереног цвећа и ограничење штетних пестицида помажу свима њима."
+          ],
+          "facts": [
+            "Радилице могу плесом саопштити место хране.",
+            "Многе врсте инсеката опрашују биљке."
+          ]
+        },
+        "hr": {
+          "title": "Zapadna medonosna pčela",
+          "summary": "Sićušna plesačica s kartom cvijeća.",
+          "story": [
+            "Kada pčela radilica otkrije obećavajuće cvjetno područje, može se vratiti u koloniju i izvesti ples. Smjer i trajanje njezina kretanja pomažu drugim radilicama pronaći hranu.",
+            "Dok se pčele kreću s cvijeta na cvijet, prenose pelud. Medonosne pčele nisu jedini oprašivači: važne su i divlje pčele, leptiri i drugi kukci. Sadnja lokalno prikladnog cvijeća i ograničavanje štetnih pesticida pomažu svima njima."
+          ],
+          "facts": [
+            "Radilice plesom mogu priopćiti položaj hrane.",
+            "Mnoge vrste kukaca oprašuju biljke."
+          ]
         }
       },
       "classification": {
@@ -3004,6 +3172,30 @@ window.CFAAnimalStories = {
             "পূর্ণবয়স্ক অবস্থাতেও এর বাইরের ফুলকা থাকে।",
             "এটি উভচর প্রাণী, মাছ নয়।"
           ]
+        },
+        "sr": {
+          "title": "Аксолотл",
+          "summary": "Насмејани даждевњак мексичких вода.",
+          "story": [
+            "Замислите тих канал са даждевњаком чије перасте шкрге вире са страна главе. За разлику од многих даждевњака, аксолотл обично задржава своје младалачке водене особине и у одраслом добу.",
+            "Његово изворно слатководно станиште око Мексико Ситија знатно је смањено. Обнова канала и побољшање квалитета воде кључни су за спасавање дивљих аксолотла; акваријумске животиње не могу заменити здраву дивљу популацију."
+          ],
+          "facts": [
+            "Задржава спољашње шкрге као одрасла животиња.",
+            "Водоземац је, а не риба."
+          ]
+        },
+        "hr": {
+          "title": "Aksolotl",
+          "summary": "Daždevnjak nasmiješena izgleda iz meksičkih voda.",
+          "story": [
+            "Zamisli tihi kanal s daždevnjakom čije pernate škrge izviruju sa strana glave. Za razliku od mnogih daždevnjaka, aksolotl uglavnom zadržava mladenačke vodene značajke i u odrasloj dobi.",
+            "Njegovo izvorno slatkovodno stanište oko Mexico Cityja znatno se smanjilo. Obnova kanala i poboljšanje kakvoće vode ključni su za spašavanje divljih aksolotla; akvarijske životinje ne mogu zamijeniti zdravu divlju populaciju."
+          ],
+          "facts": [
+            "Vanjske škrge zadržava i kao odrasla životinja.",
+            "Vodozemac je, a ne riba."
+          ]
         }
       },
       "classification": {
@@ -3377,6 +3569,30 @@ window.CFAAnimalStories = {
           "facts": [
             "এটি বর্তমানে জীবিত সবচেয়ে বড় ইঁদুরজাতীয় প্রাণী।",
             "সাধারণত জলের কাছে সামাজিক দলে বাস করে।"
+          ]
+        },
+        "sr": {
+          "title": "Капибара",
+          "summary": "Друштвени пливач јужноамеричких мочвара.",
+          "story": [
+            "Крај реке у Јужној Америци капибаре пасу у групи пре него што склизну у воду. Очи, уши и ноздрве налазе им се високо на глави, па већи део тела може остати под водом.",
+            "Ови велики глодари зависе од оближње воде и погодних пашњака. Иако делују мирно, дивље су животиње са сложеним друштвеним потребама и потребама за стаништем. Заштита мочвара штити њихове породице и небројене друге врсте."
+          ],
+          "facts": [
+            "Највећи је живи глодар.",
+            "Обично живи у друштвеним групама близу воде."
+          ]
+        },
+        "hr": {
+          "title": "Kapibara",
+          "summary": "Društveni plivač južnoameričkih močvara.",
+          "story": [
+            "Uz rijeku u Južnoj Americi kapibare pasu u skupini prije nego što skliznu u vodu. Oči, uši i nosnice nalaze se visoko na glavi, pa velik dio tijela može ostati pod vodom.",
+            "Ovi veliki glodavci ovise o obližnjoj vodi i prikladnim pašnjacima. Iako djeluju mirno, divlje su životinje sa složenim društvenim potrebama i potrebama staništa. Zaštita močvara štiti njihove obitelji i nebrojene druge vrste."
+          ],
+          "facts": [
+            "Najveći je živući glodavac.",
+            "Obično živi u društvenim skupinama blizu vode."
           ]
         }
       },
@@ -3752,6 +3968,30 @@ window.CFAAnimalStories = {
             "বিভারের পেছনের পায়ে জালিকার মতো পর্দা থাকে।",
             "তাদের বাঁধ জলাভূমি তৈরি করতে পারে।"
           ]
+        },
+        "sr": {
+          "title": "Евроазијски дабар",
+          "summary": "Инжењер који обликује реку.",
+          "story": [
+            "Када се смрачи, дабар носи гране према води. Градећи бране где су услови погодни, даброви могу успорити потоке и створити влажна подручја која постају склониште многих живих бића.",
+            "Нове баре могу привући жабе, инсекте и птице. Активност даброва утиче и на околно земљиште, па људи понекад морају пронаћи промишљене начине суживота. Заштита водотока и простор за природне процесе могу користити читавим екосистемима."
+          ],
+          "facts": [
+            "Даброви имају пловне кожице на задњим стопалима.",
+            "Њихове бране могу створити мочваре."
+          ]
+        },
+        "hr": {
+          "title": "Euroazijski dabar",
+          "summary": "Inženjer koji pomaže oblikovati rijeku.",
+          "story": [
+            "U suton dabar nosi grane prema vodi. Gradeći brane gdje su uvjeti prikladni, dabrovi mogu usporiti potoke i stvoriti vlažna područja koja pružaju sklonište mnogim živim bićima.",
+            "Nova jezerca mogu privući žabe, kukce i ptice. Aktivnost dabrova može utjecati i na okolno zemljište, pa ljudi ponekad trebaju promišljene načine suživota. Zaštita vodotoka i ostavljanje prostora prirodnim procesima mogu koristiti čitavim ekosustavima."
+          ],
+          "facts": [
+            "Dabrovi imaju plivaće kožice na stražnjim stopalima.",
+            "Njihove brane mogu stvoriti močvare."
+          ]
         }
       },
       "classification": {
@@ -4125,6 +4365,30 @@ window.CFAAnimalStories = {
           "facts": [
             "এটি থলিযুক্ত প্রাণী, ভাল্লুক নয়।",
             "এর খাদ্য মূলত ইউক্যালিপটাস পাতা।"
+          ]
+        },
+        "sr": {
+          "title": "Коала",
+          "summary": "Поспани становник еукалиптусових шума.",
+          "story": [
+            "На аустралијском еукалиптусу коала снажним удовима обухвата грану и одмара се. То је торбар са специјализованом исхраном заснованом на листовима еукалиптуса.",
+            "Пошто су погодни листови и дрвеће неопходни, губитак или уситњавање шума отежава живот коалама. Заштита станишта и поновно повезивање делова шуме помажу овим необичним становницима дрвећа да нађу храну и безбедно се крећу."
+          ],
+          "facts": [
+            "Торбар је, а не медвед.",
+            "Храни се углавном листовима еукалиптуса."
+          ]
+        },
+        "hr": {
+          "title": "Koala",
+          "summary": "Pospani stanovnik eukaliptusovih šuma.",
+          "story": [
+            "Na australskom eukaliptusu koala snažnim udovima obuhvaća granu i odmara se. To je tobolčar sa specijaliziranom prehranom koja se temelji na lišću eukaliptusa.",
+            "Budući da su prikladni listovi i stabla nužni, gubitak ili usitnjavanje šuma može otežati život koalama. Zaštita staništa i ponovno povezivanje dijelova šume pomažu tim neobičnim stanovnicima drveća pronaći hranu i sigurno se kretati."
+          ],
+          "facts": [
+            "Tobolčar je, a ne medvjed.",
+            "Hrani se uglavnom lišćem eukaliptusa."
           ]
         }
       },
@@ -4512,6 +4776,30 @@ window.CFAAnimalStories = {
             "কোয়োকা তৃণভোজী।",
             "ছানা মায়ের থলিতে বড় হয়।"
           ]
+        },
+        "sr": {
+          "title": "Квока",
+          "summary": "Мали аустралијски валаби пријатељског израза лица.",
+          "story": [
+            "На острвима и копну југозападне Аустралије мали валаби брсти лишће и траву. Уста му изгледају као да се смеши, али то је облик лица, а не знак да жели додир.",
+            "Квоке су дивљи торбари којима треба безбедно природно станиште. Ако наиђете на једну, уживајте у тихом посматрању, задржите храну за себе и пустите је да сама бира куда ће."
+          ],
+          "facts": [
+            "Квоке су биљоједи.",
+            "Млада квока развија се у мајчиној торби."
+          ]
+        },
+        "hr": {
+          "title": "Kvoka",
+          "summary": "Mali australski valabi prijateljskog izraza lica.",
+          "story": [
+            "Na otocima i kopnu jugozapadne Australije mali valabi brsti lišće i travu. Usta mu izgledaju kao da se smiješi, ali to je oblik njegova lica, ne obećanje da želi dodir.",
+            "Kvokke su divlji tobolčari kojima treba sigurno prirodno stanište. Ako susretneš jednu, uživaj u tihom promatranju, zadrži hranu za sebe i pusti je da odabere kamo će."
+          ],
+          "facts": [
+            "Kvokke su biljojedi.",
+            "Mlada kvoka razvija se u majčinu tobolcu."
+          ]
         }
       }
     },
@@ -4890,6 +5178,30 @@ window.CFAAnimalStories = {
           "facts": [
             "এর সামনের প্রতিটি পায়ে তিনটি নখর থাকে।",
             "এটি জীবনের বেশিরভাগ সময় গাছে কাটায়।"
+          ]
+        },
+        "sr": {
+          "title": "Смеђогрли лењивац",
+          "summary": "Мирољубиви путник кроз крошње.",
+          "story": [
+            "Међу лишћем тропске америчке шуме лењивац се споро креће дуж гране. Закривљене канџе омогућавају му безбедно висење чак и док одмара.",
+            "Живот у крошњама погодује животињи која штеди енергију и једе лишће. Повезивање делова шуме помаже лењивцима да путују кроз дрвеће уместо преко опасног отвореног тла."
+          ],
+          "facts": [
+            "Има три канџе на сваком предњем стопалу.",
+            "Велики део живота проводи на дрвећу."
+          ]
+        },
+        "hr": {
+          "title": "Smeđogrli ljenjivac",
+          "summary": "Miran putnik kroz krošnje.",
+          "story": [
+            "Među lišćem tropske američke šume ljenjivac se polako kreće granom. Zakrivljene kandže omogućuju mu sigurno visjeti čak i dok odmara.",
+            "Život u krošnjama odgovara životinji koja štedi energiju i jede lišće. Povezivanje dijelova šume pomaže ljenjivcima putovati drvećem umjesto prelaziti opasno otvoreno tlo."
+          ],
+          "facts": [
+            "Ima tri kandže na svakom prednjem stopalu.",
+            "Velik dio života provodi na drveću."
           ]
         }
       }
@@ -5270,6 +5582,30 @@ window.CFAAnimalStories = {
             "এটি শিয়ালের সবচেয়ে ছোট প্রজাতি।",
             "কান শোনা ও ঠান্ডা হতে উভয় ক্ষেত্রেই সহায়ক।"
           ]
+        },
+        "sr": {
+          "title": "Фенек",
+          "summary": "Мала пустињска лисица необичних ушију.",
+          "story": [
+            "Док се пустиња хлади по заласку сунца, фенек напушта јазбину. Огромне уши помажу му да чује мале животиње и ослободи вишак топлоте, а крзно штити стопала на врелом песку.",
+            "Начин живота фенека савршено одговара сувим пределима Северне Африке. Пустиње нису празна места; живи су екосистеми који заслужују заштиту. Фенеци припадају одговарајућим дивљим стаништима, а не обичним домовима."
+          ],
+          "facts": [
+            "Најмања је врста лисице.",
+            "Уши помажу и при слуху и при хлађењу."
+          ]
+        },
+        "hr": {
+          "title": "Fenek",
+          "summary": "Mala pustinjska lisica s izvanrednim ušima.",
+          "story": [
+            "Dok se pustinja hladi nakon zalaska sunca, fenek napušta jazbinu. Goleme uši pomažu mu čuti male životinje i osloboditi višak topline, dok krzno štiti stopala na vrućem pijesku.",
+            "Način života feneka savršeno odgovara suhim krajolicima sjeverne Afrike. Pustinje nisu prazna mjesta; to su živi ekosustavi vrijedni zaštite. Feneci pripadaju odgovarajućim divljim staništima, a ne običnim domovima."
+          ],
+          "facts": [
+            "Najmanja je vrsta lisice.",
+            "Uši pomažu i pri slušanju i pri hlađenju."
+          ]
         }
       }
     },
@@ -5648,6 +5984,30 @@ window.CFAAnimalStories = {
           "facts": [
             "মূলত জলজ উদ্ভিদ খায়।",
             "শব্দ ও দেহভঙ্গির মাধ্যমে যোগাযোগ করতে পারে।"
+          ]
+        },
+        "sr": {
+          "title": "Црвенокљуни лабуд",
+          "summary": "Грациозан посетилац мирних вода.",
+          "story": [
+            "Бели лабуд клизи језерцетом, затим дугим вратом посеже под воду у потрази за биљкама. Упркос енглеском називу „неми“, може да сикће и гунђа.",
+            "Пар може саградити гнездо у трсци и бранити младунце. Држите пристојно растојање, не узнемиравајте гнездилишта и понесите отпад кући. Чисте воде погодују лабудовима и целој заједници живог света око њих."
+          ],
+          "facts": [
+            "Храни се углавном воденим биљем.",
+            "Комуницира звуковима и покретима тела."
+          ]
+        },
+        "hr": {
+          "title": "Crvenokljuni labud",
+          "summary": "Graciozan posjetitelj mirnih voda.",
+          "story": [
+            "Bijeli labud klizi preko jezerca, pa dugim vratom poseže pod vodu kako bi pronašao biljke. Unatoč engleskom nazivu „nijemi“, može siktati i ispuštati zvukove slične gunđanju.",
+            "Par može izgraditi gnijezdo među trskom i braniti mladunce. Drži obzirnu udaljenost, ne uznemiruj gnijezda i odnesi otpad kući. Čiste vode dobre su za labudove i cijelu životnu zajednicu oko njih."
+          ],
+          "facts": [
+            "Hrani se uglavnom vodenim biljem.",
+            "Komunicira zvukovima i pokretima tijela."
           ]
         }
       }
@@ -6028,6 +6388,30 @@ window.CFAAnimalStories = {
             "পুরুষের প্রজননকালীন পালক বিশেষ রঙিন।",
             "প্রায়ই গাছের কোটরে বাসা বাঁধে।"
           ]
+        },
+        "sr": {
+          "title": "Мандаринска патка",
+          "summary": "Водена птица у шареној природној свечаној одећи.",
+          "story": [
+            "Међу тихим шумским језерцима мужјак мандаринске патке показује живописно наранџасто и крем перје, док се женка стапа с околином блажим бојама.",
+            "Ове патке често се гнезде у дупљама, па је здраво дрвеће близу слатке воде нарочито драгоцено. Посматрајте их без јурњаве и пустите да језерца и дрвеће остану њихов дом."
+          ],
+          "facts": [
+            "Мужјак има посебно шарено свадбено перје.",
+            "Често се гнезди у дупљи дрвета."
+          ]
+        },
+        "hr": {
+          "title": "Mandarinska patka",
+          "summary": "Vodena ptica u šarenoj prirodnoj svečanoj odjeći.",
+          "story": [
+            "Među tihim šumskim jezercima mužjak mandarinske patke pokazuje živopisno narančasto i krem perje, dok se ženka stapa s okolinom blažim bojama.",
+            "Te se patke često gnijezde u dupljama stabala, pa su zdrava stabla kraj slatke vode osobito dragocjena. Promatraj ptice bez naganjanja i pusti da jezerca i stabla ostanu njihov dom."
+          ],
+          "facts": [
+            "Mužjak ima osobito šareno svadbeno perje.",
+            "Često se gnijezdi u duplji drveta."
+          ]
         }
       }
     },
@@ -6406,6 +6790,30 @@ window.CFAAnimalStories = {
           "facts": [
             "এর মাথায় স্বতন্ত্র নীল টুপির মতো পালক থাকে।",
             "প্রায়ই গাছের ফাঁক বা বাসার বাক্স ব্যবহার করে।"
+          ]
+        },
+        "sr": {
+          "title": "Плава сеница",
+          "summary": "Сићушна плаво-жута птица певачица у врту.",
+          "story": [
+            "На рубу крошње птичица са плавом капом и жутим грудима тражи храну. Вешто се креће танким гранама и у пролеће може скупљати маховину за гнездо скривено у дупљи.",
+            "Плаве сенице посећују вртове и шуме. Домаће биљке, дупље за гнежђење и чиста вода помажу птицама да нађу потребно. Слушајте тихо и уживајте у бројним гласовима здравог врта."
+          ],
+          "facts": [
+            "Има препознатљиву плаву капу.",
+            "Често користи дупље или кућице за гнежђење."
+          ]
+        },
+        "hr": {
+          "title": "Plavetna sjenica",
+          "summary": "Sićušna plavo-žuta ptica pjevica u vrtu.",
+          "story": [
+            "Na rubu krošnje ptičica s plavom kapom i žutim prsima traži hranu. Vješto se kreće tankim granama i u proljeće može skupljati mahovinu za gnijezdo skriveno u duplji.",
+            "Plavetne sjenice posjećuju vrtove i šume. Autohtone biljke, duplje za gniježđenje i čista voda pomažu pticama pronaći što im treba. Slušaj tiho i uživaj u brojnim glasovima zdravog vrta."
+          ],
+          "facts": [
+            "Ima prepoznatljivu plavu kapu.",
+            "Često koristi duplje ili kućice za gniježđenje."
           ]
         }
       }
