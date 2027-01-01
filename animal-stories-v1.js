@@ -967,6 +967,552 @@ window.CFAAnimalStories = {
         "family": "Phascolarctidae",
         "species": "Phascolarctos cinereus"
       }
+    },
+    {
+      "id": "animal-setonix-brachyurus",
+      "scientific": "Setonix brachyurus",
+      "category": "Mammals",
+      "icon": "🦘",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Diprotodontia",
+        "family": "Macropodidae",
+        "genus": "Setonix",
+        "species": "Setonix brachyurus"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Setonix_brachyurus_on_Rottnest_Island_1.jpg/960px-Setonix_brachyurus_on_Rottnest_Island_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Christophe95",
+        "provider": "Wikimedia",
+        "file": "Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+        "credit": "Christophe95 · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Australian Museum",
+          "url": "https://australian.museum/learn/animals/mammals/quokka/"
+        },
+        {
+          "label": "GBIF: Setonix brachyurus",
+          "url": "https://www.gbif.org/species/2440110"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Quokka moving and eating in the wild",
+          "url": "https://commons.wikimedia.org/wiki/File:Quokka_I_gnangarra_100121.webm",
+          "source": "Wikimedia Commons / Gnangarra"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Quokka",
+          "summary": "A small Australian wallaby with a friendly-looking face.",
+          "story": [
+            "On the islands and mainland of southwestern Australia, a little wallaby browses on leaves and grasses. Its mouth can look as if it is smiling, but this is the shape of its face, not a promise that it wants to be touched.",
+            "Quokkas are wild marsupials that need safe natural habitat. If you meet one, enjoy watching it quietly, keep food to yourself and let it choose where to go."
+          ],
+          "facts": [
+            "Quokkas are herbivores.",
+            "A young quokka develops in its mother's pouch."
+          ]
+        },
+        "uk": {
+          "title": "Квока",
+          "summary": "Маленький австралійський валабі з привітною мордочкою.",
+          "story": [
+            "На островах і материку південно-західної Австралії маленький валабі об’їдає листя й трави. Здається, ніби він усміхається, але це особливість будови мордочки, а не бажання, щоб його торкалися.",
+            "Квоки — дикі сумчасті, яким потрібне безпечне природне середовище. Якщо зустрінеш квоку, спостерігай тихо, не годуй її своєю їжею й дозволь їй самій вирішувати, куди йти."
+          ],
+          "facts": [
+            "Квоки рослиноїдні.",
+            "Дитинча розвивається в сумці матері."
+          ]
+        },
+        "ru": {
+          "title": "Квокка",
+          "summary": "Маленький австралийский валлаби с приветливой мордочкой.",
+          "story": [
+            "На островах и материке юго-западной Австралии маленький валлаби ест листья и травы. Кажется, будто он улыбается, но это особенность строения мордочки, а не желание, чтобы его трогали.",
+            "Квокки — дикие сумчатые, которым нужна безопасная природная среда. Если встретишь квокку, наблюдай тихо, не корми её своей едой и дай ей самой решать, куда идти."
+          ],
+          "facts": [
+            "Квокки растительноядны.",
+            "Детёныш развивается в сумке матери."
+          ]
+        },
+        "pl": {
+          "title": "Kuoka krótkoogonowa",
+          "summary": "Mały australijski walabia o sympatycznym pyszczku.",
+          "story": [
+            "Na wyspach i lądzie południowo-zachodniej Australii mały walabia zjada liście i trawy. Wygląda, jakby się uśmiechał, ale to kształt pyszczka, a nie zaproszenie do dotykania.",
+            "Kuoki to dzikie torbacze potrzebujące bezpiecznych siedlisk. Jeśli ją spotkasz, obserwuj spokojnie, nie podawaj ludzkiego jedzenia i pozwól zwierzęciu samodzielnie wybrać drogę."
+          ],
+          "facts": [
+            "Kuoki są roślinożerne.",
+            "Młode rozwija się w torbie matki."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-bradypus-variegatus",
+      "scientific": "Bradypus variegatus",
+      "category": "Mammals",
+      "icon": "🦥",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Pilosa",
+        "family": "Bradypodidae",
+        "genus": "Bradypus",
+        "species": "Bradypus variegatus"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/960px-Bicho-pregui%C3%A7a_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Daniella Maraschiello",
+        "provider": "Wikimedia",
+        "file": "Bicho-preguiça_3.jpg",
+        "credit": "Daniella Maraschiello · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Bradypus_variegatus/"
+        },
+        {
+          "label": "GBIF: Bradypus variegatus",
+          "url": "https://www.gbif.org/species/2436353"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Slow Down With Sloths",
+          "url": "https://www.youtube.com/watch?v=jOs-A904ZaA",
+          "source": "BBC Earth"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Brown-throated sloth",
+          "summary": "A peaceful traveller through the treetops.",
+          "story": [
+            "Among the leaves of a tropical American forest, a sloth moves slowly along a branch. Its curved claws allow it to remain securely suspended, even while resting.",
+            "Life in the canopy is suited to an animal that conserves energy and eats leaves. Connecting forest patches helps sloths travel through the trees rather than crossing dangerous open ground."
+          ],
+          "facts": [
+            "It has three claws on each forefoot.",
+            "It spends much of its life in trees."
+          ]
+        },
+        "uk": {
+          "title": "Бурогорлий лінивець",
+          "summary": "Спокійний мандрівник кронами дерев.",
+          "story": [
+            "Серед листя тропічного лісу Америки лінивець повільно рухається гілкою. Вигнуті кігті дають йому змогу надійно висіти навіть під час відпочинку.",
+            "Життя в кронах підходить тварині, яка економить енергію й живиться листям. Сполучення лісових ділянок допомагає лінивцям мандрувати деревами, не перетинаючи небезпечні відкриті території."
+          ],
+          "facts": [
+            "На передніх лапах має по три кігті.",
+            "Значну частину життя проводить на деревах."
+          ]
+        },
+        "ru": {
+          "title": "Бурогорлый ленивец",
+          "summary": "Спокойный путешественник среди крон деревьев.",
+          "story": [
+            "Среди листвы тропического леса Америки ленивец медленно передвигается по ветке. Изогнутые когти позволяют ему надёжно висеть даже во время отдыха.",
+            "Жизнь в кронах подходит животному, которое экономит энергию и питается листьями. Соединение лесных участков помогает ленивцам путешествовать по деревьям, не пересекая опасные открытые пространства."
+          ],
+          "facts": [
+            "На передних лапах по три когтя.",
+            "Большую часть жизни проводит на деревьях."
+          ]
+        },
+        "pl": {
+          "title": "Leniwiec pstry",
+          "summary": "Spokojny wędrowiec w koronach drzew.",
+          "story": [
+            "Wśród liści amerykańskiego lasu tropikalnego leniwiec powoli przemieszcza się po gałęzi. Zakrzywione pazury pozwalają mu bezpiecznie zwisać nawet podczas odpoczynku.",
+            "Życie w koronach pasuje do zwierzęcia oszczędzającego energię i żywiącego się liśćmi. Łączenie fragmentów lasu pomaga leniwcom podróżować po drzewach zamiast przekraczać niebezpieczne otwarte tereny."
+          ],
+          "facts": [
+            "Na przednich kończynach ma po trzy pazury.",
+            "Większość życia spędza na drzewach."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-vulpes-zerda",
+      "scientific": "Vulpes zerda",
+      "category": "Mammals",
+      "icon": "🦊",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Canidae",
+        "genus": "Vulpes",
+        "species": "Vulpes zerda"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fennec_Fox_Vulpes_zerda.jpg/960px-Fennec_Fox_Vulpes_zerda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Drew Avery",
+        "provider": "Wikimedia",
+        "file": "Fennec_Fox_Vulpes_zerda.jpg",
+        "credit": "Drew Avery · CC BY 2.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Smithsonian National Zoo",
+          "url": "https://nationalzoo.si.edu/animals/fennec-fox"
+        },
+        {
+          "label": "GBIF: Vulpes zerda",
+          "url": "https://www.gbif.org/species/5219310"
+        }
+      ],
+      "videos": [
+        {
+          "title": "How to care for fennec foxes",
+          "url": "https://www.nationalzoo.si.edu/animals/news/how-care-fennec-foxes",
+          "source": "Smithsonian National Zoo"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Fennec fox",
+          "summary": "A small desert fox with remarkable ears.",
+          "story": [
+            "As the desert cools after sunset, a fennec fox leaves its burrow. Its enormous ears help it hear small animals and release excess heat, while fur protects its feet on hot sand.",
+            "The fennec's way of life is perfectly suited to North African dry landscapes. Deserts are not empty places; they are living ecosystems deserving protection. Fennecs belong in suitable wild habitats, not in ordinary homes."
+          ],
+          "facts": [
+            "It is the smallest fox species.",
+            "Its ears assist both hearing and cooling."
+          ]
+        },
+        "uk": {
+          "title": "Фенек",
+          "summary": "Маленька пустельна лисиця з дивовижними вухами.",
+          "story": [
+            "Коли пустеля холоне після заходу сонця, фенек виходить із нори. Величезні вуха допомагають чути дрібних тварин і віддавати зайве тепло, а хутро захищає лапи від гарячого піску.",
+            "Спосіб життя фенека чудово пристосований до посушливих ландшафтів Північної Африки. Пустелі не порожні: це живі екосистеми, які заслуговують захисту. Фенеки мають жити у придатному природному середовищі, а не у звичайних оселях."
+          ],
+          "facts": [
+            "Це найменший вид лисиць.",
+            "Вуха допомагають чути й охолоджуватися."
+          ]
+        },
+        "ru": {
+          "title": "Фенек",
+          "summary": "Маленькая пустынная лисица с удивительными ушами.",
+          "story": [
+            "Когда пустыня остывает после заката, фенек выходит из норы. Огромные уши помогают слышать мелких животных и отдавать лишнее тепло, а шерсть защищает лапы от горячего песка.",
+            "Образ жизни фенека прекрасно приспособлен к засушливым ландшафтам Северной Африки. Пустыни не пусты: это живые экосистемы, заслуживающие защиты. Фенеки должны жить в подходящей природной среде, а не в обычных домах."
+          ],
+          "facts": [
+            "Это самый маленький вид лисиц.",
+            "Уши помогают слышать и охлаждаться."
+          ]
+        },
+        "pl": {
+          "title": "Fenek pustynny",
+          "summary": "Mały pustynny lis o niezwykłych uszach.",
+          "story": [
+            "Gdy po zachodzie słońca pustynia stygnie, fenek wychodzi z nory. Ogromne uszy pomagają mu słyszeć małe zwierzęta i oddawać nadmiar ciepła, a futro chroni łapy przed gorącym piaskiem.",
+            "Tryb życia fenka doskonale pasuje do suchych krajobrazów Afryki Północnej. Pustynie nie są puste: to żywe ekosystemy warte ochrony. Fenki potrzebują odpowiednich dzikich siedlisk, a nie zwykłych domów."
+          ],
+          "facts": [
+            "Jest najmniejszym gatunkiem lisa.",
+            "Uszy pomagają słyszeć i chłodzić ciało."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-cygnus-olor",
+      "scientific": "Cygnus olor",
+      "category": "Birds",
+      "icon": "🦢",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "genus": "Cygnus",
+        "species": "Cygnus olor"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CygneVaires.jpg/960px-CygneVaires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Sanchezn",
+        "provider": "Wikimedia",
+        "file": "CygneVaires.jpg",
+        "credit": "Sanchezn · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "RSPB",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/mute-swan/"
+        },
+        {
+          "label": "GBIF: Cygnus olor",
+          "url": "https://www.gbif.org/species/2498343"
+        }
+      ],
+      "videos": [
+        {
+          "title": "A mute swan in Prague",
+          "url": "https://commons.wikimedia.org/wiki/File:Mute_Swan_in_Prague.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Mute swan",
+          "summary": "A graceful visitor to peaceful waterways.",
+          "story": [
+            "A white swan glides across a pond, then reaches its long neck beneath the water to find plants. Despite its name, it can make hissing and grunting sounds.",
+            "A pair may build a nest among reeds and defend the young. Keep a respectful distance, leave nesting sites undisturbed and take rubbish home. Clean waterways are good for swans and the whole community of life around them."
+          ],
+          "facts": [
+            "It feeds mainly on aquatic vegetation.",
+            "It can communicate with sounds and body movements."
+          ]
+        },
+        "uk": {
+          "title": "Лебідь-шипун",
+          "summary": "Граційний гість спокійних водойм.",
+          "story": [
+            "Білий лебідь ковзає ставком, а потім занурює довгу шию під воду, щоб знайти рослини. Попри назву, він може шипіти й видавати інші звуки.",
+            "Пара може будувати гніздо серед очерету й захищати пташенят. Тримай поважну відстань, не турбуй місця гніздування й забирай сміття додому. Чисті водойми корисні для лебедів і всього живого навколо."
+          ],
+          "facts": [
+            "Живиться переважно водною рослинністю.",
+            "Спілкується звуками й рухами тіла."
+          ]
+        },
+        "ru": {
+          "title": "Лебедь-шипун",
+          "summary": "Грациозный гость спокойных водоёмов.",
+          "story": [
+            "Белый лебедь скользит по пруду, а затем опускает длинную шею под воду, чтобы найти растения. Несмотря на название, он может шипеть и издавать другие звуки.",
+            "Пара может строить гнездо среди камышей и защищать птенцов. Сохраняй безопасную дистанцию, не тревожь места гнездования и забирай мусор домой. Чистые водоёмы полезны лебедям и всему живому вокруг."
+          ],
+          "facts": [
+            "Питается главным образом водной растительностью.",
+            "Общается звуками и движениями тела."
+          ]
+        },
+        "pl": {
+          "title": "Łabędź niemy",
+          "summary": "Pełen gracji gość spokojnych wód.",
+          "story": [
+            "Biały łabędź płynie po stawie, a następnie zanurza długą szyję, by znaleźć rośliny. Mimo nazwy potrafi syczeć i wydawać inne dźwięki.",
+            "Para może budować gniazdo w trzcinach i bronić piskląt. Zachowaj bezpieczny dystans, nie niepokój ptaków przy gnieździe i zabieraj śmieci ze sobą. Czyste wody służą łabędziom i całemu otaczającemu życiu."
+          ],
+          "facts": [
+            "Żywi się głównie roślinnością wodną.",
+            "Porozumiewa się dźwiękami i ruchami ciała."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-aix-galericulata",
+      "scientific": "Aix galericulata",
+      "category": "Birds",
+      "icon": "🦆",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "genus": "Aix",
+        "species": "Aix galericulata"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pair_of_mandarin_ducks.jpg/960px-Pair_of_mandarin_ducks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Pair_of_mandarin_ducks.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Francis C. Franklin",
+        "provider": "Wikimedia",
+        "file": "Pair_of_mandarin_ducks.jpg",
+        "credit": "Francis C. Franklin · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Aix_galericulata/"
+        },
+        {
+          "label": "GBIF: Aix galericulata",
+          "url": "https://www.gbif.org/species/2498388"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Two mandarin ducks playing together",
+          "url": "https://commons.wikimedia.org/wiki/File:Male_and_female_mandarin_ducks_playing_together.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Mandarin duck",
+          "summary": "A waterbird wearing nature's colourful festival clothes.",
+          "story": [
+            "Among quiet wooded ponds, the male mandarin duck displays vivid orange and cream plumage, while the female blends into the surroundings with softer colours.",
+            "These ducks often nest in tree cavities, so healthy trees near fresh water are especially valuable. Observe the birds without chasing them, and let the ponds and trees remain their home."
+          ],
+          "facts": [
+            "The male has especially colourful breeding plumage.",
+            "It often nests in a tree hollow."
+          ]
+        },
+        "uk": {
+          "title": "Качка-мандаринка",
+          "summary": "Водоплавний птах у барвистому святковому вбранні.",
+          "story": [
+            "На тихих лісових ставках самець мандаринки демонструє яскраве оранжеве й кремове оперення, а самка з м’якшими кольорами легко зливається з оточенням.",
+            "Ці качки часто гніздяться в дуплах, тому здорові дерева поруч із прісною водою особливо цінні. Спостерігай за птахами, не переслідуючи їх, і дозволь ставкам та деревам залишатися їхньою домівкою."
+          ],
+          "facts": [
+            "У самця особливо барвисте шлюбне оперення.",
+            "Часто гніздиться в дуплі дерева."
+          ]
+        },
+        "ru": {
+          "title": "Утка-мандаринка",
+          "summary": "Водоплавающая птица в ярком праздничном наряде.",
+          "story": [
+            "На тихих лесных прудах самец мандаринки демонстрирует яркое оранжевое и кремовое оперение, а самка с более мягкой окраской легко сливается с окружением.",
+            "Эти утки часто гнездятся в дуплах, поэтому здоровые деревья рядом с пресной водой особенно ценны. Наблюдай за птицами, не преследуя их, и позволь прудам и деревьям оставаться их домом."
+          ],
+          "facts": [
+            "У самца особенно яркое брачное оперение.",
+            "Часто гнездится в дупле дерева."
+          ]
+        },
+        "pl": {
+          "title": "Mandarynka",
+          "summary": "Ptak wodny w barwnym, odświętnym stroju.",
+          "story": [
+            "Na spokojnych leśnych stawach samiec mandarynki prezentuje jaskrawe pomarańczowe i kremowe upierzenie, a samica o delikatniejszych kolorach łatwo wtapia się w otoczenie.",
+            "Kaczki te często gniazdują w dziuplach, dlatego zdrowe drzewa przy słodkiej wodzie są szczególnie cenne. Obserwuj ptaki bez gonienia ich i pozwól stawom oraz drzewom pozostać ich domem."
+          ],
+          "facts": [
+            "Samiec ma szczególnie barwne upierzenie godowe.",
+            "Często gniazduje w dziupli drzewa."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-cyanistes-caeruleus",
+      "scientific": "Cyanistes caeruleus",
+      "category": "Birds",
+      "icon": "🐦",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Paridae",
+        "genus": "Cyanistes",
+        "species": "Cyanistes caeruleus"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Eurasian_blue_tit_Lancashire.jpg/960px-Eurasian_blue_tit_Lancashire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_Lancashire.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Francis Franklin",
+        "provider": "Wikimedia",
+        "file": "Eurasian_blue_tit_Lancashire.jpg",
+        "credit": "Francis Franklin · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "RSPB",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blue-tit"
+        },
+        {
+          "label": "GBIF: Cyanistes caeruleus",
+          "url": "https://www.gbif.org/species/2487879"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Eurasian blue tit singing",
+          "url": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_sings_-_01.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Eurasian blue tit",
+          "summary": "A tiny blue-and-yellow songbird in the garden.",
+          "story": [
+            "At the edge of a tree, a small bird with a blue cap and yellow chest searches for food. It moves expertly along fine branches and, in spring, may collect moss for a nest hidden in a cavity.",
+            "Blue tits visit gardens as well as woodland. Native plants, nesting cavities and clean water can help birds find what they need. Listen quietly and enjoy the many voices of a healthy garden."
+          ],
+          "facts": [
+            "It has a distinctive blue cap.",
+            "It often uses holes in trees or nest boxes."
+          ]
+        },
+        "uk": {
+          "title": "Синиця блакитна",
+          "summary": "Маленька синьо-жовта співачка саду.",
+          "story": [
+            "На краю дерева маленька пташка з блакитною шапочкою й жовтими грудками шукає їжу. Вона вправно пересувається тонкими гілками, а навесні може збирати мох для гнізда в дуплі.",
+            "Блакитні синиці відвідують сади й ліси. Місцеві рослини, порожнини для гніздування й чиста вода допомагають птахам знаходити необхідне. Прислухайся тихо й насолоджуйся багатьма голосами здорового саду."
+          ],
+          "facts": [
+            "Має характерну блакитну шапочку.",
+            "Часто використовує дупла або гніздівлі."
+          ]
+        },
+        "ru": {
+          "title": "Лазоревка",
+          "summary": "Маленькая сине-жёлтая певунья сада.",
+          "story": [
+            "На краю дерева маленькая птичка с голубой шапочкой и жёлтой грудкой ищет пищу. Она ловко передвигается по тонким веткам, а весной может собирать мох для гнезда в дупле.",
+            "Лазоревки посещают сады и леса. Местные растения, полости для гнездования и чистая вода помогают птицам находить необходимое. Прислушайся тихо и наслаждайся многочисленными голосами здорового сада."
+          ],
+          "facts": [
+            "Имеет характерную голубую шапочку.",
+            "Часто использует дупла или гнездовые домики."
+          ]
+        },
+        "pl": {
+          "title": "Modraszka zwyczajna",
+          "summary": "Mała niebiesko-żółta śpiewaczka ogrodu.",
+          "story": [
+            "Na skraju drzewa mały ptak z niebieską czapeczką i żółtą piersią szuka pokarmu. Zręcznie porusza się po cienkich gałęziach, a wiosną może zbierać mech do gniazda ukrytego w dziupli.",
+            "Modraszki odwiedzają ogrody i lasy. Rodzime rośliny, miejsca do gniazdowania i czysta woda pomagają ptakom znaleźć to, czego potrzebują. Posłuchaj w ciszy wielu głosów zdrowego ogrodu."
+          ],
+          "facts": [
+            "Ma charakterystyczną niebieską czapeczkę.",
+            "Często korzysta z dziupli i budek lęgowych."
+          ]
+        }
+      }
     }
   ]
 };
