@@ -1,0 +1,1189 @@
+/* Light of the Sun — Charity for Animals: additional original stories, first four priority languages; all photos have documented reusable licenses. */
+window.CFAAnimalStories2 = {
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "animal-erinaceus-europaeus",
+      "scientific": "Erinaceus europaeus",
+      "category": "Mammals",
+      "icon": "🦔",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Erinaceomorpha",
+        "family": "Erinaceidae",
+        "genus": "Erinaceus",
+        "species": "Erinaceus europaeus"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Erinaceus_europaeus_LC0119.jpg/960px-Erinaceus_europaeus_LC0119.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "author": "Jörg Hempel",
+        "provider": "Wikimedia",
+        "file": "Erinaceus_europaeus_LC0119.jpg",
+        "credit": "Jörg Hempel · CC BY-SA 2.0 de · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "British Hedgehog Preservation Society",
+          "url": "https://www.britishhedgehogs.org.uk/the-basic-facts-2/"
+        },
+        {
+          "label": "GBIF: Erinaceus europaeus",
+          "url": "https://www.gbif.org/species/5219616"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Young hedgehog on a meadow",
+          "url": "https://commons.wikimedia.org/wiki/File:Young_Europan_Hedgehog.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "European hedgehog",
+          "summary": "A quiet little visitor of gardens at night.",
+          "story": [
+            "At dusk a small hedgehog explores fallen leaves in search of invertebrates. When frightened, it can curl into a ball, exposing its protective spines.",
+            "A garden with connected green spaces, leaf piles and safe passages can help hedgehogs travel. Avoid disturbing them, and contact a wildlife rescue service if one is injured."
+          ],
+          "facts": [
+            "Its spines are modified hairs.",
+            "It is mostly active at night."
+          ]
+        },
+        "uk": {
+          "title": "Їжак європейський",
+          "summary": "Тихий маленький нічний гість садів.",
+          "story": [
+            "У сутінках маленький їжак досліджує опале листя в пошуках безхребетних. Наляканий, він може згорнутися в клубок, виставивши захисні голки.",
+            "Сад зі сполученими зеленими ділянками, купками листя й безпечними проходами допомагає їжакам мандрувати. Не турбуй їх, а якщо знайдеш пораненого — звернися до служби порятунку дикої природи."
+          ],
+          "facts": [
+            "Голки є видозміненими волосками.",
+            "Активний переважно вночі."
+          ]
+        },
+        "ru": {
+          "title": "Европейский ёж",
+          "summary": "Тихий маленький ночной гость садов.",
+          "story": [
+            "В сумерках маленький ёж исследует опавшие листья в поисках беспозвоночных. Испугавшись, он может свернуться в клубок, выставив защитные иголки.",
+            "Сад со связанными зелёными участками, кучками листьев и безопасными проходами помогает ежам путешествовать. Не тревожь их, а если найдёшь раненого, обратись в службу спасения диких животных."
+          ],
+          "facts": [
+            "Иголки — это видоизменённые волоски.",
+            "Активен главным образом ночью."
+          ]
+        },
+        "pl": {
+          "title": "Jeż zachodni",
+          "summary": "Cichy mały nocny gość ogrodów.",
+          "story": [
+            "O zmierzchu mały jeż przeszukuje opadłe liście, szukając bezkręgowców. Przestraszony potrafi zwinąć się w kulkę i wystawić ochronne kolce.",
+            "Ogród z połączonymi terenami zielonymi, stosami liści i bezpiecznymi przejściami pomaga jeżom wędrować. Nie płosz ich, a jeśli znajdziesz rannego, skontaktuj się z ośrodkiem pomocy dzikim zwierzętom."
+          ],
+          "facts": [
+            "Kolce są zmodyfikowanymi włosami.",
+            "Jest aktywny głównie nocą."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-dacelo-novaeguineae",
+      "scientific": "Dacelo novaeguineae",
+      "category": "Birds",
+      "icon": "🐦",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Coraciiformes",
+        "family": "Alcedinidae",
+        "genus": "Dacelo",
+        "species": "Dacelo novaeguineae"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Laughing_Kookaburra_1.jpg/960px-Laughing_Kookaburra_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Photo by: Paulweberphoto - paulweberphoto.com",
+        "provider": "Wikimedia",
+        "file": "Laughing_Kookaburra_1.jpg",
+        "credit": "Photo by: Paulweberphoto - paulweberphoto.com · CC BY 4.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Australian Museum",
+          "url": "https://australian.museum/learn/animals/birds/laughing-kookaburra/"
+        },
+        {
+          "label": "GBIF: Dacelo novaeguineae",
+          "url": "https://www.gbif.org/species/2475648"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Laughing kookaburra in Sydney",
+          "url": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_Sydney_2023.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Laughing kookaburra",
+          "summary": "The bird whose call sounds like laughter.",
+          "story": [
+            "At dawn in an Australian woodland, a loud call resembling laughter travels between trees. It belongs to a kookaburra, a large member of the kingfisher family.",
+            "Kookaburras can nest in tree hollows, and older offspring sometimes help raise the next brood. Preserving mature trees gives these remarkable birds homes and gathering places."
+          ],
+          "facts": [
+            "Its famous call resembles human laughter.",
+            "It may breed with help from older offspring."
+          ]
+        },
+        "uk": {
+          "title": "Кукабара велика",
+          "summary": "Птах, чий голос нагадує сміх.",
+          "story": [
+            "На світанку в австралійському лісі між деревами лунає гучний крик, схожий на сміх. Це кукабара — великий представник родини рибалочкових.",
+            "Кукабари можуть гніздитися в дуплах, а старші пташенята іноді допомагають вирощувати наступне потомство. Збереження старих дерев дає цим дивовижним птахам домівки й місця для зустрічей."
+          ],
+          "facts": [
+            "Її відомий крик схожий на людський сміх.",
+            "Старші нащадки можуть допомагати під час розмноження."
+          ]
+        },
+        "ru": {
+          "title": "Большая кукабарра",
+          "summary": "Птица, чей голос напоминает смех.",
+          "story": [
+            "На рассвете в австралийском лесу между деревьями раздаётся громкий крик, похожий на смех. Это кукабарра — крупный представитель семейства зимородковых.",
+            "Кукабарры могут гнездиться в дуплах, а старшие птенцы иногда помогают растить следующее потомство. Сохранение старых деревьев даёт этим удивительным птицам жилища и места встреч."
+          ],
+          "facts": [
+            "Её знаменитый крик похож на смех человека.",
+            "Старшие потомки могут помогать в размножении."
+          ]
+        },
+        "pl": {
+          "title": "Kukabura chichotliwa",
+          "summary": "Ptak, którego głos przypomina śmiech.",
+          "story": [
+            "O świcie w australijskim lesie między drzewami niesie się głośny odgłos przypominający śmiech. To kukabura, duży przedstawiciel rodziny zimorodkowatych.",
+            "Kukabury mogą gniazdować w dziuplach, a starsze potomstwo czasem pomaga wychowywać kolejne młode. Zachowanie dojrzałych drzew daje tym niezwykłym ptakom domy i miejsca spotkań."
+          ],
+          "facts": [
+            "Jej znany głos przypomina ludzki śmiech.",
+            "Starsze potomstwo może pomagać w lęgach."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-erithacus-rubecula",
+      "scientific": "Erithacus rubecula",
+      "category": "Birds",
+      "icon": "🐦",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "genus": "Erithacus",
+        "species": "Erithacus rubecula"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/960px-Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Francis C. Franklin",
+        "provider": "Wikimedia",
+        "file": "Erithacus_rubecula_with_cocked_head.jpg",
+        "credit": "Francis C. Franklin · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "RSPB",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/robin"
+        },
+        {
+          "label": "GBIF: Erithacus rubecula",
+          "url": "https://www.gbif.org/species/2492462"
+        }
+      ],
+      "videos": [
+        {
+          "title": "European robin singing in reeds",
+          "url": "https://commons.wikimedia.org/wiki/File:European_robin_singing_in_reeds_01.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "European robin",
+          "summary": "A small singer with an orange-red breast.",
+          "story": [
+            "A little robin sits on a branch, singing across the garden. It explores the soil and leaf litter for worms and insects, and its bright breast makes it easy to recognise.",
+            "Young robins do not yet have the orange-red breast. Leave hedges and sheltered corners intact in the breeding season, so the birds can nest undisturbed."
+          ],
+          "facts": [
+            "Adults have a distinctive orange-red breast.",
+            "Juveniles have mottled brown plumage."
+          ]
+        },
+        "uk": {
+          "title": "Вільшанка",
+          "summary": "Маленька співачка з оранжево-червоними грудками.",
+          "story": [
+            "Маленька вільшанка сидить на гілці й співає над садом. Вона шукає черв’яків та комах у ґрунті й листі, а яскраві грудки допомагають легко її впізнати.",
+            "У молодих птахів ще немає оранжево-червоних грудок. Залишай живоплоти й затишні куточки недоторканими в період розмноження, щоб пташки спокійно гніздилися."
+          ],
+          "facts": [
+            "У дорослих оранжево-червоні грудки.",
+            "Молоді птахи мають плямисте коричневе оперення."
+          ]
+        },
+        "ru": {
+          "title": "Зарянка",
+          "summary": "Маленькая певунья с оранжево-красной грудкой.",
+          "story": [
+            "Маленькая зарянка сидит на ветке и поёт над садом. Она ищет червей и насекомых в почве и листве, а яркая грудка помогает легко её узнать.",
+            "У молодых птиц ещё нет оранжево-красной грудки. Оставляй живые изгороди и укромные места нетронутыми в сезон размножения, чтобы птицы спокойно гнездились."
+          ],
+          "facts": [
+            "У взрослых птиц оранжево-красная грудка.",
+            "Молодые имеют пёстрое коричневое оперение."
+          ]
+        },
+        "pl": {
+          "title": "Rudzik",
+          "summary": "Mały śpiewak o pomarańczowoczerwonej piersi.",
+          "story": [
+            "Mały rudzik siada na gałęzi i śpiewa nad ogrodem. Szuka dżdżownic i owadów w ziemi i liściach, a barwna pierś ułatwia jego rozpoznanie.",
+            "Młode ptaki nie mają jeszcze pomarańczowoczerwonej piersi. W sezonie lęgowym pozostaw żywopłoty i osłonięte zakątki w spokoju, by ptaki mogły bez przeszkód zakładać gniazda."
+          ],
+          "facts": [
+            "Dorosłe ptaki mają pomarańczowoczerwoną pierś.",
+            "Młode mają plamiste brązowe upierzenie."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-turdus-merula",
+      "scientific": "Turdus merula",
+      "category": "Birds",
+      "icon": "🐦",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Turdidae",
+        "genus": "Turdus",
+        "species": "Turdus merula"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Common_Blackbird.jpg/960px-Common_Blackbird.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_Blackbird.jpg",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "author": "Andreas Trepte",
+        "provider": "Wikimedia",
+        "file": "Common_Blackbird.jpg",
+        "credit": "Andreas Trepte · CC BY-SA 2.5 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "RSPB",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird/"
+        },
+        {
+          "label": "GBIF: Turdus merula",
+          "url": "https://www.gbif.org/species/2490719"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Common blackbird singing",
+          "url": "https://commons.wikimedia.org/wiki/File:Turdus_merula_singing.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Common blackbird",
+          "summary": "A familiar melodious voice of the evening.",
+          "story": [
+            "A blackbird hops through fallen leaves, searching for insects and worms. As twilight approaches, a male may sing from a high perch with a rich, flowing series of phrases.",
+            "Blackbirds also eat fruit and visit parks, gardens and woodland edges. Dense hedges and fruit-bearing native shrubs provide shelter and food."
+          ],
+          "facts": [
+            "Adult males are generally black with a yellow-orange bill.",
+            "Females are generally brown."
+          ]
+        },
+        "uk": {
+          "title": "Дрізд чорний",
+          "summary": "Знайомий мелодійний голос вечора.",
+          "story": [
+            "Чорний дрізд стрибає серед опалого листя, шукаючи комах і черв’яків. З наближенням сутінків самець може співати на високій гілці, видаючи плавні мелодійні фрази.",
+            "Дрозди їдять також плоди й відвідують парки, сади та узлісся. Густі живоплоти й місцеві плодові кущі дають їм укриття та їжу."
+          ],
+          "facts": [
+            "Дорослі самці зазвичай чорні з жовто-оранжевим дзьобом.",
+            "Самки зазвичай коричневі."
+          ]
+        },
+        "ru": {
+          "title": "Чёрный дрозд",
+          "summary": "Знакомый мелодичный голос вечера.",
+          "story": [
+            "Чёрный дрозд скачет среди опавшей листвы, ищет насекомых и червей. С приближением сумерек самец может петь с высокой ветки, выводя плавные мелодичные фразы.",
+            "Дрозды также едят плоды и посещают парки, сады и опушки леса. Густые живые изгороди и местные плодовые кустарники дают им укрытие и пищу."
+          ],
+          "facts": [
+            "Взрослые самцы обычно чёрные с жёлто-оранжевым клювом.",
+            "Самки обычно коричневые."
+          ]
+        },
+        "pl": {
+          "title": "Kos zwyczajny",
+          "summary": "Znajomy melodyjny głos wieczoru.",
+          "story": [
+            "Kos skacze po opadłych liściach, szukając owadów i dżdżownic. O zmierzchu samiec może śpiewać z wysokiej gałęzi, wydając płynne, melodyjne frazy.",
+            "Kosy jedzą także owoce i odwiedzają parki, ogrody oraz skraje lasów. Gęste żywopłoty i rodzime krzewy owocujące zapewniają schronienie oraz pokarm."
+          ],
+          "facts": [
+            "Dorosłe samce są na ogół czarne z żółtopomarańczowym dziobem.",
+            "Samice są zazwyczaj brązowe."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-archilochus-colubris",
+      "scientific": "Archilochus colubris",
+      "category": "Birds",
+      "icon": "🐦",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Apodiformes",
+        "family": "Trochilidae",
+        "genus": "Archilochus",
+        "species": "Archilochus colubris"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Archilochus_colubris_-flying_-male-8.jpg/960px-Archilochus_colubris_-flying_-male-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Archilochus_colubris_-flying_-male-8.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "jeffreyw",
+        "provider": "Wikimedia",
+        "file": "Archilochus_colubris_-flying_-male-8.jpg",
+        "credit": "jeffreyw · CC BY 2.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Cornell Lab of Ornithology",
+          "url": "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/lifehistory"
+        },
+        {
+          "label": "GBIF: Archilochus colubris",
+          "url": "https://www.gbif.org/species/5228514"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Ruby-throated hummingbird feeding in slow motion",
+          "url": "https://commons.wikimedia.org/wiki/File:Ruby_Throated_Hummingbirds_in_Slow_Motion.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Ruby-throated hummingbird",
+          "summary": "A tiny bird with wings that seem to disappear.",
+          "story": [
+            "Near a tubular flower, a hummingbird stops in midair and drinks nectar. Its rapid wings allow it to hover and even move backwards with remarkable precision.",
+            "It also catches small insects. A garden full of native flowering plants can provide food along its journey. Admire this unusual flyer without disturbing it."
+          ],
+          "facts": [
+            "Males have an iridescent ruby throat.",
+            "It can hover and fly backwards."
+          ]
+        },
+        "uk": {
+          "title": "Колібрі рубіновогорлий",
+          "summary": "Крихітна пташка, крила якої майже зникають.",
+          "story": [
+            "Біля трубчастої квітки колібрі зависає в повітрі й п’є нектар. Швидкі рухи крил дають йому змогу зависати й навіть рухатися назад із дивовижною точністю.",
+            "Він також ловить дрібних комах. Сад із місцевими квітковими рослинами може дати йому їжу під час мандрівки. Милуйся незвичайним льотчиком, не турбуючи його."
+          ],
+          "facts": [
+            "Самці мають райдужне рубінове горло.",
+            "Може зависати й летіти назад."
+          ]
+        },
+        "ru": {
+          "title": "Рубиновогорлый колибри",
+          "summary": "Крошечная птица, крылья которой почти исчезают.",
+          "story": [
+            "У трубчатого цветка колибри зависает в воздухе и пьёт нектар. Быстрые взмахи позволяют ему зависать и даже двигаться назад с удивительной точностью.",
+            "Он также ловит мелких насекомых. Сад с местными цветущими растениями может дать ему пищу во время путешествия. Любуйся необычным летуном, не тревожа его."
+          ],
+          "facts": [
+            "У самцов переливчатое рубиновое горло.",
+            "Может зависать и летать назад."
+          ]
+        },
+        "pl": {
+          "title": "Koliberek rubinobrody",
+          "summary": "Maleńki ptak, którego skrzydła zdają się znikać.",
+          "story": [
+            "Przy rurkowatym kwiecie koliberek zatrzymuje się w powietrzu i pije nektar. Szybkie ruchy skrzydeł pozwalają mu zawisać i nawet cofać się z niezwykłą precyzją.",
+            "Chwyta również drobne owady. Ogród pełen rodzimych roślin kwitnących może dostarczać pokarmu w czasie wędrówki. Podziwiaj tego niezwykłego lotnika bez niepokojenia go."
+          ],
+          "facts": [
+            "Samce mają mieniące się rubinowe gardło.",
+            "Potrafi zawisać i latać do tyłu."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-aldabrachelys-gigantea",
+      "scientific": "Aldabrachelys gigantea",
+      "category": "Reptiles",
+      "icon": "🐢",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Reptilia",
+        "family": "Testudinidae",
+        "genus": "Aldabrachelys",
+        "species": "Aldabrachelys gigantea",
+        "order": "Testudines"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Giant_Tortoise.JPG/960px-Giant_Tortoise.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Giant_Tortoise.JPG",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Yotcmdr",
+        "provider": "Wikimedia",
+        "file": "Giant_Tortoise.JPG",
+        "credit": "Yotcmdr · Public domain · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Smithsonian National Zoo",
+          "url": "https://nationalzoo.si.edu/animals/aldabra-tortoise"
+        },
+        {
+          "label": "GBIF: Aldabrachelys gigantea",
+          "url": "https://www.gbif.org/species/7696021"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Meet an Aldabra giant tortoise",
+          "url": "https://www.youtube.com/watch?v=8Cr268ATOi0",
+          "source": "Smithsonian National Zoo"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Aldabra giant tortoise",
+          "summary": "An island giant taking life at a steady pace.",
+          "story": [
+            "On an Indian Ocean atoll, a giant tortoise walks steadily through vegetation, grazing on plants. Its enormous shell and sturdy legs make it a distinctive island resident.",
+            "These tortoises can live for many decades and change vegetation as they feed. Protecting islands from habitat damage and harmful introduced animals helps safeguard their future."
+          ],
+          "facts": [
+            "Its native home includes the Aldabra atoll.",
+            "It is one of the largest tortoise species."
+          ]
+        },
+        "uk": {
+          "title": "Альдабрська велетенська черепаха",
+          "summary": "Острівна велетка, що живе у своєму темпі.",
+          "story": [
+            "На атолі Індійського океану велетенська черепаха неквапливо рухається серед рослинності, поїдаючи рослини. Величезний панцир і міцні ноги роблять її особливою мешканкою острова.",
+            "Ці черепахи можуть жити багато десятиліть і змінювати рослинність під час живлення. Захист островів від руйнування середовища й шкідливих завезених тварин допомагає зберегти їхнє майбутнє."
+          ],
+          "facts": [
+            "Природна домівка включає атол Альдабра.",
+            "Це один із найбільших видів сухопутних черепах."
+          ]
+        },
+        "ru": {
+          "title": "Альдабрская гигантская черепаха",
+          "summary": "Островная великанша, живущая в своём темпе.",
+          "story": [
+            "На атолле Индийского океана гигантская черепаха неспешно движется среди растительности, поедая растения. Огромный панцирь и крепкие ноги делают её особенной обитательницей острова.",
+            "Эти черепахи могут жить много десятилетий и изменять растительность во время питания. Защита островов от разрушения среды и вредных завезённых животных помогает сохранить их будущее."
+          ],
+          "facts": [
+            "Естественная среда включает атолл Альдабра.",
+            "Это один из крупнейших видов сухопутных черепах."
+          ]
+        },
+        "pl": {
+          "title": "Żółw olbrzymi z Aldabry",
+          "summary": "Wyspiarski olbrzym żyjący spokojnym rytmem.",
+          "story": [
+            "Na atolu Oceanu Indyjskiego ogromny żółw powoli przechodzi przez roślinność, zjadając rośliny. Wielka skorupa i mocne nogi czynią go charakterystycznym mieszkańcem wyspy.",
+            "Żółwie te mogą żyć przez wiele dziesięcioleci i zmieniać roślinność podczas żerowania. Ochrona wysp przed niszczeniem siedlisk i szkodliwymi gatunkami introdukowanymi pomaga zabezpieczyć ich przyszłość."
+          ],
+          "facts": [
+            "Naturalny dom obejmuje atol Aldabra.",
+            "Jest jednym z największych gatunków żółwi lądowych."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-iguana-iguana",
+      "scientific": "Iguana iguana",
+      "category": "Reptiles",
+      "icon": "🦎",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Reptilia",
+        "family": "Iguanidae",
+        "genus": "Iguana",
+        "species": "Iguana iguana",
+        "order": "Squamata"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Iguana_iguana_%28male_resting%29.jpg/960px-Iguana_iguana_%28male_resting%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_(male_resting).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Hans Hillewaert",
+        "provider": "Wikimedia",
+        "file": "Iguana_iguana_(male_resting).jpg",
+        "credit": "Hans Hillewaert · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Iguana_iguana/"
+        },
+        {
+          "label": "GBIF: Iguana iguana",
+          "url": "https://www.gbif.org/species/2459658"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Green iguana",
+          "url": "https://commons.wikimedia.org/wiki/File:Green_iguana_(Iguana_iguana)_in_USA.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Green iguana",
+          "summary": "A leafy-diet lizard resting in the sunshine.",
+          "story": [
+            "A green iguana rests on a branch over water, warming itself in the sun. Its strong claws help it move through trees and its long tail aids balance.",
+            "It eats mostly leaves and other plant material and is an able swimmer. Never release an unwanted pet iguana outdoors; it may suffer or harm local wildlife."
+          ],
+          "facts": [
+            "It is an arboreal reptile.",
+            "Its diet is mainly plant-based."
+          ]
+        },
+        "uk": {
+          "title": "Ігуана зелена",
+          "summary": "Ящірка з рослинним раціоном, що відпочиває на сонці.",
+          "story": [
+            "Зелена ігуана відпочиває на гілці над водою й гріється на сонці. Міцні кігті допомагають їй рухатися деревами, а довгий хвіст — тримати рівновагу.",
+            "Вона їсть переважно листя та інший рослинний матеріал і добре плаває. Ніколи не випускай непотрібну домашню ігуану на волю: вона може постраждати або зашкодити місцевій фауні."
+          ],
+          "facts": [
+            "Це деревний плазун.",
+            "Її раціон переважно рослинний."
+          ]
+        },
+        "ru": {
+          "title": "Зелёная игуана",
+          "summary": "Ящерица с растительным рационом, отдыхающая на солнце.",
+          "story": [
+            "Зелёная игуана отдыхает на ветке над водой и греется на солнце. Крепкие когти помогают ей передвигаться по деревьям, а длинный хвост — сохранять равновесие.",
+            "Она ест главным образом листья и другую растительную пищу и хорошо плавает. Никогда не выпускай ненужную домашнюю игуану на волю: она может пострадать или навредить местной фауне."
+          ],
+          "facts": [
+            "Это древесное пресмыкающееся.",
+            "Её рацион преимущественно растительный."
+          ]
+        },
+        "pl": {
+          "title": "Legwan zielony",
+          "summary": "Jaszczurka o roślinnej diecie odpoczywająca w słońcu.",
+          "story": [
+            "Legwan zielony odpoczywa na gałęzi nad wodą, wygrzewając się na słońcu. Silne pazury pomagają mu poruszać się po drzewach, a długi ogon utrzymać równowagę.",
+            "Żywi się przeważnie liśćmi i innym pokarmem roślinnym oraz dobrze pływa. Nie wypuszczaj niechcianego legwana hodowlanego na wolność: może ucierpieć lub zaszkodzić lokalnej faunie."
+          ],
+          "facts": [
+            "To nadrzewny gad.",
+            "Jego pokarm jest głównie roślinny."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-amphiprion-ocellaris",
+      "scientific": "Amphiprion ocellaris",
+      "category": "Fish",
+      "icon": "🐠",
+      "classification": {
+        "kingdom": "Animalia",
+        "order": "Perciformes",
+        "family": "Pomacentridae",
+        "genus": "Amphiprion",
+        "species": "Amphiprion ocellaris",
+        "class": "Actinopterygii"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/960px-Clown_fish_in_the_Andaman_Coral_Reef.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Ritiks",
+        "provider": "Wikimedia",
+        "file": "Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+        "credit": "Ritiks · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Amphiprion_ocellaris/"
+        },
+        {
+          "label": "GBIF: Amphiprion ocellaris",
+          "url": "https://www.gbif.org/species/5212106"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Ocellaris clownfish in an aquarium",
+          "url": "https://commons.wikimedia.org/wiki/File:Wuppertal_-_Zoo_-_Amphiprion_ocellaris_01_(0)_ies.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Ocellaris clownfish",
+          "summary": "A small fish with an unusual reef friendship.",
+          "story": [
+            "Among the waving tentacles of a sea anemone, an orange-and-white clownfish finds shelter. Its protective mucus helps it live near its host without being stung like many other fish.",
+            "The fish and anemone can benefit from their relationship, an example of mutualism. Healthy coral reefs provide homes for both, so protect the ocean from waste and avoid damaging reefs."
+          ],
+          "facts": [
+            "Clownfish live with particular host anemones.",
+            "Their relationship is an example of mutualism."
+          ]
+        },
+        "uk": {
+          "title": "Риба-клоун оцеляріс",
+          "summary": "Маленька рибка з незвичайною рифовою дружбою.",
+          "story": [
+            "Серед щупалець актинії, що коливаються, оранжево-біла риба-клоун знаходить укриття. Захисний слиз допомагає їй жити поруч із господарем без опіків, яких зазнають багато інших риб.",
+            "Риба й актинія можуть отримувати користь від своїх взаємин — це приклад мутуалізму. Здорові коралові рифи дають домівку обом, тому захищай океан від сміття й не пошкоджуй рифи."
+          ],
+          "facts": [
+            "Риби-клоуни живуть із певними видами актиній.",
+            "Їхні взаємини — приклад мутуалізму."
+          ]
+        },
+        "ru": {
+          "title": "Рыба-клоун оцеллярис",
+          "summary": "Маленькая рыбка с необычной рифовой дружбой.",
+          "story": [
+            "Среди колышущихся щупалец актинии оранжево-белая рыба-клоун находит убежище. Защитная слизь помогает ей жить рядом с хозяином без ожогов, которым подвергаются многие другие рыбы.",
+            "Рыба и актиния могут получать пользу от своих отношений — это пример мутуализма. Здоровые коралловые рифы дают дом обеим, поэтому защищай океан от мусора и не повреждай рифы."
+          ],
+          "facts": [
+            "Рыбы-клоуны живут с определёнными видами актиний.",
+            "Их отношения — пример мутуализма."
+          ]
+        },
+        "pl": {
+          "title": "Błazenek okoniowy",
+          "summary": "Mała ryba o niezwykłej rafowej przyjaźni.",
+          "story": [
+            "Wśród poruszających się czułków ukwiału pomarańczowo-biały błazenek znajduje schronienie. Ochronny śluz pozwala mu przebywać przy gospodarzu bez poparzenia, które grozi wielu innym rybom.",
+            "Ryba i ukwiał mogą odnosić korzyści ze swojego związku; to przykład mutualizmu. Zdrowe rafy koralowe dają dom obu, dlatego chroń ocean przed odpadami i nie niszcz raf."
+          ],
+          "facts": [
+            "Błazenki żyją z określonymi gatunkami ukwiałów.",
+            "Ich związek jest przykładem mutualizmu."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-paracanthurus-hepatus",
+      "scientific": "Paracanthurus hepatus",
+      "category": "Fish",
+      "icon": "🐟",
+      "classification": {
+        "kingdom": "Animalia",
+        "order": "Acanthuriformes",
+        "family": "Acanthuridae",
+        "genus": "Paracanthurus",
+        "species": "Paracanthurus hepatus",
+        "class": "Actinopterygii"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Paletten-Doktorfisch_M%C3%BCnster.JPG/960px-Paletten-Doktorfisch_M%C3%BCnster.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Paletten-Doktorfisch_M%C3%BCnster.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "DerHans04",
+        "provider": "Wikimedia",
+        "file": "Paletten-Doktorfisch_Münster.JPG",
+        "credit": "DerHans04 · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Paracanthurus_hepatus/"
+        },
+        {
+          "label": "GBIF: Paracanthurus hepatus",
+          "url": "https://www.gbif.org/species/2379534"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Blue tang swimming",
+          "url": "https://www.youtube.com/watch?v=4UhmMyH0Ib0",
+          "source": "LiveAquaria (aquarium footage)"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Regal blue tang",
+          "summary": "A splash of blue among tropical reefs.",
+          "story": [
+            "In tropical Indo-Pacific reefs, a bright blue fish with dark markings and a yellow tail moves through the current. The regal blue tang feeds on algae and other small foods.",
+            "Coral reefs provide the nooks and spaces that many fish need. The best place to admire them is respectful underwater footage or a responsibly managed aquarium; never touch or remove reef wildlife."
+          ],
+          "facts": [
+            "It belongs to the surgeonfish family.",
+            "It lives in tropical marine reef habitats."
+          ]
+        },
+        "uk": {
+          "title": "Хірург блакитний",
+          "summary": "Спалах блакитного серед тропічних рифів.",
+          "story": [
+            "У тропічних рифах Індо-Тихоокеанського регіону яскраво-блакитна риба з темними мітками й жовтим хвостом рухається течією. Блакитний хірург живиться водоростями та іншою дрібною їжею.",
+            "Коралові рифи дають багатьом рибам необхідні схованки. Найкраще милуватися ними через шанобливі підводні зйомки або відповідально утримуваний акваріум; не торкайся і не забирай рифових тварин."
+          ],
+          "facts": [
+            "Належить до родини риб-хірургів.",
+            "Мешкає в тропічних морських рифах."
+          ]
+        },
+        "ru": {
+          "title": "Голубой хирург",
+          "summary": "Всплеск голубого среди тропических рифов.",
+          "story": [
+            "В тропических рифах Индо-Тихоокеанского региона ярко-голубая рыба с тёмными отметинами и жёлтым хвостом движется в течении. Голубой хирург питается водорослями и другой мелкой пищей.",
+            "Коралловые рифы дают многим рыбам необходимые укрытия. Лучше любоваться ими с помощью уважительной подводной съёмки или ответственно содержащегося аквариума; не трогай и не забирай рифовых животных."
+          ],
+          "facts": [
+            "Принадлежит к семейству рыб-хирургов.",
+            "Обитает в тропических морских рифах."
+          ]
+        },
+        "pl": {
+          "title": "Pokolec królewski",
+          "summary": "Błękitny akcent pośród tropikalnych raf.",
+          "story": [
+            "Na tropikalnych rafach Oceanu Indyjskiego i Spokojnego jasnoniebieska ryba z ciemnymi znakami i żółtym ogonem porusza się w prądzie. Pokolec królewski zjada glony i inny drobny pokarm.",
+            "Rafy koralowe zapewniają wielu rybom niezbędne kryjówki. Najlepiej podziwiać je na filmach podwodnych lub w odpowiedzialnie prowadzonym akwarium; nie dotykaj ani nie zabieraj dzikich zwierząt z rafy."
+          ],
+          "facts": [
+            "Należy do rodziny pokolcowatych.",
+            "Żyje na tropikalnych rafach morskich."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-aurelia-aurita",
+      "scientific": "Aurelia aurita",
+      "category": "Other invertebrates",
+      "icon": "🪼",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Scyphozoa",
+        "order": "Semaeostomeae",
+        "family": "Ulmaridae",
+        "genus": "Aurelia",
+        "species": "Aurelia aurita"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg/960px-Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Luc Viatour",
+        "provider": "Wikimedia",
+        "file": "Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg",
+        "credit": "Luc Viatour · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Monterey Bay Aquarium (moon jellies)",
+          "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/moon-jelly"
+        },
+        {
+          "label": "GBIF: Aurelia aurita",
+          "url": "https://www.gbif.org/species/2264442"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Moon Jelly Cam",
+          "url": "https://www.montereybayaquarium.org/cams-videos/live-cams/moon-jelly-cam",
+          "source": "Monterey Bay Aquarium"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Moon jelly",
+          "summary": "A translucent bell drifting with the tides.",
+          "story": [
+            "A moon jelly gently pulses its transparent bell through the water. Its tentacles collect small prey carried by the current, and its jelly-like body is mostly water.",
+            "Moon jellies have several life stages, including a small attached polyp and a free-swimming adult. Plastic bags can resemble jellyfish to animals that eat them, so keeping rubbish out of the sea helps protect marine life."
+          ],
+          "facts": [
+            "It is an invertebrate, not a fish.",
+            "Its life cycle includes polyp and medusa stages."
+          ]
+        },
+        "uk": {
+          "title": "Аурелія вухата",
+          "summary": "Прозорий дзвін, що пливе з припливами.",
+          "story": [
+            "Місячна медуза ніжно пульсує прозорим дзвоном у воді. Її щупальця збирають дрібну здобич, яку приносить течія, а желеподібне тіло складається переважно з води.",
+            "Місячні медузи мають кілька життєвих стадій, зокрема маленький прикріплений поліп і вільноплавну дорослу форму. Пластикові пакети нагадують медуз тваринам, що ними живляться, тому чистота моря захищає морське життя."
+          ],
+          "facts": [
+            "Це безхребетна тварина, а не риба.",
+            "Життєвий цикл включає стадії поліпа й медузи."
+          ]
+        },
+        "ru": {
+          "title": "Ушастая аурелия",
+          "summary": "Прозрачный колокол, плывущий с приливами.",
+          "story": [
+            "Лунная медуза мягко пульсирует прозрачным колоколом в воде. Её щупальца собирают мелкую добычу, принесённую течением, а желеобразное тело состоит главным образом из воды.",
+            "У лунных медуз несколько жизненных стадий, включая маленький прикреплённый полип и свободноплавающую взрослую форму. Пластиковые пакеты похожи на медуз для животных, которые ими питаются, поэтому чистота моря защищает морскую жизнь."
+          ],
+          "facts": [
+            "Это беспозвоночное животное, а не рыба.",
+            "Жизненный цикл включает стадии полипа и медузы."
+          ]
+        },
+        "pl": {
+          "title": "Chełbia modra",
+          "summary": "Przezroczysty dzwon unoszący się z prądem.",
+          "story": [
+            "Chełbia modra delikatnie pulsuje przezroczystym dzwonem w wodzie. Czułki zbierają drobną zdobycz niesioną przez prąd, a galaretowate ciało składa się głównie z wody.",
+            "Meduzy te mają kilka etapów życia, w tym małego osiadłego polipa i swobodnie pływającą postać dorosłą. Plastikowe torby przypominają meduzy zwierzętom, które je zjadają, dlatego czyste morze chroni życie morskie."
+          ],
+          "facts": [
+            "To bezkręgowiec, nie ryba.",
+            "Cykl życia obejmuje stadium polipa i meduzy."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-bombus-terrestris",
+      "scientific": "Bombus terrestris",
+      "category": "Insects",
+      "icon": "🐝",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Insecta",
+        "order": "Hymenoptera",
+        "family": "Apidae",
+        "genus": "Bombus",
+        "species": "Bombus terrestris"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bombus_terrestris.jpg/960px-Bombus_terrestris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Marco Almbauer",
+        "provider": "Wikimedia",
+        "file": "Bombus_terrestris.jpg",
+        "credit": "Marco Almbauer · CC0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Bumblebee Conservation Trust",
+          "url": "https://www.bumblebeeconservation.org/learn-about-bumblebees/species-guide/buff-tailed-bumblebee/"
+        },
+        {
+          "label": "GBIF: Bombus terrestris",
+          "url": "https://www.gbif.org/species/1340503"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Earth bumblebee at flowers",
+          "url": "https://commons.wikimedia.org/wiki/File:Earth_bumblebee_01(js).webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Buff-tailed bumblebee",
+          "summary": "A furry visitor bringing life to flowers.",
+          "story": [
+            "A round, furry bumblebee visits one flower after another in search of nectar and pollen. Pollen sticks to its body and can be carried to the next bloom.",
+            "These bumblebees can be important pollinators in gardens and farmland. A variety of native flowers blooming across seasons helps them find food; avoid disturbing nests or spraying flowers with harmful chemicals."
+          ],
+          "facts": [
+            "It is a social bee.",
+            "It visits many kinds of flowering plants."
+          ]
+        },
+        "uk": {
+          "title": "Джміль земляний",
+          "summary": "Пухнастий гість, що дарує життя квітам.",
+          "story": [
+            "Круглий пухнастий джміль відвідує одну квітку за іншою в пошуках нектару й пилку. Пилок прилипає до його тіла й може переноситися до наступної квітки.",
+            "Ці джмелі є важливими запилювачами в садах і на полях. Різноманіття місцевих квітів, що цвітуть у різні пори року, допомагає їм знаходити їжу; не турбуй гнізда й не збризкуй квіти шкідливими речовинами."
+          ],
+          "facts": [
+            "Це суспільна бджола.",
+            "Відвідує багато видів квіткових рослин."
+          ]
+        },
+        "ru": {
+          "title": "Земляной шмель",
+          "summary": "Пушистый гость, дарующий жизнь цветам.",
+          "story": [
+            "Круглый пушистый шмель посещает один цветок за другим в поисках нектара и пыльцы. Пыльца прилипает к его телу и может переноситься на следующий цветок.",
+            "Эти шмели — важные опылители садов и полей. Разнообразие местных цветов, цветущих в разные сезоны, помогает им находить пищу; не тревожь гнёзда и не опрыскивай цветы вредными веществами."
+          ],
+          "facts": [
+            "Это общественная пчела.",
+            "Посещает многие виды цветковых растений."
+          ]
+        },
+        "pl": {
+          "title": "Trzmiel ziemny",
+          "summary": "Puszysty gość, który daje kwiatom życie.",
+          "story": [
+            "Okrągły, puszysty trzmiel odwiedza kolejne kwiaty w poszukiwaniu nektaru i pyłku. Pyłek przykleja się do jego ciała i może zostać przeniesiony na następny kwiat.",
+            "Trzmiele te są ważnymi zapylaczami w ogrodach i na polach. Różnorodne rodzime kwiaty kwitnące w różnych porach roku pomagają im znaleźć pokarm; nie niepokój gniazd i nie opryskuj kwiatów szkodliwymi substancjami."
+          ],
+          "facts": [
+            "To pszczoła społeczna.",
+            "Odwiedza wiele gatunków roślin kwitnących."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-pica-pica",
+      "scientific": "Pica pica",
+      "category": "Birds",
+      "icon": "🐦",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Corvidae",
+        "genus": "Pica",
+        "species": "Pica pica"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Eurasian_magpie_2024_03_03_02.jpg/960px-Eurasian_magpie_2024_03_03_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Alexis Lours",
+        "provider": "Wikimedia",
+        "file": "Eurasian_magpie_2024_03_03_02.jpg",
+        "credit": "Alexis Lours · CC BY 4.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "RSPB",
+          "url": "https://www.rspb.org.uk/birds-and-wildlife/magpie/"
+        },
+        {
+          "label": "GBIF: Pica pica",
+          "url": "https://www.gbif.org/species/5229490"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Magpie and other garden animals",
+          "url": "https://commons.wikimedia.org/wiki/File:European_hedgehogs,_red_squirrel_and_Eurasian_magpie.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Eurasian magpie",
+          "summary": "A curious black-and-white neighbour.",
+          "story": [
+            "On a high branch, a magpie watches the garden with alert eyes. Its long tail and contrasting plumage are recognisable, and the dark feathers can shimmer with blue and green colours.",
+            "Magpies are adaptable omnivores and members of the crow family. They make complex nests and use many habitats. Observe their activities without assuming a bird is good or bad: each has a role in nature."
+          ],
+          "facts": [
+            "It belongs to the crow family.",
+            "Its dark feathers can show iridescent colours."
+          ]
+        },
+        "uk": {
+          "title": "Сорока звичайна",
+          "summary": "Допитлива чорно-біла сусідка.",
+          "story": [
+            "На високій гілці сорока уважно дивиться на сад. Довгий хвіст і контрастне оперення легко впізнати, а темне пір’я може переливатися синіми й зеленими кольорами.",
+            "Сороки — пристосовні всеїдні птахи родини воронових. Вони будують складні гнізда й використовують різні середовища. Спостерігай за ними, не поділяючи птахів на добрих і поганих: кожен має свою роль у природі."
+          ],
+          "facts": [
+            "Належить до родини воронових.",
+            "Темне пір’я може райдужно переливатися."
+          ]
+        },
+        "ru": {
+          "title": "Обыкновенная сорока",
+          "summary": "Любопытная чёрно-белая соседка.",
+          "story": [
+            "На высокой ветке сорока внимательно смотрит на сад. Длинный хвост и контрастное оперение легко узнать, а тёмные перья могут переливаться синими и зелёными цветами.",
+            "Сороки — приспособленные всеядные птицы семейства врановых. Они строят сложные гнёзда и используют разные среды. Наблюдай за ними, не деля птиц на хороших и плохих: каждая играет свою роль в природе."
+          ],
+          "facts": [
+            "Принадлежит к семейству врановых.",
+            "Тёмные перья могут переливаться радужными цветами."
+          ]
+        },
+        "pl": {
+          "title": "Sroka zwyczajna",
+          "summary": "Ciekawska czarno-biała sąsiadka.",
+          "story": [
+            "Na wysokiej gałęzi sroka uważnie obserwuje ogród. Długi ogon i kontrastowe upierzenie łatwo rozpoznać, a ciemne pióra mogą mienić się błękitem i zielenią.",
+            "Sroki to elastyczne pokarmowo, wszystkożerne ptaki z rodziny krukowatych. Budują złożone gniazda i korzystają z różnych siedlisk. Obserwuj ich zachowania bez dzielenia ptaków na dobre i złe: każdy ma swoją rolę w przyrodzie."
+          ],
+          "facts": [
+            "Należy do rodziny krukowatych.",
+            "Ciemne pióra mogą opalizować."
+          ]
+        }
+      }
+    },
+    {
+      "id": "animal-spheniscus-demersus",
+      "scientific": "Spheniscus demersus",
+      "category": "Birds",
+      "icon": "🐧",
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Sphenisciformes",
+        "family": "Spheniscidae",
+        "genus": "Spheniscus",
+        "species": "Spheniscus demersus"
+      },
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Wikimania_2018%2C_Cape_Town_%28_1050602%29%2C_crop.jpg/960px-Wikimania_2018%2C_Cape_Town_%28_1050602%29%2C_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Wikimania_2018,_Cape_Town_(_1050602),_crop.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Matti Blume",
+        "provider": "Wikimedia",
+        "file": "Wikimania_2018,_Cape_Town_(_1050602),_crop.jpg",
+        "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "label": "Monterey Bay Aquarium",
+          "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/african-penguin"
+        },
+        {
+          "label": "GBIF: Spheniscus demersus",
+          "url": "https://www.gbif.org/species/5229384"
+        }
+      ],
+      "videos": [
+        {
+          "title": "African penguins walking in Betty's Bay",
+          "url": "https://commons.wikimedia.org/wiki/File:20130924_African_penguins_walking.webm",
+          "source": "Wikimedia Commons"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "African penguin",
+          "summary": "A penguin that makes its home in a warmer land.",
+          "story": [
+            "Not every penguin lives on ice. African penguins live along the southern African coast, where cold ocean currents support their marine food. They use their wings like flippers to swim after fish.",
+            "They come ashore to rest, moult and breed. Protecting nesting sites and healthy fish populations, reducing ocean pollution and respecting wildlife areas can help their future."
+          ],
+          "facts": [
+            "It lives along the southern African coast.",
+            "Its wings are adapted for swimming."
+          ]
+        },
+        "uk": {
+          "title": "Пінгвін африканський",
+          "summary": "Пінгвін, домівка якого в теплішому краї.",
+          "story": [
+            "Не всі пінгвіни живуть на кризі. Африканські пінгвіни мешкають уздовж південного узбережжя Африки, де холодні океанічні течії підтримують їхню морську їжу. Вони використовують крила як ласти, щоб плавати за рибою.",
+            "Вони виходять на берег, щоб відпочити, линяти й розмножуватися. Захист гніздівель і здорових популяцій риб, зменшення забруднення океану та повага до природоохоронних територій допомагають зберегти їхнє майбутнє."
+          ],
+          "facts": [
+            "Мешкає вздовж південного узбережжя Африки.",
+            "Крила пристосовані для плавання."
+          ]
+        },
+        "ru": {
+          "title": "Африканский пингвин",
+          "summary": "Пингвин, чей дом находится в более тёплом краю.",
+          "story": [
+            "Не все пингвины живут на льду. Африканские пингвины обитают вдоль южного побережья Африки, где холодные океанические течения поддерживают их морскую пищу. Они используют крылья как ласты, чтобы плавать за рыбой.",
+            "Выходят на берег, чтобы отдыхать, линять и размножаться. Защита мест гнездования и здоровых популяций рыб, уменьшение загрязнения океана и уважение к охраняемым территориям помогают сохранить их будущее."
+          ],
+          "facts": [
+            "Обитает вдоль южного побережья Африки.",
+            "Крылья приспособлены для плавания."
+          ]
+        },
+        "pl": {
+          "title": "Pingwin przylądkowy",
+          "summary": "Pingwin, którego dom znajduje się w cieplejszej krainie.",
+          "story": [
+            "Nie wszystkie pingwiny żyją na lodzie. Pingwiny przylądkowe żyją na południowym wybrzeżu Afryki, gdzie zimne prądy oceaniczne zapewniają obfitość morskiego pokarmu. Używają skrzydeł jak płetw podczas pościgu za rybami.",
+            "Wychodzą na ląd odpoczywać, pierzyć się i rozmnażać. Ochrona miejsc lęgowych oraz zdrowych populacji ryb, ograniczenie zanieczyszczeń oceanu i szacunek dla obszarów chronionych pomagają zabezpieczyć ich przyszłość."
+          ],
+          "facts": [
+            "Żyje wzdłuż południowego wybrzeża Afryki.",
+            "Skrzydła są przystosowane do pływania."
+          ]
+        }
+      }
+    }
+  ]
+};
