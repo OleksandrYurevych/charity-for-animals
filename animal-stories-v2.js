@@ -210,6 +210,18 @@ window.CFAAnimalStories2 = {
             "Taggarna är ombildade hårstrån.",
             "Den är mest aktiv på natten."
           ]
+        },
+        "no": {
+          "title": "Piggsvin",
+          "summary": "En liten, stille nattlig hagegjest.",
+          "story": [
+            "I skumringen undersøker et lite piggsvin falne blader på jakt etter virvelløse dyr. Når det blir skremt, kan det rulle seg sammen til en ball med beskyttende pigger ut.",
+            "En hage med sammenhengende grøntområder, løvhauger og trygge passasjer hjelper piggsvin å vandre. Ikke forstyrr dem, og kontakt en vilthjelp hvis du finner et skadet dyr."
+          ],
+          "facts": [
+            "Piggene er omdannede hår.",
+            "Det er mest aktivt om natten."
+          ]
         }
       }
     },
@@ -420,6 +432,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Det berömda lätet liknar mänskligt skratt.",
             "Äldre ungar kan hjälpa till vid häckningen."
+          ]
+        },
+        "no": {
+          "title": "Latterkokaburra",
+          "summary": "Fuglen som høres ut som om den ler.",
+          "story": [
+            "Ved daggry i en australsk skog høres en høy lyd som minner om latter mellom trærne. Den kommer fra kokaburraen, et stort medlem av isfuglfamilien.",
+            "Kokaburraer kan hekke i trehull, og eldre unger hjelper av og til med å oppdra neste kull. Å ta vare på voksne trær gir disse bemerkelsesverdige fuglene boliger og møteplasser."
+          ],
+          "facts": [
+            "Den berømte lyden ligner menneskelig latter.",
+            "Eldre unger kan hjelpe til under hekkingen."
           ]
         }
       }
@@ -632,6 +656,18 @@ window.CFAAnimalStories2 = {
             "Vuxna har ett tydligt orangerött bröst.",
             "Unga fåglar har brunfläckig fjäderdräkt."
           ]
+        },
+        "no": {
+          "title": "Rødstrupe",
+          "summary": "En liten sanger med oransjerødt bryst.",
+          "story": [
+            "En liten rødstrupe sitter på en grein og synger over hagen. Den leter etter mark og insekter i jord og løv, og det lyse brystet gjør den lett å kjenne igjen.",
+            "Unge rødstruper har ennå ikke det oransjerøde brystet. La hekker og lune hjørner være i fred i hekketiden, slik at fuglene kan hekke uforstyrret."
+          ],
+          "facts": [
+            "Voksne har et tydelig oransjerødt bryst.",
+            "Unge fugler har flekkete brun fjærdrakt."
+          ]
         }
       }
     },
@@ -842,6 +878,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Vuxna hanar är vanligen svarta med gulorange näbb.",
             "Honor är oftast bruna."
+          ]
+        },
+        "no": {
+          "title": "Svarttrost",
+          "summary": "En kjent melodisk kveldsstemme.",
+          "story": [
+            "En svarttrost hopper gjennom løv på jakt etter insekter og mark. Når skumringen nærmer seg, kan en hann synge fra en høy sitteplass med rike, flytende fraser.",
+            "Svarttroster spiser også frukt og besøker parker, hager og skogkanter. Tette hekker og hjemmehørende fruktbærende busker gir ly og mat."
+          ],
+          "facts": [
+            "Voksne hanner er vanligvis svarte med guloransje nebb.",
+            "Hunnene er vanligvis brune."
           ]
         }
       }
@@ -1054,6 +1102,18 @@ window.CFAAnimalStories2 = {
             "Hanar har en skimrande rubinröd strupe.",
             "Den kan sväva på stället och flyga bakåt."
           ]
+        },
+        "no": {
+          "title": "Rubinstrupekolibri",
+          "summary": "En liten fugl der vingene nesten forsvinner.",
+          "story": [
+            "Ved en rørformet blomst stanser en kolibri i luften og drikker nektar. De raske vingene lar den sveve på stedet og til og med bevege seg bakover med stor presisjon.",
+            "Den fanger også små insekter. En hage full av hjemmehørende blomsterplanter kan gi den mat under reisen. Beundre denne uvanlige flygeren uten å forstyrre den."
+          ],
+          "facts": [
+            "Hanner har en skinnende rubinrød strupe.",
+            "Den kan sveve på stedet og fly bakover."
+          ]
         }
       }
     },
@@ -1264,6 +1324,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Dess naturliga hem omfattar Aldabraatollen.",
             "Den är en av världens största landsköldpaddor."
+          ]
+        },
+        "no": {
+          "title": "Aldabrakjempeskilpadde",
+          "summary": "En øygigant som lever i sitt eget tempo.",
+          "story": [
+            "På en atoll i Indiahavet går en kjempeskilpadde langsomt gjennom vegetasjonen og beiter på planter. Det enorme skallet og de kraftige beina gjør den til en særpreget øyboer.",
+            "Disse skilpaddene kan leve i mange tiår og endrer vegetasjonen når de spiser. Vern av øyer mot ødelagte leveområder og skadelige innførte dyr bidrar til å sikre fremtiden deres."
+          ],
+          "facts": [
+            "Dens naturlige hjem omfatter Aldabra-atollen.",
+            "Det er en av de største landskilpaddeartene."
           ]
         }
       }
@@ -1476,6 +1548,18 @@ window.CFAAnimalStories2 = {
             "Det är en trädlevande reptil.",
             "Födan består främst av växter."
           ]
+        },
+        "no": {
+          "title": "Grønn iguan",
+          "summary": "En planteetende øgle som hviler i solen.",
+          "story": [
+            "En grønn iguan hviler på en grein over vannet og varmer seg i solen. Kraftige klør hjelper den å bevege seg i trærne, og den lange halen gir balanse.",
+            "Den spiser hovedsakelig blader og annet plantemateriale og svømmer godt. Slipp aldri en uønsket kjæledyriguan utendørs: den kan lide eller skade lokalt dyreliv."
+          ],
+          "facts": [
+            "Det er et trelevende krypdyr.",
+            "Kosten er hovedsakelig plantebasert."
+          ]
         }
       }
     },
@@ -1686,6 +1770,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Clownfiskar lever med vissa värdanemoner.",
             "Deras samliv är ett exempel på mutualism."
+          ]
+        },
+        "no": {
+          "title": "Ocellaris-klovnefisk",
+          "summary": "En liten fisk med et uvanlig revvennskap.",
+          "story": [
+            "Mellom de bølgende tentaklene til en sjøanemone finner en oransjehvit klovnefisk skjul. Beskyttende slim hjelper den å leve nær verten uten å bli brent som mange andre fisker.",
+            "Fisken og anemonen kan begge ha nytte av forholdet, et eksempel på mutualisme. Friske korallrev gir begge et hjem, så beskytt havet mot avfall og ikke skad revene."
+          ],
+          "facts": [
+            "Klovnefisker lever med bestemte vertsanemoner.",
+            "Forholdet deres er et eksempel på mutualisme."
           ]
         }
       }
@@ -1898,6 +1994,18 @@ window.CFAAnimalStories2 = {
             "Den hör till familjen kirurgfiskar.",
             "Den lever på tropiska marina rev."
           ]
+        },
+        "no": {
+          "title": "Palettkirurgfisk",
+          "summary": "Et blått fargeinnslag blant tropiske rev.",
+          "story": [
+            "På tropiske rev i Indo-Stillehavet beveger en klarblå fisk med mørke tegninger og gul hale seg i strømmen. Palettkirurgfisken spiser alger og annen småføde.",
+            "Korallrev gir skjulestedene mange fisker trenger. Nyt dem gjennom respektfulle undervannsopptak eller ansvarlig drevne akvarier; ikke ta på eller fjern ville revdyr."
+          ],
+          "facts": [
+            "Den tilhører kirurgfiskfamilien.",
+            "Den lever på tropiske marine rev."
+          ]
         }
       }
     },
@@ -2108,6 +2216,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Det är ett ryggradslöst djur, inte en fisk.",
             "Livscykeln omfattar polyp- och medusastadier."
+          ]
+        },
+        "no": {
+          "title": "Glassmanet",
+          "summary": "En gjennomsiktig klokke som driver med strømmen.",
+          "story": [
+            "En glassmanet pulserer forsiktig med den gjennomsiktige klokken i vannet. Tentaklene samler små byttedyr som strømmen fører med seg, og den geléaktige kroppen består mest av vann.",
+            "Glassmaneter har flere livsstadier, blant annet en liten fastsittende polypp og en frittsvømmende voksenform. Plastposer kan ligne maneter for dyr som spiser dem, så søppelfrie hav beskytter livet der."
+          ],
+          "facts": [
+            "Det er et virvelløst dyr, ikke en fisk.",
+            "Livssyklusen omfatter polypp- og medusestadium."
           ]
         }
       }
@@ -2320,6 +2440,18 @@ window.CFAAnimalStories2 = {
             "Det är ett socialt bi.",
             "Den besöker många slags blommande växter."
           ]
+        },
+        "no": {
+          "title": "Mørk jordhumle",
+          "summary": "En lodden gjest som gir liv til blomster.",
+          "story": [
+            "En rund, lodden humle besøker den ene blomsten etter den andre på jakt etter nektar og pollen. Pollen fester seg til kroppen og kan fraktes til neste blomst.",
+            "Disse humlene er viktige pollinatorer i hager og jordbruksområder. Varierte hjemmehørende blomster gjennom årstidene hjelper dem å finne mat; ikke forstyrr bol og ikke sprøyt blomster med skadelige kjemikalier."
+          ],
+          "facts": [
+            "Det er en sosial bie.",
+            "Den besøker mange slags blomsterplanter."
+          ]
         }
       }
     },
@@ -2531,6 +2663,18 @@ window.CFAAnimalStories2 = {
             "Den hör till kråkfåglarna.",
             "Mörka fjädrar kan visa iriserande färger."
           ]
+        },
+        "no": {
+          "title": "Skjære",
+          "summary": "En nysgjerrig svart-hvit nabo.",
+          "story": [
+            "På en høy grein følger en skjære nøye med på hagen. Lang hale og kontrastfylt fjærdrakt er lette å kjenne igjen, og mørke fjær kan skinne i blått og grønt.",
+            "Skjærer er tilpasningsdyktige altetere fra kråkefamilien. De bygger kompliserte reir og bruker mange leveområder. Observer dem uten å kalle fugler gode eller onde: hver har en rolle i naturen."
+          ],
+          "facts": [
+            "Den tilhører kråkefamilien.",
+            "Mørke fjær kan ha iriserende farger."
+          ]
         }
       }
     },
@@ -2741,6 +2885,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Den lever längs södra Afrikas kust.",
             "Vingarna är anpassade till simning."
+          ]
+        },
+        "no": {
+          "title": "Brillepingvin",
+          "summary": "En pingvin som har hjemmet sitt i et varmere land.",
+          "story": [
+            "Ikke alle pingviner lever på is. Brillepingviner lever langs kysten av det sørlige Afrika, der kalde havstrømmer understøtter den marine maten deres. De bruker vingene som svømmeføtter når de jager fisk.",
+            "De går på land for å hvile, skifte fjær og hekke. Vern av hekkeområder og sunne fiskebestander, mindre havforurensning og respekt for verneområder bidrar til deres framtid."
+          ],
+          "facts": [
+            "Den lever langs kysten av det sørlige Afrika.",
+            "Vingene er tilpasset svømming."
           ]
         }
       }

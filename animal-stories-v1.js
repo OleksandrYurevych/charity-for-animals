@@ -202,6 +202,18 @@ window.CFAAnimalStories = {
             "Den långa svansen hjälper till med balansen.",
             "Den lever i klippiga berg i Centralasien."
           ]
+        },
+        "no": {
+          "title": "Snøleopard",
+          "summary": "En stille vandrer blant fjellene.",
+          "story": [
+            "Tenk deg en snødekt fjellside der en grå, flekkete katt nesten forsvinner mellom steinene. Snøleoparden bruker den usedvanlig lange halen til å holde balansen på bratte fjellstier.",
+            "Den tykke pelsen hjelper den å overleve kulden i Sentral-Asias høye fjell. Å verne sammenhengende fjellområder gir disse sky kattedyrene og andre ville dyr plass til å trives."
+          ],
+          "facts": [
+            "Den lange halen hjelper med balansen.",
+            "Den lever i steinete fjell i Sentral-Asia."
+          ]
         }
       },
       "classification": {
@@ -412,6 +424,18 @@ window.CFAAnimalStories = {
             "Pälsen på tassarna isolerar mot kyla.",
             "Svansen hjälper till att hålla balansen i träden."
           ]
+        },
+        "no": {
+          "title": "Rød panda",
+          "summary": "En liten akrobat i bambusskogen.",
+          "story": [
+            "Høyt oppe i en kjølig skog beveger en rød panda seg overraskende sikkert langs grenene. Den tykke rødbrune pelsen og bustete halen kommer til nytte når fjelluften blir kald.",
+            "Bambus er en viktig del av kosten. En sammenhengende skog med trær og bambus gir dyret ly, mat og plass til å bevege seg. Beundre det i naturen eller ved respektfull observasjon, aldri som kjæledyr."
+          ],
+          "facts": [
+            "Pelsen på potene isolerer mot kulden.",
+            "Den lange halen hjelper den å balansere i trærne."
+          ]
         }
       },
       "classification": {
@@ -618,6 +642,18 @@ window.CFAAnimalStories = {
             "Tassarna är täckta av päls på vintern.",
             "Många individer byter pälsfärg med årstiden."
           ]
+        },
+        "no": {
+          "title": "Fjellrev",
+          "summary": "En liten rev kledd for vinteren i nord.",
+          "story": [
+            "På den treløse tundraen kan en liten rev gå over snøen med pelskledde poter. Mange fjellrever får lys vinterpels som blir grå eller brun når sommeren kommer.",
+            "Familier kan bo i hi som er brukt i mange generasjoner. Endringer i Arktis påvirker maten og leveområdene disse tilpasningsdyktige dyrene trenger. Observer på avstand, så hjemmene ikke forstyrres."
+          ],
+          "facts": [
+            "Potene er dekket av pels om vinteren.",
+            "Mange individer skifter pelsfarge med årstidene."
+          ]
         }
       },
       "classification": {
@@ -823,6 +859,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Den är den största nu levande pingvinarten.",
             "Familjemedlemmar känner igen varandra på lätena."
+          ]
+        },
+        "no": {
+          "title": "Keiserpingvin",
+          "summary": "Sammen selv i kulden i Antarktis.",
+          "story": [
+            "På den antarktiske isen står keiserpingvinene tett for å holde på varmen. Faren holder egget varmt på føttene under en hudfold over isen, mens moren vender tilbake til havet for å spise.",
+            "Senere kjenner foreldrene hverandre og ungen igjen på lydene blant tusenvis av fugler. Stabil havis er avgjørende for hekkingen, og klimaendringer er derfor en viktig bekymring."
+          ],
+          "facts": [
+            "Det er den største nålevende pingvinarten.",
+            "Familiemedlemmer kjenner hverandre igjen på lydene."
           ]
         }
       },
@@ -1034,6 +1082,18 @@ window.CFAAnimalStories = {
             "Ansiktsskivan hjälper till att fånga ljud.",
             "Fjädrarnas struktur dämpar flygljudet."
           ]
+        },
+        "no": {
+          "title": "Tårnugle",
+          "summary": "En stillevinget gjest i skumringen.",
+          "story": [
+            "I skumringen viser en lys ugle seg over en eng. Den hjerteformede ansiktsskiven leder lyd mot ørene, og myke vingefjær gjør flukten uvanlig stille.",
+            "Uglen finner mat med den enestående hørselen selv i svakt lys. Enger og trygge hekkeplasser hjelper den å overleve. Ved å unngå forstyrrelser rundt reir gir vi disse nattlige naboene plass til å leve."
+          ],
+          "facts": [
+            "Ansiktsskiven bidrar til å fange opp lyd.",
+            "Fjærstrukturen demper flygestøy."
+          ]
         }
       },
       "classification": {
@@ -1239,6 +1299,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Det är det största kända djuret.",
             "Huvudfödan är krill."
+          ]
+        },
+        "no": {
+          "title": "Blåhval",
+          "summary": "En kjempe som spiser bitte små havdyr.",
+          "story": [
+            "Gjennom åpent hav vandrer det største kjente dyret i jordens historie. Til tross for størrelsen spiser blåhvalen hovedsakelig krill, som den filtrerer fra sjøvannet med bardene.",
+            "Blåhvaler reiser enorme avstander og kommuniserer med dype lyder. Havet deres er fullt av forbindelser mellom små og store skapninger. Rene hav og tryggere skipsfart bidrar til å verne dette enestående pattedyret."
+          ],
+          "facts": [
+            "Det er det største kjente dyret.",
+            "Hovedføden er krill."
           ]
         }
       },
@@ -1450,6 +1522,18 @@ window.CFAAnimalStories = {
             "Arbetsbin kan meddela matens läge genom dans.",
             "Många slags insekter pollinerar växter."
           ]
+        },
+        "no": {
+          "title": "Honningbie",
+          "summary": "En liten danser med et blomsterkart.",
+          "story": [
+            "Når en arbeiderbie finner et lovende blomsterområde, kan den vende tilbake til kolonien og utføre en dans. Retningen og varigheten på bevegelsene hjelper andre arbeidere å finne mat.",
+            "Når bier flyr mellom blomster, frakter de pollen. Honningbier er ikke de eneste pollinatorene: ville bier, sommerfugler og andre insekter er også viktige. Lokalt egnede blomster og mindre bruk av skadelige plantevernmidler hjelper dem alle."
+          ],
+          "facts": [
+            "Arbeiderbier kan angi matens plassering gjennom dans.",
+            "Mange typer insekter pollinerer planter."
+          ]
         }
       },
       "classification": {
@@ -1660,6 +1744,18 @@ window.CFAAnimalStories = {
             "Den behåller yttre gälar som vuxen.",
             "Det är ett groddjur, inte en fisk."
           ]
+        },
+        "no": {
+          "title": "Axolotl",
+          "summary": "En smilende salamander fra meksikanske vassdrag.",
+          "story": [
+            "Tenk deg en stille kanal med en salamander med fjærlignende gjeller på sidene av hodet. I motsetning til mange salamandere beholder axolotlen vanligvis de ungdommelige vannlevende trekkene som voksen.",
+            "Det opprinnelige ferskvannsmiljøet rundt Mexico by er kraftig redusert. Å restaurere kanaler og forbedre vannkvaliteten er avgjørende for ville axolotler; akvariedyr kan ikke erstatte en sunn vill bestand."
+          ],
+          "facts": [
+            "Den beholder ytre gjeller som voksen.",
+            "Den er et amfibium, ikke en fisk."
+          ]
         }
       },
       "classification": {
@@ -1865,6 +1961,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Det är den största nu levande gnagaren.",
             "Den lever ofta i grupper nära vatten."
+          ]
+        },
+        "no": {
+          "title": "Flodsvin",
+          "summary": "En sosial svømmer i Sør-Amerikas våtmarker.",
+          "story": [
+            "Ved en søramerikansk elv beiter flodsvin i gruppe før de glir ned i vannet. Øyne, ører og nesebor sitter høyt på hodet, slik at mye av kroppen kan være under vann.",
+            "Disse store gnagerne trenger vann i nærheten og egnede beiteområder. Selv om de ser rolige ut, er de ville dyr med komplekse sosiale og økologiske behov. Å verne våtmarker beskytter familiene deres og utallige andre arter."
+          ],
+          "facts": [
+            "Det er den største nålevende gnageren.",
+            "Det lever ofte i grupper nær vann."
           ]
         }
       },
@@ -2072,6 +2180,18 @@ window.CFAAnimalStories = {
             "Bakfötterna har simhud.",
             "Dammarna kan skapa våtmarker."
           ]
+        },
+        "no": {
+          "title": "Europeisk bever",
+          "summary": "En ingeniør som bidrar til å forme elva.",
+          "story": [
+            "Om kvelden bærer en bever grener mot vannet. Ved å bygge demninger der forholdene er egnet, kan bevere bremse bekker og lage våte områder som gir skjul for mange levende vesener.",
+            "Nye dammer kan tiltrekke frosker, insekter og fugler. Beveraktivitet kan også påvirke nærliggende land, så mennesker trenger noen ganger gjennomtenkte måter å leve sammen på. Vern av bekker og plass til naturlige prosesser kan gagne hele økosystemer."
+          ],
+          "facts": [
+            "Bevere har svømmehud på bakføttene.",
+            "Demningene kan skape våtmarker."
+          ]
         }
       },
       "classification": {
@@ -2277,6 +2397,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Det är ett pungdjur, inte en björn.",
             "Den äter huvudsakligen eukalyptusblad."
+          ]
+        },
+        "no": {
+          "title": "Koala",
+          "summary": "En søvnig beboer i eukalyptusskogen.",
+          "story": [
+            "I et australsk eukalyptustre griper en koala rundt en grein med kraftige lemmer og hviler. Den er et pungdyr med en spesialisert diett av eukalyptusblader.",
+            "Ettersom egnede blader og trær er nødvendige, kan tap og fragmentering av skog gjøre livet vanskelig. Vern av leveområder og sammenkobling av skogflekker hjelper koalaer å finne mat og bevege seg trygt."
+          ],
+          "facts": [
+            "Det er et pungdyr, ikke en bjørn.",
+            "Det spiser i hovedsak eukalyptusblader."
           ]
         }
       },
@@ -2496,6 +2628,18 @@ window.CFAAnimalStories = {
             "Quokkor är växtätare.",
             "Ungen utvecklas i moderns pung."
           ]
+        },
+        "no": {
+          "title": "Quokka",
+          "summary": "En liten australsk wallaby med et vennlig ansikt.",
+          "story": [
+            "På øyene og fastlandet i sørvestlige Australia spiser en liten wallaby blader og gress. Munnen kan se ut som et smil, men det skyldes ansiktsformen, ikke et ønske om å bli tatt på.",
+            "Quokkaer er ville pungdyr som trenger sikre naturlige leveområder. Hvis du møter en, observer den rolig, ikke gi den din mat og la den velge hvor den vil gå."
+          ],
+          "facts": [
+            "Quokkaer er planteetere.",
+            "Ungen utvikler seg i morens pung."
+          ]
         }
       }
     },
@@ -2706,6 +2850,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Den har tre klor på varje framfot.",
             "Den tillbringar en stor del av livet i träd."
+          ]
+        },
+        "no": {
+          "title": "Brunstrupet dovendyr",
+          "summary": "En fredelig vandrer i tretoppene.",
+          "story": [
+            "Blant bladene i en tropisk amerikansk skog beveger et dovendyr seg langsomt langs en grein. De buede klørne lar det henge trygt selv mens det hviler.",
+            "Livet i trekronene passer et dyr som sparer energi og spiser blader. Sammenhengende skog hjelper dovendyr å reise i trærne uten å krysse farlig åpen mark."
+          ],
+          "facts": [
+            "Det har tre klør på hver framfot.",
+            "Det tilbringer mye av livet i trær."
           ]
         }
       }
@@ -2918,6 +3074,18 @@ window.CFAAnimalStories = {
             "Det är den minsta rävarten.",
             "Öronen hjälper till med både hörsel och svalka."
           ]
+        },
+        "no": {
+          "title": "Ørkenrev",
+          "summary": "En liten ørkenrev med bemerkelsesverdige ører.",
+          "story": [
+            "Når ørkenen kjøles ned etter solnedgang, kommer en fennek ut av hiet. De enorme ørene hjelper den å høre små dyr og avgi overskuddsvarme, mens pels beskytter potene på varm sand.",
+            "Leveviset er godt tilpasset tørre landskap i Nord-Afrika. Ørkener er ikke tomme, men levende økosystemer som fortjener vern. Fenneker trenger egnede ville leveområder, ikke vanlige hjem."
+          ],
+          "facts": [
+            "Det er den minste revearten.",
+            "Ørene hjelper både med hørsel og avkjøling."
+          ]
         }
       }
     },
@@ -3128,6 +3296,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Den äter främst vattenvegetation.",
             "Den kommunicerar med ljud och kroppsrörelser."
+          ]
+        },
+        "no": {
+          "title": "Knoppsvane",
+          "summary": "En elegant gjest på stille vann.",
+          "story": [
+            "En hvit svane glir over dammen og strekker den lange halsen under vannet for å finne planter. Til tross for det engelske navnet mute swan kan den hvese og lage andre lyder.",
+            "Et par kan bygge reir blant siv og forsvare ungene. Hold respektfull avstand, ikke forstyrr hekkeplasser og ta med søppel hjem. Rent vann gagner svaner og hele det levende samfunnet rundt dem."
+          ],
+          "facts": [
+            "Den spiser hovedsakelig vannplanter.",
+            "Den kommuniserer med lyder og kroppsbevegelser."
           ]
         }
       }
@@ -3340,6 +3520,18 @@ window.CFAAnimalStories = {
             "Hanen har en särskilt färggrann häckningsdräkt.",
             "Den bygger ofta bo i trädhålor."
           ]
+        },
+        "no": {
+          "title": "Mandarinand",
+          "summary": "En vannfugl i naturens festfarger.",
+          "story": [
+            "På stille skogstjern viser hannens fjærdrakt sterke oransje og kremfargede nyanser, mens hunnen med mykere farger glir inn i omgivelsene.",
+            "Disse endene hekker ofte i trehull, så friske trær nær ferskvann er spesielt verdifulle. Observer fuglene uten å jage dem og la tjern og trær fortsatt være hjemmene deres."
+          ],
+          "facts": [
+            "Hannen har spesielt fargerik hekkedrakt.",
+            "Den hekker ofte i hule trær."
+          ]
         }
       }
     },
@@ -3550,6 +3742,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Den har en karakteristisk blå hjässa.",
             "Den använder ofta trädhål eller fågelholkar."
+          ]
+        },
+        "no": {
+          "title": "Blåmeis",
+          "summary": "En liten blågul sanger i hagen.",
+          "story": [
+            "Ved kanten av trekronen søker en liten fugl med blå hette og gult bryst etter mat. Den beveger seg behendig på tynne greiner, og om våren kan den samle mose til et reir i et hulrom.",
+            "Blåmeiser besøker hager og skog. Hjemmehørende planter, hekkehulrom og rent vann hjelper fuglene å finne det de trenger. Lytt stille og nyt de mange stemmene i en sunn hage."
+          ],
+          "facts": [
+            "Den har en karakteristisk blå hette.",
+            "Den bruker ofte trehull eller fuglekasser."
           ]
         }
       }

@@ -200,6 +200,18 @@ window.CFANatureStories = {
             "Ett solroshuvud innehåller många enskilda småblommor.",
             "En ung solros dagliga rörelse kallas heliotropism."
           ]
+        },
+        "no": {
+          "title": "Solsikkens lille sol",
+          "summary": "Ett blomsterhode er et nabolag av små blomster.",
+          "story": [
+            "Se nøye på en solsikke en sommermorgen. Den gyldne kanten ser ut som én blomst, men i den mørke midten er hundrevis av små blomster tett sammen. Bier besøker dem for pollen og nektar, og senere finner fugler frøene.",
+            "Unge solsikker kan vende seg etter dagslyset, mens mange modne blomsterhoder blir stående mot øst. Prøv å observere en fra vinduet på samme tidspunkt noen dager. Hvis du dyrker solsikker, velg sorter som produserer pollen og la der det passer noen frøhoder stå for ville dyr."
+          ],
+          "facts": [
+            "Et solsikkehode inneholder mange enkeltblomster.",
+            "Den daglige bevegelsen til en ung solsikke kalles heliotropisme."
+          ]
         }
       }
     },
@@ -391,6 +403,18 @@ window.CFANatureStories = {
             "Ormbunkar är kärlväxter.",
             "De förökar sig med sporer i stället för frön."
           ]
+        },
+        "no": {
+          "title": "Bregnen som folder seg ut",
+          "summary": "En skogsplante med en bemerkelsesverdig vekstmåte.",
+          "story": [
+            "På fuktig skogbunn kan et sammenrullet grønt bregneblad se ut som en liten spiral. Når det vokser, folder spiralen seg ut til et bredt blad. I motsetning til blomsterplanter trenger bregner ikke blomst eller frø for å formere seg. På undersiden av mange modne blader kan du se grupper av sporedannende strukturer.",
+            "Bregner har indre vev som transporterer vann og næring. Noen vokser på trær uten å ta mat direkte fra verten. Et bilde av et blad viser det innviklede mønsteret; la ville planter stå og observer dem uten å plukke."
+          ],
+          "facts": [
+            "Bregner er karplanter.",
+            "De formerer seg med sporer i stedet for frø."
+          ]
         }
       }
     },
@@ -581,6 +605,18 @@ window.CFANatureStories = {
           "facts": [
             "Mossor bildar sporer i stället för frön.",
             "De kan hålla kvar vatten och stabilisera jord."
+          ]
+        },
+        "no": {
+          "title": "En miniatyrskog av mose",
+          "summary": "Små grønne planter bygger sin egen verden.",
+          "story": [
+            "Etter regn ser en mosekledd stein ut som et grønt fløyelsteppe. Ser du nærmere, er teppet laget av mange små planter. Moser tar opp fukt gjennom overflaten; i motsetning til de fleste blomsterplanter mangler de spesialiserte karvev som frakter vann over lange avstander.",
+            "Et moseteppe kan holde på regnvann, beskytte jord og lage fuktig skjul for små dyr. Utseendet endres når det blir vått eller tørt. Studer mose med lupe eller et forstørret fotografi og la hele teppet være intakt for beboerne."
+          ],
+          "facts": [
+            "Moser lager sporer i stedet for frø.",
+            "De kan holde på vann og stabilisere jord."
           ]
         }
       }
@@ -779,6 +815,18 @@ window.CFANatureStories = {
             "Vind, vatten och djur kan sprida frön.",
             "Groningsvillkor varierar mellan arter."
           ]
+        },
+        "no": {
+          "title": "Frø på reise",
+          "summary": "Hvordan planter reiser uten føtter.",
+          "story": [
+            "En plante kan ikke gå over en eng, men avkommet vokser av og til langt unna. Vind kan gripe tak i myke hår eller vinger på frøene. Fugler kan spre frø etter å ha spist frukt, og vann kan føre noen frø nedstrøms. Andre faller bare ved morplanten.",
+            "Når et frø når et passende sted, kan vann og riktig temperatur vekke mange arter fra frøhvile. Den første roten kommer ofte før skuddet. Prøv å observere spiring i en fuktig beholder med kjente, trygge frø fra en hageleverandør. Slipp ikke ukjente arter ut i naturen."
+          ],
+          "facts": [
+            "Vind, vann og dyr kan spre frø.",
+            "Spirevilkår varierer mellom arter."
+          ]
         }
       }
     },
@@ -976,6 +1024,18 @@ window.CFANatureStories = {
             "Kelp är en brunalg, inte en landväxt.",
             "Ett fästorgan förankrar kelpen på en hård yta."
           ]
+        },
+        "no": {
+          "title": "En skog under bølgene",
+          "summary": "Tareskoger er levende undervannsnabolag.",
+          "story": [
+            "Tenk deg en skog som aldri ser himmelen direkte. Høye brunalger svaier i havet og strekker seg mot lyset. Tare er ikke et tre eller en blomsterplante; festeorganet griper berg mens lange blader strekker seg gjennom vannet. Fisk, krabber og sjøotere bruker miljøet til skjul, mat eller hvile.",
+            "Tareskoger trives i kjølig kystvann. Varmt vann, forurensning og endringer i kråkebollebestander kan true dem. Utforsk filmene fra NOAA hjemme og se formene til undervannsbeboerne. Vern av rent kystvann bidrar til å verne deres verden."
+          ],
+          "facts": [
+            "Tare er brunalger, ikke en landplante.",
+            "Et festeorgan forankrer taren på en hard overflate."
+          ]
         }
       }
     },
@@ -1172,6 +1232,18 @@ window.CFANatureStories = {
           "facts": [
             "Koraller är djur, inte växter.",
             "Korallblekning är ett stresstecken, inte nödvändigtvis död."
+          ]
+        },
+        "no": {
+          "title": "Korallenes levende by",
+          "summary": "Små dyr bygger bemerkelsesverdige revmiljøer.",
+          "story": [
+            "Et korallrev ser ut som en steinhage, men mye ble bygd av levende dyr. Små korallpolypper lager harde skjeletter av kalsiumkarbonat. Hos mange revbyggende arter gir mikroskopiske alger i korallen energi fra sollys, mens korallen gir dem et beskyttet hjem.",
+            "Når vannet blir for varmt, kan stressede koraller miste algene og bli bleke. Hvis forholdene bedres, kan noen bli friske. Rev gir ly for fisk og andre dyr og kan dempe bølger ved kysten. Vi kan hjelpe ved å holde søppel ute av vannet, ikke røre levende koraller og respektere verneområder."
+          ],
+          "facts": [
+            "Koraller er dyr, ikke planter.",
+            "Korallbleking er et tegn på stress, ikke nødvendigvis død."
           ]
         }
       }
@@ -1375,6 +1447,18 @@ window.CFANatureStories = {
             "Våtmarker kan hålla tillbaka översvämningsvatten och filtrera avrinning.",
             "Många djur behöver dem som matplats eller skydd."
           ]
+        },
+        "no": {
+          "title": "Der vann møter land",
+          "summary": "Våtmarker er naturens levende svamper.",
+          "story": [
+            "En myr kan virke stille, men sivet skjuler et helt samfunn av dyr. En våtmark holder seg våt nok til at bestemte planter og jordtyper utvikles. Noen våtmarker absorberer flomvann, bremser erosjon og fanger sedimenter; andre er oppvekstområder for fisk eller matplasser for trekkfugler.",
+            "Ikke alle våtmarker ser like ut eller er alltid oversvømt. Drenering eller asfaltering kan fjerne verdifulle leveområder. Fra en gangsti eller i en video kan du se etter forskjellig vegetasjon og vannglade dyr. Hold deg på merkede stier slik at hjemmet deres forblir trygt."
+          ],
+          "facts": [
+            "Våtmarker kan holde på flomvann og filtrere avrenning.",
+            "Mange dyr er avhengige av dem for mat og ly."
+          ]
         }
       }
     },
@@ -1576,6 +1660,18 @@ window.CFANatureStories = {
             "Avdunstning, kondensation och nederbörd hör till vattnets kretslopp.",
             "Grundvatten är vatten som lagras och rör sig under jordytan."
           ]
+        },
+        "no": {
+          "title": "En regndråpes lange eventyr",
+          "summary": "Vann beveger seg stadig gjennom jorden.",
+          "story": [
+            "Tenk deg en regndråpe som lander på et blad. Den kan trekke ned i jorden og bli tatt opp av røtter, dryppe i en elv eller fordampe i luften. Vanndamp kjøles ned og kondenserer til små dråper i skyer. Senere kan vannet vende tilbake som regn eller snø.",
+            "Noe vann reiser lenge under bakken før det kommer fram i kilder eller renner ut i elver. Folk tar vann til hjem og jordbruk og endrer bevegelsen og noen ganger kvaliteten. Hjemme hjelper det å reparere lekkasjer og la være å helle skadelige væsker i avløpet. Hver elv begynner med vann som kommer et sted fra."
+          ],
+          "facts": [
+            "Fordamping, kondensasjon og nedbør er deler av vannets kretsløp.",
+            "Grunnvann er vann lagret og i bevegelse under jordoverflaten."
+          ]
         }
       }
     },
@@ -1766,6 +1862,18 @@ window.CFANatureStories = {
           "facts": [
             "Kompost bildas genom biologisk nedbrytning.",
             "Mikroorganismer behöver luft och lämplig fuktighet."
+          ]
+        },
+        "no": {
+          "title": "Fra kjøkkenrester til hagejord",
+          "summary": "Kompostering gjør gårsdagens skall til morgendagens hage.",
+          "story": [
+            "Et bananskall kan se ut som søppel, men for mikroorganismer er det mat. I en godt laget komposthaug brytes matrester og tørre blader ned ved hjelp av fukt og luft. Etter hvert blir blandingen mørk, smuldrete kompost som kan forbedre jorden og hjelpe den å holde på vann.",
+            "Begynn i liten skala: spar grønnsaksrester og bland dem med tørre blader eller opprevet vanlig papp i en egnet beholder. Unngå kjøtt, meieriprodukter, fett, dyreavføring og plast i vanlig hagekompost. Hvis du ikke har hage, se etter en lokal innsamlingsordning. Hvert skall spart fra restavfallet er et lite forsøk på å leve mer bærekraftig."
+          ],
+          "facts": [
+            "Kompost dannes ved biologisk nedbrytning.",
+            "Mikroorganismer trenger luft og passende fuktighet."
           ]
         }
       }
@@ -1964,6 +2072,18 @@ window.CFANatureStories = {
             "Marint skräp kan färdas i vattenvägar.",
             "Att förebygga avfall är ofta enklare än att ta bort det ur havet."
           ]
+        },
+        "no": {
+          "title": "En ren elv begynner hjemme",
+          "summary": "Daglige valg kan bidra til å verne havet.",
+          "story": [
+            "Tenk deg en papirinnpakning som blåser fra fortauet ned i en bekk. Vannet fører den videre til elver og kanskje havet. Menneskeskapt søppel i hav og vannveier kalles marint avfall; mistet fiskeredskap og plastbiter kan vikle inn dyr eller bli svelget.",
+            "Første skritt er å hindre søppel: ta med en gjenbrukbar flaske og pose, gjenbruk det du kan og sorter etter lokale regler. En felles ryddedugnad kan hjelpe, men ikke plukk opp nåler, kjemikalier eller skarpe ting selv. Hvis du ikke kan dra til stranden, gjør det også en forskjell å dele pålitelig informasjon eller organisere lokal opprydding hjemmefra."
+          ],
+          "facts": [
+            "Marint avfall kan forflytte seg gjennom vannveier.",
+            "Det er ofte lettere å forebygge avfall enn å fjerne det fra havet."
+          ]
         }
       }
     },
@@ -2161,6 +2281,18 @@ window.CFANatureStories = {
             "Regnträdgårdar samlar och filtrerar avrinning.",
             "Växtval och dränering beror på lokala förhållanden."
           ]
+        },
+        "no": {
+          "title": "En blomsterhage som fanger regn",
+          "summary": "Regnbed kan beskytte bekker og forskjønne gater.",
+          "story": [
+            "Etter uvær renner vann raskt fra tak og asfalterte gater. Et regnbed er et grunt beplantet område der noe av vannet kan samles, bremses og filtreres gjennom jord i stedet for å renne direkte til sluket. Blomster og gras kan gjøre det attraktivt for insekter og mennesker.",
+            "Et godt utformet regnbed bruker planter som passer lokale jord-, vær- og vannforhold. Det trenger en trygg plass og riktig drenering, ikke bare et hull i bakken. Lær om lokale eksempler og spør en kvalifisert hagegruppe eller kommunen om egnede steder. En liten hage kan være del av et større nettverk for rent vann."
+          ],
+          "facts": [
+            "Regnbed samler og filtrerer avrenning.",
+            "Plantevalg og drenering avhenger av lokale forhold."
+          ]
         }
       }
     },
@@ -2357,6 +2489,18 @@ window.CFANatureStories = {
           "facts": [
             "Skugga och transpiration kan minska lokal värme.",
             "Stadsträd kan skapa livsmiljöer och hjälpa till att hantera regnvatten."
+          ]
+        },
+        "no": {
+          "title": "Trær: våre stille bynaboer",
+          "summary": "En grønn gate kan være kjøligere og mer innbydende.",
+          "story": [
+            "En varm ettermiddag gir skyggen fra et tre en annen verden enn det solfylte fortauet. Blader skygger flater og avgir vanndamp, som kan kjøle omgivelsene. Røtter og jord kan absorbere noe regn. Greiner gir fugler ly, og blomster eller frø gir dyrelivet mat.",
+            "Bytrær trenger plass, egnede arter, vann under etablering og varsomt vedlikehold. Et friskt gatetre er mer enn pynt: det kan gjøre veien mer behagelig for gående, rullestolbrukere og folk som venter på transport. Støtt lokal planting som gir skygge til nabolag som trenger det, med faglig planlegging og omsorg for eksisterende trær."
+          ],
+          "facts": [
+            "Skygge og transpirasjon kan dempe lokal varme.",
+            "Bytrær kan gi leveområder og hjelpe med å håndtere regnvann."
           ]
         }
       }
