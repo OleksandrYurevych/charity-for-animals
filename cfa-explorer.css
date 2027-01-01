@@ -35,3 +35,7 @@
 .cfa-no-card-motion #cards .cfa-wild-card,.cfa-no-card-motion #cards .cfa-wild-card .placeholder img{transition:none!important;animation:none!important;transform:none!important}
 @media(max-width:620px){#filters{gap:.3rem}#filters button{font-size:.78rem;padding:.45rem .65rem}#cards.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}#cards .cfa-wild-card section{padding:.65rem;gap:.25rem}#cards .cfa-wild-card .placeholder{min-height:100px;max-height:155px}#cards .cfa-card-actions .cfa-chip{width:100%;font-size:.8rem}#cards .cfa-wild-card section h2{font-size:1rem}#cards .cfa-wild-card section p{font-size:.82rem}.cfa-explorer-tools{padding:.55rem;gap:.35rem}.cfa-chip{font-size:.82rem}}
 @media(max-width:390px){#cards.grid{grid-template-columns:minmax(0,1fr)}}
+
+/* The eleven home categories form an even compact row on large screens. */
+@media(min-width:1150px){html body #heroCategories{grid-template-columns:repeat(11,minmax(0,1fr))!important;gap:8px}html body #heroCategories .heroTile{min-height:102px}html body #heroCategories .heroTile span:last-child{font-size:clamp(.66rem,.9vw,.78rem)}}
+@media(min-width:620px) and (max-width:1149px){html body #heroCategories{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
