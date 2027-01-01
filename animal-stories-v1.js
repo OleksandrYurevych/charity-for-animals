@@ -274,6 +274,30 @@ window.CFAAnimalStories = {
             "Pikk saba aitab tasakaalu hoida.",
             "Ta elab Kesk-Aasia karmides mägedes."
           ]
+        },
+        "tr": {
+          "title": "Kar leoparı",
+          "summary": "Dağlar arasında sessiz bir yolcu.",
+          "story": [
+            "Gri benekli bir kedinin taşların arasında neredeyse kaybolduğu karlı bir yamaç hayal et. Kar leoparı dik dağ patikalarında olağanüstü kuyruğunu denge çubuğu gibi kullanır.",
+            "Kalın kürkü Orta Asya'nın soğuk yüksek bölgelerinde hayatta kalmasına yardım eder. Birbirine bağlı dağ habitatlarını korumak, bu çekingen kedilerin ve çevrelerindeki yabani hayvanların gelişmesini sağlar."
+          ],
+          "facts": [
+            "Uzun kuyruğu dengeyi korumaya yardımcı olur.",
+            "Orta Asya'nın sarp dağlarında yaşar."
+          ]
+        },
+        "el": {
+          "title": "Λεοπάρδαλη του χιονιού",
+          "summary": "Ένας αθόρυβος ταξιδιώτης ανάμεσα στα βουνά.",
+          "story": [
+            "Φαντάσου μια χιονισμένη πλαγιά όπου μια γκρίζα κηλιδωτή γάτα σχεδόν χάνεται ανάμεσα στις πέτρες. Η λεοπάρδαλη του χιονιού χρησιμοποιεί την εκπληκτική ουρά της σαν κοντάρι ισορροπίας στα απότομα μονοπάτια.",
+            "Το πυκνό τρίχωμα τη βοηθά να επιβιώνει στα ψυχρά υψίπεδα της Κεντρικής Ασίας. Η προστασία διασυνδεδεμένων ορεινών ενδιαιτημάτων επιτρέπει σε αυτές τις δυσπρόσιτες γάτες και στα άγρια ζώα γύρω τους να ευημερούν."
+          ],
+          "facts": [
+            "Η μακριά ουρά βοηθά στην ισορροπία.",
+            "Ζει στα κακοτράχαλα βουνά της Κεντρικής Ασίας."
+          ]
         }
       },
       "classification": {
@@ -556,6 +580,30 @@ window.CFAAnimalStories = {
             "Karvased jalad aitavad soojust hoida.",
             "Pikk saba aitab tal puudel tasakaalu hoida."
           ]
+        },
+        "tr": {
+          "title": "Kızıl panda",
+          "summary": "Bambu ormanının küçük akrobatı.",
+          "story": [
+            "Serin bir ormanın yukarılarında kızıl panda dallarda şaşırtıcı bir özgüvenle ilerler. Kalın kızılımsı kürkü ve kabarık kuyruğu, dağ havası soğuduğunda işe yarar.",
+            "Bambu, beslenmesinin önemli bir parçasıdır. Ağaçlar ve bambularla birbirine bağlanan orman bu ürkek hayvana barınak, yiyecek ve dolaşacak alan sunar. Onu doğada veya saygılı gözlemle takdir et, asla evcil hayvan olarak besleme."
+          ],
+          "facts": [
+            "Tüylü ayakları ısı yalıtımı sağlar.",
+            "Uzun kuyruğu ağaçlarda dengede durmasına yardım eder."
+          ]
+        },
+        "el": {
+          "title": "Κόκκινο πάντα",
+          "summary": "Ένας μικρός ακροβάτης στο δάσος μπαμπού.",
+          "story": [
+            "Ψηλά σε ένα δροσερό δάσος, ένα κόκκινο πάντα κινείται στα κλαδιά με εκπληκτική σιγουριά. Η πυκνή κοκκινωπή γούνα και η φουντωτή ουρά του είναι χρήσιμες όταν ο ορεινός αέρας κρυώνει.",
+            "Το μπαμπού είναι σημαντικό μέρος της διατροφής του. Ένα δάσος συνδεδεμένο με δέντρα και μπαμπού προσφέρει σε αυτό το ντροπαλό ζώο καταφύγιο, τροφή και χώρο για μετακίνηση. Θαύμασέ το στη φύση ή με διακριτική παρατήρηση, ποτέ ως κατοικίδιο."
+          ],
+          "facts": [
+            "Τα τριχωτά πόδια του βοηθούν στη θερμομόνωση.",
+            "Η μακριά ουρά βοηθά να ισορροπεί στα δέντρα."
+          ]
         }
       },
       "classification": {
@@ -834,6 +882,30 @@ window.CFAAnimalStories = {
             "Talvel katab karv tema jalgu.",
             "Paljude isendite karvavärvus muutub hooajaliselt."
           ]
+        },
+        "tr": {
+          "title": "Kutup tilkisi",
+          "summary": "Kuzey kışı için giyinmiş küçük tilki.",
+          "story": [
+            "Ağaçsız tundrada küçük bir tilki, kürklü ayaklarıyla kar üzerinde yürüyebilir. Pek çok kutup tilkisi kışın açık renkli bir kürk edinir, yaz gelince gri veya kahverengiye döner.",
+            "Aileler, birçok neslin kullandığı inlerde barınabilir. Değişen Arktik, bu uyumlu hayvanların dayandığı yiyecek ve habitatı etkiler. Onları uzaktan izlemek yuvalarının rahatsız edilmemesini sağlar."
+          ],
+          "facts": [
+            "Kışın ayakları kürkle kaplıdır.",
+            "Pek çok birey mevsimsel olarak kürk rengini değiştirir."
+          ]
+        },
+        "el": {
+          "title": "Αρκτική αλεπού",
+          "summary": "Μια μικρή αλεπού ντυμένη για τον βόρειο χειμώνα.",
+          "story": [
+            "Στην άδενδρη τούνδρα μια μικρή αλεπού μπορεί να περπατά στο χιόνι με τριχωτές πατούσες. Πολλές αρκτικές αλεπούδες αποκτούν ανοιχτόχρωμη χειμερινή γούνα και το καλοκαίρι γίνονται γκρίζες ή καφέ.",
+            "Οι οικογένειες μπορεί να βρίσκουν καταφύγιο σε λαγούμια που χρησιμοποιούν πολλές γενιές. Η μεταβαλλόμενη Αρκτική επηρεάζει την τροφή και τα ενδιαιτήματα από τα οποία εξαρτώνται αυτά τα προσαρμοστικά ζώα. Η παρατήρηση από απόσταση διατηρεί τα σπίτια τους ήσυχα."
+          ],
+          "facts": [
+            "Τον χειμώνα η γούνα καλύπτει τις πατούσες της.",
+            "Πολλά άτομα αλλάζουν χρώμα τριχώματος ανά εποχή."
+          ]
         }
       },
       "classification": {
@@ -1111,6 +1183,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Keiserpingviinid on suurimad tänapäeva pingviinid.",
             "Nad tunnevad pereliikmeid individuaalsete häälitsuste järgi."
+          ]
+        },
+        "tr": {
+          "title": "İmparator penguen",
+          "summary": "Antarktika soğuğunda bile birlikte.",
+          "story": [
+            "İmparator penguenler Antarktika buzunda ısıyı korumak için sıkıca bir araya gelir. Baba penguen, anne beslenmek üzere denize dönerken yumurtayı buzdan yukarıda, ayaklarının üzerinde bir deri kıvrımının altında sıcak tutar.",
+            "Daha sonra anne ve baba binlerce kuş arasında birbirini ve yavrusunu seslerinden tanır. Kararlı deniz buzu üreme döngüleri için hayati önem taşır; değişen iklim bu nedenle önemli bir kaygıdır."
+          ],
+          "facts": [
+            "İmparator penguenler yaşayan en büyük penguenlerdir.",
+            "Aile üyelerini kendilerine özgü çağrılardan tanırlar."
+          ]
+        },
+        "el": {
+          "title": "Αυτοκρατορικός πιγκουίνος",
+          "summary": "Μαζί, ακόμα και στο κρύο της Ανταρκτικής.",
+          "story": [
+            "Στους πάγους της Ανταρκτικής οι αυτοκρατορικοί πιγκουίνοι συγκεντρώνονται κοντά ο ένας στον άλλο για να διατηρήσουν τη θερμότητα. Ο πατέρας κρατά το αυγό ζεστό πάνω από τον πάγο στα πόδια του, προφυλαγμένο κάτω από μια δερματική πτυχή, ενώ η μητέρα επιστρέφει στη θάλασσα για τροφή.",
+            "Αργότερα οι γονείς αναγνωρίζουν ο ένας τον άλλο και το μικρό τους από τις φωνές ανάμεσα σε χιλιάδες πουλιά. Ο σταθερός θαλάσσιος πάγος είναι κρίσιμος για τον κύκλο αναπαραγωγής τους, γεγονός που κάνει την κλιματική αλλαγή σημαντική ανησυχία."
+          ],
+          "facts": [
+            "Οι αυτοκρατορικοί πιγκουίνοι είναι οι μεγαλύτεροι ζωντανοί πιγκουίνοι.",
+            "Αναγνωρίζουν τα μέλη της οικογένειάς τους από ατομικές φωνές."
           ]
         }
       },
@@ -1394,6 +1490,30 @@ window.CFAAnimalStories = {
             "Tema nägu aitab heli koguda.",
             "Sulgede struktuur vähendab lennumüra."
           ]
+        },
+        "tr": {
+          "title": "Peçeli baykuş",
+          "summary": "Alacakaranlığın yumuşak kanatlı ziyaretçisi.",
+          "story": [
+            "Alacakaranlıkta çayırın üzerinde açık renkli bir baykuş belirir. Kalp biçimli yüzü sesi kulaklarına yönlendirir; yumuşak uçuş tüyleri her kanat çırpışını olağanüstü sessiz kılar.",
+            "Baykuş, ışık az olduğunda bile olağanüstü işitme duyusuyla yiyecek bulur. Çayırlar ve güvenli yuvalama alanları hayatta kalmasına yardımcı olur. Yuvalar çevresindeki gereksiz rahatsızlıklardan kaçınarak bu gece komşularına yaşama alanı verebiliriz."
+          ],
+          "facts": [
+            "Yüzü sesleri toplamaya yardımcı olur.",
+            "Tüylerinin yapısı uçuş sesini azaltır."
+          ]
+        },
+        "el": {
+          "title": "Τυτώ",
+          "summary": "Η επισκέπτρια με τα απαλά φτερά στο λυκόφως.",
+          "story": [
+            "Το σούρουπο μια ανοιχτόχρωμη κουκουβάγια εμφανίζεται πάνω από το λιβάδι. Το καρδιόσχημο πρόσωπό της βοηθά να κατευθύνεται ο ήχος προς τα αυτιά της και τα απαλά φτερά πτήσης κάνουν κάθε φτερούγισμα ασυνήθιστα αθόρυβο.",
+            "Η κουκουβάγια βρίσκει τροφή χάρη στην αξιοθαύμαστη ακοή της ακόμη και με λίγο φως. Τα λιβάδια και οι ασφαλείς θέσεις φωλεοποίησης τη βοηθούν να επιβιώνει. Αποφεύγοντας την άσκοπη ενόχληση γύρω από τις φωλιές, δίνουμε στους νυχτερινούς γείτονές μας χώρο να ζήσουν."
+          ],
+          "facts": [
+            "Το πρόσωπό της βοηθά στη συλλογή ήχου.",
+            "Η δομή των φτερών μειώνει τον θόρυβο της πτήσης."
+          ]
         }
       },
       "classification": {
@@ -1671,6 +1791,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ta on suurim teadaolev loom.",
             "Tema põhitoit on krill."
+          ]
+        },
+        "tr": {
+          "title": "Mavi balina",
+          "summary": "Küçücük okyanus canlılarıyla beslenen dev.",
+          "story": [
+            "Dünya'da yaşadığı bilinen en büyük hayvan açık okyanusta ilerler. Olağanüstü büyüklüğüne rağmen mavi balina çoğunlukla balen levhalarıyla deniz suyundan süzdüğü krillerle beslenir.",
+            "Mavi balinalar çok uzak mesafelere gider ve düşük frekanslı seslerle iletişim kurar. Okyanustaki evleri küçük ve büyük canlılar arasındaki bağlantılarla doludur. Denizleri temiz tutmak ve deniz taşımacılığını daha güvenli yapmak bu olağanüstü memeliyi korumaya yardımcı olur."
+          ],
+          "facts": [
+            "Bilinen en büyük hayvandır.",
+            "Başlıca yiyeceği krildir."
+          ]
+        },
+        "el": {
+          "title": "Γαλάζια φάλαινα",
+          "summary": "Ένας γίγαντας που τρέφεται με μικροσκοπικά ζώα του ωκεανού.",
+          "story": [
+            "Στον ανοιχτό ωκεανό κινείται το μεγαλύτερο γνωστό ζώο που έχει ζήσει ποτέ στη Γη. Παρά το τεράστιο μέγεθός της, η γαλάζια φάλαινα τρέφεται κυρίως με κριλ, που φιλτράρει από το θαλασσινό νερό με τις μπαλένες της.",
+            "Οι γαλάζιες φάλαινες ταξιδεύουν τεράστιες αποστάσεις και επικοινωνούν με βαθιές φωνές. Το ωκεάνιο σπίτι τους είναι γεμάτο συνδέσεις ανάμεσα σε μικρά και μεγάλα πλάσματα. Η διατήρηση καθαρών θαλασσών και η ασφαλέστερη ναυσιπλοΐα βοηθούν στην προστασία αυτού του εκπληκτικού θηλαστικού."
+          ],
+          "facts": [
+            "Είναι το μεγαλύτερο γνωστό ζώο.",
+            "Η κύρια τροφή της είναι το κριλ."
           ]
         }
       },
@@ -1954,6 +2098,30 @@ window.CFAAnimalStories = {
             "Töölised saavad asukohti tantsuga edasi anda.",
             "Paljud putukaliigid tolmeldavad taimi."
           ]
+        },
+        "tr": {
+          "title": "Batı bal arısı",
+          "summary": "Çiçek haritasına sahip minik dansçı.",
+          "story": [
+            "Bir işçi arı umut verici bir çiçek alanı keşfettiğinde koloniye dönüp dans edebilir. Hareketinin yönü ve süresi diğer işçilerin yiyeceği bulmasına yardım eder.",
+            "Arılar çiçekler arasında dolaşırken polen taşır. Bal arıları tek tozlayıcı değildir; yaban arıları, kelebekler ve diğer böcekler de önemlidir. Bölgeye uygun çiçekleri dikmek ve zararlı pestisitleri sınırlamak hepsine yardımcı olur."
+          ],
+          "facts": [
+            "İşçiler yerleri dansla iletebilir.",
+            "Birçok böcek türü bitkileri tozlaştırır."
+          ]
+        },
+        "el": {
+          "title": "Δυτική μέλισσα",
+          "summary": "Η μικροσκοπική χορεύτρια με χάρτη λουλουδιών.",
+          "story": [
+            "Όταν μια εργάτρια μέλισσα ανακαλύπτει μια πολλά υποσχόμενη συστάδα λουλουδιών, μπορεί να επιστρέψει στην αποικία και να χορέψει. Η κατεύθυνση και η διάρκεια της κίνησής της βοηθούν άλλες εργάτριες να βρουν τροφή.",
+            "Καθώς οι μέλισσες μετακινούνται μεταξύ ανθών, μεταφέρουν γύρη. Οι μέλισσες του μελιού δεν είναι οι μοναδικοί επικονιαστές: σημασία έχουν και οι άγριες μέλισσες, οι πεταλούδες και άλλα έντομα. Η φύτευση κατάλληλων τοπικών λουλουδιών και ο περιορισμός επιβλαβών φυτοφαρμάκων τα βοηθούν όλα."
+          ],
+          "facts": [
+            "Οι εργάτριες μπορούν να μεταδίδουν τοποθεσίες με χορό.",
+            "Πολλά είδη εντόμων επικονιάζουν φυτά."
+          ]
         }
       },
       "classification": {
@@ -2236,6 +2404,30 @@ window.CFAAnimalStories = {
             "Ta säilitab välislõpused täiskasvanunagi.",
             "Ta on kahepaikne, mitte kala."
           ]
+        },
+        "tr": {
+          "title": "Aksolotl",
+          "summary": "Meksika sularının gülümser görünümlü semenderi.",
+          "story": [
+            "Başının iki yanından tüy gibi solungaçları çıkan bir semenderin yaşadığı sessiz bir kanal düşün. Birçok semenderin aksine aksolotl, gençlikteki sucul özelliklerini genellikle yetişkinliğinde de korur.",
+            "Meksiko çevresindeki özgün tatlı su habitatı büyük ölçüde azalmıştır. Kanalları onarmak ve su kalitesini iyileştirmek yabani aksolotlları kurtarmanın temelidir; akvaryumdaki hayvanlar sağlıklı bir yabani popülasyonun yerini tutamaz."
+          ],
+          "facts": [
+            "Yetişkinliğinde dış solungaçları korur.",
+            "Balık değil, amfibidir."
+          ]
+        },
+        "el": {
+          "title": "Αξολότλ",
+          "summary": "Μια χαμογελαστή στην όψη σαλαμάνδρα των νερών του Μεξικού.",
+          "story": [
+            "Φαντάσου ένα ήσυχο κανάλι με μια σαλαμάνδρα της οποίας τα φτερωτά βράγχια προεκτείνονται από τα πλαϊνά του κεφαλιού. Σε αντίθεση με πολλές σαλαμάνδρες, το αξολότλ διατηρεί συνήθως τα νεανικά υδρόβια χαρακτηριστικά του και ως ενήλικο.",
+            "Το αρχικό βιότοπό του σε γλυκό νερό γύρω από την Πόλη του Μεξικού έχει περιοριστεί δραματικά. Η αποκατάσταση καναλιών και η βελτίωση της ποιότητας του νερού είναι βασικές για τη διάσωση των άγριων αξολότλ: τα ζώα στα ενυδρεία δεν αντικαθιστούν έναν υγιή άγριο πληθυσμό."
+          ],
+          "facts": [
+            "Διατηρεί εξωτερικά βράγχια ως ενήλικο.",
+            "Είναι αμφίβιο, όχι ψάρι."
+          ]
         }
       },
       "classification": {
@@ -2513,6 +2705,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ta on suurim elusolev näriline.",
             "Ta elab tavaliselt sotsiaalsetes rühmades vee lähedal."
+          ]
+        },
+        "tr": {
+          "title": "Kapibara",
+          "summary": "Güney Amerika sulak alanlarının sosyal yüzücüsü.",
+          "story": [
+            "Güney Amerika'da bir nehrin kıyısında kapibaralar suya kaymadan önce grup halinde otlar. Gözleri, kulakları ve burun delikleri başın üst tarafındadır; böylece vücudun büyük bölümü su altında kalabilir.",
+            "Bu büyük kemirgenler yakındaki su kaynaklarına ve uygun otlaklara bağımlıdır. Sakin görünebilseler de sosyal ve habitat ihtiyaçları karmaşık yabani hayvanlardır. Sulak alanları korumak ailelerini ve sayısız başka türü korur."
+          ],
+          "facts": [
+            "Yaşayan en büyük kemirgendir.",
+            "Genellikle su yakınında sosyal gruplar halinde yaşar."
+          ]
+        },
+        "el": {
+          "title": "Καπιμπάρα",
+          "summary": "Κοινωνική κολυμβήτρια των υγροτόπων της Νότιας Αμερικής.",
+          "story": [
+            "Δίπλα σε ποτάμι της Νότιας Αμερικής, καπιμπάρα βόσκουν σε ομάδα πριν γλιστρήσουν στο νερό. Μάτια, αυτιά και ρουθούνια βρίσκονται ψηλά στο κεφάλι, επιτρέποντας στο μεγαλύτερο μέρος του σώματος να μένει βυθισμένο.",
+            "Αυτά τα μεγάλα τρωκτικά εξαρτώνται από το κοντινό νερό και κατάλληλους βοσκότοπους. Αν και φαίνονται ήρεμα, είναι άγρια ζώα με σύνθετες κοινωνικές ανάγκες και απαιτήσεις ενδιαιτήματος. Η προστασία των υγροτόπων προστατεύει τις οικογένειές τους και αμέτρητα άλλα είδη."
+          ],
+          "facts": [
+            "Είναι το μεγαλύτερο ζωντανό τρωκτικό.",
+            "Ζει συνήθως σε κοινωνικές ομάδες κοντά στο νερό."
           ]
         }
       },
@@ -2792,6 +3008,30 @@ window.CFAAnimalStories = {
             "Kopra tagajalgadel on ujulestad.",
             "Nende tammid võivad luua märgalasid."
           ]
+        },
+        "tr": {
+          "title": "Avrupa kunduzu",
+          "summary": "Nehri şekillendirmeye yardımcı olan mühendis.",
+          "story": [
+            "Akşam yaklaşırken bir kunduz suya doğru dallar taşır. Uygun koşullarda barajlar yaparak akarsuları yavaşlatabilir ve birçok canlı için barınak olan ıslak alanlar oluşturabilirler.",
+            "Yeni göletler kurbağaları, böcekleri ve kuşları çekebilir. Kunduz etkinlikleri yakın arazileri de etkileyebilir; bu nedenle insanların bazen düşünerek bir arada yaşama yolları bulması gerekir. Dereleri korumak ve doğal süreçlere alan açmak tüm ekosistemlere yarar sağlayabilir."
+          ],
+          "facts": [
+            "Kunduzların arka ayakları perdelidir.",
+            "Barajları sulak alanlar oluşturabilir."
+          ]
+        },
+        "el": {
+          "title": "Ευρωπαϊκός κάστορας",
+          "summary": "Ένας μηχανικός που βοηθά να διαμορφωθεί το ποτάμι.",
+          "story": [
+            "Καθώς πέφτει το βράδυ, ένας κάστορας μεταφέρει κλαδιά προς το νερό. Κατασκευάζοντας φράγματα όπου είναι κατάλληλες οι συνθήκες, οι κάστορες μπορούν να επιβραδύνουν ρέματα και να δημιουργήσουν υγρές περιοχές που γίνονται καταφύγιο πολλών ζωντανών όντων.",
+            "Νέες λίμνες μπορούν να προσελκύσουν βατράχους, έντομα και πουλιά. Η δραστηριότητα των καστόρων μπορεί να επηρεάζει και γειτονικές εκτάσεις, οπότε οι άνθρωποι ενίοτε χρειάζονται συνετούς τρόπους συνύπαρξης. Η προστασία ρεμάτων και ο χώρος για φυσικές διαδικασίες μπορούν να ωφελήσουν ολόκληρα οικοσυστήματα."
+          ],
+          "facts": [
+            "Οι κάστορες έχουν νηκτικές μεμβράνες στα πίσω πόδια.",
+            "Τα φράγματά τους μπορούν να δημιουργήσουν υγροτόπους."
+          ]
         }
       },
       "classification": {
@@ -3069,6 +3309,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ta on kukkurloom, mitte karu.",
             "Tema toit koosneb peamiselt eukalüpti lehtedest."
+          ]
+        },
+        "tr": {
+          "title": "Koala",
+          "summary": "Okaliptüs ormanlarının uykulu görünen sakini.",
+          "story": [
+            "Bir Avustralya okaliptüsünde koala güçlü uzuvlarıyla bir dalı kavrayıp dinlenir. Okaliptüs yapraklarına dayanan özel beslenmesi olan bir keselidir.",
+            "Uygun yapraklar ve ağaçlar zorunlu olduğundan ormanlık alanların kaybı ya da parçalanması koalaların yaşamını zorlaştırabilir. Habitatı korumak ve orman parçalarını yeniden bağlamak bu olağanüstü ağaç sakinlerinin yiyecek bulmasına ve güvenle hareket etmesine yardımcı olabilir."
+          ],
+          "facts": [
+            "Ayı değil, keselidir.",
+            "Beslenmesi çoğunlukla okaliptüs yapraklarından oluşur."
+          ]
+        },
+        "el": {
+          "title": "Κοάλα",
+          "summary": "Ο νυσταγμένος στην όψη κάτοικος των δασών ευκαλύπτου.",
+          "story": [
+            "Σε ένα δέντρο ευκαλύπτου στην Αυστραλία, ένα κοάλα πιάνει γερά ένα κλαδί με τα δυνατά άκρα του και ξεκουράζεται. Είναι μαρσιποφόρο με εξειδικευμένη διατροφή βασισμένη στα φύλλα ευκαλύπτου.",
+            "Επειδή τα κατάλληλα φύλλα και δέντρα είναι απαραίτητα, η απώλεια ή ο κατακερματισμός των δασών δυσκολεύει τη ζωή των κοάλα. Η προστασία του ενδιαιτήματος και η επανασύνδεση τμημάτων του δάσους μπορεί να βοηθήσει αυτά τα αξιοθαύμαστα δενδρόβια ζώα να βρίσκουν τροφή και να κινούνται με ασφάλεια."
+          ],
+          "facts": [
+            "Είναι μαρσιποφόρο, όχι αρκούδα.",
+            "Η διατροφή του αποτελείται κυρίως από φύλλα ευκαλύπτου."
           ]
         }
       },
@@ -3360,6 +3624,30 @@ window.CFAAnimalStories = {
             "Kvokkad on taimtoidulised.",
             "Kvokka poeg areneb ema kukrus."
           ]
+        },
+        "tr": {
+          "title": "Quokka",
+          "summary": "Dostça bir yüzü varmış gibi görünen küçük Avustralya valabisi.",
+          "story": [
+            "Avustralya'nın güneybatı adalarında ve ana karasında küçük bir valabi yaprak ve otlarla beslenir. Ağzı gülümsüyor gibi görünebilir, ancak bu yüzünün şeklidir; dokunulmak istediği anlamına gelmez.",
+            "Quokkalar güvenli doğal habitatlara ihtiyaç duyan yabani keselilerdir. Birini görürsen sessizce izlemekten keyif al, yiyeceğini kendine sakla ve nereye gideceğini seçmesine izin ver."
+          ],
+          "facts": [
+            "Quokkalar otçuldur.",
+            "Quokka yavrusu annesinin kesesinde gelişir."
+          ]
+        },
+        "el": {
+          "title": "Κουόκα",
+          "summary": "Ένα μικρό αυστραλιανό γουάλαμπι με φιλικό στην όψη πρόσωπο.",
+          "story": [
+            "Στα νησιά και την ηπειρωτική γη της νοτιοδυτικής Αυστραλίας ένα μικρό γουάλαμπι βόσκει φύλλα και χόρτα. Το στόμα του φαίνεται να χαμογελά, αλλά πρόκειται για το σχήμα του προσώπου του, όχι για υπόσχεση ότι θέλει να το αγγίξεις.",
+            "Τα κουόκα είναι άγρια μαρσιποφόρα που χρειάζονται ασφαλή φυσικά ενδιαιτήματα. Αν συναντήσεις ένα, απόλαυσε την ήσυχη παρατήρηση, κράτησε την τροφή σου και άφησέ το να επιλέξει πού θα πάει."
+          ],
+          "facts": [
+            "Τα κουόκα είναι φυτοφάγα.",
+            "Το μικρό κουόκα αναπτύσσεται στον μάρσιπο της μητέρας του."
+          ]
         }
       }
     },
@@ -3642,6 +3930,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Tal on kummalgi eesjalal kolm küünist.",
             "Ta veedab suure osa elust puudel."
+          ]
+        },
+        "tr": {
+          "title": "Kahverengi boğazlı tembel hayvan",
+          "summary": "Ağaç tepelerinin sakin yolcusu.",
+          "story": [
+            "Amerika'nın tropik ormanında yapraklar arasında tembel hayvan bir dal boyunca yavaşça ilerler. Kavisli pençeleri dinlenirken bile güvenle asılı kalmasını sağlar.",
+            "Enerji tasarrufu yapan ve yaprak yiyen bu hayvan için ağaç tepelerindeki yaşam uygundur. Orman parçalarını bağlamak, tembel hayvanların tehlikeli açıklıkları geçmek yerine ağaçlardan yolculuk etmesini sağlar."
+          ],
+          "facts": [
+            "Her ön ayağında üç pençe vardır.",
+            "Hayatının büyük bölümünü ağaçlarda geçirir."
+          ]
+        },
+        "el": {
+          "title": "Βραδύπους με καφέ λαιμό",
+          "summary": "Ένας γαλήνιος ταξιδιώτης στις κορυφές των δέντρων.",
+          "story": [
+            "Ανάμεσα στα φύλλα ενός τροπικού δάσους της Αμερικής, ένας βραδύπους κινείται αργά κατά μήκος κλαδιού. Τα καμπυλωτά νύχια του τού επιτρέπουν να μένει ασφαλώς κρεμασμένος ακόμα και όταν αναπαύεται.",
+            "Η ζωή στην κόμη των δέντρων ταιριάζει σε ένα ζώο που εξοικονομεί ενέργεια και τρώει φύλλα. Η σύνδεση τμημάτων δάσους βοηθά τους βραδύποδες να κινούνται μέσα στα δέντρα, αντί να διασχίζουν επικίνδυνες ανοιχτές εκτάσεις."
+          ],
+          "facts": [
+            "Έχει τρία νύχια σε κάθε μπροστινό πόδι.",
+            "Περνά μεγάλο μέρος της ζωής του στα δέντρα."
           ]
         }
       }
@@ -3926,6 +4238,30 @@ window.CFAAnimalStories = {
             "See on väikseim rebaseliik.",
             "Kõrvad aitavad nii kuulda kui ka jahtuda."
           ]
+        },
+        "tr": {
+          "title": "Çöl tilkisi (fenek)",
+          "summary": "Olağanüstü kulakları olan küçük çöl tilkisi.",
+          "story": [
+            "Güneş battıktan sonra çöl serinlerken fenek ininden çıkar. Devasa kulakları küçük hayvanları duymasına ve fazla ısıyı salmasına yardımcı olur; kürkü de sıcak kumda ayaklarını korur.",
+            "Feneğin yaşam tarzı Kuzey Afrika'nın kuru arazilerine kusursuz biçimde uygundur. Çöller boş yerler değil, korunmaya değer canlı ekosistemlerdir. Fenekler sıradan evlere değil, uygun doğal habitatlara aittir."
+          ],
+          "facts": [
+            "En küçük tilki türüdür.",
+            "Kulakları hem işitmeye hem serinlemeye yardımcı olur."
+          ]
+        },
+        "el": {
+          "title": "Φενέκ",
+          "summary": "Μια μικρή αλεπού της ερήμου με αξιοθαύμαστα αυτιά.",
+          "story": [
+            "Καθώς η έρημος δροσίζεται μετά το ηλιοβασίλεμα, ένα φενέκ βγαίνει από το λαγούμι του. Τα τεράστια αυτιά το βοηθούν να ακούει μικρά ζώα και να απελευθερώνει υπερβολική θερμότητα, ενώ η γούνα προστατεύει τις πατούσες από την καυτή άμμο.",
+            "Ο τρόπος ζωής του φενέκ ταιριάζει απόλυτα στα ξηρά τοπία της βόρειας Αφρικής. Οι έρημοι δεν είναι άδειοι τόποι αλλά ζωντανά οικοσυστήματα που αξίζουν προστασία. Τα φενέκ ανήκουν σε κατάλληλα άγρια ενδιαιτήματα, όχι σε συνηθισμένα σπίτια."
+          ],
+          "facts": [
+            "Είναι το μικρότερο είδος αλεπούς.",
+            "Τα αυτιά του βοηθούν τόσο την ακοή όσο και την ψύξη του."
+          ]
         }
       }
     },
@@ -4208,6 +4544,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ta toitub peamiselt veetaimedest.",
             "Ta suhtleb helide ja keha liigutustega."
+          ]
+        },
+        "tr": {
+          "title": "Sessiz kuğu",
+          "summary": "Huzurlu su yollarının zarif ziyaretçisi.",
+          "story": [
+            "Beyaz bir kuğu gölette süzülür, ardından bitki bulmak için uzun boynunu su altına uzatır. Adına rağmen tıslama ve homurtu sesleri çıkarabilir.",
+            "Bir çift sazların arasında yuva kurup yavruları savunabilir. Saygılı bir mesafede kal, yuva alanlarını rahatsız etme ve çöplerini eve götür. Temiz su yolları kuğulara ve etraflarındaki tüm yaşam topluluğuna yarar."
+          ],
+          "facts": [
+            "Çoğunlukla su bitkileriyle beslenir.",
+            "Seslerle ve beden hareketleriyle iletişim kurabilir."
+          ]
+        },
+        "el": {
+          "title": "Βουβόκυκνος",
+          "summary": "Ένας χαριτωμένος επισκέπτης σε γαλήνια νερά.",
+          "story": [
+            "Ένας λευκός κύκνος γλιστρά στην επιφάνεια μιας λίμνης και μετά βυθίζει τον μακρύ λαιμό του για να βρει φυτά. Παρά το όνομά του, μπορεί να κάνει συριστικούς και γρυλιστικούς ήχους.",
+            "Ένα ζευγάρι μπορεί να φτιάξει φωλιά ανάμεσα σε καλάμια και να υπερασπιστεί τα μικρά. Κράτησε απόσταση με σεβασμό, άφησε τις φωλιές ήσυχες και πάρε τα σκουπίδια σου στο σπίτι. Τα καθαρά νερά κάνουν καλό στον κύκνο και σε όλη την κοινότητα ζωής γύρω του."
+          ],
+          "facts": [
+            "Τρέφεται κυρίως με υδρόβια βλάστηση.",
+            "Μπορεί να επικοινωνεί με ήχους και κινήσεις του σώματος."
           ]
         }
       }
@@ -4492,6 +4852,30 @@ window.CFAAnimalStories = {
             "Isaslinnu sigimisaegne sulestik on eriti värvikas.",
             "Ta pesitseb sageli puuõõnsuses."
           ]
+        },
+        "tr": {
+          "title": "Mandarin ördeği",
+          "summary": "Doğanın renkli festival kıyafetlerini giymiş su kuşu.",
+          "story": [
+            "Sakin ormanlık göletlerde erkek mandarin ördeği canlı turuncu ve krem ​​tüylerini sergilerken dişi daha yumuşak renklerle çevresine karışır.",
+            "Bu ördekler sıkça ağaç kovuklarında yuvalar, bu yüzden tatlı su yakınındaki sağlıklı ağaçlar özellikle değerlidir. Kuşları kovalamadan gözlemle, gölet ve ağaçların evleri olarak kalmasına izin ver."
+          ],
+          "facts": [
+            "Erkek özellikle renkli üreme tüylerine sahiptir.",
+            "Sıkça ağaç kovuğunda yuvalar."
+          ]
+        },
+        "el": {
+          "title": "Μανδαρινόπαπια",
+          "summary": "Ένα υδρόβιο πουλί με τα πολύχρωμα γιορτινά ρούχα της φύσης.",
+          "story": [
+            "Σε ήσυχες δασωμένες λιμνούλες, η αρσενική μανδαρινόπαπια επιδεικνύει έντονο πορτοκαλί και κρεμ φτέρωμα, ενώ η θηλυκή συγχωνεύεται με το περιβάλλον χάρη στα πιο απαλά χρώματα.",
+            "Αυτές οι πάπιες φωλιάζουν συχνά σε κοιλότητες δέντρων, συνεπώς τα υγιή δέντρα κοντά σε γλυκό νερό έχουν ιδιαίτερη αξία. Παρατήρησε τα πουλιά χωρίς να τα κυνηγάς και άφησε τις λίμνες και τα δέντρα να παραμείνουν το σπίτι τους."
+          ],
+          "facts": [
+            "Το αρσενικό έχει ιδιαίτερα πολύχρωμο αναπαραγωγικό φτέρωμα.",
+            "Φωλιάζει συχνά σε κοιλότητα δέντρου."
+          ]
         }
       }
     },
@@ -4774,6 +5158,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Tal on eristatav sinine pealagi.",
             "Sageli kasutab ta puuõõnsusi või pesakaste."
+          ]
+        },
+        "tr": {
+          "title": "Mavi baştankara",
+          "summary": "Bahçenin minik mavi-sarı ötücü kuşu.",
+          "story": [
+            "Bir ağacın kenarında mavi bereli ve sarı göğüslü küçük kuş yiyecek arar. İnce dallar üzerinde ustaca hareket eder, ilkbaharda bir kovukta gizli yuvası için yosun toplayabilir.",
+            "Mavi baştankaralar ormanlar kadar bahçeleri de ziyaret eder. Yerel bitkiler, yuva kovukları ve temiz su kuşların ihtiyaçlarını bulmalarına yardım eder. Sessizce dinle ve sağlıklı bir bahçenin birçok sesinin tadını çıkar."
+          ],
+          "facts": [
+            "Ayırt edici mavi bir başlığı vardır.",
+            "Sıkça ağaç deliklerini veya yuva kutularını kullanır."
+          ]
+        },
+        "el": {
+          "title": "Γαλαζοπαπαδίτσα",
+          "summary": "Μικροσκοπικό γαλαζοκίτρινο ωδικό πτηνό του κήπου.",
+          "story": [
+            "Στην άκρη ενός δέντρου, ένα μικρό πουλί με μπλε σκούφο και κίτρινο στήθος αναζητά τροφή. Κινείται επιδέξια στα λεπτά κλαδιά και την άνοιξη μπορεί να μαζέψει βρύα για φωλιά κρυμμένη σε κοιλότητα.",
+            "Οι γαλαζοπαπαδίτσες επισκέπτονται κήπους και δάση. Τα ιθαγενή φυτά, οι κοιλότητες φωλεοποίησης και το καθαρό νερό βοηθούν τα πουλιά να βρουν ό,τι χρειάζονται. Άκουσε ήσυχα και απόλαυσε τις πολλές φωνές ενός υγιούς κήπου."
+          ],
+          "facts": [
+            "Έχει χαρακτηριστικό μπλε σκούφο.",
+            "Συχνά χρησιμοποιεί τρύπες δέντρων ή τεχνητές φωλιές."
           ]
         }
       }

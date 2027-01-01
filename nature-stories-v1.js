@@ -272,6 +272,30 @@ window.CFANatureStories = {
             "Päevalille korvõisik sisaldab mitmeid eraldi õisi.",
             "Noore päevalille igapäevast liikumist nimetatakse heliotropismiks."
           ]
+        },
+        "tr": {
+          "title": "Ayçiçeğinin küçük güneşi",
+          "summary": "Bir çiçek başı küçük çiçeklerin mahallesidir.",
+          "story": [
+            "Yaz sabahında bir ayçiçeğine yakından bak. Altın renkli kenarı tek bir çiçek gibi görünür, ancak koyu merkezde yüzlerce küçük çiçek bir araya gelmiştir. Arılar polen ve nektar için onları ziyaret eder, daha sonra kuşlar tohumları keşfeder.",
+            "Genç ayçiçekleri gün ışığıyla dönebilir; birçok olgun baş doğuya dönük kalır. Birkaç gün boyunca aynı saatte pencereden birini gözlemlemeyi dene. Ayçiçeği yetiştirirsen polen üreten bir çeşit seç ve uygun yerlerde yaban hayatı için birkaç tohum başı bırak."
+          ],
+          "facts": [
+            "Ayçiçeği başı birçok ayrı küçük çiçek içerir.",
+            "Genç ayçiçeğinin günlük dönüşüne heliotropizm denir."
+          ]
+        },
+        "el": {
+          "title": "Ο μικρός ήλιος του ηλίανθου",
+          "summary": "Ένα άνθος είναι μια γειτονιά από μικροσκοπικά λουλούδια.",
+          "story": [
+            "Κοίτα προσεκτικά έναν ηλίανθο ένα καλοκαιρινό πρωί. Το χρυσό του χείλος φαίνεται να είναι ένα μόνο λουλούδι, αλλά στο σκοτεινό κέντρο βρίσκονται εκατοντάδες μικρά άνθη. Οι μέλισσες τα επισκέπτονται για γύρη και νέκταρ και αργότερα τα πουλιά ανακαλύπτουν τους σπόρους.",
+            "Οι νεαροί ηλίανθοι μπορούν να στρέφονται με το φως της ημέρας, ενώ πολλά ώριμα κεφάλια μένουν στραμμένα ανατολικά. Δοκίμασε να παρατηρείς έναν από το παράθυρο την ίδια ώρα για αρκετές ημέρες. Αν καλλιεργείς ηλίανθους, διάλεξε ποικιλία που παράγει γύρη και άφησε μερικά κεφάλια με σπόρους για την άγρια ζωή, όπου ενδείκνυται."
+          ],
+          "facts": [
+            "Το κεφάλι του ηλίανθου περιέχει πολλά ξεχωριστά ανθίδια.",
+            "Η καθημερινή κίνηση ενός νεαρού ηλίανθου ονομάζεται ηλιοτροπισμός."
+          ]
         }
       }
     },
@@ -535,6 +559,30 @@ window.CFANatureStories = {
             "Sõnajalad on soontaimed.",
             "Nad paljunevad seemnete asemel eostega."
           ]
+        },
+        "tr": {
+          "title": "Açılan eğrelti otu",
+          "summary": "Olağanüstü büyüme biçimi olan orman bitkisi.",
+          "story": [
+            "Nemli orman zeminindeki kıvrılmış yeşil eğrelti yaprağı minik bir sarmal gibi görünebilir. Büyüdükçe sarmal geniş bir yaprağa açılır. Çiçekli bitkilerin aksine eğreltilerin üremek için çiçeğe veya tohuma ihtiyacı yoktur. Birçok olgun yaprağın altına bakarsan spor üreten yapı kümeleri görebilirsin.",
+            "Eğreltilerin su ve besin taşıyan iç dokuları vardır. Bazıları ev sahiplerinden doğrudan besin almadan ağaçlar üzerinde büyür. Bir yaprak fotoğrafı girift desenini ortaya çıkarabilir; yabani bitkileri yerinde bırak ve koparmadan gözlemle."
+          ],
+          "facts": [
+            "Eğrelti otları damarlı bitkilerdir.",
+            "Tohum değil, sporlarla ürerler."
+          ]
+        },
+        "el": {
+          "title": "Η φτέρη που ξεδιπλώνεται",
+          "summary": "Ένα δασικό φυτό με αξιοθαύμαστο τρόπο ανάπτυξης.",
+          "story": [
+            "Στο υγρό δασικό έδαφος, ένα τυλιγμένο πράσινο φύλλο φτέρης μπορεί να μοιάζει με μικροσκοπική σπείρα. Καθώς μεγαλώνει, η σπείρα ανοίγει σε πλατύ φύλλο. Σε αντίθεση με τα ανθοφόρα φυτά, οι φτέρες δεν χρειάζονται άνθη ή σπόρους για αναπαραγωγή. Κοίτα στην κάτω πλευρά πολλών ώριμων φύλλων και ίσως δεις συστάδες δομών που παράγουν σπόρια.",
+            "Οι φτέρες έχουν εσωτερικούς ιστούς που μεταφέρουν νερό και θρεπτικά συστατικά. Μερικές μεγαλώνουν πάνω σε δέντρα χωρίς να λαμβάνουν τροφή απευθείας από τον ξενιστή. Μια φωτογραφία φύλλου μπορεί να αποκαλύψει το περίπλοκο μοτίβο του· άφησε τα άγρια φυτά στη θέση τους και παρατήρησέ τα χωρίς να τα μαζεύεις."
+          ],
+          "facts": [
+            "Οι φτέρες είναι αγγειώδη φυτά.",
+            "Αναπαράγονται με σπόρια αντί για σπόρους."
+          ]
         }
       }
     },
@@ -797,6 +845,30 @@ window.CFANatureStories = {
           "facts": [
             "Samblad toodavad seemnete asemel eoseid.",
             "Nad võivad aidata vett hoida ja mulda stabiliseerida."
+          ]
+        },
+        "tr": {
+          "title": "Minyatür yosun ormanı",
+          "summary": "Minik yeşil bitkiler kendi dünyalarını kurar.",
+          "story": [
+            "Yağmurdan sonra yosun kaplı kaya kadifemsi yeşil örtüye benzer. Daha yakından bakıldığında örtünün birçok küçük bitkiden oluştuğu görülür. Yosunlar yüzeylerinden nem alır; bildiğimiz çiçekli bitkilerin çoğunun aksine suyu uzağa taşıyan özel damar dokuları yoktur.",
+            "Yosun örtüsü yağmur suyunu tutabilir, toprağı koruyabilir ve küçük canlılara nemli barınak oluşturabilir. Islanıp kurudukça görünümü de değişir. Büyüteçle veya yakınlaştırılmış fotoğrafla yosunları inceleyebilirsin. Tüm halıyı minik sakinleri için olduğu gibi bırak."
+          ],
+          "facts": [
+            "Yosunlar tohum değil, spor oluşturur.",
+            "Suyu tutmaya ve toprağı sabitlemeye yardım edebilirler."
+          ]
+        },
+        "el": {
+          "title": "Ένα μικροσκοπικό δάσος βρύων",
+          "summary": "Μικροσκοπικά πράσινα φυτά χτίζουν τον δικό τους κόσμο.",
+          "story": [
+            "Μετά τη βροχή, ένας βράχος καλυμμένος με βρύα μοιάζει με πράσινη βελούδινη κουβέρτα. Κοίτα πιο κοντά και η κουβέρτα αποτελείται από πολλά μικρά φυτά. Τα βρύα απορροφούν υγρασία μέσα από τις επιφάνειές τους· σε αντίθεση με τα περισσότερα γνώριμα ανθοφόρα φυτά, δεν διαθέτουν τους εξειδικευμένους αγγειακούς ιστούς που μεταφέρουν νερό σε μεγάλες αποστάσεις.",
+            "Ένα τμήμα βρύων μπορεί να συγκρατεί βρόχινο νερό, να προστατεύει το έδαφος και να δημιουργεί υγρό καταφύγιο για μικρά πλάσματα. Αλλάζει επίσης εμφάνιση όταν βρέχεται ή στεγνώνει. Μπορείς να μελετήσεις βρύα με μεγεθυντικό φακό ή μεγεθυμένη φωτογραφία. Άφησε τον τάπητα άθικτο για τους μικρούς κατοίκους του."
+          ],
+          "facts": [
+            "Τα βρύα παράγουν σπόρια αντί για σπόρους.",
+            "Μπορούν να βοηθούν στη συγκράτηση νερού και στη σταθεροποίηση του εδάφους."
           ]
         }
       }
@@ -1067,6 +1139,30 @@ window.CFANatureStories = {
             "Tuul, vesi ja loomad võivad levitada seemneid.",
             "Idanemistingimused sõltuvad liigist."
           ]
+        },
+        "tr": {
+          "title": "Yolculuktaki tohumlar",
+          "summary": "Bitkiler ayaksız nasıl yol alır?",
+          "story": [
+            "Bir bitki çayırdan yürüyerek geçemez, ancak bazen yavruları uzakta büyür. Rüzgâr tohumun yumuşak tüylerini veya kanatlarını yakalayabilir; kuşlar meyve yedikten sonra tohumları taşıyabilir ve su, bazı tohumları akıntıyla aşağı götürebilir. Diğerleri doğrudan ana bitkinin yanına düşer.",
+            "Bir tohum elverişli yere ulaştığında su ve doğru sıcaklık birçok türü uyku halinden çıkarabilir. İlk kök genellikle sürgünden önce belirir. Bahçe malzemesi tedarikçisinden bildiğin güvenli tohumlar kullanarak nemli bir kapta çimlenmeyi gözlemlemeyi dene. Bilmediğin türleri doğal habitatlara salma."
+          ],
+          "facts": [
+            "Rüzgâr, su ve hayvanlar tohumları yayabilir.",
+            "Çimlenme koşulları türler arasında değişir."
+          ]
+        },
+        "el": {
+          "title": "Σπόροι σε ταξίδι",
+          "summary": "Πώς ταξιδεύουν τα φυτά χωρίς πόδια.",
+          "story": [
+            "Ένα φυτό δεν μπορεί να περπατήσει πέρα από ένα λιβάδι, αλλά οι απόγονοί του μερικές φορές αναπτύσσονται μακριά. Ο άνεμος μπορεί να πιάσει τις μαλακές τρίχες ή τα φτερά ενός σπόρου. Τα πουλιά ενδέχεται να μεταφέρουν σπόρους αφού φάνε καρπούς, και το νερό μπορεί να παρασύρει κάποιους σπόρους κατάντη. Άλλοι απλώς πέφτουν δίπλα στο μητρικό φυτό.",
+            "Όταν ο σπόρος φτάσει σε κατάλληλο τόπο, το νερό και η σωστή θερμοκρασία μπορούν να ξυπνήσουν πολλά είδη από τη λήθαργο. Η πρώτη ρίζα εμφανίζεται συχνά πριν από τον βλαστό. Δοκίμασε να παρατηρήσεις τη βλάστηση ενός σπόρου σε υγρό δοχείο, χρησιμοποιώντας γνώριμους ασφαλείς σπόρους από προμηθευτή κήπου. Μην απελευθερώνεις άγνωστα είδη σε άγρια ενδιαιτήματα."
+          ],
+          "facts": [
+            "Ο άνεμος, το νερό και τα ζώα μπορούν να διασπείρουν σπόρους.",
+            "Οι συνθήκες βλάστησης διαφέρουν ανά είδος."
+          ]
         }
       }
     },
@@ -1336,6 +1432,30 @@ window.CFANatureStories = {
             "Kelp on pruunvetikas, mitte maismaataim.",
             "Kinnitumisorgan ankurdab kelbi kõvale pinnale."
           ]
+        },
+        "tr": {
+          "title": "Dalgaların altındaki orman",
+          "summary": "Kelp ormanları yaşayan sualtı mahalleleridir.",
+          "story": [
+            "Gökyüzünü hiç doğrudan görmeyen bir orman düşün. Uzun kahverengi algler ışığa uzanarak okyanusla birlikte sallanır. Kelp ağaç veya çiçekli bitki değildir; tutunma organı kayayı kavrar, uzun yapraksı şeritleri suda yayılır. Balıklar, yengeçler ve deniz samurları bu habitatı saklanmak, beslenmek veya dinlenmek için kullanır.",
+            "Kelp ormanları kıyıya yakın serin sularda gelişir. Sıcak su, kirlilik ve denizkestanesi popülasyonlarındaki değişimler onları tehdit edebilir. Evinden NOAA filmlerini keşfet ve sualtı sakinlerinin farklı şekillerini fark et. Temiz kıyı sularını korumak onların dünyasını korumaya yardım eder."
+          ],
+          "facts": [
+            "Kelp kahverengi algdir, kara bitkisi değildir.",
+            "Tutunma organı kelpi sert bir yüzeye sabitler."
+          ]
+        },
+        "el": {
+          "title": "Ένα δάσος κάτω από τα κύματα",
+          "summary": "Τα δάση καφέ φυκιών είναι μια ζωντανή υποβρύχια γειτονιά.",
+          "story": [
+            "Φαντάσου ένα δάσος που δεν βλέπει ποτέ απευθείας τον ουρανό. Ψηλά καφέ φύκια λικνίζονται με τον ωκεανό, απλώνονται προς το φως. Τα κέλπ δεν είναι δέντρα ούτε ανθοφόρα φυτά· το όργανο πρόσφυσης πιάνεται σε βράχο ενώ μακριές ελασματοειδείς δομές απλώνονται στο νερό. Ψάρια, καβούρια και θαλάσσιες ενυδρίδες χρησιμοποιούν το ενδιαίτημα για να κρύβονται, να τρέφονται ή να αναπαύονται.",
+            "Τα δάση κέλπ ευδοκιμούν σε δροσερά παράκτια νερά. Το θερμό νερό, η ρύπανση και οι αλλαγές στους πληθυσμούς των αχινών μπορούν να τα απειλήσουν. Εξερεύνησε τις ταινίες της NOAA από το σπίτι και παρατήρησε τα διαφορετικά σχήματα των υποβρύχιων κατοίκων. Η προστασία των καθαρών παράκτιων νερών βοηθά να προστατευτεί ο κόσμος τους."
+          ],
+          "facts": [
+            "Τα κέλπ είναι καφέ φύκια, όχι χερσαία φυτά.",
+            "Το όργανο πρόσφυσης αγκυρώνει το φύκι σε σκληρή επιφάνεια."
+          ]
         }
       }
     },
@@ -1604,6 +1724,30 @@ window.CFANatureStories = {
           "facts": [
             "Korallid on loomad, mitte taimed.",
             "Korallide pleekimine on stressi märk, mitte tingimata surm."
+          ]
+        },
+        "tr": {
+          "title": "Mercanların yaşayan şehri",
+          "summary": "Minik hayvanlar olağanüstü resif habitatları kurar.",
+          "story": [
+            "Mercan resifi taştan yapılmış bahçeye benzer, fakat büyük kısmını yaşayan hayvanlar inşa etmiştir. Küçük mercan polipleri sert kalsiyum karbonat iskeletleri yapar. Resif kuran birçok türde mercanın içinde yaşayan mikroskobik algler güneş ışığından enerji sağlar, mercan da onlara korunaklı ev sunar.",
+            "Su aşırı ısındığında stres altındaki mercanlar alglerini kaybedip soluklaşabilir. Koşullar iyileşirse bazıları toparlanır. Resifler birçok balığa ve diğer hayvanlara barınak sağlar, kıyıya yakın dalgaları azaltabilir. Atıkları sudan uzak tutarak, canlı mercana dokunmayarak ve koruma alanlarına saygı göstererek yardımcı olabiliriz."
+          ],
+          "facts": [
+            "Mercanlar hayvandır, bitki değil.",
+            "Mercan ağarması stres göstergesidir, mutlaka ölüm değildir."
+          ]
+        },
+        "el": {
+          "title": "Η ζωντανή πόλη των κοραλλιών",
+          "summary": "Μικροσκοπικά ζώα χτίζουν αξιοθαύμαστα ενδιαιτήματα υφάλων.",
+          "story": [
+            "Ένας κοραλλιογενής ύφαλος μοιάζει με κήπο από πέτρα, αλλά μεγάλο μέρος του χτίστηκε από ζωντανά ζώα. Μικροί κοραλλιογενείς πολύποδες δημιουργούν σκληρούς σκελετούς ανθρακικού ασβεστίου. Σε πολλά είδη που χτίζουν υφάλους, μικροσκοπικά φύκια που ζουν μέσα στο κοράλλι παρέχουν ενέργεια από το φως του ήλιου, ενώ το κοράλλι τους προσφέρει προστατευμένο σπίτι.",
+            "Όταν το νερό γίνει πολύ ζεστό, τα στρεσαρισμένα κοράλλια μπορεί να χάσουν τα φύκια τους και να χλωμιάσουν. Αν οι συνθήκες βελτιωθούν, μερικά ανακάμπτουν. Οι ύφαλοι στεγάζουν πολλά ψάρια και άλλα ζώα και μπορούν να εξασθενούν τα κύματα κοντά στην ακτή. Βοηθάμε κρατώντας τα απόβλητα μακριά από το νερό, χωρίς να αγγίζουμε ζωντανά κοράλλια και σεβόμενοι τις προστατευόμενες περιοχές."
+          ],
+          "facts": [
+            "Τα κοράλλια είναι ζώα, όχι φυτά.",
+            "Η λεύκανση των κοραλλιών είναι ένδειξη στρες, όχι αναγκαστικά θανάτου."
           ]
         }
       }
@@ -1879,6 +2023,30 @@ window.CFANatureStories = {
             "Märgalad võivad tulvavett tagasi hoida ja äravooluvett filtreerida.",
             "Paljud loomad sõltuvad neist toidu või varjupaiga saamiseks."
           ]
+        },
+        "tr": {
+          "title": "Suyun karayla buluştuğu yer",
+          "summary": "Sulak alanlar doğanın yaşayan süngerleridir.",
+          "story": [
+            "Bataklık sessiz görünebilir, ancak sazlar bütün bir hayvan topluluğunu saklar. Sulak alan belirli bitki ve toprakların gelişmesi için yeterince ıslak kalır. Bazıları sel suyunu emer, erozyonu yavaşlatır ve tortuyu tutar; diğerleri balıklar için büyüme veya göç eden kuşlar için beslenme alanlarıdır.",
+            "Her sulak alan aynı görünmez ve hepsi sürekli su altında değildir. Bir sulak alanı kurutmak veya kaplamak değerli habitatı yok edebilir. Yürüyüş platformundan ya da videodan farklı bitki örtüsü ve suyu seven hayvanları ara. Evlerini güvenli tutmak için işaretli yollarda kal."
+          ],
+          "facts": [
+            "Sulak alanlar sel suyunu tutabilir ve yüzey akışını filtreleyebilir.",
+            "Birçok hayvan yiyecek veya barınak için bunlara bağımlıdır."
+          ]
+        },
+        "el": {
+          "title": "Εκεί όπου το νερό συναντά τη γη",
+          "summary": "Οι υγρότοποι είναι τα ζωντανά σφουγγάρια της φύσης.",
+          "story": [
+            "Ένα έλος μπορεί να μοιάζει ήσυχο, αλλά τα καλάμια κρύβουν μια ολόκληρη κοινότητα ζώων. Ένας υγρότοπος παραμένει αρκετά υγρός ώστε να αναπτυχθούν συγκεκριμένα φυτά και εδάφη. Μερικοί υγρότοποι απορροφούν νερά πλημμυρών, επιβραδύνουν τη διάβρωση και παγιδεύουν ιζήματα· άλλοι παρέχουν τόπους ανάπτυξης για ψάρια ή τροφής για μεταναστευτικά πουλιά.",
+            "Δεν μοιάζουν όλοι οι υγρότοποι ούτε κατακλύζονται όλοι μόνιμα. Η αποστράγγιση ή η επίστρωση ενός υγροτόπου μπορεί να καταστρέψει πολύτιμο ενδιαίτημα. Από μια ξύλινη διαδρομή ή βίντεο αναζήτησε διάφορους τύπους βλάστησης και ζώα που αγαπούν το νερό. Μείνε στα σημασμένα μονοπάτια ώστε το σπίτι τους να παραμένει ασφαλές."
+          ],
+          "facts": [
+            "Οι υγρότοποι μπορούν να συγκρατούν πλημμυρικά νερά και να φιλτράρουν απορροές.",
+            "Πολλά ζώα βασίζονται σε αυτούς για τροφή ή καταφύγιο."
+          ]
         }
       }
     },
@@ -2152,6 +2320,30 @@ window.CFANatureStories = {
             "Aurustumine, kondenseerumine ja sademed on veeringe osad.",
             "Põhjavesi on Maa pinna all talletunud ja liikuv vesi."
           ]
+        },
+        "tr": {
+          "title": "Bir yağmur damlasının uzun macerası",
+          "summary": "Su Dünya'da her zaman hareket halindedir.",
+          "story": [
+            "Bir yağmur damlasının yaprağa düşmesini düşün. Toprağa sızıp köklerce emilebilir, nehre damlayabilir veya havaya buharlaşabilir. Su buharı soğur ve bulutlarda damlacıklara yoğunlaşır. Daha sonra su yağmur veya kar olarak yeryüzüne geri dönebilir.",
+            "Bazı sular kaynaklarda ortaya çıkmadan veya nehirlere girmeden önce uzun süre yer altında dolaşır. İnsanlar evler ve tarım için su çeker, hareketini ve bazen kalitesini değiştirir. Evde sızıntıları onarıp zararlı sıvıları giderlere dökmemek yardımcı olabilir. Her nehir bir yerden gelen suyla başlar."
+          ],
+          "facts": [
+            "Buharlaşma, yoğunlaşma ve yağış su döngüsünün parçalarıdır.",
+            "Yeraltı suyu Dünya'nın yüzeyi altında depolanan ve hareket eden sudur."
+          ]
+        },
+        "el": {
+          "title": "Η μεγάλη περιπέτεια μιας σταγόνας βροχής",
+          "summary": "Το νερό κινείται αδιάκοπα στη Γη.",
+          "story": [
+            "Φαντάσου μια σταγόνα βροχής που πέφτει πάνω σε ένα φύλλο. Μπορεί να διεισδύσει στο έδαφος και να απορροφηθεί από ρίζες, να στάξει σε ποτάμι ή να εξατμιστεί στον αέρα. Οι υδρατμοί ψύχονται και συμπυκνώνονται σε σταγονίδια στα σύννεφα. Αργότερα το νερό μπορεί να επιστρέψει στο έδαφος ως βροχή ή χιόνι.",
+            "Μέρος του νερού ταξιδεύει για πολύ καιρό υπόγεια προτού αναβλύσει σε πηγές ή εισέλθει σε ποτάμια. Οι άνθρωποι αντλούν νερό για σπίτια και γεωργία, αλλάζοντας την κίνησή του και ενίοτε την ποιότητά του. Στο σπίτι βοηθάμε επισκευάζοντας διαρροές και μην αδειάζοντας επιβλαβή υγρά στις αποχετεύσεις. Κάθε ποτάμι αρχίζει από νερό που έρχεται από κάπου."
+          ],
+          "facts": [
+            "Η εξάτμιση, η συμπύκνωση και τα κατακρημνίσματα είναι μέρη του κύκλου του νερού.",
+            "Τα υπόγεια νερά είναι νερό που αποθηκεύεται και κινείται κάτω από την επιφάνεια της Γης."
+          ]
         }
       }
     },
@@ -2414,6 +2606,30 @@ window.CFANatureStories = {
           "facts": [
             "Kompost tekib bioloogilise lagunemisega.",
             "Mikroorganismid vajavad õhku ja sobivat niiskust."
+          ]
+        },
+        "tr": {
+          "title": "Mutfak atıklarından bahçe toprağına",
+          "summary": "Kompost, dünkü kabuğu yarının bahçesine dönüştürür.",
+          "story": [
+            "Muz kabuğu çöp gibi görünebilir ama mikroorganizmalar bunu yemek olarak görür. İyi hazırlanmış kompost yığınında yiyecek artıkları ve kuru yapraklar nem ve hava yardımıyla ayrışır. Zamanla karışım toprağı iyileştirebilen ve suyu tutmasına yardımcı olan koyu, ufalanabilir kompost haline gelir.",
+            "Küçükten başla: sebze artıklarını biriktir ve uygun kapta kuru yapraklar veya düz parçalanmış kartonla birleştir. Sıradan bahçe kompostuna et, süt ürünleri, yağlar, evcil hayvan dışkıları ve plastik koyma. Bahçen yoksa yerel bir toplama programı ara. Genel çöpten ayrılan her kabuk, daha hafif bir yaşam biçiminin küçük deneyidir."
+          ],
+          "facts": [
+            "Kompost biyolojik ayrışma sonucu oluşur.",
+            "Mikroorganizmalar havaya ve uygun neme ihtiyaç duyar."
+          ]
+        },
+        "el": {
+          "title": "Από τα περισσεύματα της κουζίνας στο χώμα κήπου",
+          "summary": "Η κομποστοποίηση μετατρέπει τη χθεσινή φλούδα στον αυριανό κήπο.",
+          "story": [
+            "Μια μπανανόφλουδα μπορεί να μοιάζει με σκουπίδι, αλλά οι μικροοργανισμοί βλέπουν ένα γεύμα. Σε σωστά φτιαγμένο σωρό κομπόστ, τα περισσεύματα φαγητού και τα ξερά φύλλα αποσυντίθενται με τη βοήθεια υγρασίας και αέρα. Με τον χρόνο το μείγμα γίνεται σκούρο, θρυμματιστό κομπόστ, που μπορεί να βελτιώσει το έδαφος και να βοηθήσει στη συγκράτηση νερού.",
+            "Ξεκίνα από τα μικρά: κράτησε περισσεύματα λαχανικών και συνδύασέ τα με ξερά φύλλα ή απλό τεμαχισμένο χαρτόνι σε κατάλληλο δοχείο. Απόφυγε κρέας, γαλακτοκομικά, λίπη, απορρίμματα κατοικιδίων και πλαστικά στο συνηθισμένο κομπόστ της αυλής. Αν δεν έχεις κήπο, αναζήτησε τοπικό πρόγραμμα συλλογής. Κάθε φλούδα που σώζεται από τα γενικά απορρίμματα είναι μικρό πείραμα πιο ελαφριάς διαβίωσης."
+          ],
+          "facts": [
+            "Το κομπόστ δημιουργείται μέσω βιολογικής αποσύνθεσης.",
+            "Οι μικροοργανισμοί χρειάζονται αέρα και κατάλληλη υγρασία."
           ]
         }
       }
@@ -2684,6 +2900,30 @@ window.CFANatureStories = {
             "Mereprügi võib liikuda mööda veeteid.",
             "Jäätmeid on sageli lihtsam ennetada kui ookeanist eemaldada."
           ]
+        },
+        "tr": {
+          "title": "Temiz nehir evde başlar",
+          "summary": "Günlük seçimler denizi korumaya yardımcı olabilir.",
+          "story": [
+            "Bir kâğıt ambalajın kaldırımdan bir dereye doğru rüzgârla savrulduğunu düşün. Su onu nehirlere ve muhtemelen denize taşır. Okyanuslarda ve su yollarında insanların ürettiği çöplere deniz çöpü denir; kayıp balıkçılık araçları ve plastik parçaları yaban hayvanlarına dolanabilir veya yutulabilir.",
+            "En iyi ilk adım çöpü önlemektir: tekrar kullanılabilir şişe ve çanta taşı, kullanabildiğini yeniden kullan ve atıkları yerel kurallara göre ayır. Topluluk temizliği yararlı olabilir, ancak iğneleri, kimyasalları veya keskin nesneleri asla kendin toplama. Kıyıya erişemiyorsan güvenilir bilgi paylaşmak veya evden yerel temizlik düzenlemek de fark yaratır."
+          ],
+          "facts": [
+            "Deniz çöpleri su yollarında taşınabilir.",
+            "Atığı önlemek çoğu zaman okyanustan çıkarmaktan daha kolaydır."
+          ]
+        },
+        "el": {
+          "title": "Ένα καθαρό ποτάμι ξεκινά από το σπίτι",
+          "summary": "Οι καθημερινές επιλογές μπορούν να βοηθήσουν την προστασία της θάλασσας.",
+          "story": [
+            "Φαντάσου ένα χάρτινο περιτύλιγμα που το φυσάει ο άνεμος από το πεζοδρόμιο σε ένα ρέμα. Το νερό το μεταφέρει προς τα ποτάμια και πιθανόν στη θάλασσα. Τα ανθρώπινα απορρίμματα στους ωκεανούς και τα νερά ονομάζονται θαλάσσια απορρίμματα· χαμένα αλιευτικά εργαλεία και πλαστικά κομμάτια μπορούν να παγιδεύσουν άγρια ζώα ή να καταποθούν από αυτά.",
+            "Το καλύτερο πρώτο βήμα είναι η αποτροπή απορριμμάτων: χρησιμοποίησε επαναχρησιμοποιούμενο μπουκάλι και τσάντα, ξαναχρησιμοποίησε ό,τι μπορείς και διαχώρισε τα απόβλητα σύμφωνα με τους τοπικούς κανόνες. Ένας κοινοτικός καθαρισμός μπορεί να βοηθήσει, αλλά ποτέ μη μαζεύεις μόνος σου βελόνες, χημικά ή αιχμηρά αντικείμενα. Αν δεν μπορείς να φτάσεις στην ακτή, η διάδοση αξιόπιστων πληροφοριών ή η οργάνωση ενός καθαρισμού από το σπίτι κάνει επίσης τη διαφορά."
+          ],
+          "facts": [
+            "Τα θαλάσσια απορρίμματα μπορούν να κινούνται μέσω των υδάτων.",
+            "Η πρόληψη των αποβλήτων είναι συχνά ευκολότερη από την αφαίρεσή τους από τον ωκεανό."
+          ]
         }
       }
     },
@@ -2953,6 +3193,30 @@ window.CFANatureStories = {
             "Vihmaaiad koguvad ja filtreerivad äravooluvett.",
             "Taimevalik ja drenaaž sõltuvad kohalikest oludest."
           ]
+        },
+        "tr": {
+          "title": "Yağmuru toplayan çiçek bahçesi",
+          "summary": "Yağmur bahçeleri dereleri koruyabilir ve sokakları güzelleştirebilir.",
+          "story": [
+            "Fırtınadan sonra su çatılardan ve kaplamalı sokaklardan hızla akar. Yağmur bahçesi bu suyun bir kısmının doğrudan gidere akmak yerine toplanabileceği, yavaşlayabileceği ve topraktan süzülebileceği sığ bitkili alandır. Çiçekler ve çimenler onu hem böceklere hem insanlara çekici kılabilir.",
+            "İyi tasarlanmış yağmur bahçesi yerel toprağa, iklime ve su koşullarına uygun bitkiler kullanır. Sadece yerde bir çukur değil, güvenli konum ve uygun drenaj gerektirir. Yerel örnekleri öğrenebilir ve uygun alanları uzman bir topluluk bahçecilik grubuna ya da belediyeye sorabilirsin. Küçük bir bahçe çok daha büyük temiz su ağının parçası olabilir."
+          ],
+          "facts": [
+            "Yağmur bahçeleri yüzey akışını toplar ve filtreler.",
+            "Bitki seçimi ve drenaj yerel koşullara bağlıdır."
+          ]
+        },
+        "el": {
+          "title": "Ένας ανθόκηπος που πιάνει τη βροχή",
+          "summary": "Οι κήποι βροχής προστατεύουν ρέματα και ομορφαίνουν δρόμους.",
+          "story": [
+            "Μετά από καταιγίδα, νερό τρέχει ορμητικά από τις στέγες και τους ασφαλτοστρωμένους δρόμους. Ο κήπος βροχής είναι μια ρηχή φυτεμένη περιοχή όπου μέρος του νερού μπορεί να συγκεντρωθεί, να επιβραδυνθεί και να φιλτραριστεί στο έδαφος αντί να τρέξει απευθείας σε αποχέτευση. Λουλούδια και χόρτα μπορούν να τον κάνουν ελκυστικό για έντομα και ανθρώπους.",
+            "Ένας καλά σχεδιασμένος κήπος βροχής χρησιμοποιεί φυτά κατάλληλα για το τοπικό έδαφος, τον καιρό και τις υδάτινες συνθήκες. Χρειάζεται ασφαλή θέση και σωστή αποστράγγιση, όχι απλώς μια τρύπα στο έδαφος. Μπορείς να μάθεις για τοπικά παραδείγματα και να ρωτήσεις μια καταρτισμένη κοινοτική ομάδα κηπουρικής ή τον δήμο για κατάλληλες θέσεις. Ένας μικρός κήπος μπορεί να είναι μέρος ενός πολύ μεγαλύτερου δικτύου καθαρού νερού."
+          ],
+          "facts": [
+            "Οι κήποι βροχής συλλέγουν και φιλτράρουν νερά απορροής.",
+            "Η επιλογή των φυτών και η αποστράγγιση εξαρτώνται από τις τοπικές συνθήκες."
+          ]
         }
       }
     },
@@ -3221,6 +3485,30 @@ window.CFANatureStories = {
           "facts": [
             "Vari ja transpiratsioon võivad vähendada kohalikku kuumust.",
             "Linnapuud võivad pakkuda elupaiku ja aidata sademeid hallata."
+          ]
+        },
+        "tr": {
+          "title": "Ağaçlar: sessiz şehir komşularımız",
+          "summary": "Yapraklı bir sokak daha serin ve davetkâr olabilir.",
+          "story": [
+            "Sıcak öğleden sonra bir ağaç gölgesi güneşli kaldırımdan farklı bir dünya sunar. Yapraklar yüzeyleri gölgeler ve su buharı salarak çevrenin soğumasına yardım edebilir. Kökler ve toprak yağışın bir bölümünü emebilir. Dallar kuşlara barınak, çiçekler veya tohumlar yabani hayvanlara yiyecek sağlar.",
+            "Şehir ağaçları alan, uygun türler, yerleşme döneminde su ve özenli bakım ister. Sağlıklı sokak ağacı süsten fazlasıdır: yürüyenlerin, tekerlekli sandalye kullananların ve taşıt bekleyenlerin güzergâhını rahat kılabilir. Gereksinim duyan mahallelere gölge sağlayan yerel dikim projelerini uzman planlama ve mevcut ağaçlara özenle destekle."
+          ],
+          "facts": [
+            "Gölge ve terleme yerel ısıyı azaltabilir.",
+            "Kent ağaçları habitat sağlayabilir ve yağışın yönetilmesine yardım edebilir."
+          ]
+        },
+        "el": {
+          "title": "Δέντρα, οι ήσυχοι γείτονες της πόλης μας",
+          "summary": "Ένας φυλλώδης δρόμος μπορεί να είναι πιο δροσερός και φιλόξενος.",
+          "story": [
+            "Ένα καυτό απόγευμα, η σκιά ενός δέντρου προσφέρει έναν διαφορετικό κόσμο από το ηλιόλουστο πεζοδρόμιο. Τα φύλλα σκιάζουν επιφάνειες και απελευθερώνουν υδρατμούς, κάτι που μπορεί να βοηθήσει στη δροσιά του περιβάλλοντος. Οι ρίζες και το χώμα απορροφούν μέρος της βροχής. Τα κλαδιά στεγάζουν πουλιά και τα άνθη ή οι σπόροι τρέφουν άγρια ζώα.",
+            "Τα αστικά δέντρα χρειάζονται χώρο, κατάλληλα είδη, νερό κατά την εγκατάσταση και προσεκτική συντήρηση. Ένα υγιές δέντρο δρόμου είναι κάτι περισσότερο από διακόσμηση: κάνει πιο άνετη τη διαδρομή για πεζούς, χρήστες αναπηρικού αμαξιδίου και όσους περιμένουν μέσα μεταφοράς. Στήριξε τοπικά προγράμματα φύτευσης για σκιά στις γειτονιές που τη χρειάζονται, με σχεδιασμό από ειδικούς και φροντίδα των υπαρχόντων δέντρων."
+          ],
+          "facts": [
+            "Η σκιά και η διαπνοή μπορούν να μειώσουν την τοπική ζέστη.",
+            "Τα αστικά δέντρα μπορούν να παρέχουν ενδιαιτήματα και να βοηθούν στη διαχείριση της βροχής."
           ]
         }
       }

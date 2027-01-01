@@ -282,6 +282,30 @@ window.CFAAnimalStories2 = {
             "Tema okkad on muundunud karvad.",
             "Ta on aktiivne peamiselt öösel."
           ]
+        },
+        "tr": {
+          "title": "Avrupa kirpisi",
+          "summary": "Bahçelerin sessiz küçük gece ziyaretçisi.",
+          "story": [
+            "Alacakaranlıkta küçük bir kirpi omurgasızları bulmak için dökülmüş yaprakları araştırır. Korktuğunda koruyucu dikenlerini açığa çıkararak top haline gelebilir.",
+            "Bağlantılı yeşil alanlara, yaprak yığınlarına ve güvenli geçitlere sahip bahçe kirpilerin yol almasına yardım edebilir. Onları rahatsız etmekten kaçın, yaralı bir kirpi görürsen yaban hayatı kurtarma hizmetine başvur."
+          ],
+          "facts": [
+            "Dikenleri değişime uğramış kıllardır.",
+            "Çoğunlukla geceleri aktiftir."
+          ]
+        },
+        "el": {
+          "title": "Ευρωπαϊκός σκαντζόχοιρος",
+          "summary": "Ένας ήσυχος μικρός νυχτερινός επισκέπτης των κήπων.",
+          "story": [
+            "Το σούρουπο ένας μικρός σκαντζόχοιρος εξερευνά πεσμένα φύλλα αναζητώντας ασπόνδυλα. Όταν φοβηθεί, μπορεί να κουλουριαστεί σε μπάλα, εκθέτοντας τα προστατευτικά αγκάθια του.",
+            "Ένας κήπος με ενωμένους πράσινους χώρους, σωρούς φύλλων και ασφαλή περάσματα βοηθά τους σκαντζόχοιρους να ταξιδεύουν. Μην τους ενοχλείς και επικοινώνησε με υπηρεσία διάσωσης άγριας ζωής αν κάποιος είναι τραυματισμένος."
+          ],
+          "facts": [
+            "Τα αγκάθια του είναι τροποποιημένες τρίχες.",
+            "Είναι κυρίως νυκτόβιος."
+          ]
         }
       }
     },
@@ -564,6 +588,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Tema kuulus hüüd meenutab inimese naeru.",
             "Vanemad järglased võivad aidata tal poegi kasvatada."
+          ]
+        },
+        "tr": {
+          "title": "Gülen kukabura",
+          "summary": "Çağrısı gülmeye benzeyen kuş.",
+          "story": [
+            "Avustralya'da ağaçlık bir bölgede şafakta gülüşe benzeyen yüksek bir ses ağaçların arasında yayılır. Bu, yalıçapkını ailesinin büyük bir üyesi olan kukaburaya aittir.",
+            "Kukaburalar ağaç kovuklarında yuvalayabilir ve büyük yavrular bazen sonraki yavruların yetişmesine yardım eder. Olgun ağaçların korunması bu olağanüstü kuşlara evler ve buluşma alanları sağlar."
+          ],
+          "facts": [
+            "Ünlü çağrısı insan kahkahasına benzer.",
+            "Büyük yavrular üreme sırasında yardım edebilir."
+          ]
+        },
+        "el": {
+          "title": "Γελαστή κουκαμπούρα",
+          "summary": "Το πουλί που η φωνή του μοιάζει με γέλιο.",
+          "story": [
+            "Την αυγή σε ένα αυστραλιανό δάσος, ένα δυνατό κάλεσμα που θυμίζει γέλιο μεταδίδεται ανάμεσα στα δέντρα. Ανήκει σε μια κουκαμπούρα, ένα μεγάλο μέλος της οικογένειας των αλκυόνων.",
+            "Οι κουκαμπούρες μπορούν να φωλιάζουν σε κοιλότητες δέντρων και οι μεγαλύτεροι απόγονοι μερικές φορές βοηθούν στην ανατροφή του επόμενου γόνου. Η διατήρηση ώριμων δέντρων δίνει σε αυτά τα αξιοθαύμαστα πουλιά σπίτια και τόπους συγκέντρωσης."
+          ],
+          "facts": [
+            "Το περίφημο κάλεσμά της μοιάζει με ανθρώπινο γέλιο.",
+            "Η ανατροφή των μικρών μπορεί να γίνεται με τη βοήθεια των μεγαλύτερων απογόνων."
           ]
         }
       }
@@ -848,6 +896,30 @@ window.CFAAnimalStories2 = {
             "Täiskasvanutel on iseloomulik oranžpunane rind.",
             "Noorlindudel on pruun kirju sulestik."
           ]
+        },
+        "tr": {
+          "title": "Kızılgerdan",
+          "summary": "Turuncu-kırmızı göğüslü küçük şarkıcı.",
+          "story": [
+            "Küçük bir kızılgerdan bir dala konup bahçe boyunca öter. Toprağı ve yaprak örtüsünü solucan ve böcek aramak için araştırır, parlak göğsü tanınmasını kolaylaştırır.",
+            "Genç kızılgerdanlar henüz turuncu-kırmızı göğse sahip değildir. Üreme mevsiminde çit bitkilerini ve korunaklı köşeleri olduğu gibi bırak ki kuşlar rahatsız edilmeden yuvalayabilsin."
+          ],
+          "facts": [
+            "Yetişkinlerin belirgin turuncu-kırmızı göğsü vardır.",
+            "Gençlerin tüyleri benekli kahverengidir."
+          ]
+        },
+        "el": {
+          "title": "Κοκκινολαίμης",
+          "summary": "Ένας μικρός τραγουδιστής με πορτοκαλοκόκκινο στήθος.",
+          "story": [
+            "Ένας μικρός κοκκινολαίμης κάθεται σε κλαδί και τραγουδά σε όλο τον κήπο. Εξερευνά το χώμα και τα πεσμένα φύλλα αναζητώντας σκουλήκια και έντομα, και το λαμπερό στήθος τον κάνει ευδιάκριτο.",
+            "Οι νεαροί κοκκινολαίμηδες δεν έχουν ακόμα πορτοκαλοκόκκινο στήθος. Άφησε τους φράχτες από θάμνους και τις προστατευμένες γωνιές ανέπαφες στην εποχή αναπαραγωγής, ώστε τα πουλιά να φωλιάζουν ανενόχλητα."
+          ],
+          "facts": [
+            "Οι ενήλικοι έχουν χαρακτηριστικό πορτοκαλοκόκκινο στήθος.",
+            "Τα νεαρά έχουν καφέ στικτό φτέρωμα."
+          ]
         }
       }
     },
@@ -1130,6 +1202,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Täiskasvanud isased on enamasti mustad kollakasoranži nokaga.",
             "Emased on enamasti pruunid."
+          ]
+        },
+        "tr": {
+          "title": "Karatavuk",
+          "summary": "Akşamın tanıdık melodik sesi.",
+          "story": [
+            "Karatavuk, böcek ve solucan aramak için dökülmüş yapraklarda zıplayarak ilerler. Alacakaranlık yaklaşırken erkek yüksek bir tünekten zengin ve akıcı ezgi dizisi söyleyebilir.",
+            "Karatavuklar meyve de yer, parkları, bahçeleri ve orman kenarlarını ziyaret eder. Sık çit bitkileri ve meyve veren yerel çalılar barınak ve yiyecek sağlar."
+          ],
+          "facts": [
+            "Yetişkin erkekler genellikle siyah ve sarı-turuncu gagalıdır.",
+            "Dişiler genellikle kahverengidir."
+          ]
+        },
+        "el": {
+          "title": "Κοινός κότσυφας",
+          "summary": "Μια γνώριμη μελωδική φωνή του βραδιού.",
+          "story": [
+            "Ένας κότσυφας χοροπηδά ανάμεσα στα πεσμένα φύλλα ψάχνοντας έντομα και σκουλήκια. Καθώς πλησιάζει το λυκόφως, ένα αρσενικό μπορεί να τραγουδήσει από ψηλό σημείο μια πλούσια ρέουσα σειρά μουσικών φράσεων.",
+            "Οι κότσυφες τρώνε επίσης καρπούς και επισκέπτονται πάρκα, κήπους και άκρες δασών. Πυκνοί φυτικοί φράχτες και ιθαγενείς καρποφόροι θάμνοι παρέχουν στέγη και τροφή."
+          ],
+          "facts": [
+            "Τα ενήλικα αρσενικά είναι γενικά μαύρα με κιτρινοπορτοκαλί ράμφος.",
+            "Τα θηλυκά είναι γενικά καφέ."
           ]
         }
       }
@@ -1414,6 +1510,30 @@ window.CFAAnimalStories2 = {
             "Isastel on sillerdav rubiinpunane kurgualune.",
             "Ta suudab hõljuda ja tagurpidi lennata."
           ]
+        },
+        "tr": {
+          "title": "Yakut boğazlı sinekkuşu",
+          "summary": "Kanatları görünmez gibi olan minik kuş.",
+          "story": [
+            "Tüp biçimli bir çiçeğin yakınında sinekkuşu havada durup nektar içer. Hızlı kanatları havada asılı kalmasına ve hatta olağanüstü isabetle geriye uçmasına olanak verir.",
+            "Ayrıca küçük böcekler yakalar. Yerel çiçekli bitkilerle dolu bir bahçe yolculuğu sırasında yiyecek sağlayabilir. Bu sıradışı uçucuyu rahatsız etmeden takdir et."
+          ],
+          "facts": [
+            "Erkeklerin boğazı yanardöner yakut rengindedir.",
+            "Havada asılı kalıp geriye uçabilir."
+          ]
+        },
+        "el": {
+          "title": "Κολίβριο με ρουμπινί λαιμό",
+          "summary": "Ένα μικροσκοπικό πουλί με φτερά που μοιάζουν να εξαφανίζονται.",
+          "story": [
+            "Κοντά σε ένα σωληνοειδές λουλούδι ένα κολίβριο σταματά στον αέρα και πίνει νέκταρ. Τα γρήγορα φτερά του επιτρέπουν να αιωρείται και ακόμη να κινείται προς τα πίσω με εξαιρετική ακρίβεια.",
+            "Πιάνει επίσης μικρά έντομα. Ένας κήπος γεμάτος ιθαγενή ανθοφόρα φυτά μπορεί να του προσφέρει τροφή κατά μήκος της διαδρομής του. Θαύμασε αυτόν τον ασυνήθιστο ιπτάμενο χωρίς να τον ενοχλείς."
+          ],
+          "facts": [
+            "Τα αρσενικά έχουν ιριδίζοντα ρουμπινί λαιμό.",
+            "Μπορεί να αιωρείται και να πετά προς τα πίσω."
+          ]
         }
       }
     },
@@ -1696,6 +1816,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Tema looduslik kodu hõlmab Aldabra atolli.",
             "Ta on üks suurimaid maismaakilpkonnaliike."
+          ]
+        },
+        "tr": {
+          "title": "Aldabra dev kaplumbağası",
+          "summary": "Hayatı sabit tempoyla yaşayan ada devi.",
+          "story": [
+            "Hint Okyanusu'ndaki bir atolde dev kaplumbağa bitki örtüsünde düzenli adımlarla ilerleyerek otlar. Devasa kabuğu ve sağlam bacakları onu ayırt edici bir ada sakini yapar.",
+            "Bu kaplumbağalar onlarca yıl yaşayabilir ve beslenirken bitki örtüsünü değiştirebilir. Adaları habitat hasarından ve zarar veren yabancı türlerden korumak geleceklerini güvenceye almaya yardımcı olur."
+          ],
+          "facts": [
+            "Doğal vatanı Aldabra atolünü içerir.",
+            "En büyük kara kaplumbağası türlerinden biridir."
+          ]
+        },
+        "el": {
+          "title": "Γιγάντια χελώνα της Αλντάμπρα",
+          "summary": "Ένας νησιωτικός γίγαντας που ζει με σταθερό ρυθμό.",
+          "story": [
+            "Σε ατόλη του Ινδικού Ωκεανού, μια γιγάντια χελώνα περπατά σταθερά μέσα στη βλάστηση, βόσκοντας φυτά. Το τεράστιο καβούκι και τα στιβαρά της πόδια την κάνουν ξεχωριστή κάτοικο του νησιού.",
+            "Αυτές οι χελώνες ζουν πολλές δεκαετίες και αλλάζουν τη βλάστηση καθώς τρέφονται. Η προστασία των νησιών από ζημιές στα ενδιαιτήματα και επιβλαβή εισαγόμενα ζώα βοηθά να διαφυλαχθεί το μέλλον τους."
+          ],
+          "facts": [
+            "Η φυσική του κατοικία περιλαμβάνει την ατόλη Αλντάμπρα.",
+            "Είναι ένα από τα μεγαλύτερα είδη χερσαίων χελωνών."
           ]
         }
       }
@@ -1980,6 +2124,30 @@ window.CFAAnimalStories2 = {
             "Ta on puudel elav roomaja.",
             "Tema toit on peamiselt taimne."
           ]
+        },
+        "tr": {
+          "title": "Yeşil iguana",
+          "summary": "Güneşte dinlenen yaprak yiyici kertenkele.",
+          "story": [
+            "Yeşil iguana suyun üzerindeki bir dalda dinlenip güneşte ısınır. Güçlü pençeleri ağaçlarda ilerlemesine, uzun kuyruğu ise dengelenmesine yardımcı olur.",
+            "Çoğunlukla yaprak ve başka bitkisel maddeler yer, usta yüzücüdür. İstenmeyen bir evcil iguanayı asla dışarı salma; acı çekebilir veya yerel yaban hayatına zarar verebilir."
+          ],
+          "facts": [
+            "Ağaçta yaşayan bir sürüngendir.",
+            "Beslenmesi çoğunlukla bitkiseldir."
+          ]
+        },
+        "el": {
+          "title": "Πράσινο ιγκουάνα",
+          "summary": "Μια φυλλοφάγα σαύρα που αναπαύεται στον ήλιο.",
+          "story": [
+            "Ένα πράσινο ιγκουάνα ξεκουράζεται σε κλαδί πάνω από νερό, ζεσταίνοντας το σώμα του στον ήλιο. Τα δυνατά νύχια το βοηθούν να κινείται μέσα στα δέντρα και η μακριά ουρά του βοηθά στην ισορροπία.",
+            "Τρώει κυρίως φύλλα και άλλες φυτικές ύλες και είναι ικανός κολυμβητής. Μην απελευθερώνεις ποτέ ανεπιθύμητο κατοικίδιο ιγκουάνα στη φύση: μπορεί να υποφέρει ή να βλάψει την τοπική άγρια ζωή."
+          ],
+          "facts": [
+            "Είναι δενδρόβιο ερπετό.",
+            "Η διατροφή του είναι κυρίως φυτικής προέλευσης."
+          ]
         }
       }
     },
@@ -2262,6 +2430,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Klounkalad elavad kindlate meriroosiliikide juures.",
             "Nende suhe on mutualismi näide."
+          ]
+        },
+        "tr": {
+          "title": "Ocellaris palyaço balığı",
+          "summary": "Olağandışı resif dostluğuna sahip küçük balık.",
+          "story": [
+            "Deniz anemonunun sallanan dokunaçlarının arasında turuncu-beyaz palyaço balığı barınak bulur. Koruyucu mukusu, diğer pek çok balık gibi sokulmadan ev sahibinin yakınında yaşamasına yardım eder.",
+            "Balık ve anemon ilişkilerinden yararlanabilir; bu, karşılıklı yararcılığa örnektir. Sağlıklı mercan resifleri her ikisine de ev sağlar. Bu nedenle okyanusu atıklardan koru ve resiflere zarar verme."
+          ],
+          "facts": [
+            "Palyaço balıkları belirli konak anemonlarla birlikte yaşar.",
+            "İlişkileri mutualizm örneğidir."
+          ]
+        },
+        "el": {
+          "title": "Ψάρι κλόουν οτσελάρις",
+          "summary": "Ένα μικρό ψάρι με ασυνήθιστη φιλία στον ύφαλο.",
+          "story": [
+            "Ανάμεσα στα κυματιστά πλοκάμια μιας θαλάσσιας ανεμώνης, ένα πορτοκαλί και λευκό ψάρι κλόουν βρίσκει καταφύγιο. Η προστατευτική βλέννα το βοηθά να ζει κοντά στον ξενιστή του χωρίς να τσιμπιέται όπως πολλά άλλα ψάρια.",
+            "Το ψάρι και η ανεμώνη μπορούν να ωφεληθούν από τη σχέση τους, ένα παράδειγμα αμοιβαιότητας. Υγιείς κοραλλιογενείς ύφαλοι προσφέρουν σπίτι και στους δύο, γι' αυτό προστάτεψε τον ωκεανό από απορρίμματα και απόφυγε να καταστρέφεις υφάλους."
+          ],
+          "facts": [
+            "Τα ψάρια κλόουν ζουν με συγκεκριμένες ανεμώνες ξενιστές.",
+            "Η σχέση τους είναι παράδειγμα αμοιβαιότητας."
           ]
         }
       }
@@ -2546,6 +2738,30 @@ window.CFAAnimalStories2 = {
             "Ta kuulub kirurgkalalaste sugukonda.",
             "Ta elab troopilistes mereriffide elupaikades."
           ]
+        },
+        "tr": {
+          "title": "Mavi cerrah balığı",
+          "summary": "Tropik resifler arasında mavi bir renk sıçraması.",
+          "story": [
+            "Tropik Hint-Pasifik resiflerinde koyu çizgileri ve sarı kuyruğu olan parlak mavi balık akıntıda ilerler. Mavi cerrah balığı alglerle ve başka küçük besinlerle beslenir.",
+            "Mercan resifleri birçok balığın ihtiyaç duyduğu kuytu yerleri ve boşlukları sağlar. Onları saygılı sualtı görüntülerinde ya da sorumlu şekilde yönetilen akvaryumda takdir etmek en iyisidir; resif canlılarına asla dokunma ve onları yerinden alma."
+          ],
+          "facts": [
+            "Cerrah balıkları ailesine aittir.",
+            "Tropik deniz resifi habitatlarında yaşar."
+          ]
+        },
+        "el": {
+          "title": "Μπλε χειρουργόψαρο",
+          "summary": "Μια πινελιά μπλε ανάμεσα στους τροπικούς υφάλους.",
+          "story": [
+            "Στους τροπικούς υφάλους του Ινδοειρηνικού, ένα έντονα μπλε ψάρι με σκούρα σημάδια και κίτρινη ουρά κινείται μέσα στο ρεύμα. Το μπλε χειρουργόψαρο τρέφεται με φύκια και άλλες μικρές τροφές.",
+            "Οι κοραλλιογενείς ύφαλοι παρέχουν τις κρυψώνες και τους χώρους που χρειάζονται πολλά ψάρια. Είναι προτιμότερο να τα θαυμάζεις σε υπεύθυνα υποβρύχια βίντεο ή σε υπεύθυνα διαχειριζόμενο ενυδρείο· μην αγγίζεις και μην αφαιρείς ποτέ την άγρια ζωή του υφάλου."
+          ],
+          "facts": [
+            "Ανήκει στην οικογένεια των χειρουργόψαρων.",
+            "Ζει σε τροπικά θαλάσσια ενδιαιτήματα υφάλων."
+          ]
         }
       }
     },
@@ -2828,6 +3044,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Ta on selgrootu, mitte kala.",
             "Tema elutsükkel hõlmab polüübi ja meduusi staadiume."
+          ]
+        },
+        "tr": {
+          "title": "Ay denizanası",
+          "summary": "Gelgitlerle sürüklenen saydam çan.",
+          "story": [
+            "Ay denizanası saydam çanını suda nazikçe kasıp gevşetir. Dokunaçları akıntının taşıdığı küçük avları toplar ve jöle benzeri vücudu büyük ölçüde sudan oluşur.",
+            "Ay denizanalarının küçük yerleşmiş polip ve serbest yüzen yetişkin gibi birkaç yaşam evresi vardır. Plastik poşetler denizanası yiyen hayvanlara denizanası gibi görünebilir; bu nedenle çöpleri deniz dışında tutmak deniz canlılarını korur."
+          ],
+          "facts": [
+            "Balık değil, omurgasızdır.",
+            "Yaşam döngüsünde polip ve medüz evreleri bulunur."
+          ]
+        },
+        "el": {
+          "title": "Μέδουσα του φεγγαριού",
+          "summary": "Ένα ημιδιαφανές κουδούνι που παρασύρεται από τις παλίρροιες.",
+          "story": [
+            "Μια μέδουσα του φεγγαριού πάλλει απαλά το διαφανές της κουδούνι στο νερό. Τα πλοκάμια της μαζεύουν μικρά θηράματα που μεταφέρει το ρεύμα και το ζελατινώδες σώμα αποτελείται κυρίως από νερό.",
+            "Οι μέδουσες του φεγγαριού έχουν διάφορα στάδια ζωής, όπως μικρό προσκολλημένο πολύποδα και ελεύθερα κολυμβώντα ενήλικο. Οι πλαστικές σακούλες μπορεί να μοιάζουν με μέδουσες στα ζώα που τις τρώνε, οπότε κρατώντας τα σκουπίδια μακριά από τη θάλασσα προστατεύουμε τη θαλάσσια ζωή."
+          ],
+          "facts": [
+            "Είναι ασπόνδυλο, όχι ψάρι.",
+            "Ο κύκλος ζωής του περιλαμβάνει στάδια πολύποδα και μέδουσας."
           ]
         }
       }
@@ -3112,6 +3352,30 @@ window.CFAAnimalStories2 = {
             "Ta on sotsiaalne mesilane.",
             "Ta külastab paljusid õistaimi."
           ]
+        },
+        "tr": {
+          "title": "Toprak bombus arısı",
+          "summary": "Çiçeklere hayat getiren tüylü ziyaretçi.",
+          "story": [
+            "Yuvarlak tüylü bombus arısı nektar ve polen arayışıyla bir çiçekten diğerine gider. Polen gövdesine yapışır ve bir sonraki çiçeğe taşınabilir.",
+            "Bu bombus arıları bahçelerde ve tarım alanlarında önemli tozlayıcılar olabilir. Farklı mevsimlerde açan çeşitli yerel çiçekler yiyecek bulmalarına yardımcı olur; yuvaları rahatsız etmekten ya da çiçeklere zararlı kimyasallar püskürtmekten kaçın."
+          ],
+          "facts": [
+            "Sosyal bir arıdır.",
+            "Pek çok çiçekli bitkiyi ziyaret eder."
+          ]
+        },
+        "el": {
+          "title": "Χερσαίος βομβίνος",
+          "summary": "Ένας χνουδωτός επισκέπτης που φέρνει ζωή στα άνθη.",
+          "story": [
+            "Ένας στρογγυλός χνουδωτός βομβίνος επισκέπτεται το ένα λουλούδι μετά το άλλο αναζητώντας νέκταρ και γύρη. Η γύρη προσκολλάται στο σώμα του και μπορεί να μεταφερθεί στο επόμενο άνθος.",
+            "Αυτοί οι βομβίνοι μπορεί να είναι σημαντικοί επικονιαστές στους κήπους και τις γεωργικές εκτάσεις. Μια ποικιλία ιθαγενών λουλουδιών που ανθίζουν σε διαφορετικές εποχές βοηθά να βρίσκουν τροφή. Απόφυγε την ενόχληση των φωλιών ή τον ψεκασμό λουλουδιών με επιβλαβείς χημικές ουσίες."
+          ],
+          "facts": [
+            "Είναι κοινωνική μέλισσα.",
+            "Επισκέπτεται πολλά είδη ανθοφόρων φυτών."
+          ]
         }
       }
     },
@@ -3395,6 +3659,30 @@ window.CFAAnimalStories2 = {
             "Ta kuulub vareslaste sugukonda.",
             "Tema tumedad suled võivad sillerdada värviliselt."
           ]
+        },
+        "tr": {
+          "title": "Avrasya saksağanı",
+          "summary": "Meraklı siyah-beyaz komşu.",
+          "story": [
+            "Yüksek bir dalda saksağan bahçeyi uyanık gözlerle izler. Uzun kuyruğu ve karşıt renkli tüyleri tanınabilir; koyu tüyler mavi ve yeşil tonlarıyla parlayabilir.",
+            "Saksağanlar uyumlu hepçil ve kargagiller ailesinin üyeleridir. Karmaşık yuvalar yapar ve pek çok habitat kullanırlar. Bir kuşun iyi ya da kötü olduğunu varsaymadan davranışlarını izle: her birinin doğada rolü vardır."
+          ],
+          "facts": [
+            "Kargagiller ailesine aittir.",
+            "Koyu tüyleri yanardöner renkler gösterebilir."
+          ]
+        },
+        "el": {
+          "title": "Ευρασιατική καρακάξα",
+          "summary": "Μια περίεργη ασπρόμαυρη γειτόνισσα.",
+          "story": [
+            "Σε ψηλό κλαδί, μια καρακάξα παρατηρεί τον κήπο με άγρυπνα μάτια. Η μακριά ουρά και το αντιθετικό φτέρωμά της αναγνωρίζονται εύκολα και τα σκούρα φτερά μπορούν να λαμπυρίζουν με μπλε και πράσινα χρώματα.",
+            "Οι καρακάξες είναι ευπροσάρμοστα παμφάγα και μέλη της οικογένειας των κορακοειδών. Φτιάχνουν πολύπλοκες φωλιές και χρησιμοποιούν πολλά ενδιαιτήματα. Παρατήρησε τις δραστηριότητές τους χωρίς να θεωρείς ότι ένα πουλί είναι καλό ή κακό – καθένα έχει τον ρόλο του στη φύση."
+          ],
+          "facts": [
+            "Ανήκει στην οικογένεια των κορακοειδών.",
+            "Τα σκούρα φτερά της μπορεί να δείχνουν ιριδίζοντα χρώματα."
+          ]
         }
       }
     },
@@ -3677,6 +3965,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Ta elab Lõuna-Aafrika rannikul.",
             "Tema tiivad on ujumiseks kohastunud."
+          ]
+        },
+        "tr": {
+          "title": "Afrika pengueni",
+          "summary": "Evini daha sıcak bir bölgede kuran penguen.",
+          "story": [
+            "Her penguen buz üzerinde yaşamaz. Afrika penguenleri Güney Afrika kıyılarında yaşar; soğuk okyanus akıntıları deniz besinlerini destekler. Balıkların ardından yüzerken kanatlarını yüzgeç gibi kullanırlar.",
+            "Dinlenmek, tüy değiştirmek ve üremek için karaya çıkarlar. Yuvalama alanlarını ve sağlıklı balık popülasyonlarını korumak, deniz kirliliğini azaltmak ve yaban hayatı alanlarına saygı göstermek geleceklerine yardımcı olur."
+          ],
+          "facts": [
+            "Afrika'nın güney kıyıları boyunca yaşar.",
+            "Kanatları yüzmeye uyarlanmıştır."
+          ]
+        },
+        "el": {
+          "title": "Αφρικανικός πιγκουίνος",
+          "summary": "Ένας πιγκουίνος που φτιάχνει το σπίτι του σε θερμότερη γη.",
+          "story": [
+            "Δεν ζουν όλοι οι πιγκουίνοι στον πάγο. Οι αφρικανικοί πιγκουίνοι ζουν στις ακτές της νότιας Αφρικής, όπου ψυχρά ωκεάνια ρεύματα υποστηρίζουν τη θαλάσσια τροφή τους. Χρησιμοποιούν τα φτερά σαν πτερύγια για να κολυμπούν πίσω από τα ψάρια.",
+            "Βγαίνουν στη στεριά για να ξεκουραστούν, να αλλάξουν φτέρωμα και να αναπαραχθούν. Η προστασία των χώρων φωλεοποίησης και των υγιών πληθυσμών ψαριών, η μείωση της ρύπανσης του ωκεανού και ο σεβασμός των περιοχών άγριας ζωής βοηθούν το μέλλον τους."
+          ],
+          "facts": [
+            "Ζει στις ακτές της νότιας Αφρικής.",
+            "Τα φτερά του είναι προσαρμοσμένα για κολύμβηση."
           ]
         }
       }
