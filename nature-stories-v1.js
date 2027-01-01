@@ -128,6 +128,18 @@ window.CFANatureStories = {
             "Un capitule de tournesol contient de nombreuses fleurs individuelles.",
             "Le mouvement quotidien du jeune tournesol est appelé héliotropisme."
           ]
+        },
+        "de": {
+          "title": "Die kleine Sonne der Sonnenblume",
+          "summary": "Ein Blütenkorb ist eine Nachbarschaft winziger Blüten.",
+          "story": [
+            "Schau dir eine Sonnenblume an einem Sommermorgen genauer an. Ihr goldener Rand scheint eine einzelne Blüte zu sein, doch in der dunklen Mitte drängen sich Hunderte kleiner Blüten. Bienen kommen wegen Pollen und Nektar, später entdecken Vögel die Samen.",
+            "Junge Sonnenblumen können sich nach dem Tageslicht drehen; viele reife Blütenköpfe bleiben nach Osten ausgerichtet. Beobachte eine einige Tage lang zur gleichen Zeit vom Fenster aus. Wenn du Sonnenblumen anbaust, wähle pollenbildende Sorten und lass, wo es sinnvoll ist, einige Samenstände für Wildtiere stehen."
+          ],
+          "facts": [
+            "Ein Blütenkorb enthält viele einzelne Blüten.",
+            "Die tägliche Bewegung junger Sonnenblumen heißt Heliotropismus."
+          ]
         }
       }
     },
@@ -247,6 +259,18 @@ window.CFANatureStories = {
             "Les fougères sont des plantes vasculaires.",
             "Elles se reproduisent par des spores plutôt que par des graines."
           ]
+        },
+        "de": {
+          "title": "Der Farn, der sich entfaltet",
+          "summary": "Eine Waldpflanze mit bemerkenswertem Wachstum.",
+          "story": [
+            "Auf einem feuchten Waldboden sieht ein eingerollter grüner Farnwedel wie eine kleine Spirale aus. Beim Wachsen rollt er sich zu einem breiten Blatt aus. Anders als Blütenpflanzen brauchen Farne keine Blüten oder Samen zur Vermehrung. Auf der Unterseite vieler reifer Wedel sind Gruppen sporenerzeugender Strukturen zu sehen.",
+            "Farne besitzen innere Gewebe, die Wasser und Nährstoffe transportieren. Manche wachsen auf Bäumen, ohne sich direkt von ihren Wirten zu ernähren. Ein Foto eines Wedels zeigt sein kompliziertes Muster; lasse Wildpflanzen stehen und beobachte sie, ohne sie zu pflücken."
+          ],
+          "facts": [
+            "Farne sind Gefäßpflanzen.",
+            "Sie vermehren sich durch Sporen statt Samen."
+          ]
         }
       }
     },
@@ -365,6 +389,18 @@ window.CFANatureStories = {
           "facts": [
             "Les mousses produisent des spores plutôt que des graines.",
             "Elles peuvent retenir l'eau et stabiliser le sol."
+          ]
+        },
+        "de": {
+          "title": "Ein Miniaturwald aus Moos",
+          "summary": "Winzige grüne Pflanzen bauen ihre eigene Welt.",
+          "story": [
+            "Nach einem Regen sieht ein moosbewachsener Stein wie eine grüne Samtdecke aus. Bei näherem Hinsehen besteht die Decke aus vielen kleinen Pflanzen. Moose nehmen Feuchtigkeit über ihre Oberfläche auf; anders als die meisten Blütenpflanzen besitzen sie keine spezialisierten Leitgewebe für den Wassertransport über lange Strecken.",
+            "Ein Moospolster kann Regenwasser speichern, den Boden schützen und kleinen Lebewesen feuchten Schutz bieten. Es verändert sein Aussehen, wenn es nass oder trocken wird. Betrachte Moos mit einer Lupe oder einem vergrößerten Foto und lass den ganzen Teppich für seine winzigen Bewohner intakt."
+          ],
+          "facts": [
+            "Moose bilden Sporen statt Samen.",
+            "Sie können Wasser speichern und den Boden stabilisieren."
           ]
         }
       }
@@ -491,6 +527,18 @@ window.CFANatureStories = {
             "Le vent, l'eau et les animaux peuvent disperser les graines.",
             "Les conditions de germination varient selon les espèces."
           ]
+        },
+        "de": {
+          "title": "Samen auf Reisen",
+          "summary": "Wie Pflanzen ohne Füße reisen.",
+          "story": [
+            "Eine Pflanze kann nicht über eine Wiese laufen, doch ihr Nachwuchs wächst manchmal weit entfernt. Der Wind kann feine Haare oder Flügel der Samen erfassen. Vögel können Samen nach dem Fressen von Früchten verbreiten, und Wasser kann manche stromabwärts tragen. Andere fallen einfach neben die Mutterpflanze.",
+            "Wenn ein Samen einen geeigneten Ort erreicht, können Wasser und die richtige Temperatur viele Arten aus der Keimruhe wecken. Die erste Wurzel erscheint oft vor dem Spross. Beobachte mit bekannten, sicheren Gartensamen die Keimung in einem feuchten Behälter. Setze keine unbekannten Arten in wilde Lebensräume aus."
+          ],
+          "facts": [
+            "Wind, Wasser und Tiere können Samen verbreiten.",
+            "Die Keimbedingungen unterscheiden sich je nach Art."
+          ]
         }
       }
     },
@@ -616,6 +664,18 @@ window.CFANatureStories = {
             "Le kelp est une algue brune, pas une plante terrestre.",
             "Un crampon le fixe à une surface dure."
           ]
+        },
+        "de": {
+          "title": "Ein Wald unter den Wellen",
+          "summary": "Tangwälder sind lebendige Unterwassernachbarschaften.",
+          "story": [
+            "Stell dir einen Wald vor, der den Himmel nie unmittelbar sieht. Hohe Braunalgen schwingen im Ozean und streben zum Licht. Seetang ist kein Baum und keine Blütenpflanze; sein Haftorgan klammert sich an einen Felsen, während lange Blätter durch das Wasser ragen. Fische, Krebse und Seeotter nutzen diesen Lebensraum zum Verstecken, Fressen oder Ausruhen.",
+            "Tangwälder gedeihen in kühlem Wasser in Küstennähe. Warmes Wasser, Verschmutzung und Veränderungen der Seeigelbestände können sie gefährden. Entdecke die NOAA-Filme von zu Hause und achte auf die Formen der Unterwasserbewohner. Sauberes Küstenwasser schützt ihre Welt."
+          ],
+          "facts": [
+            "Seetang ist eine Braunalge, keine Landpflanze.",
+            "Ein Haftorgan verankert ihn auf hartem Untergrund."
+          ]
         }
       }
     },
@@ -740,6 +800,18 @@ window.CFANatureStories = {
           "facts": [
             "Les coraux sont des animaux, pas des plantes.",
             "Le blanchissement signale un stress, pas nécessairement la mort."
+          ]
+        },
+        "de": {
+          "title": "Die lebendige Stadt der Korallen",
+          "summary": "Winzige Tiere bauen bemerkenswerte Rifflebensräume.",
+          "story": [
+            "Ein Korallenriff sieht wie ein Garten aus Stein aus, doch ein großer Teil wurde von lebenden Tieren gebaut. Kleine Korallenpolypen bilden harte Skelette aus Kalziumkarbonat. Bei vielen riffbildenden Arten liefern mikroskopisch kleine Algen im Inneren der Koralle Energie aus Sonnenlicht, während die Koralle ihnen Schutz bietet.",
+            "Wenn das Wasser zu warm wird, können gestresste Korallen ihre Algen verlieren und blass werden. Verbessern sich die Bedingungen, können sich einige erholen. Riffe beherbergen viele Fische und andere Tiere und können Wellen nahe der Küste abschwächen. Wir helfen, indem wir Abfälle aus dem Wasser fernhalten, lebende Korallen nicht berühren und Schutzgebiete respektieren."
+          ],
+          "facts": [
+            "Korallen sind Tiere, keine Pflanzen.",
+            "Korallenbleiche ist ein Zeichen von Stress, nicht unbedingt Tod."
           ]
         }
       }
@@ -871,6 +943,18 @@ window.CFANatureStories = {
             "Les zones humides peuvent retenir les crues et filtrer le ruissellement.",
             "De nombreux animaux en dépendent pour leur nourriture ou leur refuge."
           ]
+        },
+        "de": {
+          "title": "Wo Wasser auf Land trifft",
+          "summary": "Feuchtgebiete sind die lebenden Schwämme der Natur.",
+          "story": [
+            "Ein Sumpf scheint vielleicht ruhig, doch das Schilf verbirgt eine ganze Gemeinschaft von Tieren. Ein Feuchtgebiet bleibt feucht genug, damit bestimmte Pflanzen und Böden entstehen. Manche Feuchtgebiete nehmen Hochwasser auf, bremsen Erosion und halten Sedimente zurück; andere bieten Jungfischen Schutz oder Zugvögeln Nahrung.",
+            "Nicht jedes Feuchtgebiet sieht gleich aus oder ist dauerhaft überflutet. Entwässern oder Versiegeln kann wertvolle Lebensräume zerstören. Suche von einem Steg oder in einem Video nach verschiedenen Pflanzen und wasserliebenden Tieren. Bleibe auf markierten Wegen, damit ihr Zuhause sicher bleibt."
+          ],
+          "facts": [
+            "Feuchtgebiete können Hochwasser zurückhalten und abfließendes Wasser filtern.",
+            "Viele Tiere sind auf sie als Nahrungsquelle oder Schutz angewiesen."
+          ]
         }
       }
     },
@@ -1000,6 +1084,18 @@ window.CFANatureStories = {
             "Évaporation, condensation et précipitations font partie du cycle de l'eau.",
             "Les eaux souterraines sont stockées et se déplacent sous la surface de la Terre."
           ]
+        },
+        "de": {
+          "title": "Das lange Abenteuer eines Regentropfens",
+          "summary": "Wasser bewegt sich ständig durch die Erde.",
+          "story": [
+            "Stell dir einen Regentropfen vor, der auf einem Blatt landet. Er kann in den Boden sickern und von Wurzeln aufgenommen werden, in einen Fluss tropfen oder in die Luft verdunsten. Wasserdampf kühlt ab und kondensiert in Wolken zu Tröpfchen. Später kann das Wasser als Regen oder Schnee zum Boden zurückkehren.",
+            "Ein Teil des Wassers wandert lange unterirdisch, bevor er in Quellen hervortritt oder in Flüsse gelangt. Menschen entnehmen Wasser für Haushalte und Landwirtschaft und verändern seine Bewegung und manchmal seine Qualität. Zu Hause helfen reparierte Lecks und der Verzicht auf schädliche Flüssigkeiten im Ausguss. Jeder Fluss beginnt mit Wasser, das irgendwoher kommt."
+          ],
+          "facts": [
+            "Verdunstung, Kondensation und Niederschlag gehören zum Wasserkreislauf.",
+            "Grundwasser ist Wasser, das unter der Erdoberfläche gespeichert ist und sich bewegt."
+          ]
         }
       }
     },
@@ -1118,6 +1214,18 @@ window.CFANatureStories = {
           "facts": [
             "Le compost provient de la décomposition biologique.",
             "Les microorganismes ont besoin d'air et d'une humidité adaptée."
+          ]
+        },
+        "de": {
+          "title": "Von Küchenresten zu Gartenerde",
+          "summary": "Kompostierung verwandelt die Schale von gestern in den Garten von morgen.",
+          "story": [
+            "Eine Bananenschale sieht vielleicht wie Müll aus, doch für Mikroorganismen ist sie Nahrung. In einem gut angelegten Komposthaufen werden Küchenabfälle und trockene Blätter mit Hilfe von Feuchtigkeit und Luft abgebaut. Mit der Zeit entsteht dunkler, krümeliger Kompost, der den Boden verbessern und Wasser speichern helfen kann.",
+            "Fange klein an: Sammle Gemüseabfälle und mische sie in einem geeigneten Behälter mit trockenen Blättern oder zerkleinerter unbeschichteter Pappe. Fleisch, Milchprodukte, Fett, Haustierkot und Plastik gehören nicht in gewöhnlichen Gartenkompost. Ohne Garten kannst du nach einem lokalen Sammelprogramm suchen. Jede Schale, die nicht im Restmüll landet, ist ein kleines Experiment für nachhaltigeres Leben."
+          ],
+          "facts": [
+            "Kompost entsteht durch biologischen Abbau.",
+            "Mikroorganismen brauchen Luft und geeignete Feuchtigkeit."
           ]
         }
       }
@@ -1244,6 +1352,18 @@ window.CFANatureStories = {
             "Les déchets marins peuvent circuler dans les cours d'eau.",
             "Prévenir les déchets est souvent plus facile que les retirer de l'océan."
           ]
+        },
+        "de": {
+          "title": "Ein sauberer Fluss beginnt zu Hause",
+          "summary": "Alltägliche Entscheidungen können das Meer schützen.",
+          "story": [
+            "Stell dir eine Papierverpackung vor, die vom Gehweg in einen Bach geweht wird. Das Wasser trägt sie in Richtung Flüsse und vielleicht ins Meer. Menschlicher Abfall in Meeren und Gewässern heißt Meeresmüll; verlorene Fischereigeräte und Plastikteile können Tiere verfangen lassen oder von ihnen verschluckt werden.",
+            "Der beste erste Schritt ist Müllvermeidung: Nimm eine wiederverwendbare Flasche und Tasche mit, verwende Dinge erneut und trenne Abfälle nach örtlichen Regeln. Eine gemeinschaftliche Aufräumaktion kann helfen, aber sammle Nadeln, Chemikalien oder scharfe Gegenstände nicht selbst auf. Wenn du nicht ans Ufer kommst, helfen verlässliche Informationen oder die Organisation einer lokalen Aktion von zu Hause aus ebenfalls."
+          ],
+          "facts": [
+            "Meeresmüll kann durch Gewässer weitertransportiert werden.",
+            "Abfall zu vermeiden ist oft einfacher, als ihn aus dem Meer zu entfernen."
+          ]
         }
       }
     },
@@ -1369,6 +1489,18 @@ window.CFANatureStories = {
             "Les jardins de pluie recueillent et filtrent le ruissellement.",
             "Le choix des plantes et le drainage dépendent des conditions locales."
           ]
+        },
+        "de": {
+          "title": "Ein Blumengarten, der Regen auffängt",
+          "summary": "Regengärten können Bäche schützen und Straßen verschönern.",
+          "story": [
+            "Nach einem Sturm fließt Wasser schnell von Dächern und gepflasterten Straßen ab. Ein Regengarten ist eine flache bepflanzte Fläche, in der sich ein Teil davon sammeln, verlangsamen und durch den Boden filtern kann, statt direkt in den Abfluss zu gelangen. Blumen und Gräser machen ihn für Insekten und Menschen attraktiv.",
+            "Ein gut gestalteter Regengarten nutzt Pflanzen, die an die örtlichen Boden-, Wetter- und Wasserverhältnisse angepasst sind. Er benötigt einen sicheren Standort und geeignete Entwässerung, nicht nur ein Loch im Boden. Informiere dich über örtliche Beispiele und frage eine qualifizierte Gartengruppe oder die Gemeinde nach geeigneten Flächen. Ein kleiner Garten kann Teil eines viel größeren Netzes für sauberes Wasser sein."
+          ],
+          "facts": [
+            "Regengärten sammeln und filtern abfließendes Wasser.",
+            "Pflanzenauswahl und Entwässerung hängen von den örtlichen Bedingungen ab."
+          ]
         }
       }
     },
@@ -1493,6 +1625,18 @@ window.CFANatureStories = {
           "facts": [
             "L'ombre et la transpiration peuvent réduire la chaleur locale.",
             "Les arbres urbains offrent des habitats et aident à gérer les eaux pluviales."
+          ]
+        },
+        "de": {
+          "title": "Bäume: unsere stillen Stadtnachbarn",
+          "summary": "Eine begrünte Straße kann kühler und einladender sein.",
+          "story": [
+            "An einem heißen Nachmittag bietet der Schatten eines Baumes eine andere Welt als der sonnenbeschienene Gehweg. Blätter beschatten Flächen und geben Wasserdampf ab, was die Umgebung kühlen kann. Wurzeln und Boden nehmen einen Teil des Regenwassers auf. Äste bieten Vögeln Schutz, und Blüten oder Samen ernähren Wildtiere.",
+            "Stadtbäume benötigen Platz, geeignete Arten, Wasser beim Anwachsen und sorgfältige Pflege. Ein gesunder Straßenbaum ist mehr als Dekoration: Er macht Wege für Fußgänger, Rollstuhlfahrer und auf Verkehrsmittel Wartende angenehmer. Unterstütze lokale Pflanzprojekte, die bedürftigen Vierteln Schatten bieten, mit fachkundiger Planung und Pflege vorhandener Bäume."
+          ],
+          "facts": [
+            "Schatten und Transpiration können die örtliche Hitze verringern.",
+            "Stadtbäume schaffen Lebensraum und helfen beim Regenwassermanagement."
           ]
         }
       }

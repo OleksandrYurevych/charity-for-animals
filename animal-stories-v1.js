@@ -130,6 +130,18 @@ window.CFAAnimalStories = {
             "Sa longue queue facilite l'équilibre.",
             "Elle vit dans les montagnes rocheuses d'Asie centrale."
           ]
+        },
+        "de": {
+          "title": "Schneeleopard",
+          "summary": "Ein stiller Wanderer im Gebirge.",
+          "story": [
+            "Stell dir einen verschneiten Hang vor, an dem eine graue, gefleckte Katze zwischen den Steinen fast verschwindet. Der Schneeleopard nutzt seinen außergewöhnlich langen Schwanz wie eine Balancierstange auf steilen Bergpfaden.",
+            "Sein dichtes Fell schützt ihn vor der Kälte der zentralasiatischen Hochgebirge. Der Schutz zusammenhängender Gebirgslebensräume hilft diesen scheuen Katzen und anderen wild lebenden Tieren, sich zu entfalten."
+          ],
+          "facts": [
+            "Der lange Schwanz hilft beim Gleichgewicht.",
+            "Er lebt in felsigen Gebirgen Zentralasiens."
+          ]
         }
       },
       "classification": {
@@ -268,6 +280,18 @@ window.CFAAnimalStories = {
             "La fourrure de ses pattes le protège du froid.",
             "Sa longue queue l'aide à s'équilibrer dans les arbres."
           ]
+        },
+        "de": {
+          "title": "Kleiner Panda",
+          "summary": "Ein kleiner Akrobat im Bambuswald.",
+          "story": [
+            "Hoch in einem kühlen Wald bewegt sich ein Kleiner Panda erstaunlich sicher über die Äste. Sein dichtes rötliches Fell und der buschige Schwanz helfen ihm, wenn die Bergluft kalt wird.",
+            "Bambus ist ein wichtiger Teil seiner Nahrung. Ein zusammenhängender Wald mit Bäumen und Bambus bietet diesem scheuen Tier Schutz, Nahrung und Platz zum Wandern. Bewundere ihn in der Natur oder durch respektvolle Beobachtung, nie als Haustier."
+          ],
+          "facts": [
+            "Das Fell an seinen Pfoten schützt vor Kälte.",
+            "Der lange Schwanz hilft beim Balancieren auf Bäumen."
+          ]
         }
       },
       "classification": {
@@ -402,6 +426,18 @@ window.CFAAnimalStories = {
             "En hiver, ses pattes sont couvertes de fourrure.",
             "Beaucoup d'individus changent de couleur selon la saison."
           ]
+        },
+        "de": {
+          "title": "Polarfuchs",
+          "summary": "Ein kleiner Fuchs im nordischen Winterkleid.",
+          "story": [
+            "In der baumlosen Tundra läuft ein kleiner Fuchs mit behaarten Pfoten über den Schnee. Viele Polarfüchse bekommen ein helles Winterfell, das im Sommer grau oder braun wird.",
+            "Familien können sich in Bauten zurückziehen, die seit vielen Generationen genutzt werden. Veränderungen in der Arktis beeinflussen Nahrung und Lebensraum dieser anpassungsfähigen Tiere. Beobachte sie aus der Ferne, um ihre Ruhe nicht zu stören."
+          ],
+          "facts": [
+            "Im Winter sind seine Pfoten dicht behaart.",
+            "Viele Tiere wechseln saisonal die Fellfarbe."
+          ]
         }
       },
       "classification": {
@@ -535,6 +571,18 @@ window.CFAAnimalStories = {
           "facts": [
             "C'est le plus grand manchot vivant.",
             "Les membres d'une famille se reconnaissent à leur voix."
+          ]
+        },
+        "de": {
+          "title": "Kaiserpinguin",
+          "summary": "Gemeinsam selbst in der antarktischen Kälte.",
+          "story": [
+            "Auf dem antarktischen Eis rücken Kaiserpinguine eng zusammen, um Wärme zu bewahren. Der Vater hält das Ei über dem Eis auf seinen Füßen warm, geschützt unter einer Hautfalte, während die Mutter zur Nahrungssuche ins Meer zurückkehrt.",
+            "Später erkennen sich die Eltern und ihr Junges an individuellen Rufen unter Tausenden von Vögeln. Stabiles Meereis ist für ihre Fortpflanzung entscheidend, weshalb der Klimawandel eine wichtige Sorge ist."
+          ],
+          "facts": [
+            "Er ist der größte lebende Pinguin.",
+            "Familienmitglieder erkennen einander an ihren Rufen."
           ]
         }
       },
@@ -674,6 +722,18 @@ window.CFAAnimalStories = {
             "Son disque facial aide à capter les sons.",
             "La structure de ses plumes réduit le bruit du vol."
           ]
+        },
+        "de": {
+          "title": "Schleiereule",
+          "summary": "Die leise Besucherin in der Dämmerung.",
+          "story": [
+            "In der Dämmerung erscheint eine helle Eule über einer Wiese. Ihr herzförmiger Gesichtsschleier hilft, Geräusche zu den Ohren zu leiten, und die weichen Schwungfedern machen ihren Flug außergewöhnlich leise.",
+            "Die Schleiereule findet auch bei wenig Licht dank ihres bemerkenswerten Gehörs Nahrung. Wiesen und sichere Brutplätze helfen ihr zu überleben. Wenn wir Nester nicht unnötig stören, lassen wir diesen nachtaktiven Nachbarn Raum zum Leben."
+          ],
+          "facts": [
+            "Ihr Gesichtsschleier hilft beim Sammeln von Geräuschen.",
+            "Die Federstruktur verringert Fluggeräusche."
+          ]
         }
       },
       "classification": {
@@ -807,6 +867,18 @@ window.CFAAnimalStories = {
           "facts": [
             "C'est le plus grand animal connu.",
             "Sa nourriture principale est le krill."
+          ]
+        },
+        "de": {
+          "title": "Blauwal",
+          "summary": "Ein Riese, der winzige Meerestiere frisst.",
+          "story": [
+            "Durch den offenen Ozean zieht das größte bekannte Tier der Erdgeschichte. Trotz seiner außergewöhnlichen Größe ernährt sich der Blauwal hauptsächlich von Krill, den er mit seinen Barten aus dem Meerwasser filtert.",
+            "Blauwale legen große Entfernungen zurück und verständigen sich mit tiefen Lauten. Ihr Lebensraum ist voller Verbindungen zwischen kleinen und großen Lebewesen. Saubere Meere und sicherere Schifffahrt helfen, dieses bemerkenswerte Säugetier zu schützen."
+          ],
+          "facts": [
+            "Er ist das größte bekannte Tier.",
+            "Seine Hauptnahrung ist Krill."
           ]
         }
       },
@@ -946,6 +1018,18 @@ window.CFAAnimalStories = {
             "Les ouvrières peuvent communiquer un emplacement par la danse.",
             "De nombreux insectes pollinisent les plantes."
           ]
+        },
+        "de": {
+          "title": "Westliche Honigbiene",
+          "summary": "Eine winzige Tänzerin mit einer Blumenkarte.",
+          "story": [
+            "Wenn eine Arbeiterin eine vielversprechende Blumenwiese entdeckt, kann sie zum Volk zurückkehren und einen Tanz aufführen. Richtung und Dauer ihrer Bewegungen helfen anderen Arbeiterinnen, die Nahrung zu finden.",
+            "Wenn Bienen von Blüte zu Blüte fliegen, transportieren sie Pollen. Honigbienen sind nicht die einzigen Bestäuber: Wildbienen, Schmetterlinge und andere Insekten sind ebenfalls wichtig. Standortgerechte Blumen und weniger schädliche Pestizide helfen ihnen allen."
+          ],
+          "facts": [
+            "Arbeiterinnen können Futterorte durch Tanzen mitteilen.",
+            "Viele Insektenarten bestäuben Pflanzen."
+          ]
         }
       },
       "classification": {
@@ -1084,6 +1168,18 @@ window.CFAAnimalStories = {
             "Il conserve des branchies externes à l'âge adulte.",
             "C'est un amphibien, pas un poisson."
           ]
+        },
+        "de": {
+          "title": "Axolotl",
+          "summary": "Ein lächelnd wirkender Salamander mexikanischer Gewässer.",
+          "story": [
+            "Stell dir einen ruhigen Kanal mit einem Salamander vor, dessen federartige äußere Kiemen seitlich aus dem Kopf ragen. Anders als viele Salamander behält der Axolotl normalerweise seine jugendlichen aquatischen Merkmale bis ins Erwachsenenalter.",
+            "Sein ursprünglicher Süßwasserlebensraum rund um Mexiko-Stadt ist stark geschrumpft. Die Wiederherstellung der Kanäle und eine bessere Wasserqualität sind wichtig, um wilde Axolotl zu retten; Aquarientiere können eine gesunde Wildpopulation nicht ersetzen."
+          ],
+          "facts": [
+            "Er behält als Erwachsener äußere Kiemen.",
+            "Er ist ein Amphibium, kein Fisch."
+          ]
         }
       },
       "classification": {
@@ -1217,6 +1313,18 @@ window.CFAAnimalStories = {
           "facts": [
             "C'est le plus grand rongeur vivant.",
             "Il vit généralement en groupe près de l'eau."
+          ]
+        },
+        "de": {
+          "title": "Wasserschwein",
+          "summary": "Ein geselliger Schwimmer südamerikanischer Feuchtgebiete.",
+          "story": [
+            "An einem Fluss in Südamerika grasen Wasserschweine in einer Gruppe, bevor sie ins Wasser gleiten. Ihre Augen, Ohren und Nasenlöcher liegen hoch am Kopf, sodass der größte Teil des Körpers unter Wasser bleiben kann.",
+            "Diese großen Nagetiere brauchen Wasser in der Nähe und geeignete Weideflächen. Obwohl sie ruhig wirken, sind sie Wildtiere mit komplexen sozialen und ökologischen Bedürfnissen. Wenn wir Feuchtgebiete schützen, schützen wir ihre Familien und unzählige andere Arten."
+          ],
+          "facts": [
+            "Es ist das größte lebende Nagetier.",
+            "Es lebt häufig in Gruppen in Wassernähe."
           ]
         }
       },
@@ -1352,6 +1460,18 @@ window.CFAAnimalStories = {
             "Ses pattes arrière sont palmées.",
             "Ses barrages peuvent créer des zones humides."
           ]
+        },
+        "de": {
+          "title": "Europäischer Biber",
+          "summary": "Ein Baumeister, der den Fluss mitgestaltet.",
+          "story": [
+            "Am Abend trägt ein Biber Zweige zum Wasser. Durch den Bau von Dämmen an geeigneten Stellen können Biber Bäche verlangsamen und Feuchtgebiete schaffen, die vielen Lebewesen Schutz bieten.",
+            "Neue Teiche können Frösche, Insekten und Vögel anziehen. Die Aktivität der Biber kann auch benachbarte Flächen beeinflussen, weshalb Menschen manchmal kluge Wege des Zusammenlebens finden müssen. Gewässerschutz und Raum für natürliche Prozesse können ganzen Ökosystemen zugutekommen."
+          ],
+          "facts": [
+            "Seine Hinterfüße haben Schwimmhäute.",
+            "Seine Dämme können Feuchtgebiete schaffen."
+          ]
         }
       },
       "classification": {
@@ -1485,6 +1605,18 @@ window.CFAAnimalStories = {
           "facts": [
             "C'est un marsupial, pas un ours.",
             "Il se nourrit surtout de feuilles d'eucalyptus."
+          ]
+        },
+        "de": {
+          "title": "Koala",
+          "summary": "Ein schläfrig wirkender Bewohner der Eukalyptuswälder.",
+          "story": [
+            "In einem australischen Eukalyptusbaum umfasst ein Koala mit seinen kräftigen Gliedmaßen einen Ast und ruht sich aus. Er ist ein Beuteltier mit einer auf Eukalyptusblättern basierenden spezialisierten Ernährung.",
+            "Geeignete Blätter und Bäume sind unverzichtbar. Der Verlust oder die Zerschneidung von Wäldern erschwert Koalas das Leben. Lebensräume zu schützen und Waldflächen wieder miteinander zu verbinden hilft ihnen, Nahrung zu finden und sich sicher zu bewegen."
+          ],
+          "facts": [
+            "Er ist ein Beuteltier, kein Bär.",
+            "Er ernährt sich vorwiegend von Eukalyptusblättern."
           ]
         }
       },
@@ -1632,6 +1764,18 @@ window.CFAAnimalStories = {
             "Le quokka est herbivore.",
             "Le petit se développe dans la poche de sa mère."
           ]
+        },
+        "de": {
+          "title": "Quokka",
+          "summary": "Ein kleines australisches Wallaby mit freundlichem Gesicht.",
+          "story": [
+            "Auf den Inseln und dem Festland Südwestaustraliens frisst ein kleines Wallaby Blätter und Gräser. Sein Maul wirkt wie ein Lächeln, doch das ist die Form seines Gesichts und keine Einladung, es anzufassen.",
+            "Quokkas sind wilde Beuteltiere, die sichere natürliche Lebensräume brauchen. Wenn du eines triffst, beobachte es ruhig, füttere es nicht mit deinem Essen und lass es selbst entscheiden, wohin es geht."
+          ],
+          "facts": [
+            "Quokkas sind Pflanzenfresser.",
+            "Das Junge entwickelt sich im Beutel der Mutter."
+          ]
         }
       }
     },
@@ -1770,6 +1914,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Il a trois griffes à chaque patte avant.",
             "Il passe une grande partie de sa vie dans les arbres."
+          ]
+        },
+        "de": {
+          "title": "Braunkehl-Faultier",
+          "summary": "Ein friedlicher Wanderer in den Baumkronen.",
+          "story": [
+            "Unter den Blättern eines tropischen Waldes in Amerika bewegt sich ein Faultier langsam über einen Ast. Seine gebogenen Krallen erlauben ihm, auch beim Ruhen sicher zu hängen.",
+            "Das Leben in den Baumkronen passt zu einem Tier, das Energie spart und Blätter frisst. Verbundene Waldflächen helfen Faultieren, sich durch die Bäume zu bewegen, statt gefährliches offenes Gelände zu überqueren."
+          ],
+          "facts": [
+            "Es hat an jedem Vorderfuß drei Krallen.",
+            "Es verbringt einen großen Teil seines Lebens in Bäumen."
           ]
         }
       }
@@ -1910,6 +2066,18 @@ window.CFAAnimalStories = {
             "C'est la plus petite espèce de renard.",
             "Ses oreilles l'aident à entendre et à se rafraîchir."
           ]
+        },
+        "de": {
+          "title": "Fennek",
+          "summary": "Ein kleiner Wüstenfuchs mit erstaunlichen Ohren.",
+          "story": [
+            "Wenn die Wüste nach Sonnenuntergang abkühlt, verlässt ein Fennek seinen Bau. Seine riesigen Ohren helfen ihm, kleine Tiere zu hören und Wärme abzugeben, während Fell die Pfoten auf heißem Sand schützt.",
+            "Seine Lebensweise ist an die trockenen Landschaften Nordafrikas angepasst. Wüsten sind keine leeren Orte, sondern lebendige und schützenswerte Ökosysteme. Fenneks brauchen geeignete wilde Lebensräume, keine gewöhnlichen Wohnungen."
+          ],
+          "facts": [
+            "Er ist die kleinste Fuchsart.",
+            "Seine Ohren helfen beim Hören und Abkühlen."
+          ]
         }
       }
     },
@@ -2048,6 +2216,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Il se nourrit principalement de végétation aquatique.",
             "Il communique par des sons et des mouvements du corps."
+          ]
+        },
+        "de": {
+          "title": "Höckerschwan",
+          "summary": "Ein anmutiger Besucher ruhiger Gewässer.",
+          "story": [
+            "Ein weißer Schwan gleitet über einen Teich und taucht dann seinen langen Hals unter Wasser, um Pflanzen zu finden. Trotz seines englischen Namens als stummer Schwan kann er zischen und andere Laute von sich geben.",
+            "Ein Paar kann ein Nest im Schilf bauen und seine Jungen verteidigen. Halte respektvollen Abstand, störe die Nester nicht und nimm Abfälle mit nach Hause. Saubere Gewässer helfen Schwänen und allen Lebewesen in ihrer Umgebung."
+          ],
+          "facts": [
+            "Er frisst vorwiegend Wasserpflanzen.",
+            "Er verständigt sich durch Laute und Körperbewegungen."
           ]
         }
       }
@@ -2188,6 +2368,18 @@ window.CFAAnimalStories = {
             "Le mâle possède un plumage nuptial particulièrement coloré.",
             "Il niche souvent dans un arbre creux."
           ]
+        },
+        "de": {
+          "title": "Mandarinente",
+          "summary": "Ein Wasservogel in den festlichen Farben der Natur.",
+          "story": [
+            "Auf ruhigen Waldteichen zeigt das Männchen der Mandarinente auffällige orangefarbene und cremefarbene Federn, während das Weibchen mit sanfteren Farben in der Umgebung aufgeht.",
+            "Diese Enten brüten häufig in Baumhöhlen, deshalb sind gesunde Bäume in der Nähe von Süßwasser besonders wertvoll. Beobachte die Vögel, ohne sie zu verfolgen, und lass Teiche und Bäume ihr Zuhause bleiben."
+          ],
+          "facts": [
+            "Das Männchen trägt ein besonders farbenfrohes Prachtkleid.",
+            "Sie brütet oft in Baumhöhlen."
+          ]
         }
       }
     },
@@ -2326,6 +2518,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Elle possède une calotte bleue caractéristique.",
             "Elle utilise souvent les trous d'arbres ou les nichoirs."
+          ]
+        },
+        "de": {
+          "title": "Blaumeise",
+          "summary": "Ein winziger blau-gelber Singvogel im Garten.",
+          "story": [
+            "Am Rand eines Baumes sucht ein kleiner Vogel mit blauer Kappe und gelber Brust nach Nahrung. Er bewegt sich geschickt auf dünnen Zweigen und sammelt im Frühjahr möglicherweise Moos für ein verstecktes Nest in einer Höhle.",
+            "Blaumeisen besuchen Gärten und Wälder. Heimische Pflanzen, Bruthöhlen und sauberes Wasser helfen Vögeln, das Nötige zu finden. Höre leise zu und genieße die vielen Stimmen eines gesunden Gartens."
+          ],
+          "facts": [
+            "Sie hat eine charakteristische blaue Kappe.",
+            "Sie nutzt häufig Baumhöhlen oder Nistkästen."
           ]
         }
       }
