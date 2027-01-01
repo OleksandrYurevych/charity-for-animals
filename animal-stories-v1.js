@@ -490,6 +490,30 @@ window.CFAAnimalStories = {
             "Երկար պոչն օգնում է պահպանել հավասարակշռությունը։",
             "Ապրում է Կենտրոնական Ասիայի քարքարոտ լեռներում։"
           ]
+        },
+        "tl": {
+          "title": "Leopardo ng niyebe",
+          "summary": "Tahimik na manlalakbay sa mga bundok.",
+          "story": [
+            "Isipin ang isang dalisdis na nababalutan ng niyebe, kung saan halos hindi makita sa mga bato ang isang abong pusang may batik. Ginagamit ng leopardo ng niyebe ang pambihira nitong buntot na parang panimbang sa matatarik na landas.",
+            "Tinutulungan ito ng makapal na balahibo na makaligtas sa lamig ng matataas na lugar sa Gitnang Asya. Ang pagprotekta sa magkakaugnay na tirahan sa bundok ay nagbibigay-daan upang umunlad ang mailap na pusang ito at ang iba pang ligaw na hayop sa paligid nito."
+          ],
+          "facts": [
+            "Ang mahabang buntot ay nakatutulong sa pagbalanse.",
+            "Naninirahan ito sa matatarik na bundok sa Gitnang Asya."
+          ]
+        },
+        "sw": {
+          "title": "Chui wa theluji",
+          "summary": "Msafiri mtulivu milimani.",
+          "story": [
+            "Hebu fikiria mteremko wenye theluji ambapo paka wa kijivu mwenye madoa karibu haonekani kati ya mawe. Chui wa theluji hutumia mkia wake wa ajabu kama nguzo ya kusawazisha mwili kwenye njia kali za milimani.",
+            "Manyoya yake mazito humsaidia kuishi katika baridi ya maeneo ya juu ya Asia ya Kati. Kulinda makazi ya milimani yaliyounganishwa huwezesha paka hawa wasioonekana kwa urahisi na wanyama wengine wa porini wanaowazunguka kustawi."
+          ],
+          "facts": [
+            "Mkia mrefu husaidia kusawazisha mwili.",
+            "Huishi katika milima mikali ya Asia ya Kati."
+          ]
         }
       },
       "classification": {
@@ -988,6 +1012,30 @@ window.CFAAnimalStories = {
             "Մորթապատ թաթերն օգնում են պահպանել ջերմությունը։",
             "Երկար պոչն օգնում է ծառերի վրա հավասարակշռություն պահպանել։"
           ]
+        },
+        "tl": {
+          "title": "Pulang panda",
+          "summary": "Munting akrobata sa kagubatan ng kawayan.",
+          "story": [
+            "Sa mataas at malamig na kagubatan, gumagalaw ang pulang panda sa mga sanga nang may kamangha-manghang tiwala. Kapaki-pakinabang ang makapal at mapulang balahibo at mabalahibong buntot nito kapag lumalamig ang hangin sa bundok.",
+            "Mahalagang bahagi ng pagkain nito ang kawayan. Ang kagubatang magkakaugnay ang mga puno at kawayan ay nagbibigay sa mahiyaing hayop na ito ng kanlungan, pagkain at lugar na malalakaran. Hangaan ito sa ligaw na kalikasan o sa magalang na pagmamasid, hindi bilang alagang hayop."
+          ],
+          "facts": [
+            "Ang mabalahibong mga paa nito ay tumutulong laban sa lamig.",
+            "Tumutulong ang mahabang buntot sa pagbalanse sa mga puno."
+          ]
+        },
+        "sw": {
+          "title": "Panda mwekundu",
+          "summary": "Mwanasarakasi mdogo wa msitu wa mianzi.",
+          "story": [
+            "Juu katika msitu wenye baridi, panda mwekundu hutembea kwenye matawi kwa ustadi wa kushangaza. Manyoya yake mazito yenye rangi nyekundu na mkia wenye manyoya mengi humsaidia hewa ya milimani inapokuwa baridi.",
+            "Mianzi ni sehemu muhimu ya chakula chake. Msitu uliounganishwa kwa miti na mianzi humpa mnyama huyu mwenye haya makazi, chakula na nafasi ya kusafiri. Mfurahie porini au kwa kumtazama kwa heshima, si kama mnyama wa kufugwa nyumbani."
+          ],
+          "facts": [
+            "Nyayo zake zenye manyoya humkinga dhidi ya baridi.",
+            "Mkia mrefu humsaidia kusawazisha mwili juu ya miti."
+          ]
         }
       },
       "classification": {
@@ -1482,6 +1530,30 @@ window.CFAAnimalStories = {
             "Ձմռանը թաթերը ծածկվում են մորթով։",
             "Շատ առանձնյակներ սեզոնային փոխում են մորթու գույնը։"
           ]
+        },
+        "tl": {
+          "title": "Arctic fox",
+          "summary": "Munting sorong nakabihis para sa taglamig ng hilaga.",
+          "story": [
+            "Sa tundrang walang puno, nakalalakad ang munting soro sa ibabaw ng niyebe gamit ang mga paang nababalutan ng balahibo. Maraming Arctic fox ang nagkakaroon ng maputlang balahibo sa taglamig, saka nagiging abo o kayumanggi pagdating ng tag-araw.",
+            "Maaaring sumilong ang mga pamilya sa mga lunggang ginamit na ng maraming henerasyon. Naaapektuhan ng nagbabagong Arctic ang pagkain at tirahang kailangan ng mga hayop na ito na mahusay umangkop. Ang pagmamasid mula sa malayo ay nagpapanatiling tahimik sa kanilang mga tahanan."
+          ],
+          "facts": [
+            "Nababalutan ng balahibo ang mga paa nito sa taglamig.",
+            "Marami sa kanila ang nagbabago ng kulay ng balahibo ayon sa panahon."
+          ]
+        },
+        "sw": {
+          "title": "Mbweha wa Aktiki",
+          "summary": "Mbweha mdogo aliyevalia kwa ajili ya majira ya baridi ya kaskazini.",
+          "story": [
+            "Katika tundra isiyo na miti, mbweha mdogo anaweza kutembea juu ya theluji kwa miguu iliyofunikwa kwa manyoya. Mbweha wengi wa Aktiki huwa na manyoya meupe au yaliyofifia wakati wa baridi, kisha hubadilika kuwa ya kijivu au kahawia wakati wa kiangazi.",
+            "Familia zinaweza kujisitiri katika mashimo yaliyotumiwa na vizazi vingi. Mabadiliko katika Aktiki huathiri chakula na makazi ambayo wanyama hawa wanaoweza kubadilika hutegemea. Kuwatazama kwa mbali huacha makazi yao bila usumbufu."
+          ],
+          "facts": [
+            "Miguu yake hufunikwa kwa manyoya katika majira ya baridi.",
+            "Wengi hubadilisha rangi ya manyoya kulingana na msimu."
+          ]
         }
       },
       "classification": {
@@ -1975,6 +2047,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Կայսերական պինգվիններն ամենամեծ կենդանի պինգվիններն են։",
             "Ընտանիքի անդամներին ճանաչում են անհատական կանչերով։"
+          ]
+        },
+        "tl": {
+          "title": "Emperor penguin",
+          "summary": "Magkakasama kahit sa lamig ng Antarctica.",
+          "story": [
+            "Sa yelo ng Antarctica, nagsisiksikan ang mga emperor penguin upang mapanatili ang init. Pinananatiling mainit ng ama ang itlog sa ibabaw ng kanyang mga paa, sa ilalim ng tupi ng balat, habang bumabalik sa dagat ang ina upang kumain.",
+            "Kalaunan, nakikilala ng mga magulang ang isa't isa at ang kanilang sisiw sa pamamagitan ng mga tawag sa gitna ng libu-libong ibon. Napakahalaga ng matatag na yelo sa dagat sa kanilang siklo ng pagpaparami, kaya dapat pagtuunan ng pansin ang nagbabagong klima."
+          ],
+          "facts": [
+            "Ang emperor penguin ang pinakamalaki sa mga nabubuhay na penguin.",
+            "Nakikilala nila ang mga kapamilya sa natatanging tawag ng bawat isa."
+          ]
+        },
+        "sw": {
+          "title": "Pengwini emperori",
+          "summary": "Pamoja, hata katika baridi ya Antaktiki.",
+          "story": [
+            "Juu ya barafu ya Antaktiki, pengwini hawa hukusanyika karibu ili kuhifadhi joto. Baba hulihifadhi yai likiwa na joto juu ya miguu yake mbali na barafu, chini ya mkunjo wa ngozi, wakati mama anarudi baharini kutafuta chakula.",
+            "Baadaye wazazi hutambuana na kutambua kifaranga chao kwa milio kati ya maelfu ya ndege. Barafu ya bahari iliyo thabiti ni muhimu sana kwa mzunguko wao wa uzazi, hivyo mabadiliko ya tabianchi ni jambo la kutia wasiwasi."
+          ],
+          "facts": [
+            "Pengwini emperori ndiye mkubwa zaidi kati ya pengwini walio hai.",
+            "Hutambua wanafamilia kwa milio yao binafsi."
           ]
         }
       },
@@ -2474,6 +2570,30 @@ window.CFAAnimalStories = {
             "Դեմքը օգնում է հավաքել ձայնը։",
             "Փետուրների կառուցվածքը նվազեցնում է թռիչքի աղմուկը։"
           ]
+        },
+        "tl": {
+          "title": "Kuwagong barn owl",
+          "summary": "Tahimik ang mga pakpak ng bisita sa dapithapon.",
+          "story": [
+            "Sa dapithapon ay lumilitaw ang isang maputlang kuwago sa ibabaw ng parang. Ang hugis-pusong mukha nito ay tumutulong na ituon ang tunog sa mga tainga, at ang malalambot na balahibo sa paglipad ay nagpapatahimik sa bawat hampas ng pakpak.",
+            "Nakakahanap ang kuwago ng pagkain sa pambihirang pandinig kahit mahina ang liwanag. Ang mga parang at ligtas na pugad ay tumutulong sa kaligtasan nito. Sa pag-iwas sa di-kinakailangang paggambala sa paligid ng pugad, mabibigyan natin ng puwang ang mga kapitbahay na aktibo sa gabi."
+          ],
+          "facts": [
+            "Ang mukha nito ay tumutulong sa pagtitipon ng tunog.",
+            "Binabawasan ng estruktura ng balahibo ang ingay sa paglipad."
+          ]
+        },
+        "sw": {
+          "title": "Bundi wa ghalani",
+          "summary": "Mgeni mwenye mabawa ya kimya wakati wa machweo.",
+          "story": [
+            "Wakati wa machweo bundi wa rangi hafifu hujitokeza juu ya uwanda wa nyasi. Uso wake wenye umbo la moyo huelekeza sauti masikioni, na manyoya laini ya kuruka hufanya kila mpigo wa bawa kuwa wenye utulivu usio wa kawaida.",
+            "Bundi hupata chakula kwa kutumia uwezo wake wa ajabu wa kusikia hata mwanga unapokuwa hafifu. Nyanda za nyasi na maeneo salama ya viota humsaidia kuishi. Kwa kuepuka usumbufu usio wa lazima karibu na viota, tunaweza kuwapa majirani hawa wa usiku nafasi ya kuishi."
+          ],
+          "facts": [
+            "Uso wake husaidia kukusanya sauti.",
+            "Muundo wa manyoya yake hupunguza kelele wakati wa kuruka."
+          ]
         }
       },
       "classification": {
@@ -2967,6 +3087,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Հայտնի ամենամեծ կենդանին է։",
             "Նրա հիմնական սնունդը կրիլն է։"
+          ]
+        },
+        "tl": {
+          "title": "Balyenang asul",
+          "summary": "Higanteng kumakain ng maliliit na hayop sa dagat.",
+          "story": [
+            "Sa malawak na karagatan ay gumagalaw ang pinakamalaking kilalang hayop na nabuhay sa Daigdig. Sa kabila ng pambihirang laki, pangunahing kumakain ng krill ang balyenang asul, na sinasala nito mula sa tubig-dagat gamit ang mga platong baleen.",
+            "Napakalalayong distansiya ang tinatahak ng mga balyenang asul at nakikipag-ugnayan sila sa pamamagitan ng mabababang tunog. Ang tahanan nila sa karagatan ay puno ng ugnayan ng maliliit at malalaking nilalang. Ang pagpapanatiling malinis sa dagat at ligtas na paglalayag ay tumutulong magprotekta sa pambihirang mamalyang ito."
+          ],
+          "facts": [
+            "Ito ang pinakamalaking kilalang hayop.",
+            "Krill ang pangunahing pagkain nito."
+          ]
+        },
+        "sw": {
+          "title": "Nyangumi wa buluu",
+          "summary": "Jitu linalokula wanyama wadogo sana wa baharini.",
+          "story": [
+            "Katika bahari iliyo wazi husafiri mnyama mkubwa zaidi anayejulikana kuwahi kuishi duniani. Licha ya ukubwa huu wa ajabu, nyangumi wa buluu hula hasa krill, ambazo huzichuja kutoka katika maji ya bahari kwa kutumia sahani za baleen kinywani.",
+            "Nyangumi wa buluu husafiri umbali mkubwa sana na huwasiliana kwa milio ya sauti nzito. Makazi yao baharini yamejaa uhusiano kati ya viumbe wadogo na wakubwa. Kuweka bahari safi na kufanya usafiri wa meli uwe salama zaidi husaidia kuwalinda mamalia hawa wa ajabu."
+          ],
+          "facts": [
+            "Ni mnyama mkubwa zaidi anayejulikana.",
+            "Chakula chake kikuu ni krill."
           ]
         }
       },
@@ -3466,6 +3610,30 @@ window.CFAAnimalStories = {
             "Աշխատավորները կարող են պարով հաղորդել տեղը։",
             "Բազմաթիվ տեսակի միջատներ փոշոտում են բույսերը։"
           ]
+        },
+        "tl": {
+          "title": "Kanluraning bubuyog",
+          "summary": "Munting mananayaw na may mapa ng mga bulaklak.",
+          "story": [
+            "Kapag nakakita ang isang manggagawang bubuyog ng maraming bulaklak, maaari siyang bumalik sa kolonya at sumayaw. Ang direksiyon at tagal ng kanyang galaw ay tumutulong sa ibang manggagawang bubuyog na mahanap ang pagkain.",
+            "Habang lumilipat ang mga bubuyog sa pagitan ng mga bulaklak, nagdadala sila ng pollen. Hindi lang mga pulot-pukyutan ang tagapagpolinasyon: mahalaga rin ang ligaw na bubuyog, paruparo at ibang insekto. Ang pagtatanim ng mga bulaklak na angkop sa lugar at paglilimita sa nakapipinsalang pestisidyo ay nakatutulong sa kanilang lahat."
+          ],
+          "facts": [
+            "Naipaaalam ng mga manggagawang bubuyog ang lokasyon sa pamamagitan ng pagsayaw.",
+            "Maraming uri ng insekto ang nagpopolinasyon ng mga halaman."
+          ]
+        },
+        "sw": {
+          "title": "Nyuki wa asali wa magharibi",
+          "summary": "Mchezaji mdogo mwenye ramani ya maua.",
+          "story": [
+            "Nyuki mfanyakazi anapogundua eneo zuri la maua, anaweza kurudi kwenye kundi lake na kucheza. Mwelekeo na muda wa miondoko yake huwasaidia wafanyakazi wengine kupata chakula.",
+            "Nyuki wanapotembea kati ya maua hubeba chavua. Nyuki wa asali sio wachavushaji pekee: nyuki wa porini, vipepeo na wadudu wengine pia ni muhimu. Kupanda maua yanayofaa eneo husika na kupunguza dawa hatari za wadudu husaidia wote."
+          ],
+          "facts": [
+            "Wafanyakazi wanaweza kuwasilisha mahali chakula kilipo kwa kucheza.",
+            "Aina nyingi za wadudu huchavusha mimea."
+          ]
         }
       },
       "classification": {
@@ -3964,6 +4132,30 @@ window.CFAAnimalStories = {
             "Հասուն տարիքում պահպանում է արտաքին խռիկները։",
             "Երկկենցաղ է, ոչ թե ձուկ։"
           ]
+        },
+        "tl": {
+          "title": "Axolotl",
+          "summary": "Salamander na mukhang nakangiti sa mga daluyan ng tubig ng Mexico.",
+          "story": [
+            "Isipin ang tahimik na kanal na may salamander na may mga hasang na parang balahibo sa magkabilang gilid ng ulo. Di-tulad ng maraming salamander, karaniwang pinananatili ng axolotl ang mga katangiang pantubig nito noong bata pa hanggang sa pagtanda.",
+            "Lubhang lumiit ang katutubong tirahan nito sa tabang na tubig sa paligid ng Mexico City. Ang pagpapanumbalik sa mga kanal at pagpapabuti sa kalidad ng tubig ay mahalaga upang mailigtas ang mga ligaw na axolotl; hindi mapapalitan ng mga hayop sa aquarium ang malusog na populasyon sa ligaw."
+          ],
+          "facts": [
+            "Pinananatili nito ang mga panlabas na hasang kahit nasa hustong gulang.",
+            "Ito ay ampibyan, hindi isda."
+          ]
+        },
+        "sw": {
+          "title": "Axolotl",
+          "summary": "Salamanda anayeonekana kutabasamu katika mifereji ya Meksiko.",
+          "story": [
+            "Hebu fikiria mfereji mtulivu wenye salamanda ambaye matamvua yake yanayofanana na manyoya yametokeza pande za kichwa chake. Tofauti na salamanda wengi, axolotl kwa kawaida huhifadhi sifa zake za kuishi majini za ujana hadi anapokuwa mtu mzima.",
+            "Makazi yake ya asili ya maji baridi kuzunguka Jiji la Meksiko yamepungua sana. Kurejesha mifereji na kuboresha ubora wa maji ni muhimu ili kuokoa axolotl wa porini; wanyama wanaopatikana katika akwariamu hawawezi kuchukua nafasi ya kundi lenye afya porini."
+          ],
+          "facts": [
+            "Hubaki na matamvua ya nje anapokuwa mtu mzima.",
+            "Ni amfibia, si samaki."
+          ]
         }
       },
       "classification": {
@@ -4457,6 +4649,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ամենամեծ կենդանի կրծողն է։",
             "Սովորաբար ջրի մոտ ապրում է հասարակական խմբերով։"
+          ]
+        },
+        "tl": {
+          "title": "Capybara",
+          "summary": "Palakaibigang manlalangoy ng mga latian sa Timog Amerika.",
+          "story": [
+            "Sa tabi ng ilog sa Timog Amerika, nanginginain nang pangkat ang mga capybara bago dumulas sa tubig. Mataas sa ulo ang kanilang mga mata, tainga at butas ng ilong kaya maaaring manatili sa ilalim ng tubig ang malaking bahagi ng katawan.",
+            "Umaasa ang malalaking rodent na ito sa kalapit na tubig at angkop na mga lugar ng pagpapastol. Bagaman mukhang kalmado, mga ligaw silang hayop na may kumplikadong pangangailangang panlipunan at pangtirahan. Ang pagprotekta sa mga basang lupain ay nagpoprotekta sa kanilang pamilya at sa di-mabilang na iba pang species."
+          ],
+          "facts": [
+            "Ito ang pinakamalaking nabubuhay na rodent.",
+            "Karaniwan itong nakatira sa mga pangkat malapit sa tubig."
+          ]
+        },
+        "sw": {
+          "title": "Kapybara",
+          "summary": "Mwogeleaji mwenye maisha ya kijamii wa maeneo oevu ya Amerika Kusini.",
+          "story": [
+            "Kando ya mto Amerika Kusini, kapybara hula nyasi kwa kundi kabla ya kuteremka majini. Macho, masikio na matundu ya pua yapo juu kichwani, hivyo sehemu kubwa ya mwili inaweza kubaki chini ya maji.",
+            "Panya hawa wakubwa hutegemea maji yaliyo karibu na sehemu zinazofaa kulisha. Ingawa wanaweza kuonekana watulivu, ni wanyama wa porini wenye mahitaji changamano ya kijamii na ya makazi. Kulinda maeneo oevu hulinda familia zao pamoja na spishi nyingine zisizohesabika."
+          ],
+          "facts": [
+            "Ni panya mkubwa zaidi aliye hai.",
+            "Kwa kawaida huishi katika makundi karibu na maji."
           ]
         }
       },
@@ -4952,6 +5168,30 @@ window.CFAAnimalStories = {
             "Կուղբերի հետևի թաթերն ունեն լողաթաղանթներ։",
             "Նրանց ամբարտակները կարող են ճահճուտներ ստեղծել։"
           ]
+        },
+        "tl": {
+          "title": "Eurasian beaver",
+          "summary": "Inhinyerong tumutulong humubog sa ilog.",
+          "story": [
+            "Sa pagsapit ng gabi, nagdadala ang beaver ng mga sanga patungo sa tubig. Sa paggawa ng mga dam kung angkop ang kondisyon, napababagal ng mga beaver ang mga sapa at nakalilikha ng basang mga lugar na kanlungan ng maraming buhay na nilalang.",
+            "Maaaring makaakit ang mga bagong lawa ng palaka, insekto at ibon. Maaari ring maapektuhan ng mga beaver ang mga kalapit na lupain, kaya minsan kailangan ang pinag-isipang paraan ng magkasamang pamumuhay. Ang pagprotekta sa daluyan ng tubig at pagbibigay-puwang sa likas na proseso ay kapaki-pakinabang sa buong ekosistema."
+          ],
+          "facts": [
+            "May lamad sa pagitan ng mga daliri sa likurang paa ng beaver.",
+            "Maaaring lumikha ng basang lupain ang kanilang mga dam."
+          ]
+        },
+        "sw": {
+          "title": "Biva wa Eurasia",
+          "summary": "Mhandisi anayesaidia kuunda mkondo wa mto.",
+          "story": [
+            "Biva hubeba matawi kuelekea majini jioni inapoingia. Kwa kujenga mabwawa mahali penye hali zinazofaa, biva wanaweza kupunguza mwendo wa vijito na kuunda maeneo oevu ambayo huwa makazi ya viumbe wengi.",
+            "Mabwawa mapya yanaweza kuvutia vyura, wadudu na ndege. Shughuli za biva zinaweza pia kuathiri ardhi iliyo karibu, hivyo wakati mwingine watu huhitaji njia zinazofikiriwa vizuri za kuishi pamoja nao. Kulinda vijito na kutoa nafasi kwa michakato ya asili kunaweza kunufaisha mifumo mizima ya ikolojia."
+          ],
+          "facts": [
+            "Miguu ya nyuma ya biva ina utando kati ya vidole.",
+            "Mabwawa yao yanaweza kuunda maeneo oevu."
+          ]
         }
       },
       "classification": {
@@ -5445,6 +5685,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Պարկավոր է, ոչ թե արջ։",
             "Սնվում է հիմնականում էվկալիպտի տերևներով։"
+          ]
+        },
+        "tl": {
+          "title": "Koala",
+          "summary": "Mukhang antuking naninirahan sa kagubatan ng eucalyptus.",
+          "story": [
+            "Sa puno ng eucalyptus sa Australia, mahigpit na kumakapit ang koala sa sanga gamit ang malalakas na biyas habang nagpapahinga. Isa itong marsupial na may natatanging diyeta batay sa mga dahon ng eucalyptus.",
+            "Dahil kailangan nito ang angkop na mga dahon at puno, nahihirapan ang mga koala kapag nawawala o nahahati ang kagubatan. Ang pagprotekta sa tirahan at muling pag-uugnay ng mga bahagi ng kagubatan ay tumutulong sa pambihirang mga naninirahan sa puno na makahanap ng pagkain at ligtas na makagalaw."
+          ],
+          "facts": [
+            "Ito ay marsupial, hindi oso.",
+            "Pangunahing binubuo ng dahon ng eucalyptus ang pagkain nito."
+          ]
+        },
+        "sw": {
+          "title": "Koala",
+          "summary": "Mkazi anayeonekana kusinzia wa misitu ya mikaratusi.",
+          "story": [
+            "Katika mkaratusi wa Australia, koala hushika tawi kwa miguu na mikono yenye nguvu na kupumzika. Ni mamalia mwenye mfuko wa kulelea watoto, mwenye lishe maalumu inayotegemea majani ya mikaratusi.",
+            "Kwa kuwa majani na miti inayofaa ni muhimu sana, kupoteza au kugawanyika kwa misitu kunaweza kufanya maisha ya koala kuwa magumu. Kulinda makazi na kuunganisha tena vipande vya msitu kunaweza kuwasaidia wakazi hawa wa ajabu wa mitini kupata chakula na kusafiri kwa usalama."
+          ],
+          "facts": [
+            "Ni mamalia mwenye mfuko wa kulelea watoto, si dubu.",
+            "Chakula chake hasa ni majani ya mikaratusi."
           ]
         }
       },
@@ -5952,6 +6216,30 @@ window.CFAAnimalStories = {
             "Կվոկաները բուսակեր են։",
             "Փոքրիկ կվոկան զարգանում է մոր պարկում։"
           ]
+        },
+        "tl": {
+          "title": "Quokka",
+          "summary": "Munting wallaby mula sa Australia na may mukhang palakaibigan.",
+          "story": [
+            "Sa mga isla at pangunahing lupain sa timog-kanlurang Australia, kumakain ng mga dahon at damo ang munting wallaby. Maaaring parang nakangiti ang bibig nito, ngunit hugis lamang iyon ng mukha, hindi tanda na gusto nitong hawakan.",
+            "Ang mga quokka ay ligaw na marsupial na nangangailangan ng ligtas na likas na tirahan. Kapag nakakita ka ng isa, tahimik itong pagmasdan, huwag bigyan ng pagkain at hayaan itong pumili ng pupuntahan."
+          ],
+          "facts": [
+            "Ang mga quokka ay kumakain ng halaman.",
+            "Lumalaki ang batang quokka sa supot ng ina."
+          ]
+        },
+        "sw": {
+          "title": "Kwoka",
+          "summary": "Walabi mdogo wa Australia mwenye uso unaoonekana wa kirafiki.",
+          "story": [
+            "Katika visiwa na bara la kusini-magharibi mwa Australia, walabi mdogo hula majani na nyasi. Mdomo wake unaweza kuonekana kama anatabasamu, lakini huu ni umbo la uso wake, si ishara kwamba anataka kuguswa.",
+            "Kwoka ni mamalia wa porini wenye mifuko ya kulelea watoto ambao wanahitaji makazi salama ya asili. Ukikutana na mmoja, furahia kumtazama kimya, usimpe chakula chako na umwache aamue mahali pa kwenda."
+          ],
+          "facts": [
+            "Kwoka hula mimea.",
+            "Mtoto wa kwoka hukua ndani ya mfuko wa mama yake."
+          ]
         }
       }
     },
@@ -6450,6 +6738,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Յուրաքանչյուր առջևի թաթին երեք ճանկ ունի։",
             "Կյանքի մեծ մասը ծառերի վրա է անցկացնում։"
+          ]
+        },
+        "tl": {
+          "title": "Brown-throated sloth",
+          "summary": "Mapayapang manlalakbay sa tuktok ng mga puno.",
+          "story": [
+            "Sa mga dahon ng tropikal na kagubatan sa Amerika, mabagal na gumagalaw ang sloth sa isang sanga. Pinahihintulutan ito ng nakabaluktot na kuko na ligtas na makabitin kahit nagpapahinga.",
+            "Ang buhay sa mga tuktok ng puno ay angkop sa hayop na nagtitipid ng enerhiya at kumakain ng dahon. Ang pag-uugnay ng mga bahagi ng kagubatan ay tumutulong sa mga sloth na makapaglakbay sa mga puno sa halip na tumawid sa mapanganib na bukas na lupain."
+          ],
+          "facts": [
+            "May tatlong kuko ito sa bawat paa sa harap.",
+            "Ginugugol nito ang malaking bahagi ng buhay sa mga puno."
+          ]
+        },
+        "sw": {
+          "title": "Sloth mwenye koo la kahawia",
+          "summary": "Msafiri mwenye amani katika vilele vya miti.",
+          "story": [
+            "Kati ya majani ya msitu wa kitropiki wa Amerika, sloth hutembea polepole kwenye tawi. Kucha zake zilizopinda humruhusu kubaki amening'inia kwa usalama, hata anapopumzika.",
+            "Maisha kwenye matawi ya juu yanafaa kwa mnyama anayehifadhi nishati na kula majani. Kuunganisha vipande vya misitu huwasaidia sloth kusafiri kupitia miti badala ya kuvuka maeneo wazi yenye hatari."
+          ],
+          "facts": [
+            "Ana kucha tatu katika kila mguu wa mbele.",
+            "Hutumia sehemu kubwa ya maisha yake juu ya miti."
           ]
         }
       }
@@ -6950,6 +7262,30 @@ window.CFAAnimalStories = {
             "Ամենափոքր աղվեսի տեսակն է։",
             "Ականջներն օգնում են և՛ լսել, և՛ հովանալ։"
           ]
+        },
+        "tl": {
+          "title": "Fennec fox",
+          "summary": "Munting soro ng disyerto na may pambihirang mga tainga.",
+          "story": [
+            "Habang lumalamig ang disyerto pagkatapos ng paglubog ng araw, lumalabas ang fennec mula sa lungga. Nakatutulong ang napakalaking tainga nito sa pagdinig ng maliliit na hayop at pagpapalabas ng sobrang init, habang pinoprotektahan ng balahibo ang mga paa sa mainit na buhangin.",
+            "Ang pamumuhay ng fennec ay angkop na angkop sa tuyong lupain ng Hilagang Aprika. Ang mga disyerto ay hindi walang lamang lugar; mga buhay na ekosistemang nararapat protektahan ang mga ito. Sa angkop na ligaw na tirahan dapat manirahan ang fennec, hindi sa ordinaryong bahay."
+          ],
+          "facts": [
+            "Ito ang pinakamaliit na species ng soro.",
+            "Ang mga tainga nito ay tumutulong sa pandinig at pagpapalamig."
+          ]
+        },
+        "sw": {
+          "title": "Mbweha feneki",
+          "summary": "Mbweha mdogo wa jangwani mwenye masikio ya ajabu.",
+          "story": [
+            "Jangwa linapopoa baada ya jua kutua, mbweha feneki hutoka kwenye shimo lake. Masikio yake makubwa humsaidia kusikia wanyama wadogo na kutoa joto la ziada, huku manyoya yakilinda miguu yake dhidi ya mchanga moto.",
+            "Maisha ya feneki yanaendana vizuri na mandhari kavu ya Afrika Kaskazini. Majangwa si maeneo matupu; ni mifumo hai ya ikolojia inayostahili kulindwa. Feneki wanapaswa kuishi katika makazi yanayofaa ya porini, si katika nyumba za kawaida."
+          ],
+          "facts": [
+            "Ni spishi ndogo zaidi ya mbweha.",
+            "Masikio yake humsaidia kusikia na kupunguza joto."
+          ]
         }
       }
     },
@@ -7448,6 +7784,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Սնվում է հիմնականում ջրային բուսականությամբ։",
             "Կարող է հաղորդակցվել ձայներով և մարմնի շարժումներով։"
+          ]
+        },
+        "tl": {
+          "title": "Mute swan",
+          "summary": "Marikit na bisita sa mapayapang daluyan ng tubig.",
+          "story": [
+            "Dumadausdos ang isang puting swan sa ibabaw ng lawa, saka inilulubog ang mahabang leeg sa tubig upang makahanap ng halaman. Sa kabila ng pangalan nitong mute o tahimik, nakakagawa ito ng pagsitsit at ungol.",
+            "Maaaring gumawa ng pugad sa pagitan ng mga tambo ang isang pares at ipagtanggol ang mga anak. Panatilihin ang magalang na distansiya, huwag gambalain ang mga pugad, at iuwi ang basura. Ang malinis na daluyan ng tubig ay mabuti para sa mga swan at sa buong pamayanan ng buhay sa paligid nila."
+          ],
+          "facts": [
+            "Pangunahing kumakain ito ng mga halamang pantubig.",
+            "Nakikipag-usap ito gamit ang tunog at galaw ng katawan."
+          ]
+        },
+        "sw": {
+          "title": "Swan bubu",
+          "summary": "Mgeni mwenye umaridadi katika njia tulivu za maji.",
+          "story": [
+            "Bata bukini mweupe huteleza juu ya bwawa, kisha huingiza shingo yake ndefu chini ya maji kutafuta mimea. Licha ya jina lake, anaweza kutoa sauti za kuzomea na kuguna.",
+            "Wawili wanaweza kujenga kiota katika matete na kuwalinda watoto. Dumisha umbali wa heshima, usisumbue maeneo ya viota na rudisha taka zako nyumbani. Njia safi za maji ni nzuri kwa bata bukini na jamii nzima ya viumbe walio karibu nao."
+          ],
+          "facts": [
+            "Hula hasa mimea ya majini.",
+            "Anaweza kuwasiliana kwa sauti na miondoko ya mwili."
           ]
         }
       }
@@ -7948,6 +8308,30 @@ window.CFAAnimalStories = {
             "Արուի բազմացման փետրածածկը հատկապես գունագեղ է։",
             "Հաճախ բնադրում է ծառի փչակում։"
           ]
+        },
+        "tl": {
+          "title": "Mandarin duck",
+          "summary": "Ibong pantubig na may makulay na damit-pista ng kalikasan.",
+          "story": [
+            "Sa tahimik na mga lawa sa kagubatan, ipinakikita ng lalaking mandarin duck ang matingkad na kahel at krema na balahibo, samantalang nakikihalo sa kapaligiran ang babae gamit ang mas mahihinang kulay.",
+            "Madalas pugad ng mga patong ito ang mga guwang ng puno, kaya mahalaga ang malulusog na puno malapit sa tabang na tubig. Pagmasdan ang mga ibon nang hindi sila hinahabol, at hayaang manatiling tahanan nila ang mga lawa at puno."
+          ],
+          "facts": [
+            "Lalong makulay ang balahibo ng lalaki sa panahon ng pagpaparami.",
+            "Madalas itong gumawa ng pugad sa guwang ng puno."
+          ]
+        },
+        "sw": {
+          "title": "Bata mandarin",
+          "summary": "Ndege wa maji aliyevaa mavazi ya sherehe yenye rangi za asili.",
+          "story": [
+            "Kati ya mabwawa tulivu yaliyozungukwa na miti, dume la bata mandarin huonyesha manyoya angavu ya rangi ya chungwa na krimu, huku jike likichanganyika na mazingira kwa rangi hafifu zaidi.",
+            "Bata hawa mara nyingi hutengeneza viota kwenye mapango ya miti, kwa hiyo miti yenye afya iliyo karibu na maji baridi ni muhimu zaidi. Watazame bila kuwafukuza, na acha mabwawa na miti yaendelee kuwa makazi yao."
+          ],
+          "facts": [
+            "Dume lina manyoya yenye rangi nyingi hasa wakati wa uzazi.",
+            "Mara nyingi hutengeneza kiota katika uwazi wa mti."
+          ]
         }
       }
     },
@@ -8446,6 +8830,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ունի առանձնահատուկ կապույտ գլխարկ։",
             "Հաճախ օգտվում է ծառերի անցքերից կամ արհեստական բներից։"
+          ]
+        },
+        "tl": {
+          "title": "Eurasian blue tit",
+          "summary": "Munting asul at dilaw na ibong umaawit sa hardin.",
+          "story": [
+            "Sa gilid ng puno, naghahanap ng pagkain ang isang maliit na ibong may asul na takip sa ulo at dilaw na dibdib. Mahusay itong gumagalaw sa maninipis na sanga at sa tagsibol ay maaaring magtipon ng lumot para sa pugad na nakatago sa guwang.",
+            "Dumadalaw ang mga blue tit sa mga hardin pati na sa kakahuyan. Ang katutubong halaman, mga guwang na mapupugadan at malinis na tubig ay maaaring makatulong sa mga ibon na mahanap ang kanilang kailangan. Makinig nang tahimik sa maraming tinig ng malusog na hardin."
+          ],
+          "facts": [
+            "May natatanging asul na takip sa ulo.",
+            "Madalas itong gumamit ng mga butas sa puno o kahon para sa pugad."
+          ]
+        },
+        "sw": {
+          "title": "Ndege blue tit wa Eurasia",
+          "summary": "Ndege mdogo wa kuimba mwenye rangi ya buluu na manjano bustanini.",
+          "story": [
+            "Pembeni mwa mti, ndege mdogo mwenye kofia ya buluu na kifua cha manjano hutafuta chakula. Hutembea kwa ustadi kwenye matawi membamba na katika majira ya kuchipua anaweza kukusanya moss kwa kiota kilichofichwa kwenye uwazi.",
+            "Blue tit hutembelea bustani pamoja na misitu. Mimea ya asili, nafasi za viota katika miti na maji safi zinaweza kuwasaidia ndege kupata wanachohitaji. Sikiliza kimya na ufurahie sauti nyingi za bustani yenye afya."
+          ],
+          "facts": [
+            "Ana alama ya kipekee ya buluu juu ya kichwa.",
+            "Mara nyingi hutumia mashimo ya miti au masanduku ya viota."
           ]
         }
       }

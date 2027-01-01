@@ -488,6 +488,30 @@ window.CFANatureStories = {
             "Արևածաղկի գլխիկը բազմաթիվ առանձին փոքր ծաղիկներ ունի։",
             "Երիտասարդ արևածաղկի ամենօրյա շարժումը կոչվում է հելիոտրոպիզմ։"
           ]
+        },
+        "tl": {
+          "title": "Ang munting araw ng sunflower",
+          "summary": "Ang isang ulo ng bulaklak ay komunidad ng maliliit na bulaklak.",
+          "story": [
+            "Tingnan nang malapitan ang sunflower sa isang umaga ng tag-araw. Ang gintong gilid nito ay parang isang bulaklak lamang, ngunit sa madilim na gitna ay siksik ang daan-daang maliliit na bulaklak. Dinadalaw sila ng mga bubuyog para sa pollen at nektar, at kalaunan ay natutuklasan ng mga ibon ang mga buto.",
+            "Maaaring sumunod sa liwanag ng araw ang mga batang sunflower; maraming ganap na lumaking ulo ng bulaklak ang nakaharap sa silangan. Subukang magmasid sa isang halaman mula sa bintana sa parehong oras sa loob ng ilang araw. Kung nagtatanim ng sunflower, pumili ng uring gumagawa ng pollen at mag-iwan ng ilang ulong may buto para sa ligaw na hayop kung angkop."
+          ],
+          "facts": [
+            "Ang ulo ng sunflower ay binubuo ng maraming indibidwal na maliliit na bulaklak.",
+            "Heliotropismo ang tawag sa pang-araw-araw na paggalaw ng batang sunflower."
+          ]
+        },
+        "sw": {
+          "title": "Jua dogo la alizeti",
+          "summary": "Kichwa kimoja cha ua ni ujirani wa maua mengi madogo.",
+          "story": [
+            "Tazama alizeti kwa karibu asubuhi ya kiangazi. Ukingo wake wa dhahabu huonekana kama ua moja, lakini katika sehemu ya katikati yenye giza kuna mamia ya maua madogo yaliyo karibu. Nyuki huyatembelea kwa ajili ya chavua na nekta, na baadaye ndege hugundua mbegu zake.",
+            "Alizeti changa zinaweza kugeuka kufuata mwanga wa mchana; vichwa vingi vilivyokomaa hubaki vikitazama mashariki. Jaribu kuitazama moja kutoka dirishani wakati uleule kwa siku kadhaa. Ukipanda alizeti, chagua aina inayozalisha chavua na acha baadhi ya vichwa vyenye mbegu kwa wanyamapori inapofaa."
+          ],
+          "facts": [
+            "Kichwa cha alizeti kina maua mengi madogo ya kibinafsi.",
+            "Mwendo wa kila siku wa alizeti changa huitwa heliotropism."
+          ]
         }
       }
     },
@@ -967,6 +991,30 @@ window.CFANatureStories = {
             "Պտերներն անոթավոր բույսեր են։",
             "Բազմանում են սպորներով, ոչ թե սերմերով։"
           ]
+        },
+        "tl": {
+          "title": "Ang pakong nagbubuka",
+          "summary": "Halamang-gubat na may pambihirang paraan ng paglaki.",
+          "story": [
+            "Sa mamasa-masang sahig ng gubat, maaaring magmukhang munting spiral ang nakapulupot na berdeng dahon ng pako. Habang lumalaki, bumubuka ang ikid upang maging malapad na dahon. Di-tulad ng namumulaklak na halaman, hindi kailangan ng pako ng bulaklak o buto upang magparami. Sa ilalim ng maraming ganap na dahon, maaaring makita ang mga kumpol ng estrukturang gumagawa ng spore.",
+            "May panloob na mga tisyu ang mga pako na nagdadala ng tubig at sustansiya. Ang ilan ay lumalaki sa puno ngunit hindi direktang kumukuha ng pagkain mula roon. Maaaring ipakita ng larawan ng dahon ang masalimuot na disenyo nito; iwanan sa kinaroroonan ang mga ligaw na halaman at pagmasdan nang hindi pinipitas."
+          ],
+          "facts": [
+            "Ang mga pako ay halamang vascular.",
+            "Nagpaparami sila sa pamamagitan ng mga spore sa halip na mga buto."
+          ]
+        },
+        "sw": {
+          "title": "Feni inayojifunua",
+          "summary": "Mmea wa msituni wenye njia ya ajabu ya kukua.",
+          "story": [
+            "Kwenye sakafu yenye unyevu ya msitu, jani la kijani la feni lililojikunja linaweza kuonekana kama ond iliyojikunja. Linapokua, hujifunua kuwa jani pana. Tofauti na mimea inayochanua maua, feni hazihitaji maua au mbegu ili kuzaliana. Angalia upande wa chini wa majani mengi yaliyokomaa na unaweza kuona makundi ya miundo inayozalisha spora.",
+            "Feni zina tishu za ndani zinazobeba maji na virutubisho. Baadhi hukua kwenye miti bila kuchukua chakula moja kwa moja kutoka kwa wenyeji wao. Picha ya jani inaweza kuonyesha muundo wake wa ajabu; acha mimea ya porini ilipo na itazame bila kuichuma."
+          ],
+          "facts": [
+            "Feni ni mimea yenye tishu za mishipa.",
+            "Huzaliana kwa spora badala ya mbegu."
+          ]
         }
       }
     },
@@ -1445,6 +1493,30 @@ window.CFANatureStories = {
           "facts": [
             "Մամուռները սպորներ են արտադրում, ոչ թե սերմեր։",
             "Կարող են օգնել ջուր պահել և ամրացնել հողը։"
+          ]
+        },
+        "tl": {
+          "title": "Munting kagubatan ng lumot",
+          "summary": "Bumubuo ng sariling mundo ang maliliit na berdeng halaman.",
+          "story": [
+            "Pagkatapos ng ulan, ang batong nababalutan ng lumot ay parang berdeng pelus na kumot. Kung titingnan nang malapitan, binubuo ito ng maraming maliliit na halaman. Sumisipsip ng halumigmig ang lumot sa ibabaw nito; di-tulad ng karamihan sa pamilyar na namumulaklak na halaman, wala itong espesyal na mga tisyu ng daluyan na nagdadala ng tubig sa malalayong bahagi.",
+            "Maaaring humawak ng tubig-ulan ang kumpol ng lumot, protektahan ang lupa at lumikha ng mamasa-masang kanlungan para sa maliliit na nilalang. Nagbabago rin ang anyo nito kapag nababasa o natutuyo. Maaaring pag-aralan ang lumot gamit ang magnifying glass o pinalaking larawan. Hayaang manatiling buo ang sapin para sa maliliit na naninirahan dito."
+          ],
+          "facts": [
+            "Spore ang ginagawa ng lumot sa halip na buto.",
+            "Maaari itong tumulong sa pagpapanatili ng tubig at pagpapatatag ng lupa."
+          ]
+        },
+        "sw": {
+          "title": "Msitu mdogo wa moss",
+          "summary": "Mimea midogo ya kijani hujenga ulimwengu wake.",
+          "story": [
+            "Baada ya mvua, mwamba uliofunikwa na moss huonekana kama blanketi la kijani lenye ulaini wa velvet. Tazama karibu zaidi na utaona kuwa blanketi hilo linaundwa na mimea mingi midogo. Moss hupokea unyevu kupitia nyuso zake; tofauti na mimea mingi inayofahamika inayochanua maua, haina tishu maalumu za mishipa zinazosafirisha maji umbali mrefu.",
+            "Sehemu yenye moss inaweza kuhifadhi maji ya mvua, kulinda udongo na kuunda makazi yenye unyevu kwa viumbe wadogo. Pia hubadilisha mwonekano inapolowa au kukauka. Unaweza kuchunguza moss kwa kioo cha kukuza au picha iliyokuzwa. Acha zulia lote bila kugusa kwa ajili ya wakazi wake wadogo."
+          ],
+          "facts": [
+            "Moss hutengeneza spora badala ya mbegu.",
+            "Inaweza kusaidia kuhifadhi maji na kuimarisha udongo."
           ]
         }
       }
@@ -1931,6 +2003,30 @@ window.CFANatureStories = {
             "Քամին, ջուրը և կենդանիները կարող են տարածել սերմերը։",
             "Ծլման պայմանները տարբերվում են ըստ տեսակների։"
           ]
+        },
+        "tl": {
+          "title": "Mga butong naglalakbay",
+          "summary": "Paano naglalakbay ang mga halaman nang walang paa.",
+          "story": [
+            "Hindi makalalakad ang halaman sa isang parang, ngunit kung minsan ay lumalaki ang mga supling nito sa malayo. Maaaring tangayin ng hangin ang malalambot na buhok o pakpak ng buto. Maaaring magdala ng buto ang mga ibon pagkatapos kumain ng prutas, at ang ilan ay napalulutang pababa sa agos ng tubig. Ang ibang buto ay basta nahuhulog sa tabi ng magulang na halaman.",
+            "Kapag nakarating ang buto sa angkop na lugar, maaaring wakasan ng tubig at tamang temperatura ang dormancy ng maraming species. Madalas nauuna ang unang ugat kaysa usbong. Subukang obserbahan ang pagtubo ng buto sa mamasa-masang lalagyan, gamit ang pamilyar at ligtas na mga buto mula sa suplayer ng halaman. Huwag magpakawala ng di-pamilyar na mga species sa ligaw na tirahan."
+          ],
+          "facts": [
+            "Maaaring magkalat ng mga buto ang hangin, tubig at mga hayop.",
+            "Nag-iiba-iba ang kondisyon sa pagtubo ayon sa species."
+          ]
+        },
+        "sw": {
+          "title": "Mbegu safarini",
+          "summary": "Jinsi mimea inavyosafiri bila miguu.",
+          "story": [
+            "Mmea hauwezi kutembea katika uwanda wa nyasi, hata hivyo vizazi vyake wakati mwingine hukua mbali. Upepo unaweza kuchukua nywele laini au mabawa ya mbegu. Ndege wanaweza kubeba mbegu baada ya kula matunda, na maji yanaweza kuelekeza baadhi ya mbegu chini ya mkondo. Mbegu nyingine huanguka tu kando ya mmea mzazi.",
+            "Mbegu inapofika mahali panapofaa, maji na halijoto inayofaa zinaweza kuamsha spishi nyingi kutoka hali tulivu. Mzizi wa kwanza mara nyingi hutokea kabla ya chipukizi. Jaribu kutazama mbegu ikiota kwenye chombo chenye unyevu, kwa kutumia mbegu zinazojulikana na salama kutoka kwa muuzaji wa bustani. Usiache spishi usizozijua katika makazi ya porini."
+          ],
+          "facts": [
+            "Upepo, maji na wanyama wanaweza kutawanya mbegu.",
+            "Hali zinazohitajika kwa uotaji wa mbegu hutofautiana kulingana na spishi."
+          ]
         }
       }
     },
@@ -2416,6 +2512,30 @@ window.CFANatureStories = {
             "Կելպը շագանակագույն ջրիմուռ է, ոչ թե ցամաքային բույս։",
             "Ամրացման օրգանը կելպը ամրացնում է կոշտ մակերեսին։"
           ]
+        },
+        "tl": {
+          "title": "Kagubatan sa ilalim ng mga alon",
+          "summary": "Ang mga kagubatan ng kelp ay buhay na komunidad sa ilalim ng tubig.",
+          "story": [
+            "Isipin ang gubat na hindi direktang nakakakita ng langit. Ang matataas na kayumangging algae ay umiindak sa karagatan, umaabot sa liwanag. Ang kelp ay hindi puno o namumulaklak na halaman; ang kapit-ugat nito ay kumakapit sa bato habang kumakalat sa tubig ang mahahabang talim na parang dahon. Ginagamit ng mga isda, alimango at sea otter ang tirahang ito para magtago, kumain o magpahinga.",
+            "Umuunlad ang mga kagubatan ng kelp sa malamig na tubig malapit sa baybayin. Maaaring magbanta ang mainit na tubig, polusyon at pagbabago sa populasyon ng sea urchin. Panoorin sa bahay ang mga pelikula ng NOAA at pansinin ang iba't ibang hugis ng mga naninirahan sa ilalim ng tubig. Ang pagprotekta sa malinis na tubig sa baybayin ay tumutulong sa kanilang mundo."
+          ],
+          "facts": [
+            "Ang kelp ay kayumangging algae, hindi halamang panlupa.",
+            "Ikinakabit ng holdfast ang kelp sa matigas na ibabaw."
+          ]
+        },
+        "sw": {
+          "title": "Msitu chini ya mawimbi",
+          "summary": "Misitu ya kelp ni jamii hai chini ya maji.",
+          "story": [
+            "Hebu fikiria msitu ambao hauoni anga moja kwa moja kamwe. Mwani mrefu wa kahawia huyumba baharini, ukielekea kwenye mwanga. Kelp si mti au mmea unaochanua maua; kiungo chake cha kushikilia hushikilia mwamba huku sehemu ndefu zenye mfano wa majani zikienea majini. Samaki, kaa na otter wa baharini hutumia makazi haya kujificha, kula au kupumzika.",
+            "Misitu ya kelp hustawi katika maji baridi karibu na pwani. Maji ya joto, uchafuzi na mabadiliko ya idadi ya sea urchin vinaweza kuitishia. Chunguza filamu za NOAA ukiwa nyumbani na uangalie maumbo tofauti ya wakazi wa chini ya maji. Kulinda maji safi ya pwani husaidia kulinda ulimwengu wao."
+          ],
+          "facts": [
+            "Kelp ni mwani wa kahawia, si mmea wa nchi kavu.",
+            "Kiungo cha kushikilia huiunganisha kelp na uso mgumu."
+          ]
         }
       }
     },
@@ -2900,6 +3020,30 @@ window.CFANatureStories = {
           "facts": [
             "Կորալները կենդանիներ են, ոչ թե բույսեր։",
             "Կորալների սպիտակեցումը սթրեսի նշան է, ոչ պարտադիր մահվան։"
+          ]
+        },
+        "tl": {
+          "title": "Ang buhay na lungsod ng korales",
+          "summary": "Nagtatayo ang maliliit na hayop ng pambihirang mga tirahan sa bahura.",
+          "story": [
+            "Ang bahura ng korales ay parang harding gawa sa bato, ngunit malaking bahagi nito ang itinayo ng mga buhay na hayop. Ang maliliit na coral polyp ay lumilikha ng matitigas na kalansay na calcium carbonate. Sa maraming species na bumubuo ng bahura, ang mikroskopikong algae sa loob ng korales ay nagbibigay ng enerhiya mula sa araw, habang ang korales ay nag-aalok ng masisilungang tahanan sa kanila.",
+            "Kapag masyadong mainit ang tubig, maaaring mawalan ng algae ang mga korales na nai-stress at mamutla. Kapag bumuti ang mga kondisyon, nakakabawi ang ilan. Ang mga bahura ay nagbibigay ng kanlungan sa maraming isda at ibang hayop at maaaring magpahina ng mga alon sa baybayin. Makatutulong tayo sa hindi pagtatapon ng basura sa tubig, hindi paghawak sa buhay na korales at paggalang sa mga protektadong lugar."
+          ],
+          "facts": [
+            "Ang mga korales ay hayop, hindi halaman.",
+            "Ang coral bleaching ay tanda ng stress, hindi kinakailangang kamatayan."
+          ]
+        },
+        "sw": {
+          "title": "Mji hai wa matumbawe",
+          "summary": "Wanyama wadogo hujenga makazi ya ajabu ya miamba ya matumbawe.",
+          "story": [
+            "Mwamba wa matumbawe unaonekana kama bustani iliyotengenezwa kwa mawe, lakini sehemu kubwa ilijengwa na wanyama hai. Polipu wadogo wa matumbawe huunda mifupa migumu ya kabonati ya kalsiamu. Kwa spishi nyingi zinazounda miamba, mwani wa hadubini unaoishi ndani ya matumbawe hutoa nishati kutoka mwanga wa jua, huku matumbawe yakiupa makazi yenye kinga.",
+            "Maji yanapokuwa ya joto kupita kiasi, matumbawe yaliyo na msongo yanaweza kupoteza mwani wao na kuwa mafifia. Hali ikiboreka, baadhi hupona. Miamba ya matumbawe hutoa makazi kwa samaki wengi na wanyama wengine na inaweza kupunguza nguvu ya mawimbi karibu na pwani. Tunaweza kusaidia kwa kuepusha taka majini, kutogusa matumbawe hai na kuheshimu maeneo yaliyolindwa."
+          ],
+          "facts": [
+            "Matumbawe ni wanyama, si mimea.",
+            "Kufifia kwa matumbawe ni ishara ya msongo, si lazima kifo."
           ]
         }
       }
@@ -3391,6 +3535,30 @@ window.CFANatureStories = {
             "Խոնավ տարածքները կարող են պահել հեղեղաջուրը և զտել արտահոսքը։",
             "Շատ կենդանիներ կախված են դրանցից սննդի կամ ապաստանի համար։"
           ]
+        },
+        "tl": {
+          "title": "Kung saan nagtatagpo ang tubig at lupa",
+          "summary": "Ang mga basang lupain ang buhay na espongha ng kalikasan.",
+          "story": [
+            "Maaaring mukhang tahimik ang latian, ngunit ang mga tambo ay nagtatago ng buong komunidad ng mga hayop. Nanatiling sapat na basa ang isang basang lupain upang mabuo ang partikular na mga halaman at lupa. Ang ilan ay sumisipsip ng baha, nagpapabagal sa erosyon at sumasalo ng sediment; ang iba ay nagbibigay ng lugar na paglaki ng mga batang isda o pagkain ng mga ibong lumilipat.",
+            "Hindi magkakamukha ang lahat ng basang lupain, at hindi lahat ay permanenteng nakalubog sa tubig. Maaaring mawala ang mahalagang tirahan kapag pinatuyo o sinementuhan ang latian. Mula sa mga daanang kahoy o sa video, hanapin ang iba't ibang halaman at mahilig sa tubig na mga hayop. Manatili sa mga minarkahang daan upang maging ligtas ang kanilang tahanan."
+          ],
+          "facts": [
+            "Maaaring pigilan ng basang lupain ang tubig-baha at salain ang agos.",
+            "Maraming hayop ang umaasa rito para sa pagkain o kanlungan."
+          ]
+        },
+        "sw": {
+          "title": "Mahali maji yanapokutana na ardhi",
+          "summary": "Maeneo oevu ni sponji hai za asili.",
+          "story": [
+            "Kinamasi kinaweza kuonekana kimya, lakini matete huficha jamii nzima ya wanyama. Eneo oevu hubaki na maji ya kutosha ili mimea na udongo maalumu viweze kujitokeza. Baadhi ya maeneo oevu hufyonza maji ya mafuriko, hupunguza mmomonyoko wa udongo na kunasa masimbi; mengine ni vitalu vya samaki au maeneo ya kulisha ndege wanaohama.",
+            "Si kila eneo oevu linaonekana sawa, wala si kila eneo hufunikwa na maji daima. Kukausha au kuweka lami kwenye eneo oevu kunaweza kuondoa makazi muhimu. Kutoka kwenye njia iliyoinuliwa kwa mbao au kupitia video, tafuta aina tofauti za mimea na wanyama wanaopenda maji. Baki kwenye njia zilizowekwa alama ili makazi yao yabaki salama."
+          ],
+          "facts": [
+            "Maeneo oevu yanaweza kuzuia mafuriko na kuchuja maji yanayotiririka.",
+            "Wanyama wengi huyategemea kwa chakula au makazi."
+          ]
         }
       }
     },
@@ -3880,6 +4048,30 @@ window.CFANatureStories = {
             "Գոլորշիացումը, խտացումը և տեղումները ջրի շրջապտույտի մասերն են։",
             "Ստորերկրյա ջուրը Երկրի մակերեսի տակ պահվող ու շարժվող ջուրն է։"
           ]
+        },
+        "tl": {
+          "title": "Mahabang pakikipagsapalaran ng isang patak ng ulan",
+          "summary": "Palaging gumagalaw ang tubig sa Daigdig.",
+          "story": [
+            "Isipin ang patak ng ulan na bumagsak sa dahon. Maaari itong sumipsip sa lupa at makuha ng mga ugat, tumulo sa ilog o sumingaw sa hangin. Lumalamig ang singaw ng tubig at nagiging mga patak sa ulap. Kalaunan ay maaaring bumalik ang tubig sa lupa bilang ulan o niyebe.",
+            "May tubig na naglalakbay sa ilalim ng lupa nang matagal bago lumabas sa bukal o pumasok sa mga ilog. Kumukuha ang mga tao ng tubig para sa tahanan at agrikultura, binabago ang galaw at minsan ang kalidad nito. Sa bahay, nakatutulong ang pag-aayos ng mga tagas at hindi pagbuhos ng mapanganib na likido sa mga alulod. Nagsisimula ang bawat ilog sa tubig na galing sa kung saan."
+          ],
+          "facts": [
+            "Ang pagsingaw, kondensasyon at presipitasyon ay bahagi ng siklo ng tubig.",
+            "Ang tubig sa ilalim ng lupa ay tubig na nakaimbak at gumagalaw sa ilalim ng ibabaw ng Daigdig."
+          ]
+        },
+        "sw": {
+          "title": "Safari ndefu ya tone la mvua",
+          "summary": "Maji daima yanasafiri kote duniani.",
+          "story": [
+            "Fikiria tone la mvua likianguka kwenye jani. Linaweza kupenya udongoni na kufyonzwa na mizizi, kudondoka kwenye mto au kuyeyuka kuwa mvuke angani. Mvuke wa maji hupoa na kuwa matone katika mawingu. Baadaye maji yanaweza kurudi ardhini kama mvua au theluji.",
+            "Baadhi ya maji husafiri chini ya ardhi kwa muda mrefu kabla ya kutokea kwenye chemchemi au kuingia mitoni. Watu huchota maji kwa ajili ya nyumba na kilimo, wakibadilisha mwendo wake na wakati mwingine ubora wake. Nyumbani, kutengeneza sehemu zinazovuja na kutomwaga vimiminika vyenye madhara kwenye mifereji kunaweza kusaidia. Kila mto huanza na maji kutoka mahali fulani."
+          ],
+          "facts": [
+            "Uvukizaji, mgandamizo wa mvuke kuwa matone na kunyesha ni sehemu za mzunguko wa maji.",
+            "Maji ya chini ya ardhi ni maji yaliyohifadhiwa na yanayosafiri chini ya uso wa Dunia."
+          ]
         }
       }
     },
@@ -4358,6 +4550,30 @@ window.CFANatureStories = {
           "facts": [
             "Կոմպոստն առաջանում է կենսաբանական քայքայմամբ։",
             "Միկրոօրգանիզմներին անհրաժեշտ է օդ ու համապատասխան խոնավություն։"
+          ]
+        },
+        "tl": {
+          "title": "Mula sa tira sa kusina tungo sa lupa ng hardin",
+          "summary": "Ginagawang hardin ng bukas ng composting ang balat ng kahapon.",
+          "story": [
+            "Maaaring mukhang basura ang balat ng saging, ngunit pagkain ito para sa mga mikroorganismo. Sa mahusay na ginawang tumpok ng compost, nabubulok ang mga tirang pagkain at tuyong dahon sa tulong ng halumigmig at hangin. Sa paglipas ng panahon, nagiging maitim at buhaghag na compost ang halo na maaaring magpabuti sa lupa at tumulong sa pagpapanatili ng tubig nito.",
+            "Magsimula sa kaunti: ipunin ang tira ng gulay at pagsamahin sa mga tuyong dahon o simpleng ginutay na karton sa angkop na lalagyan. Iwasan ang karne, produktong gatas, taba, dumi ng alaga at plastik sa ordinaryong compost sa bakuran. Kung wala kang hardin, maghanap ng lokal na programa sa pangongolekta. Ang bawat balat na nailigtas mula sa karaniwang basura ay isang munting pagsubok na mamuhay nang mas magaan para sa kalikasan."
+          ],
+          "facts": [
+            "Ang compost ay bunga ng biyolohikal na pagkabulok.",
+            "Kailangan ng mikroorganismo ang hangin at angkop na halumigmig."
+          ]
+        },
+        "sw": {
+          "title": "Kutoka mabaki ya jikoni hadi udongo wa bustani",
+          "summary": "Utengenezaji wa mboji hubadilisha ganda la jana kuwa bustani ya kesho.",
+          "story": [
+            "Ganda la ndizi linaweza kuonekana taka, lakini kwa vijiumbe ni chakula. Katika lundo la mboji lililotengenezwa vizuri, mabaki ya chakula na majani makavu huoza kwa msaada wa unyevu na hewa. Baada ya muda, mchanganyiko huwa mboji nyeusi inayovunjika kwa urahisi ambayo inaweza kuboresha udongo na kusaidia kuhifadhi maji.",
+            "Anza kwa kiwango kidogo: hifadhi mabaki ya mboga na uchanganye na majani makavu au kadibodi tupu iliyokatwa katika chombo kinachofaa. Epuka nyama, bidhaa za maziwa, mafuta, kinyesi cha wanyama wa kufugwa na plastiki katika mboji ya kawaida ya nyumbani. Kama huna bustani, tafuta mpango wa ukusanyaji wa eneo lako. Kila ganda lililookolewa kutoka kwenye taka za jumla ni jaribio dogo la kuishi bila kulemea mazingira."
+          ],
+          "facts": [
+            "Mboji hutengenezwa kwa uozeshaji wa kibayolojia.",
+            "Vijiumbe huhitaji hewa na unyevu unaofaa."
           ]
         }
       }
@@ -4844,6 +5060,30 @@ window.CFANatureStories = {
             "Ծովային աղբը կարող է շարժվել ջրային ուղիներով։",
             "Աղբը կանխելը հաճախ ավելի հեշտ է, քան այն օվկիանոսից հեռացնելը։"
           ]
+        },
+        "tl": {
+          "title": "Sa tahanan nagsisimula ang malinis na ilog",
+          "summary": "Makatutulong sa pagprotekta sa dagat ang pang-araw-araw na pagpili.",
+          "story": [
+            "Isipin ang pambalot na papel na tinangay mula sa bangketa patungo sa sapa. Dinadala ito ng tubig sa mga ilog at maaaring sa dagat. Ang basurang gawa ng tao sa karagatan at mga daluyan ng tubig ay tinatawag na marine debris; ang nawalang kagamitan sa pangingisda at mga piraso ng plastik ay maaaring makahuli sa ligaw na hayop o malunok ng mga ito.",
+            "Ang pinakamabuting unang hakbang ay ang pagpigil sa basura: gumamit ng muling magagamit na bote at bag, gamitin muli ang maaari at pagbukud-bukurin ang basura ayon sa lokal na tuntunin. Makatutulong ang paglilinis ng komunidad, ngunit huwag kailanman mamulot ng karayom, kemikal o matulis na bagay nang mag-isa. Kung hindi makarating sa baybayin, ang pagbabahagi ng mapagkakatiwalaang impormasyon o pag-oorganisa ng lokal na paglilinis mula sa bahay ay may halaga rin."
+          ],
+          "facts": [
+            "Ang marine debris ay maaaring dumaan sa mga daluyan ng tubig.",
+            "Madalas na mas madaling pigilan ang basura kaysa alisin ito sa karagatan."
+          ]
+        },
+        "sw": {
+          "title": "Mto safi huanzia nyumbani",
+          "summary": "Chaguo za kila siku zinaweza kusaidia kulinda bahari.",
+          "story": [
+            "Fikiria karatasi ya kufungia iliyopeperushwa kutoka njia ya miguu hadi kwenye kijito. Maji huibeba kuelekea mito na pengine baharini. Taka zinazotengenezwa na binadamu katika bahari na njia za maji huitwa taka za baharini; vifaa vya uvuvi vilivyopotea na vipande vya plastiki vinaweza kuwanasa wanyamapori au kumezwa na wanyama.",
+            "Hatua bora ya kwanza ni kuzuia taka: beba chupa na mfuko unaoweza kutumiwa tena, tumia tena unachoweza na panga taka kulingana na sheria za eneo lako. Usafishaji wa jamii unaweza kusaidia, lakini usichukue sindano, kemikali au vitu vyenye ncha kali mwenyewe. Ikiwa huwezi kufika ufukweni, kushiriki habari za kuaminika au kuandaa usafishaji wa eneo ukiwa nyumbani pia huleta mabadiliko."
+          ],
+          "facts": [
+            "Taka za baharini zinaweza kusafiri kupitia njia za maji.",
+            "Kuzuia taka mara nyingi ni rahisi kuliko kuziondoa baharini."
+          ]
         }
       }
     },
@@ -5329,6 +5569,30 @@ window.CFANatureStories = {
             "Անձրևային այգիները հավաքում և զտում են մակերեսային արտահոսքը։",
             "Բույսերի ընտրությունն ու ջրահեռացումը կախված են տեղական պայմաններից։"
           ]
+        },
+        "tl": {
+          "title": "Hardin ng bulaklak na sumasalo ng ulan",
+          "summary": "Mapoprotektahan ng mga hardin ng ulan ang mga sapa at mapagaganda ang mga lansangan.",
+          "story": [
+            "Pagkatapos ng bagyo, mabilis na umaagos ang tubig mula sa mga bubong at sementadong lansangan. Ang hardin ng ulan ay mababaw na lugar na tinamnan kung saan maaaring magtipon ang ilan sa tubig, bumagal at masala sa lupa sa halip na dumiretso sa kanal. Ang mga bulaklak at damo ay maaaring maging kaakit-akit sa mga insekto at tao.",
+            "Gumagamit ang maayos na disenyong hardin ng ulan ng mga halamang angkop sa lokal na lupa, panahon at kondisyon ng tubig. Kailangan nito ng ligtas na lokasyon at wastong daluyan ng tubig, hindi lamang hukay sa lupa. Maaaring pag-aralan ang mga lokal na halimbawa at magtanong sa kwalipikadong pangkat sa paghahardin o munisipalidad tungkol sa angkop na lugar. Ang isang munting hardin ay maaaring bahagi ng mas malaking network ng malinis na tubig."
+          ],
+          "facts": [
+            "Tinitipon at sinasala ng mga hardin ng ulan ang umaagos na tubig.",
+            "Nakadepende sa lokal na kondisyon ang pagpili ng halaman at daluyan ng tubig."
+          ]
+        },
+        "sw": {
+          "title": "Bustani ya maua inayokusanya mvua",
+          "summary": "Bustani za mvua zinaweza kulinda vijito na kupamba mitaa.",
+          "story": [
+            "Baada ya dhoruba, maji hukimbia kutoka kwenye paa na mitaa iliyojengwa kwa lami. Bustani ya mvua ni eneo la kina kifupi lililopandwa mimea ambako baadhi ya maji hayo yanaweza kukusanyika, kupunguza mwendo na kuchujwa kupitia udongo badala ya kukimbia moja kwa moja kwenye mfereji. Maua na nyasi vinaweza kulifanya livutie wadudu na watu pia.",
+            "Bustani ya mvua iliyoundwa vizuri hutumia mimea inayofaa udongo, hali ya hewa na hali ya maji ya eneo hilo. Inahitaji sehemu salama na mfumo unaofaa wa kuondoa maji, si shimo tu ardhini. Unaweza kujifunza kuhusu mifano ya eneo lako na kuuliza kikundi cha bustani chenye ujuzi au manispaa kuhusu mahali panapofaa. Bustani ndogo inaweza kuwa sehemu ya mtandao mpana zaidi wa maji safi."
+          ],
+          "facts": [
+            "Bustani za mvua hukusanya na kuchuja maji yanayotiririka.",
+            "Uchaguzi wa mimea na uondoaji wa maji hutegemea hali ya eneo."
+          ]
         }
       }
     },
@@ -5813,6 +6077,30 @@ window.CFANatureStories = {
           "facts": [
             "Ստվերն ու տրանսպիրացիան կարող են նվազեցնել տեղական շոգը։",
             "Քաղաքային ծառերը կարող են բնակավայր տալ և օգնել կառավարել անձրևաջուրը։"
+          ]
+        },
+        "tl": {
+          "title": "Mga puno: ang tahimik nating kapitbahay sa lungsod",
+          "summary": "Maaaring mas malamig at kaaya-aya ang kalyeng may luntiang puno.",
+          "story": [
+            "Sa mainit na hapon, ibang mundo ang iniaalok ng lilim ng puno kumpara sa bangketang nasisikatan ng araw. Nilililiman ng mga dahon ang mga ibabaw at naglalabas ng singaw ng tubig, na maaaring makapagpalamig sa kapaligiran. Maaaring sipsipin ng mga ugat at lupa ang ilan sa ulan. Kinakanlungan ng mga sanga ang mga ibon, at ang mga bulaklak o buto ay pagkain ng mga ligaw na hayop.",
+            "Kailangan ng mga puno sa lungsod ang puwang, angkop na species, tubig habang nag-uugat at maingat na pangangalaga. Higit pa sa dekorasyon ang malusog na puno sa lansangan: napagiginhawa nito ang daan para sa mga naglalakad, gumagamit ng wheelchair at naghihintay ng sasakyan. Suportahan ang mga lokal na proyekto sa pagtatanim na nagbibigay ng lilim sa mga kapitbahayang nangangailangan nito, sa tulong ng ekspertong pagpaplano at pangangalaga sa mga dati nang puno."
+          ],
+          "facts": [
+            "Maaaring bawasan ng lilim at transpiration ang init sa lugar.",
+            "Nagbibigay ang mga puno sa lungsod ng tirahan at nakatutulong sa pamamahala ng tubig-ulan."
+          ]
+        },
+        "sw": {
+          "title": "Miti: majirani wetu watulivu wa mijini",
+          "summary": "Mtaa wenye majani mengi unaweza kuwa baridi na wa kuvutia zaidi.",
+          "story": [
+            "Alasiri yenye joto, kivuli cha mti hutoa ulimwengu tofauti na njia ya lami iliyo juani. Majani hufunika nyuso kwa kivuli na kutoa mvuke wa maji, jambo linaloweza kupunguza joto la mazingira. Mizizi na udongo vinaweza kufyonza baadhi ya maji ya mvua. Matawi hutoa makazi kwa ndege, na maua au mbegu hulisha wanyamapori.",
+            "Miti ya mijini huhitaji nafasi, spishi zinazofaa, maji inapojikita na matunzo makini. Mti wenye afya kando ya mtaa ni zaidi ya mapambo: unaweza kufanya njia iwe ya kustarehesha zaidi kwa watembea kwa miguu, watumiaji wa viti vya magurudumu na watu wanaosubiri usafiri. Saidia miradi ya ndani ya upandaji miti inayotoa kivuli katika vitongoji vinavyohitaji, kwa mipango ya wataalamu na utunzaji wa miti iliyopo."
+          ],
+          "facts": [
+            "Kivuli na upotevu wa maji kupitia majani vinaweza kupunguza joto katika eneo.",
+            "Miti ya mijini inaweza kutoa makazi na kusaidia kudhibiti maji ya mvua."
           ]
         }
       }

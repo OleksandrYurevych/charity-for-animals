@@ -498,6 +498,30 @@ window.CFAAnimalStories2 = {
             "Փշերը ձևափոխված մազեր են։",
             "Հիմնականում ակտիվ է գիշերը։"
           ]
+        },
+        "tl": {
+          "title": "European hedgehog",
+          "summary": "Tahimik na munting bisita ng mga hardin sa gabi.",
+          "story": [
+            "Sa dapithapon, sinusuri ng maliit na hedgehog ang mga nalaglag na dahon sa paghahanap ng mga hayop na walang gulugod. Kapag natatakot, maaari itong mamilipit na parang bola, na nakalitaw ang mga tinik na pananggalang.",
+            "Ang hardin na may magkakaugnay na luntiang lugar, tumpok ng dahon at ligtas na daanan ay nakatutulong sa paglalakbay ng mga hedgehog. Huwag silang gambalain at makipag-ugnayan sa serbisyo ng pagsagip ng ligaw na hayop kung may nasugatan."
+          ],
+          "facts": [
+            "Ang mga tinik nito ay binagong mga buhok.",
+            "Pangunahing aktibo ito sa gabi."
+          ]
+        },
+        "sw": {
+          "title": "Hedgehog wa Ulaya",
+          "summary": "Mgeni mdogo mtulivu wa bustani wakati wa usiku.",
+          "story": [
+            "Wakati wa machweo hedgehog mdogo huchunguza majani yaliyoanguka akitafuta wanyama wasio na uti wa mgongo. Akiogopa anaweza kujikunja kuwa mpira, akionyesha miiba yake ya kujilinda.",
+            "Bustani yenye maeneo ya kijani yaliyounganishwa, marundo ya majani na njia salama inaweza kuwasaidia hedgehog kusafiri. Epuka kuwasumbua, na wasiliana na huduma ya uokoaji wa wanyama wa porini ikiwa mmoja amejeruhiwa."
+          ],
+          "facts": [
+            "Miiba yake ni nywele zilizobadilika.",
+            "Hufanya shughuli zake hasa usiku."
+          ]
         }
       }
     },
@@ -996,6 +1020,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Հայտնի կանչը մարդու ծիծաղ է հիշեցնում։",
             "Բազմացումը կարող է կատարվել մեծացած ձագերի օգնությամբ։"
+          ]
+        },
+        "tl": {
+          "title": "Laughing kookaburra",
+          "summary": "Ibong tumatawag na parang tumatawa.",
+          "story": [
+            "Sa bukang-liwayway sa kakahuyan ng Australia, kumakalat sa pagitan ng mga puno ang malakas na tawag na parang halakhak. Mula ito sa kookaburra, isang malaking kasapi ng pamilya ng mga kingfisher.",
+            "Maaaring gumawa ng pugad ang kookaburra sa mga guwang ng puno, at kung minsan ay tumutulong ang mas nakatatandang anak sa pagpapalaki ng susunod na mga sisiw. Nagbibigay ng tahanan at lugar ng pagtitipon sa pambihirang mga ibong ito ang pag-iingat sa matatandang puno."
+          ],
+          "facts": [
+            "Ang bantog na tawag nito ay parang tawa ng tao.",
+            "Maaaring makatulong sa pagpapalaki ng susunod na mga anak ang mas nakatatandang mga supling."
+          ]
+        },
+        "sw": {
+          "title": "Kookaburra anayecheka",
+          "summary": "Ndege ambaye mlio wake unasikika kama kicheko.",
+          "story": [
+            "Alfajiri katika msitu wa Australia, mlio mkubwa unaofanana na kicheko husafiri kati ya miti. Ni mlio wa kookaburra, ndege mkubwa wa familia ya kingfisher.",
+            "Kookaburra wanaweza kutengeneza viota katika mashimo ya miti, na wakati mwingine watoto wakubwa husaidia kulea vifaranga vinavyofuata. Kutunza miti iliyokomaa huwapa ndege hawa wa ajabu makazi na maeneo ya kukusanyika."
+          ],
+          "facts": [
+            "Mlio wake maarufu unafanana na kicheko cha binadamu.",
+            "Wanaweza kuzaliana kwa usaidizi wa watoto wakubwa."
           ]
         }
       }
@@ -1496,6 +1544,30 @@ window.CFAAnimalStories2 = {
             "Հասունները ունեն յուրահատուկ նարնջակարմիր կուրծք։",
             "Երիտասարդները ունեն բծավոր շագանակագույն փետուրներ։"
           ]
+        },
+        "tl": {
+          "title": "European robin",
+          "summary": "Munting mang-aawit na may dibdib na kahel-pula.",
+          "story": [
+            "Nakaupo sa sanga ang munting robin at umaawit sa hardin. Sinusuri nito ang lupa at mga nalaglag na dahon para sa mga uod at insekto, at ang matingkad na dibdib nito ay madaling makilala.",
+            "Wala pang kahel-pulang dibdib ang mga batang robin. Hayaang manatiling buo ang mga bakod na halaman at masisilungang sulok sa panahon ng pagpaparami upang hindi magambala ang kanilang pagpugad."
+          ],
+          "facts": [
+            "May natatanging kahel-pulang dibdib ang mga nasa hustong gulang.",
+            "May batik-batik na kayumangging balahibo ang mga bata."
+          ]
+        },
+        "sw": {
+          "title": "Robin wa Ulaya",
+          "summary": "Mwimbaji mdogo mwenye kifua chekundu-chungwa.",
+          "story": [
+            "Robin mdogo hukaa kwenye tawi, akiimba kote bustanini. Huchunguza udongo na majani yaliyooza kutafuta minyoo na wadudu, na kifua chake chenye rangi angavu humfanya atambulike kwa urahisi.",
+            "Robin wachanga bado hawana kifua chekundu-chungwa. Acha ua wa vichaka na pembe zenye kinga bila kuzigusa wakati wa uzazi, ili ndege waweze kujenga viota bila kusumbuliwa."
+          ],
+          "facts": [
+            "Watu wazima wana kifua chekundu-chungwa cha kipekee.",
+            "Vifaranga wakubwa wana manyoya ya kahawia yenye madoa."
+          ]
         }
       }
     },
@@ -1994,6 +2066,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Հասուն արուները հիմնականում սև են՝ դեղնանարնջագույն կտուցով։",
             "Էգերը հիմնականում շագանակագույն են։"
+          ]
+        },
+        "tl": {
+          "title": "Common blackbird",
+          "summary": "Pamilyar na malamig at matamis na tinig ng gabi.",
+          "story": [
+            "Palundag-lundag ang blackbird sa mga dahong nalaglag, naghahanap ng mga insekto at uod. Habang papalapit ang dapithapon, maaaring umawit ang lalaki mula sa mataas na puwesto ng mayaman at umaagos na mga parirala ng awit.",
+            "Kumakain din ng prutas ang mga blackbird at bumibisita sa mga parke, hardin at gilid ng kagubatan. Nagbibigay ng kanlungan at pagkain ang masukal na bakod na halaman at katutubong palumpong na namumunga."
+          ],
+          "facts": [
+            "Karaniwang itim ang nasa hustong gulang na lalaki at may dilaw-kahel na tuka.",
+            "Karaniwang kayumanggi ang mga babae."
+          ]
+        },
+        "sw": {
+          "title": "Ndege mweusi wa kawaida",
+          "summary": "Sauti ya jioni yenye melodi inayofahamika.",
+          "story": [
+            "Ndege mweusi hurukaruka kupitia majani yaliyoanguka, akitafuta wadudu na minyoo. Giza linapokaribia, dume linaweza kuimba kutoka sehemu ya juu, likitoa mfululizo mzuri na unaotiririka wa nyimbo.",
+            "Ndege hawa pia hula matunda na kutembelea bustani za umma, bustani na kingo za misitu. Ua mnene wa vichaka na vichaka vya asili vinavyozaa matunda hutoa makazi na chakula."
+          ],
+          "facts": [
+            "Madume watu wazima kwa kawaida ni meusi yenye midomo ya manjano-chungwa.",
+            "Majike kwa kawaida yana rangi ya kahawia."
           ]
         }
       }
@@ -2494,6 +2590,30 @@ window.CFAAnimalStories2 = {
             "Արուներն ունեն շողշողացող ռուբինագույն կոկորդ։",
             "Կարող է օդում տեղում մնալ և հետ թռչել։"
           ]
+        },
+        "tl": {
+          "title": "Ruby-throated hummingbird",
+          "summary": "Munting ibon na parang naglalaho ang mga pakpak.",
+          "story": [
+            "Sa tabi ng isang hugis-tubong bulaklak, humihinto ang hummingbird sa ere at umiinom ng nektar. Ang mabilis nitong mga pakpak ay nagpapahintulot dito na manatili sa ere at lumipad paurong nang may kamangha-manghang katiyakan.",
+            "Nanghuhuli rin ito ng maliliit na insekto. Makapagbibigay ng pagkain sa paglalakbay nito ang isang harding puno ng katutubong namumulaklak na halaman. Hangaan ang pambihirang manlilipad na ito nang hindi ginagambala."
+          ],
+          "facts": [
+            "May makinang na pulang lalamunan ang lalaki na tulad ng rubi.",
+            "Kaya nitong manatili sa ere at lumipad paurong."
+          ]
+        },
+        "sw": {
+          "title": "Kolibri mwenye koo la akiki nyekundu",
+          "summary": "Ndege mdogo ambaye mabawa yake yanaonekana kutoweka.",
+          "story": [
+            "Karibu na ua lenye umbo la mrija, kolibri husimama angani na kunywa nekta. Mabawa yake ya kasi humruhusu kuelea angani na hata kusafiri nyuma kwa usahihi wa kushangaza.",
+            "Pia hukamata wadudu wadogo. Bustani iliyojaa mimea ya asili inayochanua maua inaweza kumpatia chakula safarini. Mfurahie ndege huyu wa ajabu bila kumsumbua."
+          ],
+          "facts": [
+            "Madume yana koo linalong'aa kwa rangi nyekundu ya akiki.",
+            "Anaweza kuelea angani na kuruka nyuma."
+          ]
         }
       }
     },
@@ -2992,6 +3112,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Նրա բնական տունը ներառում է Ալդաբրա ատոլը։",
             "Ցամաքային կրիաների ամենամեծ տեսակներից մեկն է։"
+          ]
+        },
+        "tl": {
+          "title": "Higanteng pagong ng Aldabra",
+          "summary": "Higante ng isla na namumuhay sa mahinahong takbo.",
+          "story": [
+            "Sa isang atoll sa Karagatang Indian, isang higanteng pagong ang tuloy-tuloy na lumalakad sa mga halaman habang nanginginain. Ang napakalaking talukap at matitibay na paa nito ay nagbibigay ng natatanging anyo bilang naninirahan sa isla.",
+            "Maaari itong mabuhay nang maraming dekada at baguhin ang mga halaman habang kumakain. Ang pagprotekta sa mga isla laban sa pagkasira ng tirahan at mapanganib na ipinakilalang hayop ay tumutulong na pangalagaan ang kinabukasan nito."
+          ],
+          "facts": [
+            "Kabilang sa katutubong tahanan nito ang atoll ng Aldabra.",
+            "Isa ito sa pinakamalaking species ng pagong sa lupa."
+          ]
+        },
+        "sw": {
+          "title": "Kobe mkubwa wa Aldabra",
+          "summary": "Jitu la kisiwa linaloishi kwa mwendo wa utulivu.",
+          "story": [
+            "Kwenye atoli ya Bahari ya Hindi, kobe mkubwa hutembea taratibu kupitia mimea, akila majani na mimea. Gamba lake kubwa na miguu imara humfanya kuwa mkazi wa kipekee wa kisiwa.",
+            "Kobe hawa wanaweza kuishi kwa miongo mingi na kubadilisha mimea wanapokula. Kulinda visiwa dhidi ya uharibifu wa makazi na wanyama hatari walioingizwa kutoka nje husaidia kulinda maisha yao ya baadaye."
+          ],
+          "facts": [
+            "Makazi yake ya asili yanajumuisha atoli ya Aldabra.",
+            "Ni mojawapo ya spishi kubwa zaidi za kobe wa nchi kavu."
           ]
         }
       }
@@ -3492,6 +3636,30 @@ window.CFAAnimalStories2 = {
             "Ծառաբնակ սողուն է։",
             "Սննդակարգը հիմնականում բուսական է։"
           ]
+        },
+        "tl": {
+          "title": "Berdeng iguana",
+          "summary": "Butiking kumakain ng dahon at nagpapahinga sa araw.",
+          "story": [
+            "Nagpapahinga ang berdeng iguana sa sanga sa ibabaw ng tubig, nagpapainit sa sikat ng araw. Nakatutulong ang malalakas na kuko nito sa paggalaw sa mga puno at ang mahabang buntot sa pagbalanse.",
+            "Pangunahing kumakain ito ng mga dahon at ibang bahagi ng halaman at mahusay lumangoy. Huwag pakawalan sa labas ang hindi na gustong alagang iguana; maaari itong magdusa o makapinsala sa lokal na ligaw na hayop."
+          ],
+          "facts": [
+            "Isa itong reptilyang naninirahan sa puno.",
+            "Pangunahing nakabatay sa halaman ang pagkain nito."
+          ]
+        },
+        "sw": {
+          "title": "Iguana wa kijani",
+          "summary": "Mjusi anayekula majani na kupumzika juani.",
+          "story": [
+            "Iguana wa kijani hupumzika kwenye tawi juu ya maji, akipata joto la jua. Kucha zake zenye nguvu humsaidia kusafiri katika miti na mkia mrefu husaidia kusawazisha mwili.",
+            "Hula hasa majani na sehemu nyingine za mimea na ni mwogeleaji mzuri. Kamwe usimwachilie iguana wa kufugwa ambaye hutaki tena; anaweza kuteseka au kuwadhuru wanyama wa porini wa eneo hilo."
+          ],
+          "facts": [
+            "Ni reptilia anayeishi mitini.",
+            "Chakula chake hasa ni cha mimea."
+          ]
         }
       }
     },
@@ -3990,6 +4158,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Ծաղրածու ձկներն ապրում են որոշակի տեր ակտինիաների հետ։",
             "Նրանց կապը փոխշահավետության օրինակ է։"
+          ]
+        },
+        "tl": {
+          "title": "Ocellaris clownfish",
+          "summary": "Munting isda na may pambihirang pakikipagkaibigan sa reef.",
+          "story": [
+            "Sa pagitan ng kumakaway na mga galamay ng sea anemone, nakakahanap ng kanlungan ang kahel-at-puting clownfish. Nakatutulong ang proteksiyon nitong uhog upang manirahan malapit sa anemone nang hindi natutusok tulad ng maraming ibang isda.",
+            "Maaaring makinabang kapwa ang isda at ang anemone sa kanilang relasyon, isang halimbawa ng mutualismo. Ang malulusog na bahura ng korales ay tahanan ng dalawa, kaya protektahan ang karagatan laban sa basura at huwag sirain ang mga bahura."
+          ],
+          "facts": [
+            "Ang clownfish ay nakatira kasama ng partikular na sea anemone.",
+            "Ang kanilang relasyon ay halimbawa ng mutualismo."
+          ]
+        },
+        "sw": {
+          "title": "Samaki clownfish wa Ocellaris",
+          "summary": "Samaki mdogo mwenye urafiki usio wa kawaida katika miamba ya matumbawe.",
+          "story": [
+            "Kati ya mikono inayoyumba ya anemoni wa baharini, samaki clownfish wa rangi ya chungwa na nyeupe hupata makazi. Ute wake wa kinga humsaidia kuishi karibu na mwenyeji bila kuchomwa kama samaki wengine wengi.",
+            "Samaki na anemoni wanaweza kunufaika kwa uhusiano wao, mfano wa manufaa ya pande zote. Miamba ya matumbawe yenye afya huwapa wote wawili makazi, kwa hiyo linda bahari dhidi ya taka na epuka kuharibu miamba hiyo."
+          ],
+          "facts": [
+            "Clownfish huishi pamoja na anemoni maalumu wanaowahifadhi.",
+            "Uhusiano wao ni mfano wa manufaa ya pande zote."
           ]
         }
       }
@@ -4490,6 +4682,30 @@ window.CFAAnimalStories2 = {
             "Պատկանում է վիրաբույժ ձկների ընտանիքին։",
             "Ապրում է արևադարձային ծովային խութերի բնակավայրերում։"
           ]
+        },
+        "tl": {
+          "title": "Regal blue tang",
+          "summary": "Isang tilamsik ng asul sa mga tropikal na bahura.",
+          "story": [
+            "Sa tropikal na mga bahura ng Indo-Pasipiko, gumagalaw sa agos ang isang matingkad na asul na isda na may maiitim na marka at dilaw na buntot. Kumakain ang regal blue tang ng algae at ibang maliliit na pagkain.",
+            "Nagbibigay ang mga bahura ng korales ng mga sulok at puwang na kailangan ng maraming isda. Pinakamahusay silang hangaan sa magalang na kuhang video sa ilalim ng tubig o sa responsableng pinamamahalaang aquarium; huwag hawakan o kunin ang buhay sa bahura."
+          ],
+          "facts": [
+            "Kasapi ito ng pamilya ng mga surgeonfish.",
+            "Naninirahan ito sa tropikal na bahura sa dagat."
+          ]
+        },
+        "sw": {
+          "title": "Samaki regal blue tang",
+          "summary": "Mng'ao wa buluu kati ya miamba ya tropiki.",
+          "story": [
+            "Katika miamba ya matumbawe ya kitropiki ya Indo-Pasifiki, samaki mwenye buluu angavu, alama nyeusi na mkia wa manjano hutembea katika mkondo. Regal blue tang hula mwani na vyakula vingine vidogo.",
+            "Miamba ya matumbawe hutoa kona na nafasi ambazo samaki wengi wanahitaji. Mahali pazuri pa kuwafurahia ni picha zilizopigwa chini ya maji kwa heshima au akwariamu inayosimamiwa kwa uwajibikaji; usiguse wala kuondoa wanyama wa kwenye miamba ya matumbawe."
+          ],
+          "facts": [
+            "Ni wa familia ya samaki surgeonfish.",
+            "Huishi katika makazi ya miamba ya matumbawe ya baharini ya kitropiki."
+          ]
         }
       }
     },
@@ -4988,6 +5204,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Անողնաշարավոր է, ոչ թե ձուկ։",
             "Կենսաշրջանը ներառում է պոլիպի ու մեդուզայի փուլերը։"
+          ]
+        },
+        "tl": {
+          "title": "Moon jelly",
+          "summary": "Isang maaninag na kampanang inaanod ng tubig.",
+          "story": [
+            "Dahan-dahang pinapagalaw ng moon jelly ang maaninag nitong hugis-kampanang katawan sa tubig. Ang mga galamay nito ay kumukuha ng maliliit na biktimang dala ng agos, at ang mala-haleya nitong katawan ay halos tubig.",
+            "May ilang yugto ng buhay ang moon jelly, kabilang ang maliit na nakakabit na polyp at malayang lumalangoy na nasa hustong gulang. Ang mga supot na plastik ay maaaring kamukha ng dikya para sa mga hayop na kumakain nito, kaya ang pagpapanatiling walang basura ang dagat ay tumutulong sa buhay-dagat."
+          ],
+          "facts": [
+            "Isa itong invertebrate, hindi isda.",
+            "Kabilang sa siklo ng buhay nito ang mga yugto ng polyp at medusa."
+          ]
+        },
+        "sw": {
+          "title": "Jelifishi wa mwezi",
+          "summary": "Kengele inayopitisha mwanga inayopeperushwa na mawimbi.",
+          "story": [
+            "Jelifishi wa mwezi husukuma mwili wake wa umbo la kengele unaopitisha mwanga kwa upole majini. Mikono yake hukusanya mawindo madogo yanayobebwa na mkondo, na mwili wake mfano wa jeli una maji kwa kiasi kikubwa.",
+            "Jelifishi wa mwezi wana hatua kadhaa za maisha, zikiwemo polipu mdogo aliyeshikamana na uso na mtu mzima anayeogelea kwa uhuru. Mifuko ya plastiki inaweza kufanana na jelifishi kwa wanyama wanaowala, hivyo kutoacha taka baharini husaidia kulinda maisha ya baharini."
+          ],
+          "facts": [
+            "Ni mnyama asiye na uti wa mgongo, si samaki.",
+            "Mzunguko wake wa maisha una hatua za polipu na medusa."
           ]
         }
       }
@@ -5488,6 +5728,30 @@ window.CFAAnimalStories2 = {
             "Հասարակական մեղու է։",
             "Այցելում է բազմաթիվ տեսակի ծաղկող բույսերի։"
           ]
+        },
+        "tl": {
+          "title": "Buff-tailed bumblebee",
+          "summary": "Mabalahibong bisitang nagdudulot ng buhay sa mga bulaklak.",
+          "story": [
+            "Isang bilog at mabalahibong bumblebee ang dumadalaw sa sunud-sunod na bulaklak sa paghahanap ng nektar at pollen. Dumidikit ang pollen sa katawan nito at maaaring madala sa susunod na bulaklak.",
+            "Maaaring maging mahalagang tagapagpolinasyon ang mga bumblebee sa mga hardin at sakahan. Ang sari-saring katutubong bulaklak na namumukadkad sa iba't ibang panahon ay tumutulong na makahanap sila ng pagkain; huwag gambalain ang mga pugad at huwag magwisik ng nakapipinsalang kemikal sa mga bulaklak."
+          ],
+          "facts": [
+            "Isa itong bubuyog na namumuhay sa kolonya.",
+            "Dumadalaw ito sa maraming uri ng namumulaklak na halaman."
+          ]
+        },
+        "sw": {
+          "title": "Nyuki mkubwa buff-tailed",
+          "summary": "Mgeni mwenye manyoya anayeleta uhai kwa maua.",
+          "story": [
+            "Nyuki mkubwa wa mviringo mwenye manyoya hutembelea ua baada ya ua akitafuta nekta na chavua. Chavua hunata mwilini mwake na inaweza kubebwa hadi kwenye ua linalofuata.",
+            "Nyuki hawa wanaweza kuwa wachavushaji muhimu katika bustani na mashamba. Aina mbalimbali za maua ya asili yanayochanua katika misimu tofauti huwasaidia kupata chakula; epuka kusumbua viota au kunyunyizia maua kemikali hatari."
+          ],
+          "facts": [
+            "Ni nyuki anayeishi kwa makundi.",
+            "Hutembelea aina nyingi za mimea inayochanua maua."
+          ]
         }
       }
     },
@@ -5987,6 +6251,30 @@ window.CFAAnimalStories2 = {
             "Պատկանում է ագռավների ընտանիքին։",
             "Մուգ փետուրները կարող են ցույց տալ ծիածանագույն երանգներ։"
           ]
+        },
+        "tl": {
+          "title": "Eurasian magpie",
+          "summary": "Mausisang kapitbahay na itim at puti.",
+          "story": [
+            "Mula sa mataas na sanga, pinagmamasdan ng magpie ang hardin nang may mapagmasid na mga mata. Madaling makilala ang mahabang buntot at magkakaibang kulay ng balahibo, at maaaring kumislap sa asul at berde ang maiitim na balahibo.",
+            "Ang mga magpie ay mahusay umangkop na omnivore at kasapi ng pamilya ng uwak. Gumagawa sila ng masalimuot na pugad at gumagamit ng maraming tirahan. Pagmasdan ang kanilang gawain nang hindi ipinapalagay na mabuti o masama ang isang ibon: bawat isa ay may papel sa kalikasan."
+          ],
+          "facts": [
+            "Kasapi ito ng pamilya ng uwak.",
+            "Maaaring magpakita ng nagbabagong kislap ng kulay ang maiitim nitong balahibo."
+          ]
+        },
+        "sw": {
+          "title": "Magpie wa Eurasia",
+          "summary": "Jirani mdadisi mweusi na mweupe.",
+          "story": [
+            "Akiwa juu ya tawi, magpie huitazama bustani kwa macho makini. Mkia wake mrefu na manyoya yenye rangi zinazotofautiana hutambulika kwa urahisi, na manyoya meusi yanaweza kumetameta kwa rangi za buluu na kijani.",
+            "Magpie ni ndege wanaokula vyakula vya aina mbalimbali, huweza kuzoea mazingira na ni wa familia ya kunguru. Hutengeneza viota vyenye muundo changamano na kutumia makazi mengi. Tazama shughuli zao bila kudhani ndege ni mzuri au mbaya: kila mmoja ana nafasi yake katika asili."
+          ],
+          "facts": [
+            "Ni wa familia ya kunguru.",
+            "Manyoya yake meusi yanaweza kuonyesha rangi zinazometameta."
+          ]
         }
       }
     },
@@ -6485,6 +6773,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Ապրում է հարավային Աֆրիկայի ափին։",
             "Թևերը հարմարված են լողալուն։"
+          ]
+        },
+        "tl": {
+          "title": "African penguin",
+          "summary": "Penguin na naninirahan sa mas mainit na lupain.",
+          "story": [
+            "Hindi lahat ng penguin ay naninirahan sa yelo. Nakatira ang mga African penguin sa baybayin sa katimugang Aprika, kung saan sinusuportahan ng malamig na agos ng dagat ang kanilang pagkain. Ginagamit nila ang mga pakpak na parang palikpik upang lumangoy sa paghahabol ng isda.",
+            "Umaahon sila sa pampang upang magpahinga, magpalit ng balahibo at magparami. Ang pagprotekta sa mga lugar ng pugad at malulusog na populasyon ng isda, pagbabawas ng polusyon sa dagat at paggalang sa mga lugar ng ligaw na hayop ay tumutulong sa kanilang kinabukasan."
+          ],
+          "facts": [
+            "Naninirahan ito sa baybayin ng katimugang Aprika.",
+            "Ang mga pakpak nito ay angkop sa paglangoy."
+          ]
+        },
+        "sw": {
+          "title": "Pengwini wa Afrika",
+          "summary": "Pengwini anayeishi katika ardhi yenye joto zaidi.",
+          "story": [
+            "Si kila pengwini huishi juu ya barafu. Pengwini wa Afrika wanaishi kando ya pwani ya kusini mwa Afrika, ambako mikondo baridi ya bahari hutegemeza chakula chao cha baharini. Hutumia mabawa kama mapezi kuogelea kufuata samaki.",
+            "Hufika ufukweni kupumzika, kubadilisha manyoya na kuzaliana. Kulinda maeneo ya viota na idadi yenye afya ya samaki, kupunguza uchafuzi wa bahari na kuheshimu maeneo ya wanyamapori kunaweza kusaidia maisha yao ya baadaye."
+          ],
+          "facts": [
+            "Huishi kwenye pwani ya kusini mwa Afrika.",
+            "Mabawa yake yamebadilika kwa ajili ya kuogelea."
           ]
         }
       }
