@@ -114,6 +114,66 @@ window.CFAAnimalStories2 = {
             "Sus púas son pelos modificados.",
             "Está activo principalmente de noche."
           ]
+        },
+        "it": {
+          "title": "Riccio europeo",
+          "summary": "Un piccolo e silenzioso visitatore notturno dei giardini.",
+          "story": [
+            "Al crepuscolo un piccolo riccio esplora le foglie cadute alla ricerca di invertebrati. Se spaventato, può appallottolarsi esponendo gli aculei protettivi.",
+            "Un giardino con aree verdi collegate, mucchi di foglie e passaggi sicuri aiuta i ricci a spostarsi. Non disturbarli e, se ne trovi uno ferito, contatta un centro di recupero della fauna selvatica."
+          ],
+          "facts": [
+            "Gli aculei sono peli modificati.",
+            "È attivo soprattutto di notte."
+          ]
+        },
+        "fr": {
+          "title": "Hérisson d'Europe",
+          "summary": "Un petit visiteur silencieux des jardins la nuit.",
+          "story": [
+            "Au crépuscule, un petit hérisson explore les feuilles mortes à la recherche d'invertébrés. S'il prend peur, il peut se rouler en boule en exposant ses piquants protecteurs.",
+            "Un jardin aux espaces verts reliés, avec tas de feuilles et passages sûrs, facilite ses déplacements. Ne le dérange pas et, si tu en trouves un blessé, contacte un centre de secours de la faune sauvage."
+          ],
+          "facts": [
+            "Ses piquants sont des poils modifiés.",
+            "Il est surtout actif la nuit."
+          ]
+        },
+        "de": {
+          "title": "Braunbrustigel",
+          "summary": "Ein kleiner stiller nächtlicher Gartenbesucher.",
+          "story": [
+            "In der Dämmerung durchsucht ein kleiner Igel das Laub nach wirbellosen Tieren. Bei Angst kann er sich zu einer Kugel zusammenrollen und seine schützenden Stacheln aufrichten.",
+            "Ein Garten mit verbundenen Grünflächen, Laubhaufen und sicheren Durchgängen hilft Igeln beim Wandern. Störe sie nicht und wende dich bei einem verletzten Tier an eine Wildtierstation."
+          ],
+          "facts": [
+            "Seine Stacheln sind umgebildete Haare.",
+            "Er ist überwiegend nachtaktiv."
+          ]
+        },
+        "pt": {
+          "title": "Ouriço-cacheiro europeu",
+          "summary": "Um pequeno visitante silencioso dos jardins à noite.",
+          "story": [
+            "Ao anoitecer, um pequeno ouriço explora folhas caídas em busca de invertebrados. Quando se assusta, pode enrolar-se numa bola e expor os espinhos protetores.",
+            "Um jardim com espaços verdes ligados, montes de folhas e passagens seguras ajuda os ouriços a deslocarem-se. Não os perturbes e, se encontrares um ferido, contacta um centro de recuperação da fauna selvagem."
+          ],
+          "facts": [
+            "Os espinhos são pelos modificados.",
+            "É ativo principalmente à noite."
+          ]
+        },
+        "nl": {
+          "title": "Egel",
+          "summary": "Een kleine stille nachtelijke tuinbezoeker.",
+          "story": [
+            "In de schemering doorzoekt een kleine egel gevallen bladeren op zoek naar ongewervelde dieren. Bij schrik kan hij zich oprollen tot een bal met beschermende stekels naar buiten.",
+            "Een tuin met verbonden groenstroken, bladhoopjes en veilige doorgangen helpt egels rond te trekken. Stoor ze niet en neem bij een gewond dier contact op met een opvang voor wilde dieren."
+          ],
+          "facts": [
+            "De stekels zijn aangepaste haren.",
+            "Hij is vooral 's nachts actief."
+          ]
         }
       }
     },
@@ -228,6 +288,66 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Su conocida llamada recuerda a la risa humana.",
             "Las crías mayores pueden ayudar en la reproducción."
+          ]
+        },
+        "it": {
+          "title": "Kookaburra sghignazzante",
+          "summary": "L'uccello il cui richiamo somiglia a una risata.",
+          "story": [
+            "All'alba in un bosco australiano, un forte richiamo simile a una risata si diffonde fra gli alberi. È il kookaburra, un grande rappresentante della famiglia dei martin pescatori.",
+            "I kookaburra possono nidificare nelle cavità degli alberi e a volte i figli più grandi aiutano ad allevare la covata successiva. Conservare gli alberi maturi offre loro dimore e luoghi d'incontro."
+          ],
+          "facts": [
+            "Il famoso richiamo ricorda una risata umana.",
+            "I figli più grandi possono collaborare alla riproduzione."
+          ]
+        },
+        "fr": {
+          "title": "Martin-chasseur géant",
+          "summary": "L'oiseau dont le cri ressemble à un rire.",
+          "story": [
+            "À l'aube dans un bois australien, un cri puissant rappelant un rire résonne entre les arbres. Il appartient au kookaburra, un grand membre de la famille des martins-pêcheurs.",
+            "Les kookaburras peuvent nicher dans des cavités d'arbres et leurs jeunes plus âgés aident parfois à élever la nichée suivante. Préserver les arbres matures leur offre des demeures et des lieux de rencontre."
+          ],
+          "facts": [
+            "Son célèbre cri ressemble au rire humain.",
+            "Les jeunes plus âgés peuvent aider à la reproduction."
+          ]
+        },
+        "de": {
+          "title": "Lachender Hans",
+          "summary": "Der Vogel, dessen Ruf wie Lachen klingt.",
+          "story": [
+            "Im Morgengrauen eines australischen Waldes hallt zwischen den Bäumen ein lauter Ruf, der an Lachen erinnert. Er gehört zu einem Jägerliest, einem großen Vertreter der Eisvogelfamilie.",
+            "Jägerlieste können in Baumhöhlen brüten, und ältere Nachkommen helfen manchmal bei der Aufzucht der nächsten Brut. Alte Bäume bieten diesen bemerkenswerten Vögeln Wohn- und Treffplätze."
+          ],
+          "facts": [
+            "Sein bekannter Ruf erinnert an menschliches Lachen.",
+            "Ältere Nachkommen können bei der Brut helfen."
+          ]
+        },
+        "pt": {
+          "title": "Cucaburra-risonha",
+          "summary": "A ave cujo chamamento parece uma gargalhada.",
+          "story": [
+            "Ao amanhecer num bosque australiano, um chamamento forte parecido com uma gargalhada ouve-se entre as árvores. Pertence à cucaburra, uma grande representante da família dos guarda-rios.",
+            "As cucaburras podem nidificar em cavidades de árvores, e as crias mais velhas por vezes ajudam a criar a ninhada seguinte. Preservar árvores maduras oferece a estas aves casas e locais de encontro."
+          ],
+          "facts": [
+            "O seu chamamento famoso lembra o riso humano.",
+            "As crias mais velhas podem ajudar na reprodução."
+          ]
+        },
+        "nl": {
+          "title": "Lachvogel",
+          "summary": "De vogel wiens roep op lachen lijkt.",
+          "story": [
+            "Bij zonsopkomst in een Australisch bos klinkt tussen de bomen een luide roep die lijkt op gelach. Het is een kookaburra, een groot lid van de ijsvogelfamilie.",
+            "Kookaburra's kunnen in boomholten broeden en oudere jongen helpen soms bij het grootbrengen van het volgende broedsel. Het behouden van volwassen bomen geeft deze bijzondere vogels verblijfplaatsen en ontmoetingsplekken."
+          ],
+          "facts": [
+            "Zijn beroemde roep lijkt op menselijk gelach.",
+            "Oudere jongen kunnen helpen tijdens de voortplanting."
           ]
         }
       }
@@ -344,6 +464,66 @@ window.CFAAnimalStories2 = {
             "Los adultos tienen un distintivo pecho rojo anaranjado.",
             "Los jóvenes tienen plumaje marrón moteado."
           ]
+        },
+        "it": {
+          "title": "Pettirosso",
+          "summary": "Un piccolo cantante dal petto rosso-arancio.",
+          "story": [
+            "Un pettirosso si posa su un ramo e canta sopra il giardino. Esplora il suolo e la lettiera di foglie per cercare vermi e insetti; il petto vivace lo rende facile da riconoscere.",
+            "I giovani pettirossi non hanno ancora il petto rosso-arancio. Lascia siepi e angoli riparati indisturbati durante la stagione riproduttiva, affinché gli uccelli possano nidificare tranquilli."
+          ],
+          "facts": [
+            "Gli adulti hanno un caratteristico petto rosso-arancio.",
+            "I giovani hanno un piumaggio bruno maculato."
+          ]
+        },
+        "fr": {
+          "title": "Rougegorge familier",
+          "summary": "Un petit chanteur à la poitrine rouge orangé.",
+          "story": [
+            "Un rougegorge se pose sur une branche et chante au-dessus du jardin. Il cherche vers et insectes dans le sol et les feuilles, et sa poitrine vive permet de le reconnaître facilement.",
+            "Les jeunes rougegorges n'ont pas encore la poitrine rouge orangé. Laisse les haies et les coins abrités tranquilles pendant la reproduction afin que les oiseaux nichent sans être dérangés."
+          ],
+          "facts": [
+            "Les adultes ont une poitrine rouge orangé caractéristique.",
+            "Les jeunes ont un plumage brun tacheté."
+          ]
+        },
+        "de": {
+          "title": "Rotkehlchen",
+          "summary": "Ein kleiner Sänger mit orangeroter Brust.",
+          "story": [
+            "Ein Rotkehlchen sitzt auf einem Ast und singt über dem Garten. Es sucht im Boden und Laub nach Würmern und Insekten, und seine leuchtende Brust macht es leicht erkennbar.",
+            "Junge Rotkehlchen haben noch keine orangerote Brust. Lass Hecken und geschützte Ecken während der Brutzeit in Ruhe, damit die Vögel ungestört nisten können."
+          ],
+          "facts": [
+            "Erwachsene haben eine auffallende orangerote Brust.",
+            "Jungvögel besitzen braun geflecktes Gefieder."
+          ]
+        },
+        "pt": {
+          "title": "Pisco-de-peito-ruivo",
+          "summary": "Um pequeno cantor de peito vermelho-alaranjado.",
+          "story": [
+            "Um pisco pousa num ramo e canta sobre o jardim. Procura vermes e insetos no solo e nas folhas, e o peito vivo facilita o seu reconhecimento.",
+            "Os piscos jovens ainda não têm peito vermelho-alaranjado. Deixa as sebes e cantos abrigados em paz na época de reprodução para que as aves possam nidificar tranquilamente."
+          ],
+          "facts": [
+            "Os adultos têm um peito vermelho-alaranjado característico.",
+            "Os jovens têm plumagem castanha mosqueada."
+          ]
+        },
+        "nl": {
+          "title": "Roodborst",
+          "summary": "Een kleine zanger met een oranjerode borst.",
+          "story": [
+            "Een roodborst zit op een tak en zingt boven de tuin. Hij doorzoekt bodem en bladeren op zoek naar wormen en insecten; zijn opvallende borst maakt hem makkelijk herkenbaar.",
+            "Jonge roodborsten hebben nog geen oranjerode borst. Laat heggen en beschutte hoekjes tijdens het broedseizoen met rust, zodat vogels ongestoord kunnen nestelen."
+          ],
+          "facts": [
+            "Volwassen dieren hebben een kenmerkende oranjerode borst.",
+            "Jonge dieren hebben een gevlekt bruin verenkleed."
+          ]
         }
       }
     },
@@ -458,6 +638,66 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Los machos adultos suelen ser negros con pico amarillo anaranjado.",
             "Las hembras suelen ser marrones."
+          ]
+        },
+        "it": {
+          "title": "Merlo",
+          "summary": "Una familiare voce melodiosa della sera.",
+          "story": [
+            "Un merlo saltella tra le foglie cadute cercando insetti e lombrichi. All'avvicinarsi del crepuscolo, il maschio può cantare da un posatoio alto con frasi ricche e fluide.",
+            "I merli mangiano anche frutta e frequentano parchi, giardini e margini dei boschi. Siepi fitte e arbusti fruttiferi autoctoni offrono loro riparo e cibo."
+          ],
+          "facts": [
+            "I maschi adulti sono generalmente neri con becco giallo-arancio.",
+            "Le femmine sono di solito brune."
+          ]
+        },
+        "fr": {
+          "title": "Merle noir",
+          "summary": "Une voix mélodieuse et familière du soir.",
+          "story": [
+            "Un merle sautille parmi les feuilles mortes, cherchant insectes et vers. À l'approche du crépuscule, un mâle peut chanter depuis un perchoir élevé en produisant des phrases riches et fluides.",
+            "Les merles mangent aussi des fruits et fréquentent parcs, jardins et lisières. Les haies denses et les arbustes fruitiers locaux leur offrent refuge et nourriture."
+          ],
+          "facts": [
+            "Les mâles adultes sont généralement noirs avec un bec jaune orangé.",
+            "Les femelles sont généralement brunes."
+          ]
+        },
+        "de": {
+          "title": "Amsel",
+          "summary": "Eine vertraute melodische Stimme des Abends.",
+          "story": [
+            "Eine Amsel hüpft durch gefallenes Laub und sucht Insekten und Würmer. Wenn die Dämmerung naht, kann das Männchen von einer hohen Warte reichhaltige, fließende Gesangsphrasen hören lassen.",
+            "Amseln fressen auch Früchte und besuchen Parks, Gärten und Waldränder. Dichte Hecken und heimische fruchttragende Sträucher bieten Schutz und Nahrung."
+          ],
+          "facts": [
+            "Erwachsene Männchen sind meist schwarz mit gelb-orangefarbenem Schnabel.",
+            "Weibchen sind im Allgemeinen braun."
+          ]
+        },
+        "pt": {
+          "title": "Melro-preto",
+          "summary": "Uma familiar voz melodiosa do fim da tarde.",
+          "story": [
+            "Um melro salta entre folhas caídas, à procura de insetos e vermes. Ao aproximar-se o anoitecer, um macho pode cantar num lugar alto com frases ricas e melodiosas.",
+            "Os melros também comem frutos e visitam parques, jardins e orlas de bosques. Sebes densas e arbustos autóctones com frutos oferecem abrigo e alimento."
+          ],
+          "facts": [
+            "Os machos adultos são geralmente pretos com bico amarelo-alaranjado.",
+            "As fêmeas são geralmente castanhas."
+          ]
+        },
+        "nl": {
+          "title": "Merel",
+          "summary": "Een vertrouwde melodieuze avondstem.",
+          "story": [
+            "Een merel hipt door gevallen bladeren op zoek naar insecten en wormen. Tegen de schemering kan een mannetje vanaf een hoge zitplaats rijke, vloeiende zangfrasen laten horen.",
+            "Merels eten ook fruit en bezoeken parken, tuinen en bosranden. Dichte heggen en vruchtdragende inheemse struiken bieden voedsel en beschutting."
+          ],
+          "facts": [
+            "Volwassen mannetjes zijn meestal zwart met een geeloranje snavel.",
+            "Vrouwtjes zijn meestal bruin."
           ]
         }
       }
@@ -574,6 +814,66 @@ window.CFAAnimalStories2 = {
             "Los machos tienen garganta de color rubí iridiscente.",
             "Puede mantenerse suspendido y volar hacia atrás."
           ]
+        },
+        "it": {
+          "title": "Colibrì golarubino",
+          "summary": "Un uccellino le cui ali sembrano scomparire.",
+          "story": [
+            "Vicino a un fiore tubolare, un colibrì si ferma a mezz'aria e beve il nettare. Le ali rapidissime gli permettono di librarsi e perfino indietreggiare con notevole precisione.",
+            "Cattura anche piccoli insetti. Un giardino pieno di piante autoctone in fiore può offrirgli cibo durante il viaggio. Ammira questo insolito volatore senza disturbarlo."
+          ],
+          "facts": [
+            "I maschi hanno una gola color rubino iridescente.",
+            "Può librarsi in aria e volare all'indietro."
+          ]
+        },
+        "fr": {
+          "title": "Colibri à gorge rubis",
+          "summary": "Un oiseau minuscule dont les ailes semblent disparaître.",
+          "story": [
+            "Près d'une fleur tubulaire, un colibri s'immobilise en l'air et boit du nectar. Ses ailes rapides lui permettent de faire du vol stationnaire et même de reculer avec une précision remarquable.",
+            "Il capture aussi de petits insectes. Un jardin riche en plantes à fleurs locales peut lui fournir de la nourriture pendant son voyage. Admire cet oiseau extraordinaire sans le déranger."
+          ],
+          "facts": [
+            "Les mâles ont une gorge rubis irisée.",
+            "Il peut rester en vol stationnaire et voler à reculons."
+          ]
+        },
+        "de": {
+          "title": "Rubinkehlkolibri",
+          "summary": "Ein winziger Vogel, dessen Flügel fast verschwinden.",
+          "story": [
+            "Nahe einer röhrenförmigen Blüte hält ein Kolibri mitten in der Luft an und trinkt Nektar. Die schnellen Flügel erlauben ihm, zu schweben und sich sogar mit erstaunlicher Genauigkeit rückwärts zu bewegen.",
+            "Er fängt auch kleine Insekten. Ein Garten voller heimischer blühender Pflanzen kann ihm unterwegs Nahrung bieten. Bewundere diesen ungewöhnlichen Flieger, ohne ihn zu stören."
+          ],
+          "facts": [
+            "Männchen haben eine schillernde rubinrote Kehle.",
+            "Er kann schweben und rückwärts fliegen."
+          ]
+        },
+        "pt": {
+          "title": "Beija-flor-de-garganta-rubi",
+          "summary": "Uma ave minúscula cujas asas parecem desaparecer.",
+          "story": [
+            "Perto de uma flor tubular, um beija-flor para no ar e bebe néctar. As asas rápidas permitem-lhe pairar e até recuar com precisão extraordinária.",
+            "Também captura pequenos insetos. Um jardim de plantas nativas floridas pode fornecer alimento ao longo da viagem. Admira esta ave invulgar sem a perturbar."
+          ],
+          "facts": [
+            "Os machos têm garganta rubi iridescente.",
+            "Consegue pairar e voar para trás."
+          ]
+        },
+        "nl": {
+          "title": "Robijnkeelkolibrie",
+          "summary": "Een kleine vogel waarvan de vleugels lijken te verdwijnen.",
+          "story": [
+            "Bij een buisvormige bloem stopt een kolibrie midden in de lucht en drinkt nectar. Zijn snelle vleugels laten hem zweven en zelfs met opmerkelijke precisie achteruit bewegen.",
+            "Hij vangt ook kleine insecten. Een tuin vol bloeiende inheemse planten kan tijdens zijn reis voedsel bieden. Bewonder deze bijzondere vlieger zonder hem te storen."
+          ],
+          "facts": [
+            "Mannetjes hebben een iriserende robijnrode keel.",
+            "Hij kan zweven en achteruit vliegen."
+          ]
         }
       }
     },
@@ -688,6 +988,66 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Su hogar natural incluye el atolón de Aldabra.",
             "Es una de las especies de tortugas terrestres más grandes."
+          ]
+        },
+        "it": {
+          "title": "Testuggine gigante di Aldabra",
+          "summary": "Una gigante delle isole che vive con calma.",
+          "story": [
+            "Su un atollo dell'Oceano Indiano, una testuggine gigante avanza lentamente tra la vegetazione, nutrendosi di piante. L'enorme carapace e le zampe robuste la rendono una caratteristica abitante dell'isola.",
+            "Queste testuggini possono vivere molti decenni e modificare la vegetazione nutrendosi. Proteggere le isole dalla distruzione degli habitat e dagli animali introdotti dannosi aiuta a salvaguardare il loro futuro."
+          ],
+          "facts": [
+            "Il suo habitat naturale include l'atollo di Aldabra.",
+            "È una delle specie di testuggine terrestre più grandi."
+          ]
+        },
+        "fr": {
+          "title": "Tortue géante d'Aldabra",
+          "summary": "Une géante insulaire qui vit à son rythme.",
+          "story": [
+            "Sur un atoll de l'océan Indien, une tortue géante avance tranquillement dans la végétation en se nourrissant de plantes. Son énorme carapace et ses pattes solides en font une habitante insulaire distinctive.",
+            "Ces tortues peuvent vivre de nombreuses décennies et modifier la végétation en s'alimentant. Protéger les îles de la dégradation de l'habitat et des animaux introduits nuisibles aide à préserver leur avenir."
+          ],
+          "facts": [
+            "Son milieu naturel comprend l'atoll d'Aldabra.",
+            "C'est une des plus grandes espèces de tortues terrestres."
+          ]
+        },
+        "de": {
+          "title": "Aldabra-Riesenschildkröte",
+          "summary": "Ein Inselriese, der in seinem eigenen Tempo lebt.",
+          "story": [
+            "Auf einem Atoll im Indischen Ozean geht eine Riesenschildkröte gemächlich durch die Vegetation und frisst Pflanzen. Ihr riesiger Panzer und die kräftigen Beine machen sie zu einer unverwechselbaren Inselbewohnerin.",
+            "Diese Schildkröten können viele Jahrzehnte leben und beim Fressen die Vegetation verändern. Der Schutz der Inseln vor Lebensraumzerstörung und schädlichen eingeschleppten Tieren hilft, ihre Zukunft zu sichern."
+          ],
+          "facts": [
+            "Ihre natürliche Heimat umfasst das Aldabra-Atoll.",
+            "Sie ist eine der größten Landschildkrötenarten."
+          ]
+        },
+        "pt": {
+          "title": "Tartaruga-gigante-de-aldabra",
+          "summary": "Uma gigante insular que vive ao seu ritmo.",
+          "story": [
+            "Num atol do oceano Índico, uma tartaruga gigante caminha lentamente entre a vegetação, alimentando-se de plantas. A enorme carapaça e as pernas robustas tornam-na uma habitante característica da ilha.",
+            "Estas tartarugas podem viver muitas décadas e modificar a vegetação enquanto se alimentam. Proteger as ilhas da degradação de habitats e de animais introduzidos nocivos ajuda a salvaguardar o seu futuro."
+          ],
+          "facts": [
+            "O seu habitat natural inclui o atol de Aldabra.",
+            "É uma das maiores espécies de tartarugas terrestres."
+          ]
+        },
+        "nl": {
+          "title": "Aldabra-reuzenschildpad",
+          "summary": "Een eilandreus die in eigen tempo leeft.",
+          "story": [
+            "Op een atol in de Indische Oceaan loopt een reuzenschildpad rustig door de vegetatie en eet planten. Zijn enorme schild en stevige poten maken hem een kenmerkende eilandbewoner.",
+            "Deze schildpadden kunnen vele tientallen jaren oud worden en veranderen de vegetatie terwijl ze eten. Eilanden beschermen tegen habitatverlies en schadelijke geïntroduceerde dieren helpt hun toekomst veilig te stellen."
+          ],
+          "facts": [
+            "Zijn natuurlijke thuis omvat het Aldabra-atol.",
+            "Het is een van de grootste landschildpaddensoorten."
           ]
         }
       }
@@ -804,6 +1164,66 @@ window.CFAAnimalStories2 = {
             "Es un reptil arborícola.",
             "Su dieta es principalmente vegetal."
           ]
+        },
+        "it": {
+          "title": "Iguana verde",
+          "summary": "Una lucertola erbivora che si riposa al sole.",
+          "story": [
+            "Un'iguana verde riposa su un ramo sopra l'acqua e si scalda al sole. I forti artigli la aiutano a muoversi sugli alberi e la lunga coda favorisce l'equilibrio.",
+            "Mangia soprattutto foglie e altri materiali vegetali ed è un'abile nuotatrice. Non liberare mai all'aperto un'iguana domestica indesiderata: potrebbe soffrire o danneggiare la fauna locale."
+          ],
+          "facts": [
+            "È un rettile arboricolo.",
+            "La dieta è prevalentemente vegetale."
+          ]
+        },
+        "fr": {
+          "title": "Iguane vert",
+          "summary": "Un lézard herbivore qui se repose au soleil.",
+          "story": [
+            "Un iguane vert se repose sur une branche au-dessus de l'eau, se réchauffant au soleil. Ses griffes solides l'aident à se déplacer dans les arbres et sa longue queue à garder l'équilibre.",
+            "Il mange surtout des feuilles et d'autres végétaux et nage bien. Ne relâche jamais dehors un iguane domestique indésirable : il pourrait souffrir ou nuire à la faune locale."
+          ],
+          "facts": [
+            "C'est un reptile arboricole.",
+            "Son régime est principalement végétal."
+          ]
+        },
+        "de": {
+          "title": "Grüner Leguan",
+          "summary": "Eine pflanzenfressende Echse, die sich in der Sonne ausruht.",
+          "story": [
+            "Ein Grüner Leguan ruht auf einem Ast über dem Wasser und wärmt sich in der Sonne. Kräftige Krallen helfen ihm, sich in Bäumen zu bewegen, und sein langer Schwanz unterstützt das Gleichgewicht.",
+            "Er frisst vorwiegend Blätter und anderes Pflanzenmaterial und kann gut schwimmen. Setze einen unerwünschten Heimtierleguan niemals draußen aus: Er könnte leiden oder der heimischen Tierwelt schaden."
+          ],
+          "facts": [
+            "Er ist ein baumbewohnendes Reptil.",
+            "Seine Ernährung ist überwiegend pflanzlich."
+          ]
+        },
+        "pt": {
+          "title": "Iguana-verde",
+          "summary": "Um lagarto de dieta vegetal que descansa ao sol.",
+          "story": [
+            "Uma iguana-verde repousa num ramo por cima da água, aquecendo-se ao sol. As garras fortes ajudam-na a mover-se nas árvores e a cauda longa favorece o equilíbrio.",
+            "Come sobretudo folhas e outros materiais vegetais e é uma boa nadadora. Nunca libertes uma iguana doméstica indesejada na natureza: pode sofrer ou prejudicar a fauna local."
+          ],
+          "facts": [
+            "É um réptil arborícola.",
+            "A alimentação é principalmente vegetal."
+          ]
+        },
+        "nl": {
+          "title": "Groene leguaan",
+          "summary": "Een planteneter die in de zon rust.",
+          "story": [
+            "Een groene leguaan rust op een tak boven het water en warmt zich in de zon. Zijn sterke klauwen helpen hem door bomen te bewegen en zijn lange staart helpt bij het evenwicht.",
+            "Hij eet vooral bladeren en ander plantaardig materiaal en is een goede zwemmer. Laat een ongewenste huisdierleguaan nooit buiten los: hij kan lijden of plaatselijke wilde dieren schaden."
+          ],
+          "facts": [
+            "Het is een boombewonend reptiel.",
+            "Het dieet is hoofdzakelijk plantaardig."
+          ]
         }
       }
     },
@@ -918,6 +1338,66 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Los peces payaso viven con determinadas anémonas anfitrionas.",
             "Su relación es un ejemplo de mutualismo."
+          ]
+        },
+        "it": {
+          "title": "Pesce pagliaccio ocellaris",
+          "summary": "Un piccolo pesce con un'insolita amicizia di barriera.",
+          "story": [
+            "Tra i tentacoli ondeggianti di un anemone di mare, un pesce pagliaccio bianco e arancione trova rifugio. Il muco protettivo gli consente di vivere vicino all'ospite senza essere punto come molti altri pesci.",
+            "Il pesce e l'anemone possono beneficiare del loro rapporto, un esempio di mutualismo. Le barriere sane offrono una casa a entrambi: proteggi l'oceano dai rifiuti e non danneggiare i coralli."
+          ],
+          "facts": [
+            "Vive con determinate specie di anemoni ospiti.",
+            "Il loro rapporto è un esempio di mutualismo."
+          ]
+        },
+        "fr": {
+          "title": "Poisson-clown ocellaris",
+          "summary": "Un petit poisson avec une étonnante amitié récifale.",
+          "story": [
+            "Parmi les tentacules ondulants d'une anémone de mer, un poisson-clown orange et blanc trouve refuge. Son mucus protecteur lui permet de vivre près de son hôte sans être piqué comme beaucoup d'autres poissons.",
+            "Le poisson et l'anémone peuvent bénéficier de cette relation, exemple de mutualisme. Les récifs en bonne santé offrent un foyer aux deux ; protège l'océan des déchets et ne dégrade pas les récifs."
+          ],
+          "facts": [
+            "Les poissons-clowns vivent avec certaines anémones hôtes.",
+            "Cette relation est un exemple de mutualisme."
+          ]
+        },
+        "de": {
+          "title": "Falscher Clownfisch",
+          "summary": "Ein kleiner Fisch mit einer ungewöhnlichen Rifffreundschaft.",
+          "story": [
+            "Zwischen den wehenden Tentakeln einer Seeanemone findet ein orange-weißer Clownfisch Schutz. Sein schützender Schleim hilft ihm, neben seinem Wirt zu leben, ohne wie viele andere Fische genesselt zu werden.",
+            "Fisch und Anemone können von ihrer Beziehung profitieren, ein Beispiel für Mutualismus. Gesunde Riffe bieten beiden ein Zuhause; halte Abfälle vom Ozean fern und beschädige keine Riffe."
+          ],
+          "facts": [
+            "Clownfische leben mit bestimmten Wirtsanemonen.",
+            "Die Beziehung ist ein Beispiel für Mutualismus."
+          ]
+        },
+        "pt": {
+          "title": "Peixe-palhaço comum",
+          "summary": "Um pequeno peixe com uma amizade invulgar no recife.",
+          "story": [
+            "Entre os tentáculos ondulantes de uma anémona-do-mar, um peixe-palhaço laranja e branco encontra abrigo. O muco protetor permite-lhe viver junto do hospedeiro sem sofrer as picadas que afetariam muitos outros peixes.",
+            "O peixe e a anémona podem beneficiar da relação, um exemplo de mutualismo. Os recifes saudáveis dão casa aos dois: protege o oceano do lixo e não danifiques os recifes."
+          ],
+          "facts": [
+            "Vive com determinadas anémonas hospedeiras.",
+            "A sua relação é um exemplo de mutualismo."
+          ]
+        },
+        "nl": {
+          "title": "Driebandanemoonvis",
+          "summary": "Een klein visje met een bijzondere rifvriendschap.",
+          "story": [
+            "Tussen de zwaaiende tentakels van een zeeanemoon vindt een oranje-witte clownvis beschutting. Beschermend slijm helpt de vis bij zijn gastheer te leven zonder te worden gestoken zoals veel andere vissen.",
+            "Vis en anemoon kunnen profiteren van hun relatie, een voorbeeld van mutualisme. Gezonde koraalriffen bieden beiden een thuis: bescherm de oceaan tegen afval en beschadig geen riffen."
+          ],
+          "facts": [
+            "Clownvissen leven bij bepaalde gastheeranemonen.",
+            "Hun relatie is een voorbeeld van mutualisme."
           ]
         }
       }
@@ -1034,6 +1514,66 @@ window.CFAAnimalStories2 = {
             "Pertenece a la familia de los peces cirujano.",
             "Vive en hábitats marinos tropicales de arrecife."
           ]
+        },
+        "it": {
+          "title": "Pesce chirurgo blu",
+          "summary": "Un tocco di azzurro tra le barriere tropicali.",
+          "story": [
+            "Nelle barriere tropicali indo-pacifiche, un pesce blu brillante con macchie scure e coda gialla si muove nella corrente. Il pesce chirurgo blu si nutre di alghe e altro piccolo cibo.",
+            "Le barriere coralline offrono a molti pesci i rifugi di cui hanno bisogno. Ammirali in riprese subacquee rispettose o in un acquario gestito responsabilmente; non toccare né prelevare la fauna della barriera."
+          ],
+          "facts": [
+            "Appartiene alla famiglia dei pesci chirurgo.",
+            "Vive in habitat marini tropicali di barriera."
+          ]
+        },
+        "fr": {
+          "title": "Chirurgien bleu",
+          "summary": "Une touche de bleu dans les récifs tropicaux.",
+          "story": [
+            "Dans les récifs tropicaux indo-pacifiques, un poisson bleu vif aux marques sombres et à la queue jaune se déplace dans le courant. Le chirurgien bleu mange des algues et d'autres petites nourritures.",
+            "Les récifs fournissent les cachettes dont de nombreux poissons ont besoin. Admire-les dans des vidéos sous-marines respectueuses ou dans un aquarium géré de façon responsable ; ne touche et ne prélève jamais la faune du récif."
+          ],
+          "facts": [
+            "Il appartient à la famille des poissons-chirurgiens.",
+            "Il vit dans les habitats récifaux tropicaux marins."
+          ]
+        },
+        "de": {
+          "title": "Paletten-Doktorfisch",
+          "summary": "Ein blauer Farbklecks in tropischen Riffen.",
+          "story": [
+            "In tropischen Riffen des Indopazifiks bewegt sich ein leuchtend blauer Fisch mit dunklen Zeichnungen und gelbem Schwanz durch die Strömung. Der Paletten-Doktorfisch frisst Algen und andere kleine Nahrung.",
+            "Korallenriffe bieten die Verstecke, die viele Fische brauchen. Bewundere sie in respektvollen Unterwasseraufnahmen oder verantwortungsvoll geführten Aquarien; berühre oder entnimm keine wilden Riffbewohner."
+          ],
+          "facts": [
+            "Er gehört zur Familie der Doktorfische.",
+            "Er lebt in tropischen Meeresriffen."
+          ]
+        },
+        "pt": {
+          "title": "Peixe-cirurgião-azul",
+          "summary": "Um toque de azul entre recifes tropicais.",
+          "story": [
+            "Nos recifes tropicais indo-pacíficos, um peixe azul vivo com marcas escuras e cauda amarela move-se através da corrente. O peixe-cirurgião-azul alimenta-se de algas e de outros pequenos alimentos.",
+            "Os recifes oferecem os esconderijos de que muitos peixes precisam. Admira-os em filmagens submarinas respeitosas ou num aquário gerido de forma responsável; nunca toques nem retires animais selvagens do recife."
+          ],
+          "facts": [
+            "Pertence à família dos peixes-cirurgião.",
+            "Vive em habitats marinhos tropicais de recife."
+          ]
+        },
+        "nl": {
+          "title": "Paletdoktersvis",
+          "summary": "Een vleugje blauw tussen tropische riffen.",
+          "story": [
+            "In tropische Indo-Pacifische riffen beweegt een helderblauwe vis met donkere markeringen en gele staart door de stroming. De paletdoktersvis eet algen en ander klein voedsel.",
+            "Koraalriffen bieden de schuilplaatsen die veel vissen nodig hebben. Bewonder ze via respectvolle onderwaterbeelden of een verantwoord beheerd aquarium; raak wilde rifdieren nooit aan en neem ze niet mee."
+          ],
+          "facts": [
+            "Hij hoort bij de doktersvissenfamilie.",
+            "Hij leeft in tropische mariene rifhabitats."
+          ]
         }
       }
     },
@@ -1148,6 +1688,66 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Es un invertebrado, no un pez.",
             "Su ciclo de vida incluye pólipo y medusa."
+          ]
+        },
+        "it": {
+          "title": "Medusa luna",
+          "summary": "Una campana traslucida alla deriva con le maree.",
+          "story": [
+            "Una medusa luna pulsa dolcemente la campana trasparente nell'acqua. I suoi tentacoli raccolgono piccole prede portate dalla corrente e il corpo gelatinoso è composto soprattutto d'acqua.",
+            "Le meduse luna hanno diversi stadi vitali, fra cui un piccolo polipo fissato e una forma adulta liberamente natante. I sacchetti di plastica possono sembrare meduse agli animali che se ne nutrono; tenere i rifiuti fuori dal mare protegge la vita marina."
+          ],
+          "facts": [
+            "È un invertebrato, non un pesce.",
+            "Il ciclo vitale include polipo e medusa."
+          ]
+        },
+        "fr": {
+          "title": "Méduse lune",
+          "summary": "Une cloche translucide au gré des marées.",
+          "story": [
+            "Une méduse lune pulse doucement sa cloche transparente dans l'eau. Ses tentacules recueillent de petites proies apportées par le courant et son corps gélatineux est principalement composé d'eau.",
+            "Les méduses lunes passent par plusieurs stades, dont un petit polype fixé et une forme adulte nageuse. Les sacs plastiques peuvent ressembler à des méduses pour les animaux qui les mangent ; garder la mer propre protège la vie marine."
+          ],
+          "facts": [
+            "C'est un invertébré, pas un poisson.",
+            "Son cycle comprend les stades de polype et de méduse."
+          ]
+        },
+        "de": {
+          "title": "Ohrenqualle",
+          "summary": "Eine durchscheinende Glocke, die mit der Strömung treibt.",
+          "story": [
+            "Eine Ohrenqualle pulsiert sanft mit ihrer durchsichtigen Glocke im Wasser. Ihre Tentakel sammeln kleine, von der Strömung herangetragene Beute; der gallertartige Körper besteht überwiegend aus Wasser.",
+            "Ohrenquallen haben mehrere Lebensstadien, darunter einen kleinen festsitzenden Polypen und eine frei schwimmende erwachsene Form. Plastiktüten können für Tiere, die Quallen fressen, wie Quallen aussehen; saubere Meere schützen das Meeresleben."
+          ],
+          "facts": [
+            "Sie ist ein wirbelloses Tier, kein Fisch.",
+            "Ihr Lebenszyklus umfasst Polypen- und Medusenstadium."
+          ]
+        },
+        "pt": {
+          "title": "Medusa-da-lua",
+          "summary": "Um sino translúcido à deriva com as marés.",
+          "story": [
+            "Uma medusa pulsa suavemente o seu sino transparente na água. Os tentáculos recolhem pequenas presas transportadas pela corrente e o corpo gelatinoso é composto sobretudo por água.",
+            "As medusas-da-lua passam por várias fases de vida, incluindo um pequeno pólipo fixo e uma forma adulta livre-nadadora. Sacos de plástico podem parecer medusas aos animais que delas se alimentam, por isso manter o mar livre de lixo protege a vida marinha."
+          ],
+          "facts": [
+            "É um invertebrado, não um peixe.",
+            "O ciclo de vida inclui as fases de pólipo e medusa."
+          ]
+        },
+        "nl": {
+          "title": "Oorkwal",
+          "summary": "Een doorschijnende klok die met het water meedrijft.",
+          "story": [
+            "Een oorkwal pulseert zachtjes met zijn transparante klok door het water. De tentakels verzamelen kleine prooien uit de stroming en het geleiachtige lichaam bestaat hoofdzakelijk uit water.",
+            "Oorkwallen hebben verschillende levensstadia, waaronder een kleine vastzittende poliep en een vrijzwemmende volwassen vorm. Plastic zakken kunnen op kwallen lijken voor dieren die ze eten, dus afval uit de zee houden beschermt het zeeleven."
+          ],
+          "facts": [
+            "Het is een ongewerveld dier, geen vis.",
+            "De levenscyclus omvat een poliep- en medusastadium."
           ]
         }
       }
@@ -1264,6 +1864,66 @@ window.CFAAnimalStories2 = {
             "Es una abeja social.",
             "Visita numerosos tipos de plantas con flores."
           ]
+        },
+        "it": {
+          "title": "Bombo terrestre",
+          "summary": "Un visitatore peloso che porta vita ai fiori.",
+          "story": [
+            "Un bombo rotondo e peloso visita un fiore dopo l'altro in cerca di nettare e polline. Il polline aderisce al suo corpo e può essere portato al fiore successivo.",
+            "Questi bombi sono importanti impollinatori di giardini e campi. Diverse fioriture autoctone durante le stagioni aiutano a trovare il cibo; non disturbare i nidi e non spruzzare sostanze chimiche dannose sui fiori."
+          ],
+          "facts": [
+            "È un'ape sociale.",
+            "Visita molte specie di piante da fiore."
+          ]
+        },
+        "fr": {
+          "title": "Bourdon terrestre",
+          "summary": "Un visiteur velu qui donne vie aux fleurs.",
+          "story": [
+            "Un bourdon rond et velu visite une fleur après l'autre à la recherche de nectar et de pollen. Le pollen se fixe à son corps et peut être transporté jusqu'à la fleur suivante.",
+            "Ces bourdons sont d'importants pollinisateurs dans jardins et champs. Des fleurs locales variées qui fleurissent à différentes saisons les aident à trouver de la nourriture ; ne dérange pas les nids et ne pulvérise pas de produits nocifs sur les fleurs."
+          ],
+          "facts": [
+            "C'est une abeille sociale.",
+            "Il visite de nombreuses sortes de plantes à fleurs."
+          ]
+        },
+        "de": {
+          "title": "Dunkle Erdhummel",
+          "summary": "Eine pelzige Besucherin, die Blumen Leben schenkt.",
+          "story": [
+            "Eine runde, pelzige Hummel besucht eine Blüte nach der anderen auf der Suche nach Nektar und Pollen. Pollen haftet an ihrem Körper und kann zur nächsten Blüte gelangen.",
+            "Diese Hummeln sind wichtige Bestäuber in Gärten und auf Feldern. Verschiedene heimische Blumen, die über die Jahreszeiten blühen, helfen ihnen bei der Nahrungssuche; störe keine Nester und besprühe Blumen nicht mit schädlichen Chemikalien."
+          ],
+          "facts": [
+            "Sie ist eine soziale Biene.",
+            "Sie besucht viele Arten von Blütenpflanzen."
+          ]
+        },
+        "pt": {
+          "title": "Abelhão-terrestre",
+          "summary": "Um visitante peludo que dá vida às flores.",
+          "story": [
+            "Um abelhão redondo e peludo visita uma flor após outra em busca de néctar e pólen. O pólen adere ao corpo e pode ser transportado para a próxima flor.",
+            "Estes abelhões são importantes polinizadores de jardins e campos. Flores nativas variadas que floresçam em diferentes estações ajudam-nos a encontrar alimento; não perturbes os ninhos nem pulverizes flores com produtos nocivos."
+          ],
+          "facts": [
+            "É uma abelha social.",
+            "Visita muitos tipos de plantas com flor."
+          ]
+        },
+        "nl": {
+          "title": "Aardhommel",
+          "summary": "Een pluizige bezoeker die bloemen leven brengt.",
+          "story": [
+            "Een ronde, behaarde hommel bezoekt bloem na bloem op zoek naar nectar en stuifmeel. Stuifmeel kleeft aan zijn lijf en kan naar de volgende bloem worden meegenomen.",
+            "Deze hommels zijn belangrijke bestuivers in tuinen en landbouwgebieden. Verschillende inheemse bloemen die verspreid over de seizoenen bloeien helpen voedsel te vinden; verstoor nesten niet en besproei bloemen niet met schadelijke chemicaliën."
+          ],
+          "facts": [
+            "Het is een sociale bij.",
+            "Hij bezoekt veel soorten bloemplanten."
+          ]
         }
       }
     },
@@ -1379,6 +2039,66 @@ window.CFAAnimalStories2 = {
             "Pertenece a la familia de los córvidos.",
             "Sus plumas oscuras pueden mostrar colores iridiscentes."
           ]
+        },
+        "it": {
+          "title": "Gazza",
+          "summary": "Una curiosa vicina in bianco e nero.",
+          "story": [
+            "Su un ramo alto, una gazza osserva attentamente il giardino. La lunga coda e il piumaggio contrastante sono riconoscibili, mentre le penne scure possono brillare di blu e verde.",
+            "Le gazze sono onnivore adattabili della famiglia dei corvidi. Costruiscono nidi complessi e utilizzano molti habitat. Osservale senza considerare un uccello buono o cattivo: ognuno ha un ruolo nella natura."
+          ],
+          "facts": [
+            "Appartiene alla famiglia dei corvidi.",
+            "Le penne scure possono avere riflessi iridescenti."
+          ]
+        },
+        "fr": {
+          "title": "Pie bavarde",
+          "summary": "Une curieuse voisine noire et blanche.",
+          "story": [
+            "Sur une branche haute, une pie observe attentivement le jardin. Sa longue queue et son plumage contrasté sont reconnaissables ; les plumes sombres peuvent scintiller de bleu et de vert.",
+            "Les pies sont des omnivores adaptables de la famille des corvidés. Elles construisent des nids complexes et utilisent de nombreux habitats. Observe-les sans juger un oiseau bon ou mauvais : chacun a un rôle dans la nature."
+          ],
+          "facts": [
+            "Elle appartient à la famille des corvidés.",
+            "Ses plumes sombres peuvent avoir des reflets irisés."
+          ]
+        },
+        "de": {
+          "title": "Elster",
+          "summary": "Eine neugierige schwarz-weiße Nachbarin.",
+          "story": [
+            "Auf einem hohen Ast beobachtet eine Elster aufmerksam den Garten. Ihr langer Schwanz und das kontrastreiche Gefieder sind leicht erkennbar, und dunkle Federn können blau und grün schillern.",
+            "Elstern sind anpassungsfähige Allesfresser aus der Familie der Rabenvögel. Sie bauen komplexe Nester und nutzen viele Lebensräume. Beobachte sie, ohne Vögel als gut oder schlecht einzuteilen: Jeder hat eine Rolle in der Natur."
+          ],
+          "facts": [
+            "Sie gehört zu den Rabenvögeln.",
+            "Ihre dunklen Federn können schillern."
+          ]
+        },
+        "pt": {
+          "title": "Pega-rabuda",
+          "summary": "Uma vizinha curiosa a preto e branco.",
+          "story": [
+            "Num ramo alto, uma pega observa o jardim com atenção. A cauda longa e a plumagem contrastante são reconhecíveis, e as penas escuras podem brilhar em azul e verde.",
+            "As pegas são omnívoras adaptáveis da família dos corvídeos. Constroem ninhos complexos e utilizam muitos habitats. Observa-as sem classificar as aves como boas ou más: cada uma tem um papel na natureza."
+          ],
+          "facts": [
+            "Pertence à família dos corvídeos.",
+            "As penas escuras podem ter cores iridescentes."
+          ]
+        },
+        "nl": {
+          "title": "Ekster",
+          "summary": "Een nieuwsgierige zwart-witte buur.",
+          "story": [
+            "Op een hoge tak kijkt een ekster alert naar de tuin. De lange staart en het contrasterende verenkleed zijn herkenbaar; donkere veren kunnen blauw en groen glanzen.",
+            "Eksters zijn aanpasbare alleseters uit de kraaienfamilie. Ze maken complexe nesten en gebruiken veel leefgebieden. Bekijk hun gedrag zonder vogels als goed of slecht te bestempelen: elk dier heeft een rol in de natuur."
+          ],
+          "facts": [
+            "Hij behoort tot de kraaienfamilie.",
+            "Zijn donkere veren kunnen iriserende kleuren tonen."
+          ]
         }
       }
     },
@@ -1493,6 +2213,66 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Vive en la costa meridional de África.",
             "Sus alas están adaptadas para nadar."
+          ]
+        },
+        "it": {
+          "title": "Pinguino africano",
+          "summary": "Un pinguino che vive in una regione più calda.",
+          "story": [
+            "Non tutti i pinguini vivono sul ghiaccio. I pinguini africani vivono lungo le coste dell'Africa meridionale, dove le correnti oceaniche fredde sostengono il loro cibo marino. Usano le ali come pinne per inseguire i pesci.",
+            "Tornano a terra per riposare, fare la muta e riprodursi. Proteggere i luoghi di nidificazione e popolazioni ittiche sane, ridurre l'inquinamento marino e rispettare le aree protette aiuta il loro futuro."
+          ],
+          "facts": [
+            "Vive lungo la costa meridionale dell'Africa.",
+            "Le ali sono adattate al nuoto."
+          ]
+        },
+        "fr": {
+          "title": "Manchot du Cap",
+          "summary": "Un manchot qui vit dans une région plus chaude.",
+          "story": [
+            "Tous les manchots ne vivent pas sur la glace. Les manchots du Cap vivent le long des côtes australes de l'Afrique, où les courants océaniques froids soutiennent leurs ressources marines. Ils utilisent leurs ailes comme des nageoires pour poursuivre les poissons.",
+            "Ils reviennent à terre pour se reposer, muer et se reproduire. Protéger les lieux de nidification et les populations saines de poissons, réduire la pollution marine et respecter les zones protégées leur offre de meilleures perspectives d'avenir."
+          ],
+          "facts": [
+            "Il vit le long des côtes australes d'Afrique.",
+            "Ses ailes sont adaptées à la nage."
+          ]
+        },
+        "de": {
+          "title": "Brillenpinguin",
+          "summary": "Ein Pinguin, dessen Heimat in einem wärmeren Land liegt.",
+          "story": [
+            "Nicht jeder Pinguin lebt auf Eis. Brillenpinguine leben an der Küste des südlichen Afrikas, wo kalte Meeresströmungen ihre Nahrungsgrundlage unterstützen. Sie nutzen ihre Flügel als Flossen, um Fischen hinterherzuschwimmen.",
+            "Sie kommen an Land, um sich auszuruhen, zu mausern und zu brüten. Brutplätze und gesunde Fischbestände zu schützen, Meeresverschmutzung zu verringern und Schutzgebiete zu respektieren hilft ihrer Zukunft."
+          ],
+          "facts": [
+            "Er lebt an der Küste des südlichen Afrikas.",
+            "Seine Flügel sind ans Schwimmen angepasst."
+          ]
+        },
+        "pt": {
+          "title": "Pinguim-africano",
+          "summary": "Um pinguim que vive numa região mais quente.",
+          "story": [
+            "Nem todos os pinguins vivem no gelo. Os pinguins-africanos vivem ao longo da costa meridional de África, onde correntes oceânicas frias sustentam o seu alimento marinho. Utilizam as asas como barbatanas para perseguir peixes.",
+            "Vêm a terra para descansar, mudar a plumagem e reproduzir-se. Proteger os locais de nidificação e populações saudáveis de peixes, reduzir a poluição do oceano e respeitar áreas de conservação ajuda o seu futuro."
+          ],
+          "facts": [
+            "Vive ao longo da costa meridional de África.",
+            "As asas estão adaptadas à natação."
+          ]
+        },
+        "nl": {
+          "title": "Zwartvoetpinguïn",
+          "summary": "Een pinguïn die thuis is in een warmer gebied.",
+          "story": [
+            "Niet elke pinguïn leeft op ijs. Zwartvoetpinguïns leven langs de zuidelijke Afrikaanse kust, waar koude oceaanstromingen hun voedsel ondersteunen. Ze gebruiken hun vleugels als vinnen om achter vissen aan te zwemmen.",
+            "Ze komen aan land om te rusten, ruien en broeden. Broedplaatsen en gezonde visbestanden beschermen, oceaanvervuiling verminderen en natuurgebieden respecteren helpt hun toekomst."
+          ],
+          "facts": [
+            "Hij leeft langs de zuidelijke Afrikaanse kust.",
+            "De vleugels zijn aangepast aan zwemmen."
           ]
         }
       }
