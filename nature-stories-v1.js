@@ -152,6 +152,18 @@ window.CFANatureStories = {
             "Uma cabeça de girassol contém muitas flores individuais.",
             "O movimento diário do girassol jovem chama-se heliotropismo."
           ]
+        },
+        "nl": {
+          "title": "Het kleine zonnetje van de zonnebloem",
+          "summary": "Eén bloemhoofd is een wijk van kleine bloemen.",
+          "story": [
+            "Bekijk een zonnebloem op een zomerochtend. De gouden rand lijkt één enkele bloem, maar in het donkere midden zitten honderden kleine bloemen dicht tegen elkaar. Bijen komen voor stuifmeel en nectar, en later ontdekken vogels de zaden.",
+            "Jonge zonnebloemen kunnen met het daglicht meedraaien; veel rijpe bloemhoofden blijven naar het oosten gericht. Probeer er enkele dagen op hetzelfde tijdstip één vanuit het raam te bekijken. Kies bij het kweken stuifmeelproducerende rassen en laat waar passend enkele zaadhoofden voor wilde dieren staan."
+          ],
+          "facts": [
+            "Een bloemhoofd bevat veel afzonderlijke bloemen.",
+            "De dagelijkse beweging van een jonge zonnebloem heet heliotropisme."
+          ]
         }
       }
     },
@@ -295,6 +307,18 @@ window.CFANatureStories = {
             "Os fetos são plantas vasculares.",
             "Reproduzem-se por esporos e não por sementes."
           ]
+        },
+        "nl": {
+          "title": "De varen die zich ontvouwt",
+          "summary": "Een bosplant met een opmerkelijke manier van groeien.",
+          "story": [
+            "Op een vochtige bosbodem lijkt een opgerold groen varenblad op een kleine spiraal. Terwijl het groeit, ontvouwt het zich tot een breed blad. Anders dan bloemplanten hebben varens geen bloemen of zaden nodig voor de voortplanting. Aan de onderkant van veel rijpe bladeren zie je groepjes sporenproducerende structuren.",
+            "Varens hebben weefsels waarmee ze water en voedingsstoffen vervoeren. Sommige groeien op bomen zonder rechtstreeks voedsel van hun gastheer te nemen. Een foto toont het ingewikkelde bladpatroon; laat wilde planten staan en bekijk ze zonder ze te plukken."
+          ],
+          "facts": [
+            "Varens zijn vaatplanten.",
+            "Ze planten zich voort met sporen in plaats van zaden."
+          ]
         }
       }
     },
@@ -437,6 +461,18 @@ window.CFANatureStories = {
           "facts": [
             "Os musgos produzem esporos em vez de sementes.",
             "Podem reter água e estabilizar o solo."
+          ]
+        },
+        "nl": {
+          "title": "Een miniatuurbos van mos",
+          "summary": "Kleine groene planten bouwen hun eigen wereld.",
+          "story": [
+            "Na regen lijkt een met mos bedekte steen op een groen fluwelen deken. Kijk dichterbij: het bestaat uit talloze kleine planten. Mossen nemen vocht op via hun oppervlak; anders dan de meeste bloemplanten hebben ze geen gespecialiseerde vaatweefsels die water over lange afstanden vervoeren.",
+            "Een moslaag kan regenwater vasthouden, de bodem beschermen en vochtige schuilplaatsen creëren voor kleine dieren. Het uiterlijk verandert wanneer het nat of droog wordt. Bestudeer mos met een vergrootglas of uitvergrote foto en laat het hele tapijt intact voor zijn bewoners."
+          ],
+          "facts": [
+            "Mossen maken sporen in plaats van zaden.",
+            "Ze kunnen water vasthouden en bodem stabiliseren."
           ]
         }
       }
@@ -587,6 +623,18 @@ window.CFANatureStories = {
             "Vento, água e animais podem dispersar sementes.",
             "As condições de germinação variam entre espécies."
           ]
+        },
+        "nl": {
+          "title": "Zaden op reis",
+          "summary": "Hoe planten zonder voeten reizen.",
+          "story": [
+            "Een plant kan niet over een weide lopen, maar zijn nakomelingen groeien soms ver weg. Wind kan zachte haren of vleugels van zaden meenemen. Vogels kunnen zaden verspreiden nadat ze vruchten hebben gegeten, en water kan sommige zaden stroomafwaarts voeren. Andere vallen gewoon naast de moederplant.",
+            "Wanneer een zaad een geschikte plek bereikt, kunnen water en de juiste temperatuur veel soorten uit hun rust halen. Vaak verschijnt de eerste wortel vóór de scheut. Bekijk het ontkiemen in een vochtig bakje met bekende, veilige zaden van een tuinleverancier. Laat geen onbekende soorten los in wilde leefgebieden."
+          ],
+          "facts": [
+            "Wind, water en dieren kunnen zaden verspreiden.",
+            "De ontkiemingsvoorwaarden verschillen per soort."
+          ]
         }
       }
     },
@@ -736,6 +784,18 @@ window.CFANatureStories = {
             "O kelp é uma alga castanha, não uma planta terrestre.",
             "Um órgão de fixação ancora a alga numa superfície dura."
           ]
+        },
+        "nl": {
+          "title": "Een bos onder de golven",
+          "summary": "Kelpwouden zijn levendige onderwaterbuurten.",
+          "story": [
+            "Stel je een bos voor dat de lucht nooit rechtstreeks ziet. Hoge bruine algen deinen in de oceaan en reiken naar het licht. Kelp is geen boom of bloemplant; het hechtorgaan grijpt zich vast aan een rots terwijl lange bladen zich door het water uitstrekken. Vissen, krabben en zeeotters gebruiken dit leefgebied om te schuilen, eten of rusten.",
+            "Kelpwouden gedijen in koel kustwater. Warm water, vervuiling en veranderingen in aantallen zee-egels kunnen ze bedreigen. Ontdek thuis de NOAA-films en let op de verschillende vormen van onderwaterbewoners. Schoon kustwater beschermen helpt hun wereld te beschermen."
+          ],
+          "facts": [
+            "Kelp is een bruinwier, geen landplant.",
+            "Een hechtorgaan verankert het aan een hard oppervlak."
+          ]
         }
       }
     },
@@ -884,6 +944,18 @@ window.CFANatureStories = {
           "facts": [
             "Os corais são animais, não plantas.",
             "O branqueamento indica stress, não necessariamente morte."
+          ]
+        },
+        "nl": {
+          "title": "De levende stad van koraal",
+          "summary": "Kleine dieren bouwen opmerkelijke rifhabitats.",
+          "story": [
+            "Een koraalrif lijkt op een tuin van steen, maar een groot deel ervan is door levende dieren gebouwd. Kleine koraalpoliepen maken harde calciumcarbonaatskeletten. Bij veel rifbouwende soorten leveren microscopische algen in het koraal energie uit zonlicht terwijl het koraal hun beschutting biedt.",
+            "Wanneer water te warm wordt, kunnen koralen onder stress hun algen verliezen en verbleken. Als omstandigheden verbeteren, herstellen sommige. Riffen bieden onderdak aan vissen en andere dieren en kunnen golven bij de kust verzwakken. We helpen door afval uit het water te houden, levend koraal niet aan te raken en beschermde gebieden te respecteren."
+          ],
+          "facts": [
+            "Koralen zijn dieren, geen planten.",
+            "Koraalverbleking is een teken van stress, niet noodzakelijk van sterfte."
           ]
         }
       }
@@ -1039,6 +1111,18 @@ window.CFANatureStories = {
             "As zonas húmidas podem reter águas de cheias e filtrar o escoamento.",
             "Muitos animais dependem delas para alimento ou abrigo."
           ]
+        },
+        "nl": {
+          "title": "Waar water het land ontmoet",
+          "summary": "Wetlands zijn de levende sponzen van de natuur.",
+          "story": [
+            "Een moeras kan rustig lijken, maar de rietkragen verbergen een hele dierengemeenschap. Een wetland blijft nat genoeg om bepaalde planten en bodems te laten ontwikkelen. Sommige nemen overstromingswater op, vertragen erosie en vangen sediment; andere bieden jonge vissen bescherming of trekvogels een plek om te eten.",
+            "Niet elk wetland ziet er hetzelfde uit of staat permanent onder water. Droogleggen of verharden kan waardevolle leefgebieden verwijderen. Zoek vanaf een vlonder of in een video verschillende vegetatie en waterdieren. Blijf op de gemarkeerde paden om hun woongebied veilig te houden."
+          ],
+          "facts": [
+            "Wetlands kunnen overstromingswater vasthouden en afstromend water filteren.",
+            "Veel dieren zijn er voor voedsel of beschutting van afhankelijk."
+          ]
         }
       }
     },
@@ -1192,6 +1276,18 @@ window.CFANatureStories = {
             "Evaporação, condensação e precipitação fazem parte do ciclo da água.",
             "A água subterrânea é armazenada e move-se abaixo da superfície da Terra."
           ]
+        },
+        "nl": {
+          "title": "Het lange avontuur van een regendruppel",
+          "summary": "Water beweegt voortdurend over en door de aarde.",
+          "story": [
+            "Stel je een regendruppel voor die op een blad valt. Hij kan in de bodem zakken en door wortels worden opgenomen, in een rivier druppelen of verdampen. Waterdamp koelt af en condenseert in druppeltjes in wolken. Later kan het water als regen of sneeuw naar de grond terugkeren.",
+            "Een deel reist lange tijd ondergronds voordat het in bronnen verschijnt of rivieren bereikt. Mensen halen water uit de natuur voor huishoudens en landbouw, waardoor de beweging en soms de kwaliteit veranderen. Thuis helpt het om lekken te repareren en geen schadelijke vloeistoffen door de afvoer te gieten. Elke rivier begint met water uit een andere plek."
+          ],
+          "facts": [
+            "Verdamping, condensatie en neerslag behoren tot de waterkringloop.",
+            "Grondwater is water dat onder het aardoppervlak wordt opgeslagen en beweegt."
+          ]
         }
       }
     },
@@ -1334,6 +1430,18 @@ window.CFANatureStories = {
           "facts": [
             "O composto resulta da decomposição biológica.",
             "Os microrganismos precisam de ar e humidade adequada."
+          ]
+        },
+        "nl": {
+          "title": "Van keukenresten tot tuingrond",
+          "summary": "Compost verandert de schil van gisteren in de tuin van morgen.",
+          "story": [
+            "Een bananenschil lijkt afval, maar voor micro-organismen is het een maaltijd. In goed opgebouwde compost worden etensresten en droge bladeren afgebroken met behulp van vocht en lucht. Na verloop van tijd ontstaat donkere, kruimelige compost die de bodem kan verbeteren en water helpen vasthouden.",
+            "Begin klein: verzamel groenteresten en combineer ze met droge bladeren of versnipperd gewoon karton in een geschikte bak. Vermijd vlees, zuivel, vet, uitwerpselen van huisdieren en plastic in gewone tuincompost. Heb je geen tuin, zoek een plaatselijke inzameling. Elke schil uit het restafval is een klein experiment in duurzamer leven."
+          ],
+          "facts": [
+            "Compost ontstaat door biologische afbraak.",
+            "Micro-organismen hebben lucht en voldoende vocht nodig."
           ]
         }
       }
@@ -1484,6 +1592,18 @@ window.CFANatureStories = {
             "O lixo marinho pode deslocar-se através de cursos de água.",
             "Prevenir resíduos é muitas vezes mais fácil do que retirá-los do oceano."
           ]
+        },
+        "nl": {
+          "title": "Een schone rivier begint thuis",
+          "summary": "Dagelijkse keuzes kunnen de zee helpen beschermen.",
+          "story": [
+            "Stel je een papieren verpakking voor die van de stoep in een beek waait. Het water voert haar naar rivieren en mogelijk de zee. Menselijk afval in zeeën en waterwegen heet zwerfvuil in het water; verloren vistuig en stukken plastic kunnen dieren verstrikken of worden ingeslikt.",
+            "Voorkom eerst afval: neem een herbruikbare fles en tas mee, hergebruik wat mogelijk is en sorteer volgens lokale regels. Een gezamenlijke schoonmaak helpt, maar pak zelf nooit naalden, chemicaliën of scherpe voorwerpen op. Als je de oever niet kunt bereiken, helpt betrouwbare informatie delen of thuis een lokale opruimactie organiseren ook."
+          ],
+          "facts": [
+            "Zwerfvuil in het water kan door waterwegen reizen.",
+            "Afval voorkomen is vaak gemakkelijker dan het uit zee verwijderen."
+          ]
         }
       }
     },
@@ -1633,6 +1753,18 @@ window.CFANatureStories = {
             "Os jardins de chuva recolhem e filtram o escoamento.",
             "A seleção das plantas e a drenagem dependem das condições locais."
           ]
+        },
+        "nl": {
+          "title": "Een bloementuin die regen opvangt",
+          "summary": "Regentuinen beschermen beken en maken straten mooier.",
+          "story": [
+            "Na een storm stroomt water snel van daken en verharde straten. Een regentuin is een ondiepe beplante plek waar een deel zich kan verzamelen, vertragen en door de bodem filteren in plaats van rechtstreeks naar de afvoer te stromen. Bloemen en grassen maken hem aantrekkelijk voor insecten en mensen.",
+            "Een goed ontworpen regentuin gebruikt planten die passen bij de plaatselijke bodem, weersomstandigheden en waterhuishouding. Een veilige locatie en goede afwatering zijn nodig, niet alleen een gat in de grond. Bekijk lokale voorbeelden en vraag een gekwalificeerde tuingroep of gemeente naar geschikte plekken. Een kleine tuin kan deel uitmaken van een veel groter schoonwaternetwerk."
+          ],
+          "facts": [
+            "Regentuinen verzamelen en filteren afstromend water.",
+            "Plantenkeuze en afwatering hangen af van plaatselijke omstandigheden."
+          ]
         }
       }
     },
@@ -1781,6 +1913,18 @@ window.CFANatureStories = {
           "facts": [
             "Sombra e transpiração podem reduzir o calor local.",
             "As árvores urbanas proporcionam habitat e ajudam a gerir a chuva."
+          ]
+        },
+        "nl": {
+          "title": "Bomen: onze stille stadsburen",
+          "summary": "Een groene straat kan koeler en uitnodigender zijn.",
+          "story": [
+            "Op een hete middag biedt de schaduw van een boom een andere wereld dan de zonnige stoep. Bladeren beschaduwen oppervlakken en geven waterdamp af, wat de omgeving kan verkoelen. Wortels en bodem kunnen een deel van de regen opnemen. Takken bieden vogels beschutting en bloemen of zaden voeden wilde dieren.",
+            "Stadsbomen hebben ruimte, geschikte soorten, water tijdens het aanslaan en zorgvuldige verzorging nodig. Een gezonde straatboom is meer dan decoratie: hij maakt routes comfortabeler voor voetgangers, rolstoelgebruikers en mensen die op vervoer wachten. Steun plaatselijke plantprojecten die schaduw bieden aan buurten die die nodig hebben, met deskundige planning en zorg voor bestaande bomen."
+          ],
+          "facts": [
+            "Schaduw en transpiratie kunnen plaatselijke hitte verminderen.",
+            "Stadsbomen bieden leefruimte en helpen regenwater te beheren."
           ]
         }
       }

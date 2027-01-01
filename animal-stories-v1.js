@@ -154,6 +154,18 @@ window.CFAAnimalStories = {
             "A cauda comprida ajuda no equilíbrio.",
             "Vive em montanhas rochosas da Ásia Central."
           ]
+        },
+        "nl": {
+          "title": "Sneeuwpanter",
+          "summary": "Een stille reiziger tussen de bergen.",
+          "story": [
+            "Stel je een besneeuwde helling voor waar een grijze, gevlekte kat bijna tussen de stenen verdwijnt. De sneeuwpanter gebruikt zijn uitzonderlijk lange staart als evenwichtshulp op steile bergpaden.",
+            "Zijn dikke vacht beschermt hem tegen de kou van de hoge bergen van Centraal-Azië. Het beschermen van aaneengesloten berggebieden helpt deze schuwe katten en andere wilde dieren te gedijen."
+          ],
+          "facts": [
+            "De lange staart helpt bij het bewaren van het evenwicht.",
+            "Hij leeft in rotsachtige bergen in Centraal-Azië."
+          ]
         }
       },
       "classification": {
@@ -316,6 +328,18 @@ window.CFAAnimalStories = {
             "O pelo das patas protege do frio.",
             "A cauda longa ajuda-o a equilibrar-se nas árvores."
           ]
+        },
+        "nl": {
+          "title": "Rode panda",
+          "summary": "Een kleine acrobaat in het bamboebos.",
+          "story": [
+            "Hoog in een koel bos beweegt een rode panda zich met verrassend veel vertrouwen over de takken. Zijn dikke roodbruine vacht en pluizige staart helpen wanneer de berglucht koud wordt.",
+            "Bamboe is een belangrijk deel van zijn voedsel. Een aaneengesloten bos met bomen en bamboe biedt dit schuwe dier beschutting, voedsel en ruimte om rond te trekken. Bewonder het in de natuur of door respectvolle observatie, nooit als huisdier."
+          ],
+          "facts": [
+            "De behaarde poten isoleren tegen de kou.",
+            "De lange staart helpt bij het balanceren in bomen."
+          ]
         }
       },
       "classification": {
@@ -474,6 +498,18 @@ window.CFAAnimalStories = {
             "As patas são cobertas de pelo no inverno.",
             "Muitos indivíduos mudam a cor do pelo consoante a estação."
           ]
+        },
+        "nl": {
+          "title": "Poolvos",
+          "summary": "Een kleine vos gekleed voor de noordelijke winter.",
+          "story": [
+            "Op de boomloze toendra kan een kleine vos over de sneeuw lopen met behaarde poten. Veel poolvossen krijgen een lichte wintervacht die in de zomer grijs of bruin wordt.",
+            "Families kunnen schuilen in holen die al vele generaties worden gebruikt. Veranderingen in het Noordpoolgebied beïnvloeden het voedsel en de leefgebieden waarvan deze aanpasbare dieren afhankelijk zijn. Door op afstand te kijken laat je hun verblijfplaatsen met rust."
+          ],
+          "facts": [
+            "In de winter zijn de poten behaard.",
+            "Veel dieren veranderen afhankelijk van het seizoen van vachtkleur."
+          ]
         }
       },
       "classification": {
@@ -631,6 +667,18 @@ window.CFAAnimalStories = {
           "facts": [
             "É o maior pinguim vivo.",
             "Os membros da família reconhecem-se pelos chamamentos individuais."
+          ]
+        },
+        "nl": {
+          "title": "Keizerspinguïn",
+          "summary": "Samen, zelfs in de Antarctische kou.",
+          "story": [
+            "Op het Antarctische ijs kruipen keizerspinguïns dicht bij elkaar om warmte vast te houden. Een vader houdt het ei boven het ijs warm op zijn voeten, onder een huidplooi, terwijl de moeder terugkeert naar zee om voedsel te zoeken.",
+            "Later herkennen de ouders elkaar en hun kuiken tussen duizenden vogels aan hun roep. Stabiel zee-ijs is cruciaal voor hun voortplanting, waardoor klimaatverandering een belangrijke zorg is."
+          ],
+          "facts": [
+            "Het is de grootste levende pinguïn.",
+            "Familieleden herkennen elkaar aan hun individuele roep."
           ]
         }
       },
@@ -794,6 +842,18 @@ window.CFAAnimalStories = {
             "O disco facial ajuda a captar sons.",
             "A estrutura das penas reduz o ruído do voo."
           ]
+        },
+        "nl": {
+          "title": "Kerkuil",
+          "summary": "Een bezoeker met stille vleugels in de schemering.",
+          "story": [
+            "Bij het vallen van de avond verschijnt een bleke uil boven een weide. Zijn hartvormige gezichtssluier leidt geluid naar de oren en zijn zachte slagpennen maken de vlucht opvallend stil.",
+            "Zelfs bij weinig licht vindt de kerkuil voedsel met zijn opmerkelijke gehoor. Weiden en veilige nestplaatsen helpen hem te overleven. Door nesten niet onnodig te verstoren, geven we deze nachtelijke buren ruimte om te leven."
+          ],
+          "facts": [
+            "De gezichtssluier helpt geluid op te vangen.",
+            "De structuur van de veren dempt het vluchtgeluid."
+          ]
         }
       },
       "classification": {
@@ -951,6 +1011,18 @@ window.CFAAnimalStories = {
           "facts": [
             "É o maior animal conhecido.",
             "Alimenta-se principalmente de krill."
+          ]
+        },
+        "nl": {
+          "title": "Blauwe vinvis",
+          "summary": "Een reus die kleine oceaandieren eet.",
+          "story": [
+            "Door de open oceaan trekt het grootste bekende dier uit de geschiedenis van de aarde. Ondanks zijn indrukwekkende afmetingen eet de blauwe vinvis vooral krill, dat hij met zijn baleinen uit zeewater filtert.",
+            "Blauwe vinvissen reizen enorme afstanden en communiceren met lage geluiden. Hun oceaan is vol verbindingen tussen kleine en grote dieren. Schone zeeën en veiligere scheepvaart helpen dit bijzondere zoogdier te beschermen."
+          ],
+          "facts": [
+            "Het is het grootste bekende dier.",
+            "Zijn voornaamste voedsel is krill."
           ]
         }
       },
@@ -1114,6 +1186,18 @@ window.CFAAnimalStories = {
             "As operárias podem comunicar a localização do alimento dançando.",
             "Muitos tipos de insetos polinizam plantas."
           ]
+        },
+        "nl": {
+          "title": "Honingbij",
+          "summary": "Een kleine danseres met een bloemenkaart.",
+          "story": [
+            "Wanneer een werkster een veelbelovende plek met bloemen ontdekt, kan ze naar de kolonie terugkeren en een dans uitvoeren. De richting en duur van haar bewegingen helpen andere werksters het voedsel te vinden.",
+            "Bijen vervoeren stuifmeel tussen bloemen. Honingbijen zijn niet de enige bestuivers: wilde bijen, vlinders en andere insecten zijn ook belangrijk. Het planten van geschikte bloemen en het beperken van schadelijke pesticiden helpt ze allemaal."
+          ],
+          "facts": [
+            "Werksters kunnen voedsellocaties door een dans doorgeven.",
+            "Veel soorten insecten bestuiven planten."
+          ]
         }
       },
       "classification": {
@@ -1276,6 +1360,18 @@ window.CFAAnimalStories = {
             "Mantém brânquias externas na idade adulta.",
             "É um anfíbio, não um peixe."
           ]
+        },
+        "nl": {
+          "title": "Axolotl",
+          "summary": "Een glimlachend ogende salamander uit Mexicaanse wateren.",
+          "story": [
+            "Stel je een rustig kanaal voor met een salamander waarvan de veerachtige kieuwen aan weerszijden van de kop uitsteken. Anders dan veel salamanders behoudt de axolotl meestal zijn juveniele waterkenmerken tot in de volwassenheid.",
+            "Zijn oorspronkelijke zoetwaterleefgebied rond Mexico-Stad is sterk afgenomen. Het herstellen van kanalen en verbeteren van waterkwaliteit is cruciaal voor wilde axolotls; aquariumdieren kunnen een gezonde wilde populatie niet vervangen."
+          ],
+          "facts": [
+            "Hij behoudt uitwendige kieuwen als volwassene.",
+            "Het is een amfibie, geen vis."
+          ]
         }
       },
       "classification": {
@@ -1433,6 +1529,18 @@ window.CFAAnimalStories = {
           "facts": [
             "É o maior roedor vivo.",
             "Vive normalmente em grupos perto da água."
+          ]
+        },
+        "nl": {
+          "title": "Capibara",
+          "summary": "Een sociale zwemmer uit Zuid-Amerikaanse wetlands.",
+          "story": [
+            "Naast een Zuid-Amerikaanse rivier grazen capibara's in een groep voordat ze het water in glijden. Hun ogen, oren en neusgaten liggen hoog op de kop, zodat een groot deel van het lichaam onder water kan blijven.",
+            "Deze grote knaagdieren zijn afhankelijk van water in de buurt en geschikte graasgebieden. Hoewel ze rustig lijken, zijn het wilde dieren met complexe sociale en leefgebiedbehoeften. Door wetlands te beschermen, beschermen we hun families en talloze andere soorten."
+          ],
+          "facts": [
+            "Het is het grootste levende knaagdier.",
+            "Het leeft doorgaans in groepen nabij water."
           ]
         }
       },
@@ -1592,6 +1700,18 @@ window.CFAAnimalStories = {
             "As patas traseiras têm membranas natatórias.",
             "Os seus diques podem criar zonas húmidas."
           ]
+        },
+        "nl": {
+          "title": "Europese bever",
+          "summary": "Een ingenieur die de rivier helpt vormen.",
+          "story": [
+            "Wanneer de avond valt draagt een bever takken naar het water. Door dammen te bouwen waar de omstandigheden geschikt zijn, kunnen bevers beken vertragen en vochtige gebieden creëren die veel levende wezens beschutting bieden.",
+            "Nieuwe vijvers kunnen kikkers, insecten en vogels aantrekken. Beveractiviteit kan ook nabijgelegen grond beïnvloeden, zodat mensen soms doordachte manieren van samenleven nodig hebben. Beken beschermen en ruimte geven aan natuurlijke processen kan hele ecosystemen ten goede komen."
+          ],
+          "facts": [
+            "Bevers hebben zwemvliezen aan hun achterpoten.",
+            "Hun dammen kunnen wetlands creëren."
+          ]
         }
       },
       "classification": {
@@ -1749,6 +1869,18 @@ window.CFAAnimalStories = {
           "facts": [
             "É um marsupial, não um urso.",
             "Alimenta-se principalmente de folhas de eucalipto."
+          ]
+        },
+        "nl": {
+          "title": "Koala",
+          "summary": "Een slaperig ogende bewoner van eucalyptusbossen.",
+          "story": [
+            "In een Australische eucalyptusboom grijpt een koala een tak met sterke ledematen en rust. Het is een buideldier met een gespecialiseerd dieet van eucalyptusbladeren.",
+            "Omdat geschikte bomen en bladeren essentieel zijn, maken verlies en versnippering van bos het leven van koala's moeilijk. Bescherming van leefgebieden en het opnieuw verbinden van bosdelen helpen deze boombewoners veilig voedsel te vinden en zich te verplaatsen."
+          ],
+          "facts": [
+            "Het is een buideldier, geen beer.",
+            "Het dieet bestaat voornamelijk uit eucalyptusbladeren."
           ]
         }
       },
@@ -1920,6 +2052,18 @@ window.CFAAnimalStories = {
             "Os quokkas são herbívoros.",
             "A cria desenvolve-se na bolsa da mãe."
           ]
+        },
+        "nl": {
+          "title": "Quokka",
+          "summary": "Een kleine Australische wallaby met een vriendelijk gezicht.",
+          "story": [
+            "Op de eilanden en het vasteland van Zuidwest-Australië eet een kleine wallaby bladeren en grassen. Zijn bek lijkt te glimlachen, maar dat komt door de vorm van het gezicht en betekent niet dat hij aangeraakt wil worden.",
+            "Quokka's zijn wilde buideldieren die veilige natuurlijke leefgebieden nodig hebben. Als je er een tegenkomt, kijk rustig, geef hem je eigen eten niet en laat hem zelf kiezen waar hij heen gaat."
+          ],
+          "facts": [
+            "Quokka's zijn planteneters.",
+            "Het jong ontwikkelt zich in de buidel van de moeder."
+          ]
         }
       }
     },
@@ -2082,6 +2226,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Tem três garras em cada pata dianteira.",
             "Passa grande parte da vida nas árvores."
+          ]
+        },
+        "nl": {
+          "title": "Bruinkeelluiaard",
+          "summary": "Een vredige reiziger door de boomtoppen.",
+          "story": [
+            "Tussen de bladeren van een tropisch Amerikaans bos beweegt een luiaard langzaam langs een tak. Dankzij gebogen klauwen kan hij stevig blijven hangen, zelfs tijdens de rust.",
+            "Het leven in de boomkronen past bij een dier dat energie bespaart en bladeren eet. Het verbinden van bosgebieden helpt luiaards door de bomen reizen zonder gevaarlijke open grond over te steken."
+          ],
+          "facts": [
+            "Aan elke voorpoot heeft hij drie klauwen.",
+            "Hij brengt een groot deel van zijn leven in bomen door."
           ]
         }
       }
@@ -2246,6 +2402,18 @@ window.CFAAnimalStories = {
             "É a espécie de raposa mais pequena.",
             "As orelhas ajudam a ouvir e a arrefecer o corpo."
           ]
+        },
+        "nl": {
+          "title": "Fennek",
+          "summary": "Een kleine woestijnvos met opmerkelijke oren.",
+          "story": [
+            "Wanneer de woestijn na zonsondergang afkoelt, verlaat een fennek zijn hol. Zijn enorme oren helpen hem kleine dieren te horen en overtollige warmte af te geven; het haar beschermt de poten tegen heet zand.",
+            "Zijn leefwijze past uitstekend bij de dorre landschappen van Noord-Afrika. Woestijnen zijn geen lege plaatsen maar levende ecosystemen die bescherming verdienen. Fenneks horen in geschikte wilde leefgebieden, niet in gewone huizen."
+          ],
+          "facts": [
+            "Het is de kleinste vossensoort.",
+            "Zijn oren helpen bij horen en afkoelen."
+          ]
         }
       }
     },
@@ -2408,6 +2576,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Alimenta-se principalmente de vegetação aquática.",
             "Comunica através de sons e movimentos do corpo."
+          ]
+        },
+        "nl": {
+          "title": "Knobbelzwaan",
+          "summary": "Een sierlijke bezoeker van rustige wateren.",
+          "story": [
+            "Een witte zwaan glijdt over een vijver en steekt vervolgens zijn lange hals onder water om planten te zoeken. Ondanks de Engelse naam mute swan kan hij sissen en andere geluiden maken.",
+            "Een paar kan tussen riet een nest bouwen en de jongen verdedigen. Houd respectvolle afstand, verstoor nestplaatsen niet en neem afval mee naar huis. Schoon water is goed voor zwanen en alle levende wezens om hen heen."
+          ],
+          "facts": [
+            "Hij eet voornamelijk waterplanten.",
+            "Hij communiceert met geluiden en lichaamsbewegingen."
           ]
         }
       }
@@ -2572,6 +2752,18 @@ window.CFAAnimalStories = {
             "O macho tem uma plumagem nupcial especialmente colorida.",
             "Nidifica frequentemente em cavidades das árvores."
           ]
+        },
+        "nl": {
+          "title": "Mandarijneend",
+          "summary": "Een watervogel in feestelijke kleuren van de natuur.",
+          "story": [
+            "Op rustige, door bomen omringde vijvers toont het mannetje van de mandarijneend levendig oranje en crèmekleurig verenkleed, terwijl het vrouwtje met zachtere kleuren opgaat in haar omgeving.",
+            "Deze eenden nestelen vaak in boomholten; gezonde bomen bij zoet water zijn daarom bijzonder waardevol. Bekijk de vogels zonder ze op te jagen en laat vijvers en bomen hun thuis blijven."
+          ],
+          "facts": [
+            "Het mannetje heeft een bijzonder kleurrijk prachtkleed.",
+            "Hij nestelt vaak in een boomholte."
+          ]
         }
       }
     },
@@ -2734,6 +2926,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Tem um barrete azul característico.",
             "Utiliza muitas vezes cavidades de árvores ou caixas-ninho."
+          ]
+        },
+        "nl": {
+          "title": "Pimpelmees",
+          "summary": "Een kleine blauw-gele zanger in de tuin.",
+          "story": [
+            "Aan de rand van een boom zoekt een kleine vogel met een blauwe kap en gele borst voedsel. Hij beweegt handig over dunne takjes en kan in het voorjaar mos verzamelen voor een nest in een verborgen holte.",
+            "Pimpelmezen komen in tuinen en bossen. Inheemse planten, nestholten en schoon water helpen vogels te vinden wat ze nodig hebben. Luister rustig en geniet van de vele stemmen van een gezonde tuin."
+          ],
+          "facts": [
+            "Hij heeft een karakteristieke blauwe kap.",
+            "Hij gebruikt vaak boomholten of nestkasten."
           ]
         }
       }
