@@ -1,0 +1,925 @@
+/* Light of the Sun — Charity for Animals nature library. Original educational stories; image credit and source links per record. */
+window.CFANatureStories = {
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "nature-sunflower",
+      "scientific": "Helianthus annuus",
+      "category": "Plants",
+      "icon": "🌻",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sunflowers_public_domain_helianthus_annuus_IMG_5605.jpg/960px-Sunflowers_public_domain_helianthus_annuus_IMG_5605.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunflowers_public_domain_helianthus_annuus_IMG_5605.jpg",
+        "author": "S.G.S.",
+        "credit": "S.G.S. • CC0 • Wikimedia Commons",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sources": [
+        {
+          "label": "University of Illinois Extension: sunflowers",
+          "url": "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2022-08-12-sunflowers-symbolize-summer-elevate-garden-displays-and"
+        },
+        {
+          "label": "University of California Agriculture and Natural Resources",
+          "url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/sunflowers-perfect-way-brighten-your-day"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Sunflower solar tracking",
+          "url": "https://plantsinmotion.bio.indiana.edu/movies-categories/tropisms/sunflower-solar-tracking.html",
+          "source": "Indiana University"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "The sunflower's little sun",
+          "summary": "One bloom is a neighborhood of tiny flowers.",
+          "story": [
+            "Look closely at a sunflower on a summer morning. Its golden rim seems like a single flower, but in the dark center hundreds of small flowers are packed together. Bees visit them for pollen and nectar, and later birds discover the seeds.",
+            "Young sunflowers can turn with the daylight; many mature heads settle facing east. Try watching one from a window at the same hour for several days. If you grow sunflowers, choose a pollen-producing variety and leave some seed heads for wildlife where appropriate."
+          ],
+          "facts": [
+            "A sunflower head contains many individual florets.",
+            "A young sunflower's daily movement is called heliotropism."
+          ]
+        },
+        "uk": {
+          "title": "Маленьке сонце соняшника",
+          "summary": "Одна квіткова голівка — ціле містечко маленьких квіток.",
+          "story": [
+            "Придивімося до соняшника літнього ранку. Його золотистий край ніби одна велика квітка, але в темній середині тісно зібрані сотні дрібних квіточок. Бджоли прилітають по пилок і нектар, а пізніше насіння знаходять птахи.",
+            "Молоді соняшники можуть повертатися за сонцем, а багато зрілих голівок залишаються повернутими на схід. Спробуй кілька днів спостерігати за рослиною з вікна в один і той самий час. Якщо вирощуєш соняшники, обирай сорти з пилком і за можливості залишай частину насіння для диких тварин."
+          ],
+          "facts": [
+            "Кошик соняшника складається з багатьох окремих квіток.",
+            "Рух молодого соняшника за сонцем називають геліотропізмом."
+          ]
+        },
+        "ru": {
+          "title": "Маленькое солнце подсолнечника",
+          "summary": "Одно соцветие — целый городок маленьких цветков.",
+          "story": [
+            "Присмотримся к подсолнечнику летним утром. Его золотистый край кажется одним большим цветком, но в тёмной середине тесно собраны сотни маленьких цветков. Пчёлы прилетают за пыльцой и нектаром, а позднее семена находят птицы.",
+            "Молодые подсолнечники могут поворачиваться вслед за солнцем, а многие зрелые головки остаются направленными на восток. Попробуй наблюдать за растением из окна в одно время несколько дней. Если выращиваешь подсолнухи, выбирай сорта с пыльцой и по возможности оставляй часть семян диким животным."
+          ],
+          "facts": [
+            "Корзинка подсолнечника состоит из многих отдельных цветков.",
+            "Движение молодого подсолнечника за солнцем называют гелиотропизмом."
+          ]
+        },
+        "pl": {
+          "title": "Małe słońce słonecznika",
+          "summary": "Jeden kwiatostan jest miasteczkiem drobnych kwiatów.",
+          "story": [
+            "Przyjrzyjmy się słonecznikowi w letni poranek. Złocisty brzeg wygląda jak jeden wielki kwiat, lecz w ciemnym środku tłoczą się setki małych kwiatów. Pszczoły odwiedzają je po pyłek i nektar, a później ptaki odkrywają nasiona.",
+            "Młode słoneczniki mogą podążać za słońcem, a wiele dojrzałych główek pozostaje zwróconych na wschód. Spróbuj obserwować roślinę z okna o tej samej porze przez kilka dni. Jeśli uprawiasz słoneczniki, wybieraj odmiany wytwarzające pyłek i w miarę możliwości zostaw część nasion dzikim zwierzętom."
+          ],
+          "facts": [
+            "Koszyczek słonecznika zawiera wiele pojedynczych kwiatów.",
+            "Ruch młodego słonecznika za słońcem nazywa się heliotropizmem."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-fern",
+      "scientific": "",
+      "category": "Plants",
+      "icon": "🌿",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_ferns_of_Great_Britain%2C_and_their_allies_the_club-mosses%2C_pepperworts%2C_and_horsetails_%28Pl._2%29_%288515393495%29.jpg/960px-The_ferns_of_Great_Britain%2C_and_their_allies_the_club-mosses%2C_pepperworts%2C_and_horsetails_%28Pl._2%29_%288515393495%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_ferns_of_Great_Britain%2C_and_their_allies_the_club-mosses%2C_pepperworts%2C_and_horsetails_%28Pl._2%29_%288515393495%29.jpg",
+        "author": "Anne Pratt; Society for Promoting Christian Knowledge",
+        "credit": "Anne Pratt; Society for Promoting Christian Knowledge • Public domain • Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "sources": [
+        {
+          "label": "National Park Service: Ferns",
+          "url": "https://www.nps.gov/muwo/learn/nature/ferns.htm"
+        }
+      ],
+      "videos": [],
+      "locales": {
+        "en": {
+          "title": "The fern that unfurls",
+          "summary": "A forest plant with a remarkable way of growing.",
+          "story": [
+            "On a damp forest floor, a curled green fern frond can look like a tiny spiral. As it grows, the coil opens into a broad leaf. Unlike flowering plants, ferns do not need flowers or seeds to reproduce. Look at the underside of many mature fronds and you may see clusters of spore-producing structures.",
+            "Ferns have internal tissues that carry water and nutrients. Some grow on trees without taking food directly from their hosts. A photograph of a frond can reveal its intricate pattern; leave wild plants where they are and observe without picking them."
+          ],
+          "facts": [
+            "Ferns are vascular plants.",
+            "They reproduce by spores rather than seeds."
+          ]
+        },
+        "uk": {
+          "title": "Папороть, що розгортається",
+          "summary": "Лісова рослина з дивовижним способом росту.",
+          "story": [
+            "На вологій лісовій підстилці скручений зелений листок папороті нагадує крихітну спіраль. Під час росту він розгортається в широкий листок. На відміну від квіткових рослин, папоротям для розмноження не потрібні квіти й насіння. Зі споду багатьох зрілих листків можна побачити групи структур, що утворюють спори.",
+            "Папороті мають внутрішні тканини, якими рухаються вода й поживні речовини. Деякі ростуть на деревах, не одержуючи їжі безпосередньо від них. На фотографії добре видно візерунок листка; дикі рослини краще залишати на місці та спостерігати, не зриваючи їх."
+          ],
+          "facts": [
+            "Папороті — судинні рослини.",
+            "Вони розмножуються спорами, а не насінням."
+          ]
+        },
+        "ru": {
+          "title": "Папоротник, который разворачивается",
+          "summary": "Лесное растение с удивительным способом роста.",
+          "story": [
+            "На влажной лесной подстилке свёрнутый зелёный лист папоротника напоминает крошечную спираль. Во время роста он разворачивается в широкий лист. В отличие от цветковых растений, папоротникам не нужны цветки и семена для размножения. С нижней стороны многих зрелых листьев можно увидеть группы структур, образующих споры.",
+            "У папоротников имеются внутренние ткани, по которым движутся вода и питательные вещества. Некоторые растут на деревьях, не получая пищу непосредственно от них. Фотография показывает узор листа; дикие растения лучше оставлять на месте и наблюдать, не срывая их."
+          ],
+          "facts": [
+            "Папоротники — сосудистые растения.",
+            "Они размножаются спорами, а не семенами."
+          ]
+        },
+        "pl": {
+          "title": "Paproć, która się rozwija",
+          "summary": "Leśna roślina rosnąca w niezwykły sposób.",
+          "story": [
+            "Na wilgotnym dnie lasu zwinięty zielony liść paproci przypomina małą spiralę. Podczas wzrostu rozwija się w szeroki liść. Inaczej niż rośliny kwiatowe, paprocie nie potrzebują kwiatów ani nasion do rozmnażania. Na spodzie wielu dojrzałych liści można zobaczyć skupiska struktur wytwarzających zarodniki.",
+            "Paprocie mają tkanki wewnętrzne przewodzące wodę i składniki odżywcze. Niektóre rosną na drzewach, nie pobierając z nich bezpośrednio pożywienia. Fotografia ukazuje piękny wzór liścia; zostaw dzikie rośliny na miejscu i obserwuj je bez zrywania."
+          ],
+          "facts": [
+            "Paprocie są roślinami naczyniowymi.",
+            "Rozmnażają się przez zarodniki, a nie przez nasiona."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-moss",
+      "scientific": "",
+      "category": "Plants",
+      "icon": "🍃",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Tionesta-ac-moss2.jpg/960px-Tionesta-ac-moss2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tionesta-ac-moss2.jpg",
+        "author": "IvoShandor",
+        "credit": "IvoShandor • CC BY 2.5 • Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+      },
+      "sources": [
+        {
+          "label": "National Park Service: Moss",
+          "url": "https://www.nps.gov/acad/learn/nature/moss.htm"
+        }
+      ],
+      "videos": [],
+      "locales": {
+        "en": {
+          "title": "A miniature forest of moss",
+          "summary": "Tiny green plants build a world of their own.",
+          "story": [
+            "After rain, a rock covered with moss looks like a velvet green blanket. Look closer and the blanket is made of many small plants. Mosses take up moisture through their surfaces; unlike most familiar flowering plants, they lack the specialized vascular tissues that carry water long distances.",
+            "A patch of moss can hold rainwater, protect soil and create damp shelter for little creatures. It also changes appearance as it becomes wet or dry. You can study moss with a magnifying glass or a zoomed photograph. Leave the whole carpet intact for its tiny residents."
+          ],
+          "facts": [
+            "Mosses make spores rather than seeds.",
+            "They can help hold water and stabilize soil."
+          ]
+        },
+        "uk": {
+          "title": "Мініатюрний ліс моху",
+          "summary": "Крихітні зелені рослини створюють свій світ.",
+          "story": [
+            "Після дощу камінь, укритий мохом, нагадує зелену оксамитову ковдру. Придивись: вона складається з багатьох маленьких рослин. Мохи поглинають вологу поверхнею; на відміну від більшості знайомих квіткових рослин, вони не мають спеціалізованих судинних тканин для перенесення води на великі відстані.",
+            "Мохова подушка може утримувати дощову воду, захищати ґрунт і створювати вологе укриття для малих створінь. Вона також змінює вигляд під час зволоження та висихання. Роздивись мох крізь лупу або на збільшеній фотографії. Залиш зелений килим неушкодженим для його мешканців."
+          ],
+          "facts": [
+            "Мохи утворюють спори, а не насіння.",
+            "Вони допомагають утримувати воду й зміцнювати ґрунт."
+          ]
+        },
+        "ru": {
+          "title": "Миниатюрный лес мха",
+          "summary": "Крошечные зелёные растения создают свой мир.",
+          "story": [
+            "После дождя камень, покрытый мхом, похож на зелёное бархатное одеяло. Присмотрись: оно состоит из множества маленьких растений. Мхи впитывают влагу своей поверхностью; в отличие от большинства знакомых цветковых растений, они не имеют специализированных сосудистых тканей для переноса воды на большие расстояния.",
+            "Моховая подушка может удерживать дождевую воду, защищать почву и создавать влажное укрытие для маленьких существ. Она меняет вид при увлажнении и высыхании. Рассмотри мох через лупу или на увеличенной фотографии. Оставь зелёный ковёр нетронутым для его обитателей."
+          ],
+          "facts": [
+            "Мхи образуют споры, а не семена.",
+            "Они помогают удерживать воду и укреплять почву."
+          ]
+        },
+        "pl": {
+          "title": "Miniaturowy las mchu",
+          "summary": "Drobne zielone rośliny tworzą własny świat.",
+          "story": [
+            "Po deszczu kamień pokryty mchem przypomina zielony aksamitny koc. Przyjrzyj się bliżej: składa się z wielu małych roślin. Mchy pobierają wodę przez swoją powierzchnię; inaczej niż większość znanych roślin kwiatowych nie mają wyspecjalizowanych tkanek naczyniowych do transportowania wody na duże odległości.",
+            "Poduszka mchu może zatrzymywać deszczówkę, chronić glebę i dawać wilgotne schronienie małym stworzeniom. Zmienia także wygląd, gdy nasiąka wodą lub wysycha. Obejrzyj mech pod lupą lub na powiększonym zdjęciu. Pozostaw zielony dywan w całości dla jego mieszkańców."
+          ],
+          "facts": [
+            "Mchy wytwarzają zarodniki, a nie nasiona.",
+            "Pomagają zatrzymywać wodę i stabilizować glebę."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-seed",
+      "scientific": "",
+      "category": "Nature & Biology",
+      "icon": "🌱",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Epilobium_hirsutum_-_Seed_head_-_Triptych.jpg/960px-Epilobium_hirsutum_-_Seed_head_-_Triptych.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Epilobium_hirsutum_-_Seed_head_-_Triptych.jpg",
+        "author": "Colin",
+        "credit": "Colin • CC BY-SA 3.0 • Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        {
+          "label": "USDA Forest Service: Woody Plant Seed Manual",
+          "url": "https://www.fs.usda.gov/nsl/Wpsm/Chapter1.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Watch seeds germinate",
+          "url": "https://plantsinmotion.bio.indiana.edu/movies-categories/germination/index.html",
+          "source": "Indiana University"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Seeds on a journey",
+          "summary": "How plants travel without feet.",
+          "story": [
+            "A plant cannot walk across a meadow, yet its descendants sometimes grow far away. Wind can catch the soft hairs or wings of a seed. Birds may carry seeds after eating fruit, and water can float some seeds downstream. Other seeds simply fall beside the parent plant.",
+            "When a seed reaches a suitable place, water and the right temperature can wake many species from dormancy. The first root often appears before the shoot. Try observing a seed germinating in a moist container, using familiar, safe seeds from a garden supplier. Do not release unfamiliar species into wild habitats."
+          ],
+          "facts": [
+            "Wind, water and animals can disperse seeds.",
+            "Germination conditions vary among species."
+          ]
+        },
+        "uk": {
+          "title": "Насіння в мандрівці",
+          "summary": "Як подорожують рослини, не маючи ніг.",
+          "story": [
+            "Рослина не може пройтися лугом, але її нащадки іноді виростають далеко. Вітер підхоплює м'які волоски або крильця насінини. Птахи можуть переносити насіння, з'ївши плоди, а деякі насінини пливуть униз за течією. Інші просто падають біля материнської рослини.",
+            "Коли насіння потрапляє в сприятливе місце, волога й відповідна температура допомагають багатьом видам вийти зі стану спокою. Часто першим з'являється корінець. Спробуй спостерігати проростання знайомого, безпечного садового насіння у вологій посудині. Не випускай незнайомі види в дику природу."
+          ],
+          "facts": [
+            "Насіння поширюють вітер, вода й тварини.",
+            "Умови проростання залежать від виду."
+          ]
+        },
+        "ru": {
+          "title": "Семена в путешествии",
+          "summary": "Как путешествуют растения без ног.",
+          "story": [
+            "Растение не может пройтись по лугу, но его потомки иногда растут далеко. Ветер подхватывает мягкие волоски или крылышки семени. Птицы могут переносить семена после поедания плодов, а некоторые семена плывут вниз по течению. Другие просто падают рядом с материнским растением.",
+            "Когда семя попадает в подходящее место, влага и правильная температура помогают многим видам выйти из состояния покоя. Часто первым появляется корешок. Попробуй наблюдать прорастание знакомых безопасных садовых семян во влажной ёмкости. Не выпускай незнакомые виды в дикую природу."
+          ],
+          "facts": [
+            "Семена распространяются ветром, водой и животными.",
+            "Условия прорастания зависят от вида."
+          ]
+        },
+        "pl": {
+          "title": "Nasiona w podróży",
+          "summary": "Jak rośliny podróżują bez nóg.",
+          "story": [
+            "Roślina nie może przejść przez łąkę, ale jej potomstwo czasem wyrasta daleko. Wiatr porywa miękkie włoski lub skrzydełka nasiona. Ptaki mogą przenosić nasiona po zjedzeniu owoców, a niektóre nasiona płyną z prądem wody. Inne spadają tuż obok rośliny macierzystej.",
+            "Kiedy nasiono trafia w odpowiednie miejsce, wilgoć i właściwa temperatura pomagają wielu gatunkom wyjść ze stanu spoczynku. Często najpierw pojawia się korzonek. Spróbuj obserwować kiełkowanie znanych, bezpiecznych nasion ogrodowych w wilgotnym pojemniku. Nie wypuszczaj obcych gatunków do dzikiej przyrody."
+          ],
+          "facts": [
+            "Wiatr, woda i zwierzęta mogą rozsiewać nasiona.",
+            "Warunki kiełkowania zależą od gatunku."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-kelp",
+      "scientific": "",
+      "category": "Nature & Biology",
+      "icon": "🌊",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Fis01586.jpg/960px-Fis01586.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Fis01586.jpg",
+        "author": "NOAA Photo Library",
+        "credit": "NOAA Photo Library • CC BY 2.0 • Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sources": [
+        {
+          "label": "NOAA: Kelp forest ecosystems",
+          "url": "https://sanctuaries.noaa.gov/education/teachers/kelp-forest/background.html"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Kelp forest video collection",
+          "url": "https://sanctuaries.noaa.gov/education/teachers/kelp-forest/videos.html",
+          "source": "NOAA"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "A forest below the waves",
+          "summary": "Kelp forests are a living underwater neighborhood.",
+          "story": [
+            "Imagine a forest that never sees the sky directly. Tall brown algae sway with the ocean, reaching toward the light. Kelp is not a tree or a flowering plant; its holdfast grips a rock while long blades spread through the water. Fish, crabs and sea otters use this habitat to hide, feed or rest.",
+            "Kelp forests thrive in cool water near coasts. Warm water, pollution and changes in sea urchin populations can threaten them. Explore the NOAA films from home and notice the different shapes of the underwater residents. Protecting clean coastal water helps protect their world."
+          ],
+          "facts": [
+            "Kelp is brown algae, not a land plant.",
+            "A holdfast anchors kelp to a hard surface."
+          ]
+        },
+        "uk": {
+          "title": "Ліс під хвилями",
+          "summary": "Зарості ламінарії — живе підводне містечко.",
+          "story": [
+            "Уяви ліс, який ніколи не бачить неба безпосередньо. Високі бурі водорості гойдаються в океані, тягнучись до світла. Ламінарія — не дерево й не квіткова рослина: її прикріплювальні вирости охоплюють скелю, а довгі пластини простягаються у воді. Риби, краби й морські видри тут ховаються, живляться або відпочивають.",
+            "Такі ліси добре почуваються в прохолодній прибережній воді. Потепління, забруднення та зміни чисельності морських їжаків можуть їм загрожувати. Переглянь фільми NOAA вдома й зверни увагу на форми підводних мешканців. Чиста прибережна вода допомагає захистити їхній світ."
+          ],
+          "facts": [
+            "Ламінарія — бура водорість, а не наземна рослина.",
+            "Прикріплювальні вирости утримують водорість на твердій поверхні."
+          ]
+        },
+        "ru": {
+          "title": "Лес под волнами",
+          "summary": "Заросли ламинарии — живой подводный городок.",
+          "story": [
+            "Представь лес, который никогда не видит небо напрямую. Высокие бурые водоросли покачиваются в океане, тянутся к свету. Ламинария — не дерево и не цветковое растение: её прикрепляющие выросты охватывают скалу, а длинные пластины простираются в воде. Рыбы, крабы и морские выдры здесь прячутся, питаются или отдыхают.",
+            "Такие леса хорошо себя чувствуют в прохладной прибрежной воде. Потепление, загрязнение и изменение численности морских ежей могут им угрожать. Посмотри фильмы NOAA дома и обрати внимание на формы подводных обитателей. Чистая прибрежная вода помогает защитить их мир."
+          ],
+          "facts": [
+            "Ламинария — бурая водоросль, а не наземное растение.",
+            "Прикрепляющие выросты удерживают водоросль на твёрдой поверхности."
+          ]
+        },
+        "pl": {
+          "title": "Las pod falami",
+          "summary": "Lasy wodorostów to żywe podwodne osiedla.",
+          "story": [
+            "Wyobraź sobie las, który nigdy nie widzi bezpośrednio nieba. Wysokie brunatnice kołyszą się w oceanie, sięgając ku światłu. Listownica nie jest drzewem ani rośliną kwiatową: chwytnik obejmuje skałę, a długie blaszki rozciągają się w wodzie. Ryby, kraby i wydry morskie ukrywają się tu, żerują lub odpoczywają.",
+            "Lasy wodorostów rozwijają się w chłodnej wodzie przy brzegach. Mogą im zagrażać ocieplenie, zanieczyszczenia i zmiany liczebności jeżowców. Obejrzyj filmy NOAA w domu i zauważ kształty podwodnych mieszkańców. Ochrona czystych wód przybrzeżnych pomaga chronić ich świat."
+          ],
+          "facts": [
+            "Listownice są brunatnicami, a nie roślinami lądowymi.",
+            "Chwytnik mocuje glon do twardego podłoża."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-coral",
+      "scientific": "",
+      "category": "Nature & Biology",
+      "icon": "🪸",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Blue_Linckia_Starfish.JPG/960px-Blue_Linckia_Starfish.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG",
+        "author": "Richard Ling",
+        "credit": "Richard Ling • CC BY-SA 3.0 • Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        {
+          "label": "NOAA: Marine ecosystems",
+          "url": "https://sanctuaries.noaa.gov/visit/ecosystems/welcome.html"
+        }
+      ],
+      "videos": [
+        {
+          "title": "The Coral and the Algae",
+          "url": "https://oceantoday.noaa.gov/fullmoon-coralandalgae/welcome.html",
+          "source": "NOAA Ocean Today"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "The living city of coral",
+          "summary": "Tiny animals build remarkable reef habitats.",
+          "story": [
+            "A coral reef looks like a garden made of stone, but much of it was built by living animals. Small coral polyps create hard calcium carbonate skeletons. In many reef-building species, microscopic algae living inside the coral provide energy from sunlight, while coral offers them a sheltered home.",
+            "When the water becomes too warm, stressed corals may lose their algae and turn pale. If conditions improve, some recover. Reefs shelter many fish and other animals and can soften waves near shore. We can help by keeping waste out of water, not touching living coral, and respecting protected areas."
+          ],
+          "facts": [
+            "Corals are animals, not plants.",
+            "Coral bleaching is a sign of stress, not necessarily death."
+          ]
+        },
+        "uk": {
+          "title": "Живе місто коралів",
+          "summary": "Маленькі тварини будують дивовижні рифи.",
+          "story": [
+            "Кораловий риф нагадує кам'яний сад, але значну його частину створили живі тварини. Маленькі коралові поліпи формують тверді скелети з карбонату кальцію. У багатьох видів, що будують рифи, мікроскопічні водорості всередині корала передають йому енергію сонячного світла, а корал надає їм захищену домівку.",
+            "Коли вода надто нагрівається, корали в стані стресу можуть втратити водорості й збліднути. Якщо умови покращуються, деякі відновлюються. Рифи дають укриття багатьом рибам та іншим тваринам і можуть послаблювати хвилі біля берега. Допоможімо: не кидаймо сміття у воду, не торкаймося живих коралів і поважаймо заповідні території."
+          ],
+          "facts": [
+            "Корали — тварини, а не рослини.",
+            "Знебарвлення — ознака стресу, а не обов'язково загибелі корала."
+          ]
+        },
+        "ru": {
+          "title": "Живой город кораллов",
+          "summary": "Крошечные животные строят удивительные рифы.",
+          "story": [
+            "Коралловый риф напоминает каменный сад, но значительную его часть создали живые животные. Маленькие коралловые полипы образуют твёрдые скелеты из карбоната кальция. У многих рифообразующих видов микроскопические водоросли внутри коралла передают ему энергию солнечного света, а коралл предоставляет им защищённый дом.",
+            "Когда вода слишком нагревается, кораллы в состоянии стресса могут потерять водоросли и побледнеть. Если условия улучшаются, некоторые восстанавливаются. Рифы укрывают множество рыб и других животных и могут ослаблять волны у берега. Поможем им: не бросаем мусор в воду, не касаемся живых кораллов и уважаем охраняемые территории."
+          ],
+          "facts": [
+            "Кораллы — животные, а не растения.",
+            "Обесцвечивание — признак стресса, не обязательно гибели коралла."
+          ]
+        },
+        "pl": {
+          "title": "Żywe miasto koralowców",
+          "summary": "Małe zwierzęta budują niezwykłe rafy.",
+          "story": [
+            "Rafa koralowa przypomina kamienny ogród, ale znaczną jej część zbudowały żywe zwierzęta. Małe polipy koralowe tworzą twarde szkielety z węglanu wapnia. U wielu gatunków rafotwórczych mikroskopijne glony żyjące wewnątrz koralowca dostarczają mu energii ze światła, a koralowiec zapewnia im bezpieczne schronienie.",
+            "Kiedy woda nadmiernie się nagrzewa, zestresowane koralowce mogą utracić glony i zblednąć. Jeśli warunki się poprawią, niektóre odzyskują zdrowie. Rafy osłaniają wiele ryb i innych zwierząt oraz mogą osłabiać fale przy brzegu. Pomóżmy, nie śmiecąc w wodzie, nie dotykając żywych koralowców i szanując obszary chronione."
+          ],
+          "facts": [
+            "Koralowce to zwierzęta, nie rośliny.",
+            "Bielenie świadczy o stresie, lecz nie zawsze o śmierci koralowca."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-wetland",
+      "scientific": "",
+      "category": "Nature & Biology",
+      "icon": "🦆",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Coastal_marsh_profile.png/960px-Coastal_marsh_profile.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Coastal_marsh_profile.png",
+        "author": "Douglas A. Wilcox, Todd A. Thompson, Robert K. Booth, and J.R. Nicholas (USGS)",
+        "credit": "Douglas A. Wilcox, Todd A. Thompson, Robert K. Booth, and J.R. Nicholas (USGS) • Public domain • Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "sources": [
+        {
+          "label": "NOAA: What is a wetland?",
+          "url": "https://oceanservice.noaa.gov/facts/wetland.html"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Why do wetlands matter?",
+          "url": "https://www.usgs.gov/media/videos/why-do-wetlands-matter",
+          "source": "USGS"
+        },
+        {
+          "title": "The power of wetland plants",
+          "url": "https://www.usgs.gov/media/videos/power-wetland-plants",
+          "source": "USGS"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Where water meets the land",
+          "summary": "Wetlands are nature's living sponge.",
+          "story": [
+            "A marsh may look quiet, but the reeds hide a whole community of animals. A wetland stays wet enough for particular plants and soils to develop. Some wetlands absorb floodwater, slow erosion and trap sediment; others provide nurseries for fish or feeding places for migrating birds.",
+            "Not every wetland looks the same, and not every wetland is permanently flooded. Draining or paving a wetland can remove valuable habitat. From a boardwalk or a video, look for different kinds of vegetation and water-loving animals. Stay on marked paths so their home remains safe."
+          ],
+          "facts": [
+            "Wetlands can hold back floodwater and filter runoff.",
+            "Many animals rely on them for food or shelter."
+          ]
+        },
+        "uk": {
+          "title": "Там, де вода зустрічає землю",
+          "summary": "Водно-болотні угіддя — жива губка природи.",
+          "story": [
+            "Болото може здаватися тихим, але в очереті ховається ціла спільнота тварин. Водно-болотне угіддя достатньо довго залишається вологим, щоб там сформувалися особливі рослини й ґрунти. Деякі такі угіддя затримують паводкову воду, сповільнюють ерозію й утримують осад; інші є місцем росту молодих риб або годування перелітних птахів.",
+            "Не всі водно-болотні угіддя однакові, і не всі постійно залиті водою. Осушення або забудова руйнують цінні оселища. З оглядової стежки чи на відео пошукай різні рослини й тварин, що люблять воду. Не сходь із позначених маршрутів, щоб їхній дім залишався безпечним."
+          ],
+          "facts": [
+            "Водно-болотні угіддя можуть затримувати паводки й фільтрувати стік.",
+            "Багато тварин залежать від них як від джерела їжі та укриття."
+          ]
+        },
+        "ru": {
+          "title": "Там, где вода встречает землю",
+          "summary": "Водно-болотные угодья — живая губка природы.",
+          "story": [
+            "Болото может казаться тихим, но в камышах прячется целое сообщество животных. Водно-болотный участок достаточно долго остаётся влажным, чтобы там сформировались особые растения и почвы. Некоторые угодья задерживают паводковую воду, замедляют эрозию и удерживают осадок; другие служат местом роста молоди рыб или кормления перелётных птиц.",
+            "Не все водно-болотные угодья одинаковы, и не все постоянно залиты водой. Осушение или застройка уничтожают ценные места обитания. С прогулочной тропы или на видео поищи разные растения и водолюбивых животных. Не сходи с обозначенных маршрутов, чтобы их дом оставался безопасным."
+          ],
+          "facts": [
+            "Водно-болотные угодья могут задерживать паводки и фильтровать сток.",
+            "Многие животные зависят от них как от источника пищи и укрытия."
+          ]
+        },
+        "pl": {
+          "title": "Tam, gdzie woda spotyka ląd",
+          "summary": "Mokradła są żywą gąbką natury.",
+          "story": [
+            "Bagno może wydawać się ciche, ale w trzcinach kryje się całe środowisko zwierząt. Mokradło pozostaje wilgotne wystarczająco długo, aby rozwinęły się wyjątkowe rośliny i gleby. Niektóre mokradła zatrzymują wodę powodziową, spowalniają erozję i wychwytują osad; inne są miejscem dorastania młodych ryb lub żerowania ptaków wędrownych.",
+            "Nie każde mokradło wygląda tak samo i nie każde jest stale zalane. Osuszanie lub zabudowa niszczą cenne siedliska. Z drewnianej kładki lub na filmie poszukaj różnych roślin i zwierząt związanych z wodą. Pozostań na wyznaczonych trasach, aby ich dom był bezpieczny."
+          ],
+          "facts": [
+            "Mokradła mogą ograniczać powodzie i filtrować spływ.",
+            "Wiele zwierząt znajduje tam pokarm lub schronienie."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-water-cycle",
+      "scientific": "",
+      "category": "Nature & Biology",
+      "icon": "💧",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/USGS_WaterCycle_English_ONLINE_20221013.png/960px-USGS_WaterCycle_English_ONLINE_20221013.png",
+        "source": "https://commons.wikimedia.org/wiki/File:USGS_WaterCycle_English_ONLINE_20221013.png",
+        "author": "USGS VizLab: Hayley Corson-Dosch, Cee Nell, Rachel Volentine, Althea Archer, Ellen Bechtel, Jennifer Bruce, Nicole Felts, Tara Gross, Dianne Lopez-Trujillo, Charlotte Riggs, Emily Read",
+        "credit": "USGS VizLab: Hayley Corson-Dosch, Cee Nell, Rachel Volentine, Althea Archer, Ellen Bechtel, Jennifer Bruce, Nicole Felts, Tara Gross, Dianne Lopez-Trujillo, Charlotte Riggs, Emily Read • Public domain • Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "sources": [
+        {
+          "label": "USGS: Follow a drip through the water cycle",
+          "url": "https://www.usgs.gov/water-science-school/science/follow-a-drip-through-water-cycle"
+        },
+        {
+          "label": "USGS: Multilingual water cycle diagrams",
+          "url": "https://www.usgs.gov/water-science-school/science/water-cycle-diagrams"
+        }
+      ],
+      "videos": [
+        {
+          "title": "New water cycle diagram revealed",
+          "url": "https://www.usgs.gov/media/videos/new-water-cycle-diagram-revealed",
+          "source": "USGS"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "A raindrop's long adventure",
+          "summary": "Water is always moving through Earth.",
+          "story": [
+            "Imagine a drop of rain landing on a leaf. It might soak into soil and be absorbed by roots, drip into a river or evaporate into the air. Water vapor cools and condenses into droplets in clouds. Later the water may return to the ground as rain or snow.",
+            "Some water travels underground for a long time before emerging in springs or entering rivers. People draw water for homes and agriculture, changing its movement and sometimes its quality. At home, repairing leaks and not pouring harmful liquids into drains can help. Every river begins with water from somewhere."
+          ],
+          "facts": [
+            "Evaporation, condensation and precipitation are parts of the water cycle.",
+            "Groundwater is water stored and moving below Earth's surface."
+          ]
+        },
+        "uk": {
+          "title": "Довга пригода дощової краплі",
+          "summary": "Вода постійно мандрує Землею.",
+          "story": [
+            "Уяви краплю дощу на листку. Вона може просочитися в ґрунт і потрапити до коренів, стекти в річку або випаруватися в повітря. Водяна пара охолоджується й конденсується в крапельки в хмарах. Згодом вода повертається на землю дощем або снігом.",
+            "Частина води довго мандрує під землею, перш ніж вийти джерелом або потрапити в річку. Люди беруть воду для осель і сільського господарства, змінюючи її рух, а іноді й якість. Удома корисно усувати витоки й не виливати шкідливих рідин у каналізацію. Кожна річка починається з води, що звідкись прийшла."
+          ],
+          "facts": [
+            "Випаровування, конденсація й опади — частини колообігу води.",
+            "Підземна вода зберігається та рухається під поверхнею Землі."
+          ]
+        },
+        "ru": {
+          "title": "Долгое приключение дождевой капли",
+          "summary": "Вода постоянно путешествует по Земле.",
+          "story": [
+            "Представь каплю дождя на листке. Она может просочиться в почву и попасть к корням, стечь в реку или испариться в воздух. Водяной пар охлаждается и конденсируется в капельки в облаках. Позже вода возвращается на землю дождём или снегом.",
+            "Часть воды долго путешествует под землёй, пока не выйдет источником или не попадёт в реку. Люди берут воду для домов и сельского хозяйства, изменяя её движение, а иногда и качество. Дома полезно устранять утечки и не выливать вредные жидкости в канализацию. Каждая река начинается с воды, которая откуда-то пришла."
+          ],
+          "facts": [
+            "Испарение, конденсация и осадки — части круговорота воды.",
+            "Подземная вода хранится и движется под поверхностью Земли."
+          ]
+        },
+        "pl": {
+          "title": "Długa przygoda kropli deszczu",
+          "summary": "Woda nieustannie wędruje po Ziemi.",
+          "story": [
+            "Wyobraź sobie kroplę deszczu na liściu. Może wsiąknąć w glebę i zostać pobrana przez korzenie, spłynąć do rzeki lub wyparować. Para wodna ochładza się i skrapla w chmurach. Później woda wraca na ziemię jako deszcz lub śnieg.",
+            "Część wody długo wędruje pod ziemią, zanim wypłynie ze źródła lub trafi do rzeki. Ludzie pobierają wodę dla domów i rolnictwa, zmieniając jej ruch, a czasem także jakość. W domu warto naprawiać przecieki i nie wylewać szkodliwych płynów do kanalizacji. Każda rzeka zaczyna się od wody, która skądś przybyła."
+          ],
+          "facts": [
+            "Parowanie, skraplanie i opady są częściami obiegu wody.",
+            "Woda gruntowa gromadzi się i płynie pod powierzchnią Ziemi."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-compost",
+      "scientific": "",
+      "category": "Ecology",
+      "icon": "🍂",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Compost_site_germany.JPG/960px-Compost_site_germany.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG",
+        "author": "Crystalclear",
+        "credit": "Crystalclear • CC BY-SA 3.0 • Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        {
+          "label": "EPA: Composting at home",
+          "url": "https://www.epa.gov/recycle/composting-home"
+        }
+      ],
+      "videos": [],
+      "locales": {
+        "en": {
+          "title": "From kitchen scraps to garden soil",
+          "summary": "Composting turns yesterday's peel into tomorrow's garden.",
+          "story": [
+            "A banana peel may look like rubbish, but microorganisms see a meal. In a well-made compost pile, food scraps and dry leaves break down with the help of moisture and air. Over time, the mixture becomes dark, crumbly compost that can improve the soil and help it retain water.",
+            "Start small: save vegetable scraps and combine them with dry leaves or plain shredded cardboard in a suitable bin. Avoid meat, dairy, fats, pet waste and plastics in ordinary backyard compost. If you have no garden, look for a local collection program. Each peel saved from the general rubbish is a small experiment in living more lightly."
+          ],
+          "facts": [
+            "Compost is made by biological decomposition.",
+            "Microorganisms need air and suitable moisture."
+          ]
+        },
+        "uk": {
+          "title": "Від кухонних залишків до садового ґрунту",
+          "summary": "Компостування перетворює вчорашні шкірки на завтрашній сад.",
+          "story": [
+            "Бананова шкірка здається сміттям, але для мікроорганізмів це їжа. У правильно облаштованому компості залишки продуктів і сухе листя розкладаються за участю вологи та повітря. З часом суміш стає темним, розсипчастим компостом, який покращує ґрунт і допомагає йому утримувати воду.",
+            "Почни з малого: збирай овочеві залишки й поєднуй їх із сухим листям або звичайним подрібненим картоном у відповідній ємності. Не клади м'ясо, молочні продукти, жири, відходи тварин і пластик у звичайний садовий компост. Якщо саду немає, пошукай місцеву програму збору органіки. Кожна врятована від смітника шкірка — маленький дослід ощадливого життя."
+          ],
+          "facts": [
+            "Компост утворюється внаслідок біологічного розкладання.",
+            "Мікроорганізмам потрібні повітря й відповідна вологість."
+          ]
+        },
+        "ru": {
+          "title": "От кухонных остатков к садовой почве",
+          "summary": "Компост превращает вчерашние очистки в завтрашний сад.",
+          "story": [
+            "Банановая кожура кажется мусором, но для микроорганизмов это еда. В правильно устроенном компосте остатки продуктов и сухие листья разлагаются при участии влаги и воздуха. Со временем смесь превращается в тёмный рассыпчатый компост, улучшающий почву и помогающий ей удерживать воду.",
+            "Начни с малого: собирай овощные остатки и смешивай их с сухими листьями или простым измельчённым картоном в подходящей ёмкости. Не клади мясо, молочные продукты, жиры, отходы животных и пластик в обычный садовый компост. Если сада нет, поищи местную программу сбора органики. Каждая спасённая от мусорки кожура — маленький опыт бережной жизни."
+          ],
+          "facts": [
+            "Компост образуется при биологическом разложении.",
+            "Микроорганизмам необходимы воздух и подходящая влажность."
+          ]
+        },
+        "pl": {
+          "title": "Od resztek kuchennych po ogrodową ziemię",
+          "summary": "Kompost zmienia wczorajsze obierki w przyszły ogród.",
+          "story": [
+            "Skórka banana wygląda jak odpad, ale dla mikroorganizmów jest pokarmem. W dobrze przygotowanym kompoście resztki jedzenia i suche liście rozkładają się przy udziale wilgoci i powietrza. Z czasem mieszanka zamienia się w ciemny, kruchy kompost poprawiający glebę i jej zdolność zatrzymywania wody.",
+            "Zacznij od małych kroków: zbieraj resztki warzyw i łącz je z suchymi liśćmi lub rozdrobnionym zwykłym kartonem w odpowiednim pojemniku. Nie umieszczaj mięsa, nabiału, tłuszczów, odchodów zwierząt i plastiku w zwykłym kompoście ogrodowym. Jeśli nie masz ogrodu, poszukaj lokalnej zbiórki bioodpadów. Każda skórka uratowana przed koszem to mały eksperyment z oszczędnym życiem."
+          ],
+          "facts": [
+            "Kompost powstaje przez biologiczny rozkład.",
+            "Mikroorganizmy potrzebują powietrza i odpowiedniej wilgotności."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-marine-debris",
+      "scientific": "",
+      "category": "Ecology",
+      "icon": "♻️",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Beach_in_Sharm_el-Naga02.jpg/960px-Beach_in_Sharm_el-Naga02.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Beach_in_Sharm_el-Naga02.jpg",
+        "author": "Vberger",
+        "credit": "Vberger • Public domain • Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "sources": [
+        {
+          "label": "NOAA: Marine debris and its impacts",
+          "url": "https://oceanservice.noaa.gov/podcast/sep24/nop78-marine-debris-trashtalk.html"
+        }
+      ],
+      "videos": [
+        {
+          "title": "What can we do about marine debris?",
+          "url": "https://oceantoday.noaa.gov/trashtalk_whatcanwedo/",
+          "source": "NOAA Ocean Today"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "A clean river begins at home",
+          "summary": "Daily choices can help protect the sea.",
+          "story": [
+            "Imagine a paper wrapper blown from the pavement into a stream. Water carries it toward rivers and possibly the sea. Human-made litter in oceans and waterways is called marine debris; lost fishing gear and plastic pieces can entangle wildlife or be swallowed by animals.",
+            "The best first step is to prevent litter: carry a reusable bottle and bag, reuse what you can, and sort waste according to local rules. A community cleanup can help, but never pick up needles, chemicals or sharp objects yourself. If you cannot reach the shore, sharing reliable information or organizing a local cleanup from home also makes a difference."
+          ],
+          "facts": [
+            "Marine debris can move through waterways.",
+            "Preventing waste is often easier than removing it from the ocean."
+          ]
+        },
+        "uk": {
+          "title": "Чиста річка починається вдома",
+          "summary": "Щоденні рішення допомагають захищати море.",
+          "story": [
+            "Уяви обгортку, яку вітер стягує з тротуару в струмок. Вода несе її до річок і, можливо, моря. Створене людиною сміття в океанах і водних шляхах називають морськими відходами; загублені рибальські снасті й шматочки пластику можуть заплутати диких тварин або потрапити до їхнього шлунка.",
+            "Найкращий перший крок — запобігати засміченню: носи багаторазову пляшку й торбинку, використовуй речі повторно та сортуй відходи за місцевими правилами. Спільне прибирання корисне, але ніколи самостійно не підбирай голки, хімікати чи гострі предмети. Якщо не можеш піти до берега, поширюй достовірну інформацію або організуй прибирання з дому."
+          ],
+          "facts": [
+            "Морські відходи можуть переміщуватися водними шляхами.",
+            "Запобігати відходам часто легше, ніж вилучати їх з океану."
+          ]
+        },
+        "ru": {
+          "title": "Чистая река начинается дома",
+          "summary": "Ежедневные решения помогают защищать море.",
+          "story": [
+            "Представь обёртку, которую ветер сдувает с тротуара в ручей. Вода несёт её к рекам и, возможно, морю. Созданный человеком мусор в океанах и водных путях называют морскими отходами; потерянные рыболовные снасти и кусочки пластика могут запутать диких животных или попасть в их желудок.",
+            "Лучший первый шаг — предотвратить загрязнение: носи многоразовую бутылку и сумку, используй вещи повторно и сортируй отходы по местным правилам. Совместная уборка полезна, но никогда самостоятельно не подбирай иглы, химикаты или острые предметы. Если не можешь пойти к берегу, распространяй достоверную информацию или организуй уборку из дома."
+          ],
+          "facts": [
+            "Морские отходы могут перемещаться по водным путям.",
+            "Предотвращать отходы часто легче, чем извлекать их из океана."
+          ]
+        },
+        "pl": {
+          "title": "Czysta rzeka zaczyna się w domu",
+          "summary": "Codzienne wybory pomagają chronić morze.",
+          "story": [
+            "Wyobraź sobie opakowanie, które wiatr zdmuchuje z chodnika do strumienia. Woda niesie je ku rzekom i być może do morza. Odpady wytworzone przez człowieka, które trafiają do oceanów i cieków wodnych, nazywa się odpadami morskimi; zagubiony sprzęt rybacki i kawałki plastiku mogą zaplątać zwierzęta lub zostać przez nie połknięte.",
+            "Najlepszy pierwszy krok to zapobieganie zaśmiecaniu: noś butelkę i torbę wielokrotnego użytku, używaj przedmiotów ponownie i sortuj odpady według lokalnych zasad. Wspólne sprzątanie pomaga, ale samodzielnie nie podnoś igieł, chemikaliów ani ostrych przedmiotów. Jeśli nie możesz dotrzeć nad brzeg, udostępniaj wiarygodne informacje lub organizuj sprzątanie z domu."
+          ],
+          "facts": [
+            "Odpady morskie mogą przemieszczać się drogami wodnymi.",
+            "Zapobieganie odpadom jest często łatwiejsze niż usuwanie ich z oceanu."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-rain-garden",
+      "scientific": "",
+      "category": "Ecology",
+      "icon": "🌧️",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Parkdale%2C_Calgary_LID_rain_garden.jpg/960px-Parkdale%2C_Calgary_LID_rain_garden.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Parkdale%2C_Calgary_LID_rain_garden.jpg",
+        "author": "Maureen Flynn-Burhoe",
+        "credit": "Maureen Flynn-Burhoe • CC BY 2.0 • Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sources": [
+        {
+          "label": "EPA: Types of green infrastructure",
+          "url": "https://www.epa.gov/green-infrastructure/types-green-infrastructure"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Reduce runoff: slow it down, spread it out, soak it in",
+          "url": "https://archive.epa.gov/multimedia/web/multimedia/playercontents/video/ReduceRunoff/index_sm.html",
+          "source": "EPA"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "A flower garden that catches rain",
+          "summary": "Rain gardens can protect streams and beautify streets.",
+          "story": [
+            "After a storm, water races off rooftops and paved streets. A rain garden is a shallow planted area where some of that water can collect, slow down and filter through soil instead of rushing straight into a drain. Flowers and grasses can make it attractive to insects and people alike.",
+            "A well-designed rain garden uses plants suited to local soil, weather and water conditions. It needs a safe location and proper drainage, not just a hole in the ground. You can learn about local examples and ask a qualified community gardening group or municipality about suitable sites. A little garden can be part of a much larger clean-water network."
+          ],
+          "facts": [
+            "Rain gardens collect and filter runoff.",
+            "Plant selection and drainage depend on local conditions."
+          ]
+        },
+        "uk": {
+          "title": "Квітник, що ловить дощ",
+          "summary": "Дощові сади можуть захищати струмки й прикрашати вулиці.",
+          "story": [
+            "Після зливи вода швидко стікає з дахів та асфальту. Дощовий сад — це неглибока засаджена ділянка, де частина води збирається, сповільнюється й фільтрується крізь ґрунт замість того, щоб одразу потрапити в каналізацію. Квіти й трави приваблюють комах і людей.",
+            "У правильно спроєктованому дощовому саду є рослини, пристосовані до місцевого ґрунту, клімату й водного режиму. Йому потрібне безпечне місце й належний дренаж, а не просто яма в землі. Дізнайся про місцеві приклади й запитай фахівців або муніципалітет про придатні ділянки. Маленький сад може бути частиною великої мережі чистої води."
+          ],
+          "facts": [
+            "Дощові сади збирають і фільтрують стік.",
+            "Вибір рослин і дренаж залежать від місцевих умов."
+          ]
+        },
+        "ru": {
+          "title": "Цветник, который ловит дождь",
+          "summary": "Дождевые сады могут защищать ручьи и украшать улицы.",
+          "story": [
+            "После ливня вода быстро стекает с крыш и асфальта. Дождевой сад — это неглубокий озеленённый участок, где часть воды собирается, замедляется и фильтруется через почву вместо того, чтобы сразу попасть в канализацию. Цветы и травы привлекают насекомых и людей.",
+            "В правильно спроектированном дождевом саду растут растения, приспособленные к местной почве, климату и водному режиму. Ему нужны безопасное место и подходящий дренаж, а не просто яма в земле. Узнай о местных примерах и спроси специалистов или муниципалитет о подходящих участках. Маленький сад может быть частью большой сети чистой воды."
+          ],
+          "facts": [
+            "Дождевые сады собирают и фильтруют сток.",
+            "Выбор растений и дренаж зависят от местных условий."
+          ]
+        },
+        "pl": {
+          "title": "Ogród kwiatowy, który łapie deszcz",
+          "summary": "Ogrody deszczowe mogą chronić strumienie i upiększać ulice.",
+          "story": [
+            "Po ulewie woda szybko spływa z dachów i asfaltu. Ogród deszczowy jest płytkim obsadzonym roślinami obszarem, w którym część wody gromadzi się, zwalnia i przesącza przez glebę, zamiast natychmiast wpływać do kanalizacji. Kwiaty i trawy przyciągają owady oraz ludzi.",
+            "Dobrze zaprojektowany ogród deszczowy zawiera rośliny przystosowane do lokalnej gleby, klimatu i warunków wodnych. Wymaga bezpiecznego położenia i odpowiedniego drenażu, a nie po prostu wykopanego dołu. Poznaj lokalne przykłady i zapytaj specjalistów lub władze gminy o właściwe miejsca. Mały ogród może być częścią wielkiej sieci ochrony czystej wody."
+          ],
+          "facts": [
+            "Ogrody deszczowe zbierają i filtrują spływ.",
+            "Wybór roślin i drenaż zależą od warunków lokalnych."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nature-urban-trees",
+      "scientific": "",
+      "category": "Ecology",
+      "icon": "🌳",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Urban_forestry_seen_from_and_on_the_High_Line_in_New_York_%289241%29.jpg/960px-Urban_forestry_seen_from_and_on_the_High_Line_in_New_York_%289241%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Urban_forestry_seen_from_and_on_the_High_Line_in_New_York_%289241%29.jpg",
+        "author": "Lance Cheung/USDA",
+        "credit": "Lance Cheung/USDA • Public domain • Wikimedia Commons",
+        "license": "Public domain",
+        "licenseUrl": ""
+      },
+      "sources": [
+        {
+          "label": "EPA: Benefits of trees and vegetation",
+          "url": "https://www.epa.gov/heatislands/benefits-trees-and-vegetation"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Reduce runoff: green infrastructure",
+          "url": "https://archive.epa.gov/multimedia/web/multimedia/playercontents/video/ReduceRunoff/index_sm.html",
+          "source": "EPA"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Trees: our quiet city neighbors",
+          "summary": "A leafy street can be cooler and more inviting.",
+          "story": [
+            "On a hot afternoon, a tree's shadow offers a different world from the sunlit pavement. Leaves shade surfaces and release water vapor, which can help cool the surroundings. Roots and soil can absorb some rainfall. Branches shelter birds, and flowers or seeds feed wildlife.",
+            "City trees need space, suitable species, water during establishment and careful maintenance. A healthy street tree is more than decoration: it can make a route more comfortable for walkers, wheelchair users and people waiting for transport. Support local planting projects that provide shade in neighborhoods that need it, with expert planning and care for existing trees."
+          ],
+          "facts": [
+            "Shade and transpiration can reduce local heat.",
+            "Urban trees can provide habitat and help manage rainfall."
+          ]
+        },
+        "uk": {
+          "title": "Дерева — тихі сусіди міста",
+          "summary": "Зелена вулиця може бути прохолоднішою й затишнішою.",
+          "story": [
+            "Спекотного дня тінь дерева — зовсім інший світ порівняно з розігрітим тротуаром. Листя затінює поверхні й випаровує воду, що допомагає охолоджувати довкілля. Коріння та ґрунт можуть вбирати частину опадів. Гілки дають притулок птахам, квіти або насіння годують диких тварин.",
+            "Міським деревам потрібні простір, відповідний вид, полив на початку росту й догляд. Здорове дерево на вулиці — не лише прикраса: воно робить шлях комфортнішим для пішоходів, людей на кріслах колісних і пасажирів на зупинках. Підтримуй місцеві ініціативи, які створюють тінь там, де її бракує, із фаховим плануванням і турботою про наявні дерева."
+          ],
+          "facts": [
+            "Тінь і транспірація можуть зменшувати місцеву спеку.",
+            "Міські дерева створюють оселища та допомагають керувати дощовим стоком."
+          ]
+        },
+        "ru": {
+          "title": "Деревья — тихие соседи города",
+          "summary": "Зелёная улица может быть прохладнее и уютнее.",
+          "story": [
+            "В жаркий день тень дерева — совсем другой мир по сравнению с раскалённым тротуаром. Листья затеняют поверхности и испаряют воду, что помогает охлаждать окружающую среду. Корни и почва могут впитывать часть осадков. Ветви дают укрытие птицам, цветы или семена кормят диких животных.",
+            "Городским деревьям нужны место, подходящий вид, полив на первых этапах роста и уход. Здоровое дерево на улице не только украшение: оно делает путь комфортнее для пешеходов, людей в инвалидных колясках и пассажиров на остановках. Поддерживай местные инициативы, создающие тень там, где её мало, с профессиональным планированием и уходом за существующими деревьями."
+          ],
+          "facts": [
+            "Тень и транспирация могут уменьшать местную жару.",
+            "Городские деревья дают убежище животным и помогают управлять дождевым стоком."
+          ]
+        },
+        "pl": {
+          "title": "Drzewa — cisi sąsiedzi miasta",
+          "summary": "Zielona ulica może być chłodniejsza i przyjemniejsza.",
+          "story": [
+            "W upalne popołudnie cień drzewa to inny świat niż rozgrzany chodnik. Liście zacieniają powierzchnie i oddają parę wodną, co pomaga chłodzić otoczenie. Korzenie i gleba mogą wchłaniać część deszczu. Gałęzie osłaniają ptaki, a kwiaty lub nasiona karmią dzikie zwierzęta.",
+            "Miejskie drzewa potrzebują miejsca, odpowiedniego gatunku, podlewania na początku wzrostu i pielęgnacji. Zdrowe drzewo przy ulicy to nie tylko ozdoba: może poprawić komfort pieszych, użytkowników wózków i ludzi oczekujących na transport. Wspieraj lokalne projekty sadzenia drzew tam, gdzie brakuje cienia, z fachowym planowaniem i troską o istniejące drzewa."
+          ],
+          "facts": [
+            "Cień i transpiracja mogą obniżać lokalną temperaturę.",
+            "Drzewa miejskie tworzą siedliska i pomagają gospodarować deszczówką."
+          ]
+        }
+      }
+    }
+  ]
+};
