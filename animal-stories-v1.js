@@ -82,6 +82,18 @@ window.CFAAnimalStories = {
             "Długi ogon ułatwia zachowanie równowagi.",
             "Żyje w skalistych górach Azji Środkowej."
           ]
+        },
+        "ro": {
+          "title": "Leopardul zăpezilor",
+          "summary": "Un călător tăcut printre munți.",
+          "story": [
+            "Imaginează-ți un versant înzăpezit, unde o felină cenușie, cu pete, aproape dispare printre stânci. Leopardul zăpezilor își folosește coada extraordinar de lungă ca pe o bară de echilibru pe potecile abrupte.",
+            "Blana deasă îl ajută să reziste frigului din munții înalți ai Asiei Centrale. Protejarea habitatelor montane conectate le oferă acestor feline discrete și altor animale sălbatice spațiu pentru a trăi."
+          ],
+          "facts": [
+            "Coada lungă îl ajută să-și păstreze echilibrul.",
+            "Trăiește în munții stâncoși ai Asiei Centrale."
+          ]
         }
       },
       "classification": {
@@ -172,6 +184,18 @@ window.CFAAnimalStories = {
             "Futro na łapach chroni przed zimnem.",
             "Długi ogon pomaga zachować równowagę na drzewach."
           ]
+        },
+        "ro": {
+          "title": "Panda roșu",
+          "summary": "Un mic acrobat al pădurii de bambus.",
+          "story": [
+            "Sus, într-o pădure răcoroasă, panda roșu se deplasează neobișnuit de sigur printre ramuri. Blana roșcată deasă și coada pufoasă îl ajută atunci când aerul munților se răcește.",
+            "Bambusul este o parte importantă a dietei sale. Pădurile conectate, cu arbori și bambus, îi oferă adăpost, hrană și spațiu de deplasare. Admiră-l în natură sau de la distanță, nu ca animal de companie."
+          ],
+          "facts": [
+            "Blana de pe labe îl izolează de frig.",
+            "Coada lungă îl ajută să se echilibreze în copaci."
+          ]
         }
       },
       "classification": {
@@ -258,6 +282,18 @@ window.CFAAnimalStories = {
             "Zimą jego łapy okrywa futro.",
             "Wiele osobników zmienia barwę sierści sezonowo."
           ]
+        },
+        "ro": {
+          "title": "Vulpea polară",
+          "summary": "O vulpe mică îmbrăcată pentru iarna nordică.",
+          "story": [
+            "Pe tundra fără copaci, o vulpe mică pășește pe zăpadă cu labele acoperite de blană. Multe vulpi polare au o blană deschisă la culoare iarna, care devine cenușie sau brună vara.",
+            "Familiile se pot adăposti în vizuini folosite de numeroase generații. Schimbările din Arctica afectează hrana și habitatele de care depind aceste animale adaptabile. Observarea de la distanță le lasă locuințele netulburate."
+          ],
+          "facts": [
+            "Blana îi acoperă labele iarna.",
+            "Multe exemplare își schimbă culoarea blănii în funcție de anotimp."
+          ]
         }
       },
       "classification": {
@@ -343,6 +379,18 @@ window.CFAAnimalStories = {
           "facts": [
             "To największy żyjący gatunek pingwina.",
             "Członkowie rodziny rozpoznają się po głosach."
+          ]
+        },
+        "ro": {
+          "title": "Pinguinul imperial",
+          "summary": "Împreună chiar și în frigul Antarcticii.",
+          "story": [
+            "Pe gheața Antarcticii, pinguinii imperiali se strâng unul lângă altul pentru a păstra căldura. Tatăl ține oul deasupra gheții, pe picioare, sub un pliu al pielii, în timp ce mama se întoarce în mare să se hrănească.",
+            "Mai târziu, părinții se recunosc între ei și își recunosc puiul după glas, printre mii de păsări. Gheața marină stabilă este esențială pentru reproducere, astfel că schimbările climatice sunt importante."
+          ],
+          "facts": [
+            "Este cel mai mare pinguin care trăiește astăzi.",
+            "Membrii familiei se recunosc după glas."
           ]
         }
       },
@@ -434,6 +482,18 @@ window.CFAAnimalStories = {
             "Szlara pomaga zbierać dźwięki.",
             "Budowa piór tłumi odgłosy lotu."
           ]
+        },
+        "ro": {
+          "title": "Striga",
+          "summary": "O vizitatoare cu aripi tăcute la amurg.",
+          "story": [
+            "La asfințit, o bufniță deschisă la culoare apare deasupra pajiștii. Discul facial în formă de inimă ajută la orientarea sunetelor către urechi, iar penele moi fac zborul neobișnuit de silențios.",
+            "Striga își găsește hrana datorită auzului remarcabil chiar și în lumină slabă. Pajiștile și locurile sigure de cuibărit o ajută să supraviețuiască. Dacă nu deranjăm cuiburile, le oferim acestor vecine nocturne spațiu pentru a trăi."
+          ],
+          "facts": [
+            "Forma discului facial ajută la captarea sunetelor.",
+            "Structura penelor reduce zgomotul zborului."
+          ]
         }
       },
       "classification": {
@@ -519,6 +579,18 @@ window.CFAAnimalStories = {
           "facts": [
             "To największe znane zwierzę.",
             "Jego głównym pokarmem jest kryl."
+          ]
+        },
+        "ro": {
+          "title": "Balena albastră",
+          "summary": "Un uriaș care se hrănește cu animale oceanice minuscule.",
+          "story": [
+            "Prin oceanul deschis se deplasează cel mai mare animal cunoscut din istoria Pământului. În ciuda dimensiunilor sale extraordinare, balena albastră se hrănește în principal cu krill, pe care îl filtrează din apă cu ajutorul fanoanelor.",
+            "Balenele albastre parcurg distanțe uriașe și comunică prin sunete grave. Lumea lor oceanică este plină de legături între viețuitoarele mici și cele mari. Mările curate și navigația mai sigură ajută la protejarea acestui mamifer remarcabil."
+          ],
+          "facts": [
+            "Este cel mai mare animal cunoscut.",
+            "Hrana sa principală este krillul."
           ]
         }
       },
@@ -610,6 +682,18 @@ window.CFAAnimalStories = {
             "Robotnice mogą wskazywać położenie pokarmu tańcem.",
             "Rośliny zapylają różne gatunki owadów."
           ]
+        },
+        "ro": {
+          "title": "Albina meliferă",
+          "summary": "O mică dansatoare cu o hartă a florilor.",
+          "story": [
+            "Când o albină lucrătoare descoperă o zonă bogată în flori, se poate întoarce în colonie și executa un dans. Direcția și durata mișcărilor le ajută pe celelalte lucrătoare să găsească hrana.",
+            "În zborul dintre flori, albinele transportă polen. Albinele melifere nu sunt singurii polenizatori: albinele sălbatice, fluturii și alte insecte contează și ele. Plantarea florilor potrivite locului și limitarea pesticidelor dăunătoare le ajută pe toate."
+          ],
+          "facts": [
+            "Lucrătoarele pot comunica prin dans locul hranei.",
+            "Numeroase tipuri de insecte polenizează plantele."
+          ]
         }
       },
       "classification": {
@@ -700,6 +784,18 @@ window.CFAAnimalStories = {
             "Zachowuje zewnętrzne skrzela w dorosłym życiu.",
             "To płaz, a nie ryba."
           ]
+        },
+        "ro": {
+          "title": "Axolotlul",
+          "summary": "O salamandră cu aspect zâmbitor din apele Mexicului.",
+          "story": [
+            "Imaginează-ți un canal liniștit, cu o salamandră căreia îi ies din părțile laterale ale capului branhii asemănătoare penelor. Spre deosebire de multe salamandre, axolotlul își păstrează de obicei trăsăturile acvatice juvenile până la maturitate.",
+            "Habitatul său natural de apă dulce din apropierea orașului Ciudad de México s-a redus considerabil. Refacerea canalelor și îmbunătățirea calității apei sunt esențiale pentru salvarea axolotlilor sălbatici; exemplarele din acvarii nu pot înlocui o populație sălbatică sănătoasă."
+          ],
+          "facts": [
+            "Păstrează branhii externe la maturitate.",
+            "Este un amfibian, nu un pește."
+          ]
         }
       },
       "classification": {
@@ -785,6 +881,18 @@ window.CFAAnimalStories = {
           "facts": [
             "To największy żyjący gryzoń.",
             "Zwykle żyje w grupach w pobliżu wody."
+          ]
+        },
+        "ro": {
+          "title": "Capibara",
+          "summary": "O înotătoare sociabilă a zonelor umede sud-americane.",
+          "story": [
+            "Pe malul unui râu din America de Sud, capibarele pasc în grup înainte de a aluneca în apă. Ochii, urechile și nările sunt situate sus pe cap, astfel încât mare parte din corp să poată rămâne sub apă.",
+            "Aceste rozătoare mari depind de apa din apropiere și de zonele potrivite pentru pășunat. Chiar dacă par liniștite, sunt animale sălbatice cu nevoi sociale și de habitat complexe. Protejând zonele umede, le protejăm familiile și nenumărate alte specii."
+          ],
+          "facts": [
+            "Este cel mai mare rozător în viață.",
+            "Trăiește de obicei în grupuri, lângă apă."
           ]
         }
       },
@@ -872,6 +980,18 @@ window.CFAAnimalStories = {
             "Tylne łapy mają błony pławne.",
             "Tamy mogą tworzyć mokradła."
           ]
+        },
+        "ro": {
+          "title": "Castorul european",
+          "summary": "Un inginer care contribuie la modelarea râului.",
+          "story": [
+            "La căderea serii, un castor duce ramuri către apă. Construind baraje acolo unde condițiile sunt potrivite, castorii pot încetini curgerea apei și forma zone umede care devin adăpost pentru numeroase viețuitoare.",
+            "Iazurile noi pot atrage broaște, insecte și păsări. Activitatea castorilor poate afecta și terenurile din apropiere, astfel că oamenii au uneori nevoie de soluții chibzuite de conviețuire. Protejarea cursurilor de apă și lăsarea locului pentru procese naturale pot ajuta ecosisteme întregi."
+          ],
+          "facts": [
+            "Labele din spate au membrane înotătoare.",
+            "Barajele lor pot forma zone umede."
+          ]
         }
       },
       "classification": {
@@ -957,6 +1077,18 @@ window.CFAAnimalStories = {
           "facts": [
             "To torbacz, a nie niedźwiedź.",
             "Żywi się głównie liśćmi eukaliptusa."
+          ]
+        },
+        "ro": {
+          "title": "Koala",
+          "summary": "Un locuitor cu aspect somnoros al pădurilor de eucalipt.",
+          "story": [
+            "Într-un eucalipt australian, un koala prinde o ramură cu membrele puternice și se odihnește. Este un marsupial cu o dietă specializată pe frunze de eucalipt.",
+            "Deoarece arborii și frunzele potrivite sunt esențiale, pierderea sau fragmentarea pădurii poate îngreuna viața koalelor. Protejarea habitatelor și reconectarea pădurilor le ajută să găsească hrană și să se deplaseze în siguranță."
+          ],
+          "facts": [
+            "Este un marsupial, nu un urs.",
+            "Se hrănește mai ales cu frunze de eucalipt."
           ]
         }
       },
@@ -1056,6 +1188,18 @@ window.CFAAnimalStories = {
             "Kuoki są roślinożerne.",
             "Młode rozwija się w torbie matki."
           ]
+        },
+        "ro": {
+          "title": "Quokka",
+          "summary": "Un mic cangur pitic australian, cu o înfățișare prietenoasă.",
+          "story": [
+            "Pe insulele și continentul din sud-vestul Australiei, un mic cangur pitic consumă frunze și ierburi. Gura sa pare uneori zâmbitoare, dar aceasta este forma feței, nu o invitație de a-l atinge.",
+            "Quokka este un marsupial sălbatic care are nevoie de habitate naturale sigure. Dacă întâlnești unul, observă-l liniștit, nu-i oferi mâncarea ta și lasă-l să aleagă singur unde merge."
+          ],
+          "facts": [
+            "Este erbivor.",
+            "Puiul se dezvoltă în marsupiul mamei."
+          ]
         }
       }
     },
@@ -1146,6 +1290,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Na przednich kończynach ma po trzy pazury.",
             "Większość życia spędza na drzewach."
+          ]
+        },
+        "ro": {
+          "title": "Leneșul cu gât brun",
+          "summary": "Un călător liniștit prin coronamentul arborilor.",
+          "story": [
+            "Printre frunzele unei păduri tropicale americane, un leneș se deplasează încet pe o ramură. Ghearele curbate îi permit să rămână suspendat în siguranță chiar și atunci când se odihnește.",
+            "Viața în coronament este potrivită unui animal care economisește energie și consumă frunze. Conectarea fragmentelor de pădure ajută leneșii să se deplaseze prin copaci, fără a traversa terenuri deschise periculoase."
+          ],
+          "facts": [
+            "Are trei gheare pe fiecare membru anterior.",
+            "Își petrece mare parte din viață în copaci."
           ]
         }
       }
@@ -1238,6 +1394,18 @@ window.CFAAnimalStories = {
             "Jest najmniejszym gatunkiem lisa.",
             "Uszy pomagają słyszeć i chłodzić ciało."
           ]
+        },
+        "ro": {
+          "title": "Fennecul",
+          "summary": "O vulpe mică a deșertului, cu urechi uimitoare.",
+          "story": [
+            "Când deșertul se răcorește după apus, fennecul iese din vizuină. Urechile sale uriașe îl ajută să audă animalele mici și să elimine excesul de căldură, iar blana îi protejează labele pe nisipul fierbinte.",
+            "Modul de viață al fennecului este adaptat peisajelor aride din nordul Africii. Deșerturile nu sunt pustii: sunt ecosisteme vii care merită protejate. Fennecii au nevoie de habitate naturale potrivite, nu de locuințe obișnuite."
+          ],
+          "facts": [
+            "Este cea mai mică specie de vulpe.",
+            "Urechile îl ajută atât să audă, cât și să se răcorească."
+          ]
         }
       }
     },
@@ -1328,6 +1496,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Żywi się głównie roślinnością wodną.",
             "Porozumiewa się dźwiękami i ruchami ciała."
+          ]
+        },
+        "ro": {
+          "title": "Lebăda de vară",
+          "summary": "O vizitatoare grațioasă a apelor liniștite.",
+          "story": [
+            "O lebădă albă plutește pe un iaz, apoi își scufundă gâtul lung pentru a găsi plante. Deși i se spune uneori lebădă mută, poate șuiera și produce alte sunete.",
+            "O pereche poate construi un cuib printre stuf și își poate apăra puii. Păstrează distanța, nu deranja cuiburile și ia deșeurile cu tine. Apele curate sunt bune pentru lebede și pentru întreaga comunitate de viețuitoare din jur."
+          ],
+          "facts": [
+            "Se hrănește în principal cu vegetație acvatică.",
+            "Comunică prin sunete și mișcări ale corpului."
           ]
         }
       }
@@ -1420,6 +1600,18 @@ window.CFAAnimalStories = {
             "Samiec ma szczególnie barwne upierzenie godowe.",
             "Często gniazduje w dziupli drzewa."
           ]
+        },
+        "ro": {
+          "title": "Rața mandarin",
+          "summary": "O pasăre de apă îmbrăcată în culorile de sărbătoare ale naturii.",
+          "story": [
+            "Pe iazuri liniștite, înconjurate de pădure, masculul raței mandarin își etalează penajul portocaliu și crem, iar femela, cu nuanțe mai discrete, se confundă cu împrejurimile.",
+            "Aceste rațe cuibăresc adesea în scorburi, astfel că arborii sănătoși de lângă apele dulci sunt deosebit de valoroși. Observă păsările fără a le alunga și lasă iazurile și arborii să rămână casa lor."
+          ],
+          "facts": [
+            "Masculul are un penaj nupțial deosebit de colorat.",
+            "Cuibărește adesea în scorbura unui arbore."
+          ]
         }
       }
     },
@@ -1510,6 +1702,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Ma charakterystyczną niebieską czapeczkę.",
             "Często korzysta z dziupli i budek lęgowych."
+          ]
+        },
+        "ro": {
+          "title": "Pițigoiul albastru",
+          "summary": "O mică pasăre cântătoare albastră și galbenă a grădinii.",
+          "story": [
+            "La marginea coroanei unui arbore, o pasăre mică, cu creștet albastru și piept galben, caută hrană. Se deplasează cu pricepere pe rămurele, iar primăvara poate aduna mușchi pentru un cuib ascuns într-o scorbură.",
+            "Pițigoii albaștri frecventează grădinile și pădurile. Plantele native, locurile de cuibărit și apa curată îi ajută să găsească ceea ce le trebuie. Ascultă în liniște și bucură-te de numeroasele glasuri ale unei grădini sănătoase."
+          ],
+          "facts": [
+            "Are un creștet albastru caracteristic.",
+            "Folosește adesea scorburi sau cuiburi artificiale."
           ]
         }
       }
