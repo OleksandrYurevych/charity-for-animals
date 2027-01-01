@@ -198,6 +198,18 @@ window.CFAAnimalStories2 = {
             "Pichliače sú premenené chlpy.",
             "Je aktívny najmä v noci."
           ]
+        },
+        "sv": {
+          "title": "Igelkott",
+          "summary": "En tyst liten nattlig trädgårdsgäst.",
+          "story": [
+            "I skymningen undersöker en liten igelkott fallna löv på jakt efter ryggradslösa djur. När den blir rädd kan den rulla ihop sig till en boll med skyddande taggar utåt.",
+            "En trädgård med sammanhängande grönområden, lövhögar och säkra passager hjälper igelkottar att vandra. Stör dem inte, och kontakta en viltvårdsorganisation om du hittar en skadad igelkott."
+          ],
+          "facts": [
+            "Taggarna är ombildade hårstrån.",
+            "Den är mest aktiv på natten."
+          ]
         }
       }
     },
@@ -396,6 +408,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jej známy hlas pripomína ľudský smiech.",
             "Staršie potomstvo môže pomáhať pri rozmnožovaní."
+          ]
+        },
+        "sv": {
+          "title": "Skrattkokaburra",
+          "summary": "Fågeln vars läte liknar skratt.",
+          "story": [
+            "I gryningen i en australisk skog hörs ett högt läte som liknar skratt mellan träden. Det tillhör skrattkokaburran, en stor medlem av kungsfiskarfamiljen.",
+            "Kokaburror kan häcka i trädhålor, och äldre ungar hjälper ibland till att föda upp nästa kull. Äldre träd ger dessa märkliga fåglar boplatser och mötesplatser."
+          ],
+          "facts": [
+            "Det berömda lätet liknar mänskligt skratt.",
+            "Äldre ungar kan hjälpa till vid häckningen."
           ]
         }
       }
@@ -596,6 +620,18 @@ window.CFAAnimalStories2 = {
             "Dospelé vtáky majú výraznú oranžovočervenú hruď.",
             "Mladé majú škvrnité hnedé operenie."
           ]
+        },
+        "sv": {
+          "title": "Rödhake",
+          "summary": "En liten sångare med orangerött bröst.",
+          "story": [
+            "En liten rödhake sitter på en gren och sjunger över trädgården. Den undersöker jord och löv på jakt efter maskar och insekter, och det lysande bröstet gör den lätt att känna igen.",
+            "Unga rödhakar har ännu inte det orangeröda bröstet. Låt häckar och skyddade hörn vara ostörda under häckningstiden så att fåglarna kan bygga bo i fred."
+          ],
+          "facts": [
+            "Vuxna har ett tydligt orangerött bröst.",
+            "Unga fåglar har brunfläckig fjäderdräkt."
+          ]
         }
       }
     },
@@ -794,6 +830,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Dospelé samce sú väčšinou čierne so žltooranžovým zobákom.",
             "Samice sú spravidla hnedé."
+          ]
+        },
+        "sv": {
+          "title": "Koltrast",
+          "summary": "En välbekant melodisk kvällsröst.",
+          "story": [
+            "En koltrast hoppar bland fallna löv och söker efter insekter och maskar. När skymningen närmar sig kan en hane sjunga från en hög sittplats med fylliga, flytande fraser.",
+            "Koltrastar äter också frukt och besöker parker, trädgårdar och skogsbryn. Täta häckar och inhemska bärbuskar ger skydd och mat."
+          ],
+          "facts": [
+            "Vuxna hanar är vanligen svarta med gulorange näbb.",
+            "Honor är oftast bruna."
           ]
         }
       }
@@ -994,6 +1042,18 @@ window.CFAAnimalStories2 = {
             "Samce majú lesklé rubínové hrdlo.",
             "Dokáže sa vznášať na mieste a lietať dozadu."
           ]
+        },
+        "sv": {
+          "title": "Rubinkolibri",
+          "summary": "En liten fågel vars vingar nästan försvinner.",
+          "story": [
+            "Vid en rörformig blomma stannar en kolibri i luften och dricker nektar. De snabba vingarna gör att den kan sväva och till och med röra sig bakåt med enastående precision.",
+            "Den fångar också små insekter. En trädgård full av blommande inhemska växter kan ge föda under färden. Beundra denna ovanliga flygare utan att störa den."
+          ],
+          "facts": [
+            "Hanar har en skimrande rubinröd strupe.",
+            "Den kan sväva på stället och flyga bakåt."
+          ]
         }
       }
     },
@@ -1192,6 +1252,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jej prirodzený domov zahŕňa atol Aldabra.",
             "Patrí medzi najväčšie suchozemské korytnačky."
+          ]
+        },
+        "sv": {
+          "title": "Aldabrasköldpadda",
+          "summary": "En öjätte som lever i sin egen takt.",
+          "story": [
+            "På en atoll i Indiska oceanen går en jättesköldpadda långsamt genom vegetationen och betar växter. Det enorma skalet och kraftiga benen gör den till en särpräglad öbo.",
+            "Dessa sköldpaddor kan leva många årtionden och påverka växtligheten när de äter. Skydd mot livsmiljöförstörelse och skadliga införda djur på öarna hjälper till att säkra deras framtid."
+          ],
+          "facts": [
+            "Dess naturliga hem omfattar Aldabraatollen.",
+            "Den är en av världens största landsköldpaddor."
           ]
         }
       }
@@ -1392,6 +1464,18 @@ window.CFAAnimalStories2 = {
             "Je to stromový plaz.",
             "Jeho potrava je prevažne rastlinná."
           ]
+        },
+        "sv": {
+          "title": "Grön leguan",
+          "summary": "En växtätande ödla som vilar i solen.",
+          "story": [
+            "En grön leguan vilar på en gren över vattnet och värmer sig i solen. Starka klor hjälper den att röra sig genom träden och den långa svansen hjälper till med balansen.",
+            "Den äter främst blad och annat växtmaterial och simmar bra. Släpp aldrig en oönskad tamleguan utomhus: den kan lida eller skada lokal fauna."
+          ],
+          "facts": [
+            "Det är en trädlevande reptil.",
+            "Födan består främst av växter."
+          ]
         }
       }
     },
@@ -1590,6 +1674,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Klauny žijú s konkrétnymi hostiteľskými sasankami.",
             "Ich vzťah je príkladom mutualizmu."
+          ]
+        },
+        "sv": {
+          "title": "Clownfisk",
+          "summary": "En liten fisk med en ovanlig vänskap på revet.",
+          "story": [
+            "Bland vajande tentakler hos en havsanemon hittar en orangevit clownfisk skydd. Skyddande slem gör att den kan leva nära sin värd utan att brännas som många andra fiskar.",
+            "Fisken och anemonen kan gynnas av samlivet, ett exempel på mutualism. Friska korallrev ger båda ett hem, så skydda havet från avfall och skada inte reven."
+          ],
+          "facts": [
+            "Clownfiskar lever med vissa värdanemoner.",
+            "Deras samliv är ett exempel på mutualism."
           ]
         }
       }
@@ -1790,6 +1886,18 @@ window.CFAAnimalStories2 = {
             "Patrí do čeľade bodlokovité.",
             "Žije v tropickom morskom útesovom prostredí."
           ]
+        },
+        "sv": {
+          "title": "Palettkirurgfisk",
+          "summary": "En blå färgklick bland tropiska rev.",
+          "story": [
+            "I tropiska indopacifiska rev rör sig en klarblå fisk med mörka teckningar och gul stjärt genom strömmen. Palettkirurgfisken äter alger och annan småföda.",
+            "Korallreven ger många fiskar de gömställen de behöver. Beundra dem genom respektfulla undervattensfilmer eller ansvarsfullt skötta akvarier; rör inte och ta aldrig bort vilda revdjur."
+          ],
+          "facts": [
+            "Den hör till familjen kirurgfiskar.",
+            "Den lever på tropiska marina rev."
+          ]
         }
       }
     },
@@ -1988,6 +2096,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Je to bezstavovec, nie ryba.",
             "Životný cyklus zahŕňa štádiá polypa a medúzy."
+          ]
+        },
+        "sv": {
+          "title": "Öronmanet",
+          "summary": "En genomskinlig klocka som driver med strömmen.",
+          "story": [
+            "En öronmanet pulserar försiktigt med sin genomskinliga klocka i vattnet. Tentaklerna samlar små byten som förs med strömmen och den geléartade kroppen består huvudsakligen av vatten.",
+            "Öronmaneter har flera livsstadier, bland annat en liten fastsittande polyp och en frisimmande vuxenform. Plastpåsar kan likna maneter för djur som äter dem, så att hålla skräp borta från havet skyddar det marina livet."
+          ],
+          "facts": [
+            "Det är ett ryggradslöst djur, inte en fisk.",
+            "Livscykeln omfattar polyp- och medusastadier."
           ]
         }
       }
@@ -2188,6 +2308,18 @@ window.CFAAnimalStories2 = {
             "Je to spoločenská včela.",
             "Navštevuje veľa druhov kvitnúcich rastlín."
           ]
+        },
+        "sv": {
+          "title": "Mörk jordhumla",
+          "summary": "En luden besökare som ger blommorna liv.",
+          "story": [
+            "En rund luden humla besöker blomma efter blomma på jakt efter nektar och pollen. Pollen fastnar på kroppen och kan föras till nästa blomma.",
+            "Dessa humlor är viktiga pollinatörer i trädgårdar och jordbruksområden. Mångfalden av inhemska blommor som blommar under olika årstider hjälper dem att hitta mat; stör inte bon och spruta inte skadliga kemikalier på blommorna."
+          ],
+          "facts": [
+            "Det är ett socialt bi.",
+            "Den besöker många slags blommande växter."
+          ]
         }
       }
     },
@@ -2387,6 +2519,18 @@ window.CFAAnimalStories2 = {
             "Patrí do čeľade krkavcovité.",
             "Tmavé perie môže mať dúhový lesk."
           ]
+        },
+        "sv": {
+          "title": "Skata",
+          "summary": "En nyfiken svartvit granne.",
+          "story": [
+            "På en hög gren betraktar en skata trädgården med uppmärksamma ögon. Den långa stjärten och kontrastfyllda fjäderdräkten känns igen, och de mörka fjädrarna kan skimra i blått och grönt.",
+            "Skator är anpassningsbara allätare i kråkfamiljen. De bygger komplexa bon och använder många livsmiljöer. Betrakta deras verksamhet utan att kalla en fågel god eller ond: alla har en roll i naturen."
+          ],
+          "facts": [
+            "Den hör till kråkfåglarna.",
+            "Mörka fjädrar kan visa iriserande färger."
+          ]
         }
       }
     },
@@ -2585,6 +2729,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Žije pozdĺž južného pobrežia Afriky.",
             "Krídla má prispôsobené plávaniu."
+          ]
+        },
+        "sv": {
+          "title": "Svartfotad pingvin",
+          "summary": "En pingvin med hem i ett varmare område.",
+          "story": [
+            "Inte alla pingviner lever på is. Svartfotade pingviner lever längs södra Afrikas kust, där kalla havsströmmar stödjer deras marina föda. De använder vingarna som fenor för att simma efter fisk.",
+            "De går iland för att vila, rugga och häcka. Skydd av häckningsplatser och friska fiskpopulationer, minskad havsförorening och respekt för skyddade områden kan hjälpa dem i framtiden."
+          ],
+          "facts": [
+            "Den lever längs södra Afrikas kust.",
+            "Vingarna är anpassade till simning."
           ]
         }
       }

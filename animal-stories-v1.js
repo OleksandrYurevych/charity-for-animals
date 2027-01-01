@@ -190,6 +190,18 @@ window.CFAAnimalStories = {
             "Dlhý chvost pomáha udržiavať rovnováhu.",
             "Žije v drsných horách Strednej Ázie."
           ]
+        },
+        "sv": {
+          "title": "Snöleopard",
+          "summary": "En tyst vandrare bland bergen.",
+          "story": [
+            "Föreställ dig en snötäckt sluttning där ett grått, fläckigt kattdjur nästan försvinner bland stenarna. Snöleoparden använder sin ovanligt långa svans som balanshjälp på branta bergsstigar.",
+            "Den tjocka pälsen hjälper den att klara kylan i Centralasiens höga berg. Genom att skydda sammanhängande bergsmiljöer kan dessa skygga kattdjur och andra vilda djur trivas."
+          ],
+          "facts": [
+            "Den långa svansen hjälper till med balansen.",
+            "Den lever i klippiga berg i Centralasien."
+          ]
         }
       },
       "classification": {
@@ -388,6 +400,18 @@ window.CFAAnimalStories = {
             "Srsť na labkách chráni pred chladom.",
             "Dlhý chvost pomáha udržať rovnováhu na stromoch."
           ]
+        },
+        "sv": {
+          "title": "Röd panda",
+          "summary": "En liten akrobat i bambuskogen.",
+          "story": [
+            "Högt uppe i en sval skog rör sig en röd panda förvånansvärt säkert längs grenarna. Den täta rödaktiga pälsen och den yviga svansen kommer till nytta när bergsluften blir kall.",
+            "Bambu är en viktig del av födan. En sammanhängande skog med träd och bambu ger det skygga djuret skydd, föda och rörelseutrymme. Beundra det i naturen eller genom respektfull observation, aldrig som husdjur."
+          ],
+          "facts": [
+            "Pälsen på tassarna isolerar mot kyla.",
+            "Svansen hjälper till att hålla balansen i träden."
+          ]
         }
       },
       "classification": {
@@ -582,6 +606,18 @@ window.CFAAnimalStories = {
             "V zime má labky pokryté srsťou.",
             "Mnohé jedince sezónne menia farbu srsti."
           ]
+        },
+        "sv": {
+          "title": "Fjällräv",
+          "summary": "En liten räv klädd för nordlig vinter.",
+          "story": [
+            "På den trädlösa tundran kan en liten räv gå över snön med pälsbeklädda tassar. Många fjällrävar får en ljus vinterpäls och blir grå eller bruna på sommaren.",
+            "Familjer kan söka skydd i lyor som använts i generationer. Förändringar i Arktis påverkar födan och miljön som dessa anpassningsbara djur behöver. Betrakta dem på avstånd så att deras hem får vara ostörda."
+          ],
+          "facts": [
+            "Tassarna är täckta av päls på vintern.",
+            "Många individer byter pälsfärg med årstiden."
+          ]
         }
       },
       "classification": {
@@ -775,6 +811,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to najväčší žijúci tučniak.",
             "Členovia rodiny sa poznávajú podľa hlasu."
+          ]
+        },
+        "sv": {
+          "title": "Kejsarpingvin",
+          "summary": "Tillsammans även i Antarktis kyla.",
+          "story": [
+            "På den antarktiska isen står kejsarpingviner tätt för att bevara värmen. Hanen håller ägget varmt på fötterna under ett hudveck ovanför isen, medan honan återvänder till havet för att äta.",
+            "Senare känner föräldrarna igen varandra och sin unge på lätena bland tusentals fåglar. Stabil havsis är avgörande för häckningen, vilket gör klimatförändringen till en viktig fråga."
+          ],
+          "facts": [
+            "Den är den största nu levande pingvinarten.",
+            "Familjemedlemmar känner igen varandra på lätena."
           ]
         }
       },
@@ -974,6 +1022,18 @@ window.CFAAnimalStories = {
             "Tvárový závoj pomáha zachytávať zvuk.",
             "Stavba peria tlmí hluk letu."
           ]
+        },
+        "sv": {
+          "title": "Tornuggla",
+          "summary": "En tystvingad besökare i skymningen.",
+          "story": [
+            "I skymningen framträder en ljus uggla över en äng. Det hjärtformade ansiktet hjälper till att rikta ljud till öronen, och de mjuka vingpennorna gör flykten ovanligt tyst.",
+            "Ugglan hittar föda med sitt utmärkta hörselsinne även i svagt ljus. Ängar och säkra häckningsplatser hjälper den att överleva. Genom att undvika onödiga störningar vid bon ger vi de nattliga grannarna livsutrymme."
+          ],
+          "facts": [
+            "Ansiktsskivan hjälper till att fånga ljud.",
+            "Fjädrarnas struktur dämpar flygljudet."
+          ]
         }
       },
       "classification": {
@@ -1167,6 +1227,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to najväčší známy živočích.",
             "Jeho hlavnou potravou je kril."
+          ]
+        },
+        "sv": {
+          "title": "Blåval",
+          "summary": "En jätte som äter små havsdjur.",
+          "story": [
+            "Genom öppet hav färdas det största kända djuret i jordens historia. Trots sin enorma storlek äter blåvalen främst krill, som den filtrerar ur havsvattnet med barder.",
+            "Blåvalar färdas stora avstånd och kommunicerar med djupa läten. Havet är fullt av samband mellan små och stora varelser. Rena hav och säkrare sjöfart hjälper till att skydda detta märkliga däggdjur."
+          ],
+          "facts": [
+            "Det är det största kända djuret.",
+            "Huvudfödan är krill."
           ]
         }
       },
@@ -1366,6 +1438,18 @@ window.CFAAnimalStories = {
             "Robotnice môžu tancom oznámiť polohu potravy.",
             "Rastliny opeľuje veľa druhov hmyzu."
           ]
+        },
+        "sv": {
+          "title": "Honungsbi",
+          "summary": "En liten dansare med en blomkarta.",
+          "story": [
+            "När ett arbetsbi hittar en lovande samling blommor kan det återvända till kolonin och utföra en dans. Rörelsens riktning och varaktighet hjälper andra arbetsbin att hitta mat.",
+            "Bina bär pollen från blomma till blomma. Honungsbin är inte de enda pollinatörerna: även vildbin, fjärilar och andra insekter är viktiga. Att plantera lokalt lämpliga blommor och begränsa skadliga bekämpningsmedel hjälper dem alla."
+          ],
+          "facts": [
+            "Arbetsbin kan meddela matens läge genom dans.",
+            "Många slags insekter pollinerar växter."
+          ]
         }
       },
       "classification": {
@@ -1564,6 +1648,18 @@ window.CFAAnimalStories = {
             "V dospelosti si zachováva vonkajšie žiabre.",
             "Je to obojživelník, nie ryba."
           ]
+        },
+        "sv": {
+          "title": "Axolotl",
+          "summary": "En leendeaktig salamander från Mexikos vattendrag.",
+          "story": [
+            "Föreställ dig en lugn kanal med en salamander vars fjäderlika gälar sticker ut på båda sidor om huvudet. Till skillnad från många salamandrar behåller axolotlen vanligtvis sina ungdomliga vattenlevande drag i vuxen ålder.",
+            "Dess ursprungliga sötvattensmiljö kring Mexico City har krympt kraftigt. Att restaurera kanaler och förbättra vattenkvaliteten är viktigt för vilda axolotlar; akvariedjur kan inte ersätta en frisk vild population."
+          ],
+          "facts": [
+            "Den behåller yttre gälar som vuxen.",
+            "Det är ett groddjur, inte en fisk."
+          ]
         }
       },
       "classification": {
@@ -1757,6 +1853,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to najväčší žijúci hlodavec.",
             "Zvyčajne žije v skupinách pri vode."
+          ]
+        },
+        "sv": {
+          "title": "Kapibara",
+          "summary": "En social simmare i Sydamerikas våtmarker.",
+          "story": [
+            "Vid en sydamerikansk flod betar kapibaror i grupp innan de glider ner i vattnet. Ögon, öron och näsborrar sitter högt på huvudet så att större delen av kroppen kan vara under ytan.",
+            "Dessa stora gnagare behöver vatten i närheten och bra betesmarker. Trots sitt lugna utseende är de vilda djur med komplexa sociala och ekologiska behov. Våtmarksskydd bevarar deras familjer och otaliga andra arter."
+          ],
+          "facts": [
+            "Det är den största nu levande gnagaren.",
+            "Den lever ofta i grupper nära vatten."
           ]
         }
       },
@@ -1952,6 +2060,18 @@ window.CFAAnimalStories = {
             "Zadné labky majú plávacie blany.",
             "Hrádze môžu vytvárať mokrade."
           ]
+        },
+        "sv": {
+          "title": "Europeisk bäver",
+          "summary": "En ingenjör som hjälper till att forma vattendraget.",
+          "story": [
+            "Om kvällen bär en bäver grenar mot vattnet. Genom att bygga dammar på lämpliga platser kan bävrar bromsa bäckar och skapa våta miljöer som skyddar många levande varelser.",
+            "Nya dammar kan locka grodor, insekter och fåglar. Bävrarnas verksamhet kan också påverka mark i närheten, så människor behöver ibland genomtänkta sätt att samexistera. Skydd av vattendrag och plats för naturliga processer kan gynna hela ekosystem."
+          ],
+          "facts": [
+            "Bakfötterna har simhud.",
+            "Dammarna kan skapa våtmarker."
+          ]
         }
       },
       "classification": {
@@ -2145,6 +2265,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to vačnatec, nie medveď.",
             "Živí sa najmä eukalyptovými listami."
+          ]
+        },
+        "sv": {
+          "title": "Koala",
+          "summary": "En sömnig invånare i eukalyptusskogarna.",
+          "story": [
+            "I ett australiskt eukalyptusträd griper en koala tag i en gren med kraftiga lemmar och vilar. Det är ett pungdjur med en specialiserad kost av eukalyptusblad.",
+            "Lämpliga blad och träd är nödvändiga, och förlust eller fragmentering av skog gör livet svårare. Att skydda livsmiljöer och förbinda skogsområden hjälper koalorna att hitta mat och förflytta sig säkert."
+          ],
+          "facts": [
+            "Det är ett pungdjur, inte en björn.",
+            "Den äter huvudsakligen eukalyptusblad."
           ]
         }
       },
@@ -2352,6 +2484,18 @@ window.CFAAnimalStories = {
             "Kvakáče sú bylinožravce.",
             "Mláďa sa vyvíja v matkinom vaku."
           ]
+        },
+        "sv": {
+          "title": "Quokka",
+          "summary": "En liten australisk vallaby med vänligt utseende.",
+          "story": [
+            "På öar och fastland i sydvästra Australien äter en liten vallaby blad och gräs. Munnen kan se ut som ett leende, men det är ansiktets form, inte en inbjudan att röra djuret.",
+            "Quokkor är vilda pungdjur som behöver säkra naturliga miljöer. Om du möter en, titta lugnt, ge den inte din mat och låt den välja sin egen väg."
+          ],
+          "facts": [
+            "Quokkor är växtätare.",
+            "Ungen utvecklas i moderns pung."
+          ]
         }
       }
     },
@@ -2550,6 +2694,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Na predných končatinách má po tri pazúry.",
             "Veľkú časť života trávi na stromoch."
+          ]
+        },
+        "sv": {
+          "title": "Brunstrupig sengångare",
+          "summary": "En fridfull vandrare bland trädkronorna.",
+          "story": [
+            "Bland bladen i en tropisk amerikansk skog rör sig en sengångare långsamt längs en gren. De böjda klorna gör att den kan hänga säkert även när den vilar.",
+            "Livet i trädkronorna passar ett djur som sparar energi och äter blad. Sammanhängande skog hjälper sengångare att färdas mellan träden utan att korsa farlig öppen mark."
+          ],
+          "facts": [
+            "Den har tre klor på varje framfot.",
+            "Den tillbringar en stor del av livet i träd."
           ]
         }
       }
@@ -2750,6 +2906,18 @@ window.CFAAnimalStories = {
             "Je to najmenší druh líšky.",
             "Uši pomáhajú počúvať aj ochladzovať telo."
           ]
+        },
+        "sv": {
+          "title": "Fennek",
+          "summary": "En liten ökenräv med märkliga öron.",
+          "story": [
+            "När öknen svalnar efter solnedgången lämnar fenneken sin lya. De enorma öronen hjälper den höra små djur och avge överflödig värme, medan pälsen skyddar tassarna på het sand.",
+            "Dess livsstil är väl anpassad till Nordafrikas torra landskap. Öknar är inte tomma platser utan levande ekosystem värda skydd. Fenneker hör hemma i lämpliga vilda miljöer, inte i vanliga hem."
+          ],
+          "facts": [
+            "Det är den minsta rävarten.",
+            "Öronen hjälper till med både hörsel och svalka."
+          ]
         }
       }
     },
@@ -2948,6 +3116,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Živí sa najmä vodnými rastlinami.",
             "Komunikuje zvukmi a pohybmi tela."
+          ]
+        },
+        "sv": {
+          "title": "Knölsvan",
+          "summary": "En graciös gäst i lugna vatten.",
+          "story": [
+            "En vit svan glider över en damm och sträcker därefter den långa halsen under vattnet för att söka växter. Trots det engelska namnet stum svan kan den väsa och ge andra läten.",
+            "Ett par kan bygga bo bland vassen och försvara sina ungar. Håll respektfullt avstånd, stör inte boplatserna och ta med skräpet hem. Rent vatten hjälper svanarna och allt levande omkring dem."
+          ],
+          "facts": [
+            "Den äter främst vattenvegetation.",
+            "Den kommunicerar med ljud och kroppsrörelser."
           ]
         }
       }
@@ -3148,6 +3328,18 @@ window.CFAAnimalStories = {
             "Samec má obzvlášť pestrý svadobný šat.",
             "Často hniezdi v dutine stromu."
           ]
+        },
+        "sv": {
+          "title": "Mandarinand",
+          "summary": "En vattenfågel klädd i naturens festfärger.",
+          "story": [
+            "På lugna skogsdammar visar mandarinandens hane ett lysande orange och gräddfärgat fjäderdräkt medan honan smälter in i omgivningen med mjukare färger.",
+            "Dessa änder häckar ofta i trädhålor, så friska träd nära sötvatten är särskilt värdefulla. Betrakta fåglarna utan att jaga dem och låt dammarna och träden förbli deras hem."
+          ],
+          "facts": [
+            "Hanen har en särskilt färggrann häckningsdräkt.",
+            "Den bygger ofta bo i trädhålor."
+          ]
         }
       }
     },
@@ -3346,6 +3538,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Má charakteristickú modrú čiapočku.",
             "Často využíva dutiny stromov alebo vtáčie búdky."
+          ]
+        },
+        "sv": {
+          "title": "Blåmes",
+          "summary": "En liten blågul sångare i trädgården.",
+          "story": [
+            "Vid kanten av ett träd söker en liten fågel med blå hjässa och gult bröst föda. Den rör sig skickligt på tunna grenar och kan om våren samla mossa till ett bo gömt i en hålighet.",
+            "Blåmesar besöker både trädgårdar och skogar. Inhemska växter, boplatser och rent vatten hjälper fåglarna att hitta det de behöver. Lyssna tyst och njut av många röster i en frisk trädgård."
+          ],
+          "facts": [
+            "Den har en karakteristisk blå hjässa.",
+            "Den använder ofta trädhål eller fågelholkar."
           ]
         }
       }

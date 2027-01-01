@@ -188,6 +188,18 @@ window.CFANatureStories = {
             "Úbor slnečnice obsahuje mnoho jednotlivých kvetov.",
             "Denný pohyb mladej slnečnice sa nazýva heliotropizmus."
           ]
+        },
+        "sv": {
+          "title": "Solrosens lilla sol",
+          "summary": "Ett blomhuvud är ett kvarter av små blommor.",
+          "story": [
+            "Titta noga på en solros en sommarmorgon. Den gyllene kanten ser ut som en enda blomma, men i det mörka mitten trängs hundratals små blommor. Bin besöker dem för pollen och nektar, och senare hittar fåglar fröna.",
+            "Unga solrosor kan följa dagsljuset, medan många mogna blomhuvuden förblir vända österut. Prova att observera en från ett fönster vid samma tid varje dag. Om du odlar solrosor, välj sorter som producerar pollen och lämna där det passar några fröställningar åt vilda djur."
+          ],
+          "facts": [
+            "Ett solroshuvud innehåller många enskilda småblommor.",
+            "En ung solros dagliga rörelse kallas heliotropism."
+          ]
         }
       }
     },
@@ -367,6 +379,18 @@ window.CFANatureStories = {
             "Paprade sú cievnaté rastliny.",
             "Rozmnožujú sa výtrusmi namiesto semien."
           ]
+        },
+        "sv": {
+          "title": "Ormbunken som vecklar ut sig",
+          "summary": "En skogsväxt med ett märkligt sätt att växa.",
+          "story": [
+            "På en fuktig skogsmark kan en hoprullad grön ormbunksfrond likna en liten spiral. När den växer öppnar sig spiralen till ett brett blad. Till skillnad från blomväxter behöver ormbunkar inte blommor eller frön för att föröka sig. På undersidan av många mogna blad syns grupper av sporbildande strukturer.",
+            "Ormbunkar har inre vävnader som transporterar vatten och näring. Vissa växer på träd utan att ta föda direkt från värden. Ett foto av bladet kan visa det invecklade mönstret; låt vilda växter vara kvar och betrakta dem utan att plocka."
+          ],
+          "facts": [
+            "Ormbunkar är kärlväxter.",
+            "De förökar sig med sporer i stället för frön."
+          ]
         }
       }
     },
@@ -545,6 +569,18 @@ window.CFANatureStories = {
           "facts": [
             "Machy vytvárajú výtrusy namiesto semien.",
             "Môžu zadržiavať vodu a stabilizovať pôdu."
+          ]
+        },
+        "sv": {
+          "title": "En miniatyrskog av mossa",
+          "summary": "Små gröna växter bygger sin egen värld.",
+          "story": [
+            "Efter regnet ser en mossklädd sten ut som en grön sammetsfilt. När man tittar närmare består filten av många små växter. Mossor tar upp fukt genom sina ytor; till skillnad från de flesta blomväxter saknar de specialiserade kärlvävnader för vattenöverföring långa sträckor.",
+            "En mossmatta kan hålla kvar regnvatten, skydda jord och skapa fuktiga gömställen för små djur. Den ändrar också utseende när den blir våt eller torr. Studera mossa med förstoringsglas eller inzoomat foto och lämna mattan intakt för dess små invånare."
+          ],
+          "facts": [
+            "Mossor bildar sporer i stället för frön.",
+            "De kan hålla kvar vatten och stabilisera jord."
           ]
         }
       }
@@ -731,6 +767,18 @@ window.CFANatureStories = {
             "Vietor, voda a živočíchy môžu šíriť semená.",
             "Podmienky klíčenia sa medzi druhmi líšia."
           ]
+        },
+        "sv": {
+          "title": "Frön på resa",
+          "summary": "Hur växter reser utan fötter.",
+          "story": [
+            "En växt kan inte gå över en äng, men dess avkomma växer ibland långt bort. Vinden kan fånga ett frös mjuka hår eller vingar. Fåglar kan transportera frön efter att ha ätit frukt och vatten kan föra vissa nedströms. Andra faller helt enkelt bredvid moderplantan.",
+            "När ett frö når en lämplig plats kan vatten och rätt temperatur väcka många arter ur vilan. Den första roten visar sig ofta före skottet. Observera ett frö som gror i en fuktig behållare med kända säkra frön från en trädgårdsleverantör. Släpp inte ut okända arter i vild natur."
+          ],
+          "facts": [
+            "Vind, vatten och djur kan sprida frön.",
+            "Groningsvillkor varierar mellan arter."
+          ]
         }
       }
     },
@@ -916,6 +964,18 @@ window.CFANatureStories = {
             "Chaluha je hnedá riasa, nie suchozemská rastlina.",
             "Príchytný útvar ju kotví k tvrdému povrchu."
           ]
+        },
+        "sv": {
+          "title": "En skog under vågorna",
+          "summary": "Kelpskogar är levande undervattensområden.",
+          "story": [
+            "Föreställ dig en skog som aldrig ser himlen direkt. Höga brunalger svajar i havet och sträcker sig mot ljuset. Kelp är varken ett träd eller en blomväxt; fästorganet griper berget och långa blad sträcker sig genom vattnet. Fiskar, krabbor och havsuttrar använder miljön för skydd, mat och vila.",
+            "Kelpskogar trivs i svalt vatten nära kuster. Varmt vatten, föroreningar och förändringar i sjöborrebestånd kan hota dem. Utforska NOAA:s filmer hemifrån och se de olika formerna på undervattensinvånarna. Att skydda rent kustvatten hjälper till att skydda deras värld."
+          ],
+          "facts": [
+            "Kelp är en brunalg, inte en landväxt.",
+            "Ett fästorgan förankrar kelpen på en hård yta."
+          ]
         }
       }
     },
@@ -1100,6 +1160,18 @@ window.CFANatureStories = {
           "facts": [
             "Koraly sú živočíchy, nie rastliny.",
             "Bielenie koralov je príznakom stresu, nie nevyhnutne smrti."
+          ]
+        },
+        "sv": {
+          "title": "Korallernas levande stad",
+          "summary": "Små djur bygger märkliga revmiljöer.",
+          "story": [
+            "Ett korallrev ser ut som en stenträdgård, men mycket av det har byggts av levande djur. Små korallpolyper bildar hårda skelett av kalciumkarbonat. Hos många revbyggande arter lever mikroskopiska alger i korallen och ger energi från solljus, medan korallen erbjuder skydd.",
+            "När vattnet blir för varmt kan stressade koraller förlora algerna och blekna. Om förhållandena förbättras kan vissa återhämta sig. Rev erbjuder skydd åt fiskar och andra djur och kan dämpa vågor nära stranden. Vi hjälper genom att hålla skräp borta från vatten, inte röra levande koraller och respektera skyddade områden."
+          ],
+          "facts": [
+            "Koraller är djur, inte växter.",
+            "Korallblekning är ett stresstecken, inte nödvändigtvis död."
           ]
         }
       }
@@ -1291,6 +1363,18 @@ window.CFANatureStories = {
             "Mokrade môžu zadržiavať povodňovú vodu a filtrovať odtok.",
             "Mnohé živočíchy od nich závisia pri získavaní potravy a úkrytu."
           ]
+        },
+        "sv": {
+          "title": "Där vatten möter land",
+          "summary": "Våtmarker är naturens levande svampar.",
+          "story": [
+            "Ett kärr kan verka stilla, men vassen döljer ett helt djursamhälle. En våtmark förblir tillräckligt fuktig för att vissa växter och jordar ska utvecklas. Vissa våtmarker tar upp översvämningsvatten, bromsar erosion och fångar sediment; andra ger fiskar uppväxtplatser eller flyttfåglar matplatser.",
+            "Alla våtmarker ser inte likadana ut och är inte permanent översvämmade. Dränering eller hårdgöring kan förstöra värdefulla livsmiljöer. Från en spång eller i en film kan du leta efter olika växter och vattenälskande djur. Håll dig på markerade leder så att deras hem förblir tryggt."
+          ],
+          "facts": [
+            "Våtmarker kan hålla tillbaka översvämningsvatten och filtrera avrinning.",
+            "Många djur behöver dem som matplats eller skydd."
+          ]
         }
       }
     },
@@ -1480,6 +1564,18 @@ window.CFANatureStories = {
             "Vyparovanie, kondenzácia a zrážky sú súčasťou kolobehu vody.",
             "Podzemná voda je voda uložená a pohybujúca sa pod povrchom Zeme."
           ]
+        },
+        "sv": {
+          "title": "En regndroppes långa äventyr",
+          "summary": "Vattnet rör sig ständigt genom jorden.",
+          "story": [
+            "Föreställ dig en regndroppe som landar på ett blad. Den kan sjunka ner i jorden och tas upp av rötter, droppa ner i en flod eller avdunsta. Vattenånga kyls och kondenserar till droppar i molnen. Senare kan vattnet falla tillbaka som regn eller snö.",
+            "En del vatten färdas länge under marken innan det kommer fram i källor eller vattendrag. Människor tar vatten till hushåll och jordbruk, vilket förändrar rörelsen och ibland kvaliteten. Hemma hjälper det att laga läckor och undvika att hälla skadliga vätskor i avloppet. Varje flod börjar med vatten från någonstans."
+          ],
+          "facts": [
+            "Avdunstning, kondensation och nederbörd hör till vattnets kretslopp.",
+            "Grundvatten är vatten som lagras och rör sig under jordytan."
+          ]
         }
       }
     },
@@ -1658,6 +1754,18 @@ window.CFANatureStories = {
           "facts": [
             "Kompost vzniká biologickým rozkladom.",
             "Mikroorganizmy potrebujú vzduch a vhodnú vlhkosť."
+          ]
+        },
+        "sv": {
+          "title": "Från köksrester till trädgårdsjord",
+          "summary": "Kompostering gör gårdagens skal till morgondagens trädgård.",
+          "story": [
+            "Ett bananskal kan se ut som sopor, men för mikroorganismer är det mat. I en välgjord komposthög bryts matrester och torra löv ner med hjälp av fukt och luft. Med tiden blir blandningen mörk, smulig kompost som kan förbättra jorden och hjälpa den hålla vatten.",
+            "Börja smått: samla grönsaksrester och blanda med torra löv eller strimlad vanlig kartong i en lämplig behållare. Undvik kött, mejeriprodukter, fett, djuravföring och plast i vanlig trädgårdskompost. Om du inte har en trädgård, leta efter lokal insamling. Varje skal som räddas från restavfallet är ett litet försök till ett mer hållbart liv."
+          ],
+          "facts": [
+            "Kompost bildas genom biologisk nedbrytning.",
+            "Mikroorganismer behöver luft och lämplig fuktighet."
           ]
         }
       }
@@ -1844,6 +1952,18 @@ window.CFANatureStories = {
             "Morský odpad môže putovať vodnými tokmi.",
             "Predchádzať odpadu je často ľahšie než ho odstraňovať z oceánu."
           ]
+        },
+        "sv": {
+          "title": "En ren flod börjar hemma",
+          "summary": "Vardagens val kan hjälpa till att skydda havet.",
+          "story": [
+            "Föreställ dig ett pappersomslag som blåser från trottoaren ner i en bäck. Vattnet för det mot floder och kanske havet. Mänskligt skräp i hav och vattenvägar kallas marint skräp; förlorade fiskeredskap och plastbitar kan snärja in djur eller sväljas.",
+            "Det bästa första steget är att förebygga skräp: ta med en återanvändbar flaska och påse, återanvänd det du kan och sortera enligt lokala regler. En gemensam städning kan hjälpa, men plocka aldrig själv upp nålar, kemikalier eller vassa föremål. Om du inte kan nå stranden gör det också skillnad att dela tillförlitlig information eller ordna en lokal städning hemifrån."
+          ],
+          "facts": [
+            "Marint skräp kan färdas i vattenvägar.",
+            "Att förebygga avfall är ofta enklare än att ta bort det ur havet."
+          ]
         }
       }
     },
@@ -2029,6 +2149,18 @@ window.CFANatureStories = {
             "Dažďové záhrady zhromažďujú a filtrujú odtok.",
             "Výber rastlín a odvodnenie závisia od miestnych podmienok."
           ]
+        },
+        "sv": {
+          "title": "En blomsterträdgård som fångar regn",
+          "summary": "Regnträdgårdar kan skydda bäckar och försköna gator.",
+          "story": [
+            "Efter ett oväder rinner vatten snabbt från hustak och hårdgjorda gator. En regnträdgård är en grund planterad yta där en del av vattnet kan samlas, bromsa in och filtreras genom marken i stället för att rinna direkt till avloppet. Blommor och gräs gör den attraktiv för både insekter och människor.",
+            "En välplanerad regnträdgård använder växter anpassade till lokal jord, väder och vatten. Den behöver en säker plats och fungerande dränering, inte bara ett hål i marken. Lär dig om lokala exempel och fråga en kvalificerad trädgårdsgrupp eller kommunen om lämpliga platser. En liten trädgård kan ingå i ett större nätverk för rent vatten."
+          ],
+          "facts": [
+            "Regnträdgårdar samlar och filtrerar avrinning.",
+            "Växtval och dränering beror på lokala förhållanden."
+          ]
         }
       }
     },
@@ -2213,6 +2345,18 @@ window.CFANatureStories = {
           "facts": [
             "Tieň a transpirácia môžu znižovať miestne teplo.",
             "Mestské stromy poskytujú biotopy a pomáhajú hospodáriť s dažďovou vodou."
+          ]
+        },
+        "sv": {
+          "title": "Träd: våra tysta stadsgrannar",
+          "summary": "En grönskande gata kan vara svalare och mer inbjudande.",
+          "story": [
+            "En het eftermiddag erbjuder ett träds skugga en annan värld än den solbelysta trottoaren. Löv skuggar ytor och avger vattenånga som kan svalka omgivningen. Rötter och jord kan ta upp en del av regnet. Grenar skyddar fåglar, och blommor och frön föder vilda djur.",
+            "Stadsträd behöver utrymme, lämpliga arter, vatten under etablering och noggrann skötsel. Ett friskt gatuträd är mer än dekoration: det kan göra vägen bekvämare för gående, rullstolsanvändare och människor som väntar på kollektivtrafik. Stöd lokala planteringsprojekt som ger skugga där den behövs, med sakkunnig planering och omsorg om befintliga träd."
+          ],
+          "facts": [
+            "Skugga och transpiration kan minska lokal värme.",
+            "Stadsträd kan skapa livsmiljöer och hjälpa till att hantera regnvatten."
           ]
         }
       }
