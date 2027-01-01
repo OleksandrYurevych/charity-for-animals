@@ -224,6 +224,30 @@ window.CFANatureStories = {
             "Et solsikkehoved indeholder mange individuelle blomster.",
             "Unge solsikkers daglige bevægelse kaldes heliotropisme."
           ]
+        },
+        "fi": {
+          "title": "Auringonkukan pieni aurinko",
+          "summary": "Yksi kukinto on pienten kukkien naapurusto.",
+          "story": [
+            "Katso auringonkukkaa tarkasti kesäaamuna. Sen kultainen reuna näyttää yhdeltä kukalta, mutta tummaan keskustaan on pakkautunut satoja pieniä kukkia. Mehiläiset vierailevat niissä siitepölyn ja meden vuoksi, ja myöhemmin linnut löytävät siemenet.",
+            "Nuoret auringonkukat voivat kääntyä päivänvalon mukana, kun taas monet kypsät kukkamykeröt asettuvat osoittamaan itään. Kokeile tarkkailla yhtä ikkunasta samaan aikaan useana päivänä. Jos kasvatat auringonkukkia, valitse siitepölyä tuottava lajike ja jätä tarvittaessa osa siemenmykeröistä luonnoneläimille."
+          ],
+          "facts": [
+            "Auringonkukan mykerö sisältää monia yksittäisiä kukkia.",
+            "Nuoren auringonkukan päivittäistä liikettä kutsutaan heliotropismiksi."
+          ]
+        },
+        "lt": {
+          "title": "Mažoji saulėgrąžos saulė",
+          "summary": "Vienas žiedynas – mažų žiedelių kaimynystė.",
+          "story": [
+            "Vasaros rytą gerai įsižiūrėk į saulėgrąžą. Jos auksinis kraštas atrodo kaip vienas žiedas, tačiau tamsiame centre susitelkę šimtai mažų žiedelių. Bitės lanko juos dėl žiedadulkių ir nektaro, o vėliau paukščiai randa sėklas.",
+            "Jaunos saulėgrąžos gali suktis paskui dienos šviesą, daugelis subrendusių galvučių nusistovi atsisukusios į rytus. Pabandyk kelias dienas stebėti vieną pro langą tuo pačiu metu. Jei augini saulėgrąžas, pasirink žiedadulkes gaminančią veislę ir, kai tinkama, palik dalį sėklų galvučių laukiniams gyvūnams."
+          ],
+          "facts": [
+            "Saulėgrąžos graižą sudaro daugybė atskirų žiedelių.",
+            "Jaunų saulėgrąžų kasdienis judėjimas vadinamas heliotropizmu."
+          ]
         }
       }
     },
@@ -439,6 +463,30 @@ window.CFANatureStories = {
             "Bregner er karplanter.",
             "De formerer sig med sporer i stedet for frø."
           ]
+        },
+        "fi": {
+          "title": "Avautuva saniainen",
+          "summary": "Metsäkasvi, jolla on ihmeellinen kasvutapa.",
+          "story": [
+            "Kostealla metsänpohjalla kiertynyt vihreä saniaisen lehti voi näyttää pieneltä spiraalilta. Kasvaessaan kiemura avautuu leveäksi lehdeksi. Kukkakasveista poiketen saniaiset eivät tarvitse kukkia eivätkä siemeniä lisääntyäkseen. Monen kypsän lehden alapinnalla voi nähdä itiöitä tuottavien rakenteiden ryhmiä.",
+            "Saniaisilla on veden ja ravinteiden kuljettamiseen sisäisiä solukoita. Jotkin kasvavat puissa ottamatta ravintoa suoraan isännältä. Valokuva lehdestä voi paljastaa sen mutkikkaan kuvion. Jätä luonnonkasvit paikoilleen ja tarkkaile niitä poimimatta."
+          ],
+          "facts": [
+            "Saniaiset ovat putkilokasveja.",
+            "Ne lisääntyvät itiöistä siementen sijasta."
+          ]
+        },
+        "lt": {
+          "title": "Besiskleidžiantis papartis",
+          "summary": "Miško augalas su nepaprastu augimo būdu.",
+          "story": [
+            "Ant drėgnų miško grindų susisukęs žalias paparčio lapas gali atrodyti kaip mažytė spiralė. Augant spiralė atsiveria į platų lapą. Kitaip nei žydintys augalai, paparčiai dauginasi be žiedų ir sėklų. Pažvelk į daugelio subrendusių lapų apačią ir gal pamatysi sporų gamybos struktūrų grupes.",
+            "Paparčiai turi vidinius audinius, pernešančius vandenį ir maisto medžiagas. Kai kurie auga ant medžių, neimdami maisto tiesiogiai iš šeimininkų. Lapo nuotrauka gali atskleisti sudėtingą jo raštą; palik laukinius augalus vietoje ir stebėk jų neskindamas."
+          ],
+          "facts": [
+            "Paparčiai yra induočiai augalai.",
+            "Dauginasi sporomis, o ne sėklomis."
+          ]
         }
       }
     },
@@ -653,6 +701,30 @@ window.CFANatureStories = {
           "facts": [
             "Mosser danner sporer frem for frø.",
             "De kan holde på vand og stabilisere jord."
+          ]
+        },
+        "fi": {
+          "title": "Sammalen pienoismetsä",
+          "summary": "Pienet vihreät kasvit rakentavat oman maailmansa.",
+          "story": [
+            "Sateen jälkeen sammalen peittämä kivi näyttää vihreältä samettipeitolta. Tarkemmin katsottuna peitto koostuu monista pienistä kasveista. Sammalet ottavat kosteutta pinnoillaan. Toisin kuin useimmilla tutuilla kukkakasveilla, niillä ei ole erikoistuneita johtosolukoita, jotka kuljettavat vettä kauas.",
+            "Sammalmatto voi pitää sadevettä, suojata maaperää ja luoda kosteaa suojaa pienille eliöille. Sen ulkonäkö muuttuu kastuessa ja kuivuessa. Voit tutkia sammalta suurennuslasilla tai suurennetulla valokuvalla. Jätä koko matto ehjäksi sen pienille asukkaille."
+          ],
+          "facts": [
+            "Sammalet tuottavat itiöitä siementen sijasta.",
+            "Ne voivat auttaa pidättämään vettä ja vakauttamaan maaperää."
+          ]
+        },
+        "lt": {
+          "title": "Miniatiūrinis samanų miškas",
+          "summary": "Maži žali augalai kuria savo pasaulį.",
+          "story": [
+            "Po lietaus samanomis padengta uola atrodo lyg aksominė žalia antklodė. Pažvelgus arčiau matyti, kad ją sudaro daugybė mažų augalų. Samanos sugeria drėgmę savo paviršiumi; kitaip nei dauguma pažįstamų žydinčių augalų, jos neturi specializuotų indų audinių vandeniui pernešti dideliu atstumu.",
+            "Samanų plotelis gali sulaikyti lietaus vandenį, apsaugoti dirvą ir sukurti drėgną prieglobstį mažoms būtybėms. Sudrėkęs ar išdžiūvęs jis keičia išvaizdą. Gali tyrinėti samanas per didinamąjį stiklą arba priartintoje nuotraukoje. Palik visą kilimą nepažeistą mažiems jo gyventojams."
+          ],
+          "facts": [
+            "Samanos gamina sporas, o ne sėklas.",
+            "Jos gali padėti sulaikyti vandenį ir stabilizuoti dirvą."
           ]
         }
       }
@@ -875,6 +947,30 @@ window.CFANatureStories = {
             "Vind, vand og dyr kan sprede frø.",
             "Spiringsbetingelser varierer mellem arter."
           ]
+        },
+        "fi": {
+          "title": "Siemenet matkalla",
+          "summary": "Miten kasvit kulkevat ilman jalkoja.",
+          "story": [
+            "Kasvi ei voi kävellä niityn poikki, mutta sen jälkeläiset voivat kasvaa kaukana. Tuuli voi tarttua siemenen pehmeisiin karvoihin tai siipiin. Linnut voivat kuljettaa siemeniä syötyään hedelmiä, ja vesi voi kelluttaa joitakin siemeniä alavirtaan. Toiset vain putoavat emokasvin viereen.",
+            "Kun siemen saapuu sopivaan paikkaan, vesi ja oikea lämpötila voivat herättää monet lajit lepotilasta. Ensimmäinen juuri ilmestyy usein ennen versoa. Kokeile tarkkailla siemenen itämistä kosteassa astiassa käyttäen puutarhaliikkeestä hankittuja tuttuja turvallisia siemeniä. Älä päästä tuntemattomia lajeja luontoon."
+          ],
+          "facts": [
+            "Tuuli, vesi ja eläimet voivat levittää siemeniä.",
+            "Itämisolosuhteet vaihtelevat lajien mukaan."
+          ]
+        },
+        "lt": {
+          "title": "Sėklos kelionėje",
+          "summary": "Kaip augalai keliauja be kojų.",
+          "story": [
+            "Augalas negali eiti per pievą, tačiau jo palikuonys kartais išauga toli. Vėjas gali pagauti švelnius sėklos plaukelius ar sparnus. Paukščiai gali nunešti sėklas suvalgę vaisių, o vanduo kai kurias sėklas plukdo pasroviui. Kitos tiesiog nukrinta šalia motininio augalo.",
+            "Sėklai pasiekus tinkamą vietą, vanduo ir tinkama temperatūra daugelį rūšių gali pažadinti iš ramybės būsenos. Pirmoji šaknelė dažnai pasirodo prieš ūglį. Pabandyk stebėti sėklos dygimą drėgname inde, naudodamas pažįstamas saugias sėklas iš sodo prekių tiekėjo. Neišleisk nepažįstamų rūšių į laukinę gamtą."
+          ],
+          "facts": [
+            "Sėklas gali platinti vėjas, vanduo ir gyvūnai.",
+            "Dygimo sąlygos skiriasi tarp rūšių."
+          ]
         }
       }
     },
@@ -1096,6 +1192,30 @@ window.CFANatureStories = {
             "Tang er en brunalge, ikke en landplante.",
             "Et hæfteorgan fastholder den på en hård overflade."
           ]
+        },
+        "fi": {
+          "title": "Metsä aaltojen alla",
+          "summary": "Ruskolevämetsä on elävä vedenalainen naapurusto.",
+          "story": [
+            "Kuvittele metsä, joka ei koskaan näe taivasta suoraan. Korkeat ruskolevät huojuvat meressä ja kurottuvat kohti valoa. Levä ei ole puu tai kukkakasvi; sen kiinnittymiselin tarttuu kallioon, kun pitkät lehdet levittäytyvät veteen. Kalat, ravut ja merisaukot käyttävät tätä elinympäristöä piiloutumiseen, ruokailuun tai lepoon.",
+            "Ruskolevämetsät viihtyvät viileissä rannikkovesissä. Lämmin vesi, saasteet ja merisiilikantojen muutokset voivat uhata niitä. Tutustu NOAA:n filmeihin kotona ja huomaa vedenalaisten asukkaiden erilaiset muodot. Rannikkovesien puhtauden suojeleminen auttaa suojelemaan niiden maailmaa."
+          ],
+          "facts": [
+            "Merilevä on ruskolevää, ei maakasvi.",
+            "Kiinnittymiselin ankkuroi levän kovaan pintaan."
+          ]
+        },
+        "lt": {
+          "title": "Miškas po bangomis",
+          "summary": "Jūros dumblių miškai – gyva povandeninė kaimynystė.",
+          "story": [
+            "Įsivaizduok mišką, kuris niekuomet tiesiogiai nemato dangaus. Aukšti rudieji dumbliai siūbuoja vandenyne, siekdami šviesos. Dumbliai nėra medžiai ar žydintys augalai; jų prisitvirtinimo organas įsitveria uolos, o ilgi lakštai driekiasi vandenyje. Žuvys, krabai ir jūrinės ūdros naudoja šią buveinę slėptis, maitintis ar ilsėtis.",
+            "Dumblių miškai klesti vėsiuose pakrančių vandenyse. Šiltas vanduo, tarša ir jūros ežių populiacijų pokyčiai gali jiems kelti grėsmę. Namuose apžiūrėk NOAA filmus ir atkreipk dėmesį į skirtingas povandeninių gyventojų formas. Švarių pakrančių vandenų apsauga padeda saugoti jų pasaulį."
+          ],
+          "facts": [
+            "Kelpai yra rudieji dumbliai, o ne sausumos augalai.",
+            "Prisitvirtinimo organas įtvirtina dumblius prie kieto paviršiaus."
+          ]
         }
       }
     },
@@ -1316,6 +1436,30 @@ window.CFANatureStories = {
           "facts": [
             "Koraller er dyr, ikke planter.",
             "Koralblegning er et tegn på stress, ikke nødvendigvis død."
+          ]
+        },
+        "fi": {
+          "title": "Korallien elävä kaupunki",
+          "summary": "Pienet eläimet rakentavat ihmeellisiä riuttojen elinympäristöjä.",
+          "story": [
+            "Koralliriutta näyttää kivestä tehdyltä puutarhalta, mutta suuren osan siitä ovat rakentaneet elävät eläimet. Pienet korallipolyypit muodostavat kovia kalsiumkarbonaattirankoja. Monilla riuttoja rakentavilla lajeilla korallin sisällä elävät mikroskooppiset levät tuottavat energiaa auringonvalosta, ja koralli antaa niille suojaa.",
+            "Kun vesi lämpenee liikaa, stressaantuneet korallit voivat menettää levänsä ja vaalentua. Olosuhteiden parantuessa jotkin toipuvat. Riutat tarjoavat suojaa monille kaloille ja muille eläimille ja voivat vaimentaa aaltoja rannikolla. Voimme auttaa pitämällä jätteet pois vedestä, välttämällä elävän korallin koskettelua ja kunnioittamalla suojelualueita."
+          ],
+          "facts": [
+            "Korallit ovat eläimiä, eivät kasveja.",
+            "Korallien vaaleneminen kertoo stressistä, ei välttämättä kuolemasta."
+          ]
+        },
+        "lt": {
+          "title": "Gyvasis koralų miestas",
+          "summary": "Mažyčiai gyvūnai stato nuostabias rifų buveines.",
+          "story": [
+            "Koralų rifas atrodo kaip iš akmens sukurtas sodas, tačiau didžiąją jo dalį pastatė gyvi gyvūnai. Maži koralų polipai sukuria kietą kalcio karbonato griaučių struktūrą. Daugelyje rifus statančių rūšių koralų viduje gyvenantys mikroskopiniai dumbliai tiekia saulės šviesos energiją, o koralai suteikia jiems saugius namus.",
+            "Kai vanduo per daug įšyla, stresą patiriantys koralai gali prarasti dumblius ir išblykšti. Sąlygoms pagerėjus, kai kurie atsigauna. Rifai suteikia prieglobstį daugybei žuvų ir kitų gyvūnų bei gali sušvelninti bangas prie kranto. Galime padėti nepildami atliekų į vandenį, neliesdami gyvų koralų ir gerbdami saugomas teritorijas."
+          ],
+          "facts": [
+            "Koralai yra gyvūnai, o ne augalai.",
+            "Koralų išblykštėjimas yra streso, nebūtinai žūties požymis."
           ]
         }
       }
@@ -1543,6 +1687,30 @@ window.CFANatureStories = {
             "Vådområder kan holde oversvømmelsesvand tilbage og filtrere afstrømning.",
             "Mange dyr er afhængige af dem for føde eller ly."
           ]
+        },
+        "fi": {
+          "title": "Missä vesi kohtaa maan",
+          "summary": "Kosteikot ovat luonnon eläviä sieniä.",
+          "story": [
+            "Suo voi näyttää hiljaiselta, mutta kaislikossa piileskelee kokonainen eläinyhteisö. Kosteikko pysyy riittävän märkänä tietynlaisten kasvien ja maaperän kehittymiseen. Jotkin kosteikot imevät tulvavettä, hillitsevät eroosiota ja sitovat sedimenttiä; toiset tarjoavat kalojen poikastuotantoalueita tai muuttolintujen ruokailupaikkoja.",
+            "Kaikki kosteikot eivät näytä samalta eivätkä ole jatkuvasti veden alla. Kosteikon kuivattaminen tai päällystäminen voi hävittää arvokkaan elinympäristön. Etsi pitkospuilta tai videolta erilaisia kasveja ja vettä rakastavia eläimiä. Pysy merkityillä poluilla, jotta niiden koti pysyy turvassa."
+          ],
+          "facts": [
+            "Kosteikot voivat pidättää tulvavettä ja suodattaa valumavettä.",
+            "Monet eläimet ovat riippuvaisia niistä ravinnon tai suojan vuoksi."
+          ]
+        },
+        "lt": {
+          "title": "Kur vanduo susitinka su žeme",
+          "summary": "Šlapynės – gyvosios gamtos kempinės.",
+          "story": [
+            "Pelkė gali atrodyti rami, tačiau nendrėse slepiasi visa gyvūnų bendrija. Šlapynėje drėgmės pakanka tam tikriems augalams ir dirvožemiams susiformuoti. Kai kurios šlapynės sugeria potvynio vandenį, stabdo eroziją ir sulaiko nuosėdas; kitos yra žuvų jauniklių augimo ar migruojančių paukščių maitinimosi vietos.",
+            "Ne visos šlapynės atrodo vienodai ir ne visos nuolat apsemtos. Nusausinus arba išklojus šlapynę danga gali išnykti vertinga buveinė. Nuo medinio tako ar vaizdo įraše ieškok skirtingų augalijos rūšių ir vandenį mėgstančių gyvūnų. Lik pažymėtuose takuose, kad jų namai būtų saugūs."
+          ],
+          "facts": [
+            "Šlapynės gali sulaikyti potvynio vandenį ir filtruoti nuotėkį.",
+            "Daugelis gyvūnų priklauso nuo jų maisto ar prieglobsčio."
+          ]
         }
       }
     },
@@ -1768,6 +1936,30 @@ window.CFANatureStories = {
             "Fordampning, kondensation og nedbør er dele af vandets kredsløb.",
             "Grundvand er vand, der lagres og bevæger sig under jordoverfladen."
           ]
+        },
+        "fi": {
+          "title": "Sadepisaran pitkä seikkailu",
+          "summary": "Vesi liikkuu aina maapallolla.",
+          "story": [
+            "Kuvittele sadepisaran putoavan lehdelle. Se voi imeytyä maaperään ja juurten kautta kasviin, tippua jokeen tai haihtua ilmaan. Vesihöyry jäähtyy ja tiivistyy pilvissä pisaroiksi. Myöhemmin vesi voi palata maahan sateena tai lumena.",
+            "Osa vedestä kulkee maan alla pitkään ennen kuin pulppuaa lähteistä tai saapuu jokiin. Ihmiset ottavat vettä koteihin ja maanviljelyyn, mikä muuttaa sen liikettä ja joskus laatua. Kotona voi auttaa korjaamalla vuodot ja välttämällä haitallisten nesteiden kaatamista viemäriin. Jokainen joki alkaa jostakin tulevasta vedestä."
+          ],
+          "facts": [
+            "Haihtuminen, tiivistyminen ja sade ovat veden kierron osia.",
+            "Pohjavesi on maanpinnan alla varastoitunutta ja liikkuvaa vettä."
+          ]
+        },
+        "lt": {
+          "title": "Ilgas lietaus lašo nuotykis",
+          "summary": "Vanduo visada juda Žemėje.",
+          "story": [
+            "Įsivaizduok lietaus lašą, nukritusį ant lapo. Jis gali susigerti į dirvą ir būti pasisavintas šaknų, nulašėti į upę arba išgaruoti į orą. Vandens garai atvėsta ir debesyse kondensuojasi į lašelius. Vėliau vanduo gali grįžti ant žemės lietumi arba sniegu.",
+            "Dalis vandens ilgai keliauja po žeme, kol ištrykšta šaltiniuose arba patenka į upes. Žmonės semia vandenį namams ir žemės ūkiui, keisdami jo judėjimą ir kartais kokybę. Namuose gali padėti taisydamas nuotėkius ir nepildamas kenksmingų skysčių į kanalizaciją. Kiekviena upė prasideda nuo iš kažkur atkeliaujančio vandens."
+          ],
+          "facts": [
+            "Garavimas, kondensacija ir krituliai yra vandens ciklo dalys.",
+            "Požeminis vanduo kaupiasi ir juda po Žemės paviršiumi."
+          ]
         }
       }
     },
@@ -1982,6 +2174,30 @@ window.CFANatureStories = {
           "facts": [
             "Kompost dannes ved biologisk nedbrydning.",
             "Mikroorganismer har brug for luft og passende fugt."
+          ]
+        },
+        "fi": {
+          "title": "Keittiön tähteistä puutarhamullaksi",
+          "summary": "Kompostointi muuttaa eilisen kuoret huomisen puutarhaksi.",
+          "story": [
+            "Banaaninkuori voi näyttää roskalta, mutta mikro-organismeille se on ateria. Hyvin tehdyssä kompostikasassa ruoantähteet ja kuivat lehdet hajoavat kosteuden ja ilman avulla. Ajan myötä seoksesta tulee tummaa, murenevaa kompostia, joka voi parantaa maaperää ja auttaa sitä pidättämään vettä.",
+            "Aloita pienestä: säästä kasvistähteitä ja yhdistä ne kuiviin lehtiin tai silputtuun, pinnoittamattomaan pahviin sopivassa astiassa. Vältä lihaa, maitotuotteita, rasvaa, lemmikkijätettä ja muovia tavallisessa pihakompostissa. Jos sinulla ei ole puutarhaa, etsi paikallinen keräysohjelma. Jokainen sekajätteeltä säästetty kuori on pieni kokeilu kevyemmästä elämäntavasta."
+          ],
+          "facts": [
+            "Komposti syntyy biologisessa hajoamisessa.",
+            "Mikro-organismit tarvitsevat ilmaa ja sopivaa kosteutta."
+          ]
+        },
+        "lt": {
+          "title": "Nuo virtuvės atliekų iki sodo dirvos",
+          "summary": "Kompostavimas vakarykštę žievelę paverčia rytojaus sodu.",
+          "story": [
+            "Banano žievelė gali atrodyti kaip šiukšlė, bet mikroorganizmams tai maistas. Gerai įrengtoje komposto krūvoje maisto atliekos ir sausi lapai suyra padedant drėgmei bei orui. Laikui bėgant mišinys tampa tamsiu, trapiu kompostu, kuris gali pagerinti dirvą ir padėti sulaikyti vandenį.",
+            "Pradėk nuo nedaug: taupyk daržovių atliekas ir tinkamame inde maišyk jas su sausais lapais ar paprastu susmulkintu kartonu. Į paprastą kiemo kompostą nedėk mėsos, pieno produktų, riebalų, gyvūnų išmatų ir plastiko. Jei neturi sodo, ieškok vietinės surinkimo programos. Kiekviena nuo bendrųjų šiukšlių išsaugota žievelė yra mažas lengvesnio gyvenimo bandymas."
+          ],
+          "facts": [
+            "Kompostas susidaro biologinio irimo metu.",
+            "Mikroorganizmams reikia oro ir tinkamos drėgmės."
           ]
         }
       }
@@ -2204,6 +2420,30 @@ window.CFANatureStories = {
             "Marint affald kan bevæge sig gennem vandveje.",
             "Forebyggelse af affald er ofte lettere end at fjerne det fra havet."
           ]
+        },
+        "fi": {
+          "title": "Puhdas joki alkaa kotoa",
+          "summary": "Päivittäiset valinnat voivat auttaa suojelemaan merta.",
+          "story": [
+            "Kuvittele paperikääre, jonka tuuli puhaltaa jalkakäytävältä puroon. Vesi kuljettaa sen jokiin ja mahdollisesti mereen. Ihmisen tuottamia roskia merissä ja vesistöissä kutsutaan meriroskaksi; kadonneet kalastusvälineet ja muovinpalat voivat takertua eläimiin tai joutua niiden nielemiksi.",
+            "Parasta on ensiksi ehkäistä roskaantumista: kanna kestopulloa ja kestokassia, käytä uudelleen mitä voit ja lajittele jätteet paikallisten sääntöjen mukaan. Yhteisön siivoustalkoot voivat auttaa, mutta älä poimi itse neuloja, kemikaaleja tai teräviä esineitä. Jos et pääse rannalle, luotettavan tiedon jakaminen tai paikallisten talkoiden järjestäminen kotoa auttaa myös."
+          ],
+          "facts": [
+            "Meriroska voi liikkua vesistöjä pitkin.",
+            "Jätteen ehkäiseminen on usein helpompaa kuin sen poistaminen merestä."
+          ]
+        },
+        "lt": {
+          "title": "Švari upė prasideda namuose",
+          "summary": "Kasdieniai pasirinkimai gali padėti apsaugoti jūrą.",
+          "story": [
+            "Įsivaizduok nuo šaligatvio į upelį nupūstą popierinę pakuotę. Vanduo ją neša upių ir galbūt jūros link. Žmonių sukurtos šiukšlės vandenynuose ir vandens telkiniuose vadinamos jūrų atliekomis; pamesta žvejybos įranga ir plastiko gabalėliai gali supainioti laukinius gyvūnus arba būti jų praryti.",
+            "Geriausias pirmasis žingsnis – užkirsti kelią šiukšlinimui: nešiok daugkartinį buteliuką ir maišelį, naudok daiktus pakartotinai, o atliekas rūšiuok pagal vietines taisykles. Bendruomenės tvarkymo akcija gali padėti, tačiau pats niekada nerink adatų, cheminių medžiagų ar aštrių daiktų. Jei negali pasiekti kranto, patikimos informacijos sklaida arba vietinės akcijos organizavimas iš namų taip pat svarbūs."
+          ],
+          "facts": [
+            "Jūrų atliekos gali judėti vandens keliais.",
+            "Atliekų prevencija dažnai lengvesnė nei jų šalinimas iš vandenyno."
+          ]
         }
       }
     },
@@ -2425,6 +2665,30 @@ window.CFANatureStories = {
             "Regnhaver samler og filtrerer afstrømning.",
             "Plantevalg og dræning afhænger af lokale forhold."
           ]
+        },
+        "fi": {
+          "title": "Kukkapuutarha, joka kerää sadetta",
+          "summary": "Sadepuutarhat voivat suojella puroja ja kaunistaa katuja.",
+          "story": [
+            "Myrskyn jälkeen vesi syöksyy katoilta ja päällystetyiltä kaduilta. Sadepuutarha on matala istutettu alue, johon osa vedestä voi kerääntyä, hidastua ja suodattua maaperän läpi sen sijaan että virtaisi suoraan viemäriin. Kukat ja heinät voivat tehdä siitä houkuttelevan hyönteisille ja ihmisille.",
+            "Hyvin suunnitellussa sadepuutarhassa käytetään paikalliseen maaperään, säähän ja vesioloihin soveltuvia kasveja. Se tarvitsee turvallisen sijainnin ja asianmukaisen kuivatuksen, ei vain kuoppaa maahan. Voit tutustua paikallisiin esimerkkeihin ja kysyä pätevältä yhteisöpuutarharyhmältä tai kunnalta sopivista paikoista. Pieni puutarha voi olla osa paljon laajempaa puhtaan veden verkostoa."
+          ],
+          "facts": [
+            "Sadepuutarhat keräävät ja suodattavat valumavettä.",
+            "Kasvivalinta ja kuivatus riippuvat paikallisista oloista."
+          ]
+        },
+        "lt": {
+          "title": "Gėlių sodas, gaudantis lietų",
+          "summary": "Lietaus sodai gali saugoti upelius ir puošti gatves.",
+          "story": [
+            "Po audros vanduo srūva nuo stogų ir grįstų gatvių. Lietaus sodas yra negilus apsodintas plotas, kuriame dalis to vandens gali susikaupti, sulėtėti ir filtruotis per dirvą, užuot tekėjusi tiesiai į nuotakyną. Gėlės ir žolės gali padaryti jį patrauklų tiek vabzdžiams, tiek žmonėms.",
+            "Gerai suprojektuotame lietaus sode naudojami vietinei dirvai, orui ir vandens sąlygoms tinkami augalai. Jam reikia saugios vietos ir tinkamo drenažo, ne vien duobės žemėje. Gali sužinoti apie vietinius pavyzdžius ir paklausti kvalifikuotos bendruomenės sodininkų grupės ar savivaldybės apie tinkamas vietas. Mažas sodas gali būti daug didesnio švaraus vandens tinklo dalis."
+          ],
+          "facts": [
+            "Lietaus sodai surenka ir filtruoja nuotėkį.",
+            "Augalų pasirinkimas ir drenažas priklauso nuo vietos sąlygų."
+          ]
         }
       }
     },
@@ -2645,6 +2909,30 @@ window.CFANatureStories = {
           "facts": [
             "Skygge og transpiration kan mindske lokal varme.",
             "Bytræer kan give levesteder og hjælpe med at håndtere regnvand."
+          ]
+        },
+        "fi": {
+          "title": "Puut: hiljaiset kaupunkinaapurimme",
+          "summary": "Vehreä katu voi olla viileämpi ja kutsuvampi.",
+          "story": [
+            "Kuumana iltapäivänä puun varjo tarjoaa eri maailman kuin aurinkoinen jalkakäytävä. Lehdet varjostavat pintoja ja vapauttavat vesihöyryä, mikä voi viilentää ympäristöä. Juuret ja maa voivat imeä osan sateesta. Oksat tarjoavat linnuille suojaa ja kukat tai siemenet ravintoa luonnoneläimille.",
+            "Kaupunkipuut tarvitsevat tilaa, sopivia lajeja, vettä juurtumisvaiheessa ja huolellista ylläpitoa. Terve katupuu ei ole pelkkä koriste: se voi tehdä reitistä miellyttävämmän kävelijöille, pyörätuolia käyttäville ja liikennevälineitä odottaville. Tue paikallisia istutushankkeita, jotka tuovat varjoa sitä tarvitseviin kaupunginosiin asiantuntevalla suunnittelulla ja olemassa olevien puiden hoidolla."
+          ],
+          "facts": [
+            "Varjo ja kasvien haihdutus voivat vähentää paikallista kuumuutta.",
+            "Kaupunkipuut voivat tarjota elinympäristöjä ja auttaa sadannan hallinnassa."
+          ]
+        },
+        "lt": {
+          "title": "Medžiai – tylieji miesto kaimynai",
+          "summary": "Žaliuojanti gatvė gali būti vėsesnė ir patrauklesnė.",
+          "story": [
+            "Karštą popietę medžio šešėlis siūlo kitokį pasaulį nei saulėtas grindinys. Lapai meta šešėlį ant paviršių ir išskiria vandens garus, kurie gali padėti atvėsinti aplinką. Šaknys ir dirva gali sugerti dalį kritulių. Šakos suteikia prieglobstį paukščiams, o žiedai ar sėklos maitina laukinius gyvūnus.",
+            "Miesto medžiams reikia erdvės, tinkamų rūšių, vandens įsitvirtinimo metu ir kruopščios priežiūros. Sveikas gatvės medis yra daugiau nei puošmena: jis gali palengvinti kelią pėstiesiems, vežimėlių naudotojams ir transporto laukiantiems žmonėms. Remk vietines sodinimo iniciatyvas, teikiančias pavėsį jo stokojantiems rajonams, pasitelkiant ekspertų planavimą ir rūpestį esamais medžiais."
+          ],
+          "facts": [
+            "Šešėlis ir transpiracija gali sumažinti vietinį karštį.",
+            "Miesto medžiai gali suteikti buveinių ir padėti valdyti kritulius."
           ]
         }
       }

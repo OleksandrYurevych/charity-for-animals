@@ -234,6 +234,30 @@ window.CFAAnimalStories2 = {
             "Piggene er omdannede hår.",
             "Det er mest aktivt om natten."
           ]
+        },
+        "fi": {
+          "title": "Siili",
+          "summary": "Puutarhojen hiljainen pieni yövieras.",
+          "story": [
+            "Hämärässä pieni siili tutkii pudonneita lehtiä etsiessään selkärangattomia. Pelästyessään se voi käpertyä palloksi ja paljastaa suojaavat piikkinsä.",
+            "Toisiinsa yhdistetyt viheralueet, lehtikasat ja turvalliset kulkuväylät puutarhassa auttavat siilejä liikkumaan. Vältä niiden häiritsemistä ja ota yhteyttä luonnonvaraisten eläinten pelastuspalveluun, jos löydät loukkaantuneen siilin."
+          ],
+          "facts": [
+            "Sen piikit ovat muuntuneita karvoja.",
+            "Se on enimmäkseen aktiivinen yöllä."
+          ]
+        },
+        "lt": {
+          "title": "Europinis ežys",
+          "summary": "Mažas tylus naktinis sodų svečias.",
+          "story": [
+            "Sutemus mažas ežys tyrinėja nukritusius lapus ieškodamas bestuburių. Išsigandęs jis gali susisukti į kamuolį, išstatydamas apsauginius spyglius.",
+            "Sodas su susijungiančiais žaliaisiais plotais, lapų krūvomis ir saugiais praėjimais gali padėti ežiams keliauti. Netrikdyk jų, o radęs sužeistą kreipkis į laukinių gyvūnų gelbėjimo tarnybą."
+          ],
+          "facts": [
+            "Jo spygliai – pakitę plaukai.",
+            "Jis aktyviausias naktį."
+          ]
         }
       }
     },
@@ -468,6 +492,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Det berømte kald minder om menneskelig latter.",
             "Ældre unger kan hjælpe med ynglen."
+          ]
+        },
+        "fi": {
+          "title": "Naurukookaburra",
+          "summary": "Lintu, jonka kutsu kuulostaa naurulta.",
+          "story": [
+            "Aamunkoitteessa australialaisessa metsässä kova naurua muistuttava ääni kantautuu puiden välistä. Se kuuluu naurukookaburralle, kuningaskalastajien heimon suurelle jäsenelle.",
+            "Kookaburrat voivat pesiä puiden koloissa, ja vanhemmat jälkeläiset auttavat joskus seuraavan poikueen kasvatuksessa. Varttuneiden puiden suojeleminen antaa näille ihmeellisille linnuille koteja ja kokoontumispaikkoja."
+          ],
+          "facts": [
+            "Sen kuuluisa ääni muistuttaa ihmisen naurua.",
+            "Vanhemmat jälkeläiset saattavat auttaa sen poikasten hoidossa."
+          ]
+        },
+        "lt": {
+          "title": "Juokingoji kukabara",
+          "summary": "Paukštis, kurio balsas primena juoką.",
+          "story": [
+            "Australijos miške auštant tarp medžių nuaidi garsus, juoką primenantis šauksmas. Jis priklauso kukabarai, didelei tulžinių šeimos atstovei.",
+            "Kukabaros gali perėti medžių drevėse, o vyresni jaunikliai kartais padeda auginti kitą vadą. Brandžių medžių išsaugojimas šiems nuostabiems paukščiams suteikia namus ir susibūrimo vietas."
+          ],
+          "facts": [
+            "Jos garsusis balsas primena žmogaus juoką.",
+            "Veisimosi metu gali padėti vyresni jaunikliai."
           ]
         }
       }
@@ -704,6 +752,30 @@ window.CFAAnimalStories2 = {
             "Voksne har et karakteristisk orangerødt bryst.",
             "Unge har plettet brun fjerdragt."
           ]
+        },
+        "fi": {
+          "title": "Punarinta",
+          "summary": "Pieni laulaja oranssinpunaisella rinnalla.",
+          "story": [
+            "Pieni punarinta istuu oksalla ja laulaa kautta puutarhan. Se tutkii maata ja lehtikariketta matojen ja hyönteisten perässä, ja kirkas rinta auttaa tunnistamaan sen.",
+            "Nuorilla punarinnoilla ei vielä ole oranssinpunaista rintaa. Jätä pensasaidat ja suojaiset sopet ehjiksi pesimäkaudella, jotta linnut voivat pesiä rauhassa."
+          ],
+          "facts": [
+            "Aikuisilla on tunnusomainen oranssinpunainen rinta.",
+            "Nuorilla on ruskea täplikäs höyhenpeite."
+          ]
+        },
+        "lt": {
+          "title": "Europinė liepsnelė",
+          "summary": "Maža dainininkė oranžiškai raudona krūtine.",
+          "story": [
+            "Maža liepsnelė sėdi ant šakos ir gieda visame sode. Ji tyrinėja žemę ir lapų paklotę ieškodama kirminų bei vabzdžių, o ryški krūtinė padeda ją lengvai atpažinti.",
+            "Jaunos liepsnelės oranžiškai raudonos krūtinės dar neturi. Veisimosi laikotarpiu palik gyvatvores ir nuošalius kampelius nepaliestus, kad paukščiai galėtų ramiai perėti."
+          ],
+          "facts": [
+            "Suaugę paukščiai turi išskirtinę oranžiškai raudoną krūtinę.",
+            "Jauniklių plunksnos rudos ir dėmėtos."
+          ]
         }
       }
     },
@@ -938,6 +1010,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Voksne hanner er normalt sorte med gulorange næb.",
             "Hunnerne er normalt brune."
+          ]
+        },
+        "fi": {
+          "title": "Mustarastas",
+          "summary": "Illan tuttu soinnikas ääni.",
+          "story": [
+            "Mustarastas hyppelee pudonneiden lehtien joukossa etsien hyönteisiä ja matoja. Hämärän lähestyessä koiras voi laulaa korkealta istumapaikalta runsaasti soljuvia säkeitä.",
+            "Mustarastaat syövät myös hedelmiä ja vierailevat puistoissa, puutarhoissa ja metsänreunoilla. Tiheät pensasaidat ja hedelmiä tuottavat kotoperäiset pensaat tarjoavat suojaa ja ruokaa."
+          ],
+          "facts": [
+            "Aikuiset koiraat ovat yleensä mustia ja niillä on keltaoranssi nokka.",
+            "Naaraat ovat yleensä ruskeita."
+          ]
+        },
+        "lt": {
+          "title": "Juodasis strazdas",
+          "summary": "Pažįstamas melodingas vakaro balsas.",
+          "story": [
+            "Juodasis strazdas šokinėja tarp nukritusių lapų ieškodamas vabzdžių ir kirminų. Artėjant sutemoms patinas nuo aukštos tupėjimo vietos gali giedoti turtingomis, sklandžiomis frazėmis.",
+            "Strazdai taip pat valgo vaisius ir lankosi parkuose, soduose bei miško pakraščiuose. Tankios gyvatvorės ir vietiniai vaisius vedantys krūmai suteikia prieglobstį ir maistą."
+          ],
+          "facts": [
+            "Suaugę patinai paprastai juodi, jų snapas geltonai oranžinis.",
+            "Patelės paprastai rudos."
           ]
         }
       }
@@ -1174,6 +1270,30 @@ window.CFAAnimalStories2 = {
             "Hanner har en iriserende rubinrød strube.",
             "Den kan svæve på stedet og flyve baglæns."
           ]
+        },
+        "fi": {
+          "title": "Rubiinikurkkukolibri",
+          "summary": "Pieni lintu, jonka siivet näyttävät katoavan.",
+          "story": [
+            "Putkimaisen kukan lähellä kolibri pysähtyy ilmaan ja juo mettä. Nopeiden siipiensä ansiosta se voi leijailla paikallaan ja jopa lentää taaksepäin hämmästyttävän tarkasti.",
+            "Se myös pyydystää pieniä hyönteisiä. Kotoperäisiä kukkakasveja täynnä oleva puutarha voi tarjota ruokaa sen matkan varrella. Ihaile tätä poikkeuksellista lentäjää sitä häiritsemättä."
+          ],
+          "facts": [
+            "Koirailla on hohtava rubiininvärinen kurkku.",
+            "Se voi leijailla paikallaan ja lentää taaksepäin."
+          ]
+        },
+        "lt": {
+          "title": "Rubinagurklis kolibris",
+          "summary": "Mažytis paukštis, kurio sparnai, rodos, išnyksta.",
+          "story": [
+            "Prie vamzdiško žiedo kolibris sustoja ore ir geria nektarą. Greiti sparnų mostai leidžia jam kyboti ir net nepaprastai tiksliai skristi atgal.",
+            "Jis taip pat gaudo mažus vabzdžius. Vietinių žydinčių augalų pilnas sodas gali aprūpinti jį maistu kelyje. Grožėkis šiuo nepaprastu skraidytoju jo netrukdydamas."
+          ],
+          "facts": [
+            "Patinų gerklė žvilga rubino spalva.",
+            "Jis gali kyboti ore ir skristi atgal."
+          ]
         }
       }
     },
@@ -1408,6 +1528,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Dens naturlige hjem omfatter Aldabra-atollen.",
             "Det er en af de største landskildpaddearter."
+          ]
+        },
+        "fi": {
+          "title": "Aldabranjättiläiskilpikonna",
+          "summary": "Saaren jättiläinen etenee omaan rauhalliseen tahtiinsa.",
+          "story": [
+            "Intian valtameren atollilla jättiläiskilpikonna kävelee tasaisesti kasvillisuuden läpi ja syö kasveja. Sen valtava kuori ja tukevat jalat tekevät siitä tunnusomaisen saaren asukkaan.",
+            "Nämä kilpikonnat voivat elää vuosikymmeniä ja muuttaa kasvillisuutta syödessään. Saarien suojeleminen elinympäristövaurioilta ja haitallisilta vieraslajeilta auttaa turvaamaan niiden tulevaisuuden."
+          ],
+          "facts": [
+            "Sen luontaiseen kotialueeseen kuuluu Aldabran atolli.",
+            "Se on yksi suurimmista maakilpikonnalajeista."
+          ]
+        },
+        "lt": {
+          "title": "Aldabros milžiniškasis vėžlys",
+          "summary": "Salos milžinas, gyvenantis pastoviu ritmu.",
+          "story": [
+            "Indijos vandenyno atole milžiniškas vėžlys ramiai eina per augmeniją ir ganosi. Didžiulis kiautas ir tvirtos kojos daro jį išskirtiniu salos gyventoju.",
+            "Šie vėžliai gali išgyventi daugybę dešimtmečių ir mityba keičia augmeniją. Salų apsauga nuo buveinių pažeidimo ir kenksmingų įvežtinių gyvūnų padeda užtikrinti jų ateitį."
+          ],
+          "facts": [
+            "Jo natūralūs namai apima Aldabros atolą.",
+            "Tai viena didžiausių sausumos vėžlių rūšių."
           ]
         }
       }
@@ -1644,6 +1788,30 @@ window.CFAAnimalStories2 = {
             "Det er et trælevende krybdyr.",
             "Kosten er hovedsagelig plantebaseret."
           ]
+        },
+        "fi": {
+          "title": "Vihreä iguaani",
+          "summary": "Lehtiä syövä lisko levähtää auringossa.",
+          "story": [
+            "Vihreä iguaani lepää oksalla veden yllä ja lämmittelee auringossa. Voimakkaat kynnet auttavat sitä liikkumaan puissa ja pitkä häntä tasapainottaa.",
+            "Se syö lähinnä lehtiä ja muuta kasviainesta ja on taitava uimari. Älä koskaan päästä tarpeetonta lemmikki-iguaania luontoon: se voi kärsiä tai vahingoittaa paikallista luontoa."
+          ],
+          "facts": [
+            "Se on puissa elävä matelija.",
+            "Sen ravinto on pääasiassa kasvipohjaista."
+          ]
+        },
+        "lt": {
+          "title": "Žalioji iguana",
+          "summary": "Lapais mintantis driežas, besiilsintis saulėje.",
+          "story": [
+            "Žalioji iguana ilsisi ant šakos virš vandens, šildydamasi saulėje. Stiprūs nagai padeda judėti medžiais, o ilga uodega išlaikyti pusiausvyrą.",
+            "Ji daugiausia minta lapais ir kitomis augalų dalimis ir gerai plaukia. Niekada nepaleisk nereikalingos augintinės iguanos į lauką: ji gali nukentėti arba pakenkti vietinei gyvūnijai."
+          ],
+          "facts": [
+            "Tai medžiuose gyvenantis roplys.",
+            "Jos mityba daugiausia augalinė."
+          ]
         }
       }
     },
@@ -1878,6 +2046,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Klovnfisk lever med bestemte værtsanemoner.",
             "Deres forhold er et eksempel på mutualisme."
+          ]
+        },
+        "fi": {
+          "title": "Vuokkokala",
+          "summary": "Pieni kala ja riutan poikkeuksellinen ystävyys.",
+          "story": [
+            "Merivuokon heiluvien lonkeroiden joukosta oranssivalkoinen vuokkokala löytää suojan. Suojaava lima auttaa sitä elämään isäntänsä lähellä joutumatta poltetuksi monien muiden kalojen tavoin.",
+            "Kala ja merivuokko voivat hyötyä suhteestaan, joka on esimerkki mutualismista. Terveet koralliriutat tarjoavat kodin molemmille, joten suojele valtamerta jätteiltä ja vältä riuttojen vahingoittamista."
+          ],
+          "facts": [
+            "Vuokkokalat elävät tiettyjen isäntävuokkojen kanssa.",
+            "Niiden suhde on esimerkki mutualismista."
+          ]
+        },
+        "lt": {
+          "title": "Ocelarinė klounžuvė",
+          "summary": "Maža žuvis ir neįprasta rifų draugystė.",
+          "story": [
+            "Tarp siūbuojančių jūros anemono čiuptuvų oranžinė ir balta klounžuvė randa prieglobstį. Apsauginės gleivės leidžia jai gyventi šalia šeimininko negeliant kaip daugeliui kitų žuvų.",
+            "Žuvis ir anemonas gali gauti naudos iš savo ryšio – tai mutualizmo pavyzdys. Sveiki koralų rifai suteikia namus abiem, todėl saugok vandenyną nuo atliekų ir venk rifų niokojimo."
+          ],
+          "facts": [
+            "Klounžuvės gyvena su tam tikrais anemonais šeimininkais.",
+            "Jų ryšys yra mutualizmo pavyzdys."
           ]
         }
       }
@@ -2114,6 +2306,30 @@ window.CFAAnimalStories2 = {
             "Den tilhører kirurgfiskfamilien.",
             "Den lever på tropiske marine rev."
           ]
+        },
+        "fi": {
+          "title": "Palettivälskärikala",
+          "summary": "Sininen väriläiskä trooppisilla riutoilla.",
+          "story": [
+            "Trooppisilla Intian ja Tyynenmeren alueen riutoilla kirkkaansininen kala tummine merkkeineen ja keltaisine häntineen liikkuu virrassa. Palettivälskärikala syö levää ja muuta pientä ravintoa.",
+            "Koralliriutat tarjoavat monille kaloille tarpeellisia koloja ja tiloja. Ihaile niitä parhaiten kunnioittavan vedenalaisen kuvamateriaalin tai vastuullisesti hoidetun akvaarion kautta; älä koske riuttojen eläimiin tai ota niitä mukaasi."
+          ],
+          "facts": [
+            "Se kuuluu välskärikalojen heimoon.",
+            "Se elää trooppisissa meririuttojen elinympäristöissä."
+          ]
+        },
+        "lt": {
+          "title": "Mėlynoji chirurgžuvė",
+          "summary": "Mėlynas švystelėjimas atogrąžų rifuose.",
+          "story": [
+            "Indijos ir Ramiojo vandenynų atogrąžų rifuose per srovę juda ryškiai mėlyna žuvis tamsiais ženklais ir geltona uodega. Mėlynoji chirurgžuvė minta dumbliais bei kitu smulkiu maistu.",
+            "Koralų rifai suteikia daugybei žuvų reikalingų kampelių ir ertmių. Jas geriausia grožėtis pagarbiais povandeniniais vaizdo įrašais arba atsakingai prižiūrimame akvariume; niekada neliesk ir neimk laukinių rifų gyvūnų."
+          ],
+          "facts": [
+            "Ji priklauso chirurgžuvių šeimai.",
+            "Gyvena atogrąžų jūrinių rifų buveinėse."
+          ]
         }
       }
     },
@@ -2348,6 +2564,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Det er et hvirvelløst dyr, ikke en fisk.",
             "Livscyklussen omfatter polyp- og medusestadier."
+          ]
+        },
+        "fi": {
+          "title": "Korvameduusa",
+          "summary": "Läpikuultava kello ajautuu vuoroveden mukana.",
+          "story": [
+            "Korvameduusa sykkii läpinäkyvää kelloaan hellästi vedessä. Sen lonkerot keräävät virran tuomaa pientä saalista, ja hyytelömäinen ruumis koostuu pääasiassa vedestä.",
+            "Korvameduusalla on useita elämänvaiheita, muun muassa kiinnittynyt pieni polyyppi ja vapaasti uiva aikuinen. Muovipussit voivat muistuttaa meduusoja niitä syövien eläinten silmissä, joten roskien pitäminen pois merestä auttaa suojelemaan merielämää."
+          ],
+          "facts": [
+            "Se on selkärangaton, ei kala.",
+            "Sen elinkiertoon kuuluvat polyyppi- ja meduusavaiheet."
+          ]
+        },
+        "lt": {
+          "title": "Ausytoji medūza",
+          "summary": "Permatomas varpas, nešamas potvynių.",
+          "story": [
+            "Ausytoji medūza švelniai pulsuoja skaidriu varpu vandenyje. Jos čiuptuvai surenka srovės nešamą smulkų grobį, o drebučių pavidalo kūną daugiausia sudaro vanduo.",
+            "Šios medūzos turi kelias gyvenimo stadijas, įskaitant mažą prisitvirtinusį polipą ir laisvai plaukiančią suaugusią medūzą. Plastikiniai maišeliai juos ėdantiems gyvūnams gali priminti medūzas, todėl jūros saugojimas nuo šiukšlių padeda saugoti jūros gyvybę."
+          ],
+          "facts": [
+            "Tai bestuburis, o ne žuvis.",
+            "Gyvenimo cikle yra polipo ir medūzos stadijos."
           ]
         }
       }
@@ -2584,6 +2824,30 @@ window.CFAAnimalStories2 = {
             "Det er en social bi.",
             "Den besøger mange typer blomsterplanter."
           ]
+        },
+        "fi": {
+          "title": "Kontukimalainen",
+          "summary": "Pörröinen vierailija tuo eloa kukkiin.",
+          "story": [
+            "Pyöreä pörröinen kimalainen käy kukassa toisensa jälkeen mettä ja siitepölyä etsiessään. Siitepöly tarttuu sen ruumiiseen ja voi kulkeutua seuraavaan kukkaan.",
+            "Nämä kimalaiset voivat olla tärkeitä pölyttäjiä puutarhoissa ja viljelysmailla. Eri vuodenaikoina kukkivat kotoperäiset kasvit auttavat niitä löytämään ruokaa. Vältä pesien häiritsemistä ja kukkien ruiskuttamista haitallisilla kemikaaleilla."
+          ],
+          "facts": [
+            "Se on sosiaalinen mehiläinen.",
+            "Se vierailee monenlaisilla kukkakasveilla."
+          ]
+        },
+        "lt": {
+          "title": "Žeminė kamanė",
+          "summary": "Pūkuota viešnia, suteikianti žiedams gyvybės.",
+          "story": [
+            "Apvali pūkuota kamanė lanko vieną žiedą po kito ieškodama nektaro ir žiedadulkių. Žiedadulkės prilimpa prie kūno ir gali būti nuneštos į kitą žiedą.",
+            "Šios kamanės gali būti svarbios apdulkintojos soduose ir žemės ūkio teritorijose. Skirtingais metų laikais žydinčios įvairios vietinės gėlės padeda joms rasti maisto; venk trikdyti lizdus ar purkšti žiedus kenksmingomis cheminėmis medžiagomis."
+          ],
+          "facts": [
+            "Ji yra sociali bitė.",
+            "Lanko įvairių rūšių žydinčius augalus."
+          ]
         }
       }
     },
@@ -2819,6 +3083,30 @@ window.CFAAnimalStories2 = {
             "Den tilhører kragefamilien.",
             "De mørke fjer kan have iriserende farver."
           ]
+        },
+        "fi": {
+          "title": "Harakka",
+          "summary": "Utelias mustavalkoinen naapuri.",
+          "story": [
+            "Korkealta oksalta harakka tarkkailee puutarhaa valppain silmin. Sen pitkä pyrstö ja kontrastinen höyhenpeite ovat helposti tunnistettavia, ja tummat sulat voivat hohtaa sinisinä ja vihreinä.",
+            "Harakat ovat sopeutuvia kaikkiruokaisia varislintuja. Ne rakentavat monimutkaisia pesiä ja käyttävät monia elinympäristöjä. Tarkkaile niiden toimintaa leimaamatta lintua hyväksi tai pahaksi, sillä jokaisella on oma roolinsa luonnossa."
+          ],
+          "facts": [
+            "Se kuuluu varisten heimoon.",
+            "Sen tummat sulat voivat hohtaa väreissä."
+          ]
+        },
+        "lt": {
+          "title": "Paprastoji šarka",
+          "summary": "Smalsi juodai balta kaimynė.",
+          "story": [
+            "Ant aukštos šakos šarka budriomis akimis stebi sodą. Ilga uodega ir kontrastingos plunksnos atpažįstamos, o tamsiosios plunksnos gali žėrėti mėlynais ir žaliais atspalviais.",
+            "Šarkos yra prisitaikantys visaėdžiai varninių šeimos nariai. Jos stato sudėtingus lizdus ir naudoja įvairias buveines. Stebėk jų veiklą nevertindamas paukščio kaip gero ar blogo – kiekvienas turi savo vaidmenį gamtoje."
+          ],
+          "facts": [
+            "Ji priklauso varninių šeimai.",
+            "Tamsios jos plunksnos gali žvilgėti įvairiomis spalvomis."
+          ]
         }
       }
     },
@@ -3053,6 +3341,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Den lever langs det sydlige Afrikas kyst.",
             "Vingerne er tilpasset svømning."
+          ]
+        },
+        "fi": {
+          "title": "Afrikanpingviini",
+          "summary": "Pingviini, joka asuu lämpimämmällä seudulla.",
+          "story": [
+            "Kaikki pingviinit eivät elä jäällä. Afrikanpingviinit elävät eteläisen Afrikan rannikolla, missä kylmät merivirrat ylläpitävät niiden ravintoa. Ne käyttävät siipiään evän tavoin uidessaan kalaparvien perässä.",
+            "Ne nousevat rantaan lepäämään, vaihtamaan höyhenpukuaan ja lisääntymään. Pesäpaikkojen ja terveiden kalakantojen suojeleminen, merten saastumisen vähentäminen ja luonnonsuojelualueiden kunnioittaminen auttavat turvaamaan niiden tulevaisuuden."
+          ],
+          "facts": [
+            "Se elää eteläisen Afrikan rannikolla.",
+            "Sen siivet ovat mukautuneet uimiseen."
+          ]
+        },
+        "lt": {
+          "title": "Afrikinis pingvinas",
+          "summary": "Pingvinas, apsigyvenęs šiltesniame krašte.",
+          "story": [
+            "Ne visi pingvinai gyvena ant ledo. Afrikiniai pingvinai gyvena prie pietinės Afrikos krantų, kur šaltos vandenyno srovės palaiko jų jūrinį maistą. Persekiodami žuvis jie naudoja sparnus kaip pelekus.",
+            "Jie išlipa į krantą pailsėti, pakeisti plunksnų ir daugintis. Lizdaviečių bei sveikų žuvų populiacijų apsauga, vandenynų taršos mažinimas ir pagarba laukinės gamtos teritorijoms gali padėti jų ateičiai."
+          ],
+          "facts": [
+            "Jis gyvena pietinės Afrikos pakrantėje.",
+            "Jo sparnai pritaikyti plaukti."
           ]
         }
       }
