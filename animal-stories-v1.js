@@ -250,6 +250,30 @@ window.CFAAnimalStories = {
             "Ilga uodega padeda išlaikyti pusiausvyrą.",
             "Gyvena atšiauriuose Centrinės Azijos kalnuose."
           ]
+        },
+        "lv": {
+          "title": "Sniega leopards",
+          "summary": "Kluss ceļotājs starp kalniem.",
+          "story": [
+            "Iztēlojies apsnigušu nogāzi, kur pelēks plankumains kaķis gandrīz pazūd starp akmeņiem. Sniega leopards izmanto savu neparasto asti kā līdzsvara kārti uz stāvām kalnu takām.",
+            "Biezais kažoks palīdz izdzīvot Centrālāzijas aukstajās augstienēs. Savstarpēji savienotu kalnu dzīvotņu aizsardzība ļauj šiem noslēpumainajiem kaķiem un apkārtējiem savvaļas dzīvniekiem plaukt."
+          ],
+          "facts": [
+            "Garā aste palīdz saglabāt līdzsvaru.",
+            "Tas dzīvo skarbos Centrālāzijas kalnos."
+          ]
+        },
+        "et": {
+          "title": "Lumeleopard",
+          "summary": "Vaikne rändur mägede keskel.",
+          "story": [
+            "Kujuta ette lumist nõlva, kus hall laiguline kaslane kivide vahele peaaegu kaob. Lumeleopard kasutab oma erakordset saba järskudel mägiradadel otsekui tasakaalukeppi.",
+            "Paks karv aitab tal Kesk-Aasia külmadel kõrgmaadel ellu jääda. Ühendatud mägielupaikade kaitse võimaldab neil tabamatutel kaslastel ja nende ümber elavatel metsloomadel hästi toime tulla."
+          ],
+          "facts": [
+            "Pikk saba aitab tasakaalu hoida.",
+            "Ta elab Kesk-Aasia karmides mägedes."
+          ]
         }
       },
       "classification": {
@@ -508,6 +532,30 @@ window.CFAAnimalStories = {
             "Kailiu apaugusios pėdos padeda sulaikyti šilumą.",
             "Ilga uodega padeda išlaikyti pusiausvyrą medžiuose."
           ]
+        },
+        "lv": {
+          "title": "Mazā panda",
+          "summary": "Mazs akrobāts bambusu mežā.",
+          "story": [
+            "Augstu vēsā mežā mazā panda apbrīnojami droši pārvietojas pa zariem. Tās biezais iesarkanais kažoks un kuplā aste noder, kad kalnu gaiss kļūst auksts.",
+            "Bambuss ir svarīga tās uztura daļa. Mežs, kuru savieno koki un bambusi, šim kautrīgajam dzīvniekam dod patvērumu, barību un vietu ceļošanai. Apbrīno to savvaļā vai cieņpilni vērojot, nekad neturi kā mājdzīvnieku."
+          ],
+          "facts": [
+            "Apmatotās pēdas palīdz saglabāt siltumu.",
+            "Garā aste palīdz noturēt līdzsvaru kokos."
+          ]
+        },
+        "et": {
+          "title": "Väike panda",
+          "summary": "Bambusemetsa väike akrobaat.",
+          "story": [
+            "Kõrgel jahedas metsas liigub väike panda üllatava kindlusega mööda oksi. Tema tihe punakas karv ja kohev saba tulevad kasuks, kui mägiõhk jaheneb.",
+            "Bambus on tema toidu oluline osa. Puude ja bambustega ühendatud mets pakub sellele arale loomale varjupaika, sööki ja liikumisruumi. Imetle teda looduses või lugupidavalt vaadeldes, mitte kunagi lemmikloomana."
+          ],
+          "facts": [
+            "Karvased jalad aitavad soojust hoida.",
+            "Pikk saba aitab tal puudel tasakaalu hoida."
+          ]
         }
       },
       "classification": {
@@ -762,6 +810,30 @@ window.CFAAnimalStories = {
             "Žiemą kailis dengia pėdas.",
             "Daugelio individų kailio spalva keičiasi pagal sezoną."
           ]
+        },
+        "lv": {
+          "title": "Polārlapsa",
+          "summary": "Maza lapsa ziemeļu ziemas tērpā.",
+          "story": [
+            "Bezkoku tundrā maza lapsa var staigāt pa sniegu ar kažokā segtām pēdām. Daudzām polārlapsām izaug gaišs ziemas kažoks, kas vasarā kļūst pelēks vai brūns.",
+            "Ģimenes var patverties alās, ko izmantojušas vairākas paaudzes. Mainīgā Arktika ietekmē barību un dzīvotni, no kuras atkarīgi šie pielāgoties spējīgie dzīvnieki. Vērošana no attāluma netraucē viņu mājvietas."
+          ],
+          "facts": [
+            "Ziemā kažoks sedz arī pēdas.",
+            "Daudzi īpatņi sezonāli maina kažoka krāsu."
+          ]
+        },
+        "et": {
+          "title": "Polaarrebane",
+          "summary": "Põhjamaise talve riietuses väike rebane.",
+          "story": [
+            "Puudeta tundras saab väike rebane kõndida lumel, jalad karvadega kaetud. Paljud polaarrebased kasvatavad heleda talvekarva ning muutuvad suve saabudes halliks või pruuniks.",
+            "Pered võivad varjuda urgudesse, mida on kasutanud paljud põlvkonnad. Muutuv Arktika mõjutab toitu ja elupaika, millest need kohanemisvõimelised loomad sõltuvad. Kaugelt vaatlemine ei häiri nende kodu."
+          ],
+          "facts": [
+            "Talvel katab karv tema jalgu.",
+            "Paljude isendite karvavärvus muutub hooajaliselt."
+          ]
         }
       },
       "classification": {
@@ -1015,6 +1087,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Imperatoriškieji pingvinai yra didžiausi dabartiniai pingvinai.",
             "Šeimos narius jie atpažįsta iš individualių balsų."
+          ]
+        },
+        "lv": {
+          "title": "Imperatorpingvīns",
+          "summary": "Kopā pat Antarktikas salā.",
+          "story": [
+            "Uz Antarktikas ledus imperatorpingvīni cieši saspiežas, lai saglabātu siltumu. Tēvs uz pēdām virs ledus sargā olu siltumā zem ādas krokas, kamēr māte atgriežas jūrā baroties.",
+            "Vēlāk vecāki tūkstošiem putnu vidū pēc balsīm atpazīst viens otru un savu mazuli. Stabils jūras ledus ir ļoti svarīgs to vairošanās ciklam, tāpēc klimata pārmaiņas rada lielas bažas."
+          ],
+          "facts": [
+            "Imperatorpingvīni ir lielākie dzīvie pingvīni.",
+            "Tie atpazīst ģimenes locekļus pēc individuāliem saucieniem."
+          ]
+        },
+        "et": {
+          "title": "Keiserpingviin",
+          "summary": "Koos isegi Antarktika pakases.",
+          "story": [
+            "Antarktika jääl kogunevad keiserpingviinid tihedalt kokku, et soojust hoida. Isa hoiab muna jää kohal oma jalgadel soojas nahavoldi varjus, kuni ema naaseb merele toituma.",
+            "Hiljem tunnevad vanemad tuhandete lindude seast teineteist ja tibu ära häälitsuste põhjal. Püsiv merejää on nende sigimistsüklile hädavajalik, mistõttu muutuv kliima põhjustab muret."
+          ],
+          "facts": [
+            "Keiserpingviinid on suurimad tänapäeva pingviinid.",
+            "Nad tunnevad pereliikmeid individuaalsete häälitsuste järgi."
           ]
         }
       },
@@ -1274,6 +1370,30 @@ window.CFAAnimalStories = {
             "Jos veidas padeda surinkti garsą.",
             "Plunksnų struktūra slopina skrydžio triukšmą."
           ]
+        },
+        "lv": {
+          "title": "Plīvurpūce",
+          "summary": "Maigspārnu viešņa krēslā.",
+          "story": [
+            "Krēslā virs pļavas parādās gaiša pūce. Tās sirds formas seja palīdz virzīt skaņu uz ausīm, un mīkstās lidspalvas katru spārnu vēzienu padara īpaši klusu.",
+            "Pūce ar izcilo dzirdi atrod barību pat vājā gaismā. Pļavas un drošas ligzdošanas vietas palīdz tai izdzīvot. Izvairoties no nevajadzīgiem traucējumiem ap ligzdām, mēs dodam šiem nakts kaimiņiem dzīves telpu."
+          ],
+          "facts": [
+            "Seja palīdz uztvert skaņu.",
+            "Spalvu uzbūve samazina lidojuma troksni."
+          ]
+        },
+        "et": {
+          "title": "Loorkakk",
+          "summary": "Pehmete tiibadega külaline hämaras.",
+          "story": [
+            "Hämaras ilmub niidu kohale hele öökull. Tema südamekujuline nägu aitab suunata heli kõrvadesse ning pehmed hoosuled muudavad iga tiivalöögi haruldaselt vaikseks.",
+            "Kakk leiab tänu suurepärasele kuulmisele toitu isegi hämaras. Niidud ja ohutud pesitsuspaigad aitavad tal ellu jääda. Pesade ümbruses tarbetut häirimist vältides anname oma öistele naabritele eluruumi."
+          ],
+          "facts": [
+            "Tema nägu aitab heli koguda.",
+            "Sulgede struktuur vähendab lennumüra."
+          ]
         }
       },
       "classification": {
@@ -1527,6 +1647,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Tai didžiausias žinomas gyvūnas.",
             "Pagrindinis jo maistas – kriliai."
+          ]
+        },
+        "lv": {
+          "title": "Zilais valis",
+          "summary": "Milzenis, kas pārtiek no sīkiem okeāna dzīvniekiem.",
+          "story": [
+            "Pāri atklātam okeānam virzās lielākais zināmais dzīvnieks, kas jebkad dzīvojis uz Zemes. Neraugoties uz milzīgo izmēru, zilais valis galvenokārt ēd krilus, kurus no jūras ūdens izfiltrē ar vaļa bārdu plāksnēm.",
+            "Zilie vaļi ceļo milzīgus attālumus un sazinās ar zemām skaņām. Viņu okeāna mājas ir pilnas saikņu starp mazām un lielām radībām. Tīras jūras un drošāka kuģošana palīdz pasargāt šo brīnišķīgo zīdītāju."
+          ],
+          "facts": [
+            "Tas ir lielākais zināmais dzīvnieks.",
+            "Tā galvenā barība ir krili."
+          ]
+        },
+        "et": {
+          "title": "Sinivaal",
+          "summary": "Hiiglane, kes toitub tillukestest ookeaniloomadest.",
+          "story": [
+            "Avamerel liigub suurim loom, kes teadaolevalt on kunagi Maal elanud. Vaatamata erakordsele suurusele toitub sinivaal peamiselt krillist, mida ta kiuste abil mereveest välja filtreerib.",
+            "Sinivaalad läbivad tohutuid vahemaid ning suhtlevad madalate häälitsustega. Nende ookeanikodu on täis seoseid väikeste ja suurte olendite vahel. Merede puhtuse hoidmine ja ohutum laevandus aitab kaitsta seda erakordset imetajat."
+          ],
+          "facts": [
+            "Ta on suurim teadaolev loom.",
+            "Tema põhitoit on krill."
           ]
         }
       },
@@ -1786,6 +1930,30 @@ window.CFAAnimalStories = {
             "Darbininkės gali pranešti vietą šokdamos.",
             "Augalus apdulkina daugelio rūšių vabzdžiai."
           ]
+        },
+        "lv": {
+          "title": "Medusbite",
+          "summary": "Mazā dejotāja ar ziedu karti.",
+          "story": [
+            "Kad darba bite atrod daudzsološu ziedu laukumu, tā var atgriezties saimē un dejot. Kustības virziens un ilgums palīdz citām darba bitēm atrast barību.",
+            "Pārvietojoties starp ziediem, bites pārnēsā ziedputekšņus. Medusbites nav vienīgie apputeksnētāji: svarīgas ir arī savvaļas bites, tauriņi un citi kukaiņi. Vietai piemērotu ziedu stādīšana un kaitīgu pesticīdu ierobežošana palīdz tiem visiem."
+          ],
+          "facts": [
+            "Darba bites dejojot var paziņot atrašanās vietu.",
+            "Augus apputeksnē daudzu veidu kukaiņi."
+          ]
+        },
+        "et": {
+          "title": "Meemesilane",
+          "summary": "Tilluke tantsija lillekaardiga.",
+          "story": [
+            "Kui töömesilane leiab paljulubava lillelaigu, võib ta naasta kolooniasse ja esitada tantsu. Tema liikumise suund ja kestus aitavad teistel töölistel toitu leida.",
+            "Liikudes õitelt õitele kannavad mesilased õietolmu. Meemesilased pole ainsad tolmeldajad: ka metsmesilased, liblikad ja muud putukad on olulised. Kohalike sobivate lillede istutamine ja kahjulike pestitsiidide piiramine aitab neid kõiki."
+          ],
+          "facts": [
+            "Töölised saavad asukohti tantsuga edasi anda.",
+            "Paljud putukaliigid tolmeldavad taimi."
+          ]
         }
       },
       "classification": {
@@ -2044,6 +2212,30 @@ window.CFAAnimalStories = {
             "Suaugęs išlaiko išorines žiaunas.",
             "Tai varliagyvis, o ne žuvis."
           ]
+        },
+        "lv": {
+          "title": "Aksolotls",
+          "summary": "Smaidīga izskata Meksikas ūdeņu salamandra.",
+          "story": [
+            "Iedomājies klusu kanālu, kur dzīvo salamandra ar spalvveida žaunām, kas izaug uz abām galvas pusēm. Atšķirībā no daudzām salamandrām aksolotls parasti arī pieaudzis saglabā jaunības ūdensdzīves pazīmes.",
+            "Tā sākotnējā saldūdens dzīvotne ap Mehiko ir ļoti sarukusi. Kanālu atjaunošana un ūdens kvalitātes uzlabošana ir būtiska savvaļas aksolotlu glābšanai; akvāriju dzīvnieki nespēj aizstāt veselīgu savvaļas populāciju."
+          ],
+          "facts": [
+            "Pieaudzis tas saglabā ārējās žaunas.",
+            "Tas ir abinieks, nevis zivs."
+          ]
+        },
+        "et": {
+          "title": "Aksolotl",
+          "summary": "Naeratava ilmega Mehhiko veesalamander.",
+          "story": [
+            "Kujutle vaikset kanalit, kus salamandri pea külgedelt ulatuvad sulgjad lõpused. Erinevalt paljudest teistest salamandritest säilitab aksolotl tavaliselt nooruslikud vee-elulised tunnused ka täiskasvanuna.",
+            "Tema algne mageveeline elupaik Mexico ümbruses on oluliselt vähenenud. Kanalite taastamine ja veekvaliteedi parandamine on metsikute aksolotlite päästmiseks üliolulised; akvaariumiloomad ei asenda tervet looduslikku populatsiooni."
+          ],
+          "facts": [
+            "Ta säilitab välislõpused täiskasvanunagi.",
+            "Ta on kahepaikne, mitte kala."
+          ]
         }
       },
       "classification": {
@@ -2297,6 +2489,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Tai didžiausias šiuo metu gyvenantis graužikas.",
             "Jis dažniausiai gyvena socialinėmis grupėmis prie vandens."
+          ]
+        },
+        "lv": {
+          "title": "Kapibara",
+          "summary": "Sociāla Dienvidamerikas mitrāju peldētāja.",
+          "story": [
+            "Pie Dienvidamerikas upes kapibaras ganās grupā, pirms ieslīd ūdenī. Viņu acis, ausis un nāsis atrodas augstu uz galvas, tādēļ lielākā ķermeņa daļa var palikt zem ūdens.",
+            "Šie lielie grauzēji ir atkarīgi no tuvumā esoša ūdens un piemērotām ganībām. Lai gan tie šķiet mierīgi, tie ir savvaļas dzīvnieki ar sarežģītām sociālajām un dzīvotņu vajadzībām. Mitrāju aizsardzība pasargā viņu ģimenes un neskaitāmas citas sugas."
+          ],
+          "facts": [
+            "Tas ir lielākais dzīvais grauzējs.",
+            "Tas parasti dzīvo sociālās grupās ūdens tuvumā."
+          ]
+        },
+        "et": {
+          "title": "Kapibaara",
+          "summary": "Lõuna-Ameerika märgalade sotsiaalne ujuja.",
+          "story": [
+            "Lõuna-Ameerika jõekaldal söövad kapibaarad rühmas rohtu, enne kui vette libisevad. Nende silmad, kõrvad ja ninasõõrmed asuvad kõrgel peas, nii et suur osa kehast võib jääda vee alla.",
+            "Need suured närilised sõltuvad lähedalasuvast veest ja sobivast toitumisalast. Kuigi nad võivad tunduda rahulikud, on nad metsloomad keerukate sotsiaalsete ja elupaigavajadustega. Märgalade kaitsmine kaitseb nende peresid ja lugematuid teisi liike."
+          ],
+          "facts": [
+            "Ta on suurim elusolev näriline.",
+            "Ta elab tavaliselt sotsiaalsetes rühmades vee lähedal."
           ]
         }
       },
@@ -2552,6 +2768,30 @@ window.CFAAnimalStories = {
             "Bebrų užpakalinės pėdos turi plaukimo plėves.",
             "Jų užtvankos gali sukurti šlapynes."
           ]
+        },
+        "lv": {
+          "title": "Eiropas bebrs",
+          "summary": "Inženieris, kas palīdz veidot upi.",
+          "story": [
+            "Vakarā, kad sāk krēslot, bebrs nes zarus uz ūdeni. Būvējot aizsprostus piemērotās vietās, bebri var palēnināt strautus un izveidot mitrus apgabalus, kas kļūst par patvērumu daudzām dzīvām būtnēm.",
+            "Jauni dīķi var pievilināt vardes, kukaiņus un putnus. Bebru darbība var ietekmēt arī tuvumā esošu zemi, tāpēc cilvēkiem dažkārt ir jārod pārdomāti līdzāspastāvēšanas veidi. Strautu aizsargāšana un vietas atvēlēšana dabiskiem procesiem var palīdzēt veselām ekosistēmām."
+          ],
+          "facts": [
+            "Bebriem uz pakaļkājām ir peldplēves.",
+            "Viņu aizsprosti var izveidot mitrājus."
+          ]
+        },
+        "et": {
+          "title": "Euroopa kobras",
+          "summary": "Insener, kes aitab jõge kujundada.",
+          "story": [
+            "Õhtu saabudes kannab kobras oksi vee suunas. Sobivatesse kohtadesse tamme ehitades võivad koprad aeglustada ojasid ja luua märgi alasid, mis pakuvad paljudele elusolenditele varju.",
+            "Uued tiigid võivad meelitada konni, putukaid ja linde. Kopra tegevus võib mõjutada ka lähedast maad, mistõttu inimesed vajavad vahel läbimõeldud viise kooseksisteerimiseks. Ojade kaitsmine ja looduslikele protsessidele ruumi andmine võib olla kasulik tervetele ökosüsteemidele."
+          ],
+          "facts": [
+            "Kopra tagajalgadel on ujulestad.",
+            "Nende tammid võivad luua märgalasid."
+          ]
         }
       },
       "classification": {
@@ -2805,6 +3045,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Tai sterblinis žinduolis, o ne lokys.",
             "Jo mitybą daugiausia sudaro eukaliptų lapai."
+          ]
+        },
+        "lv": {
+          "title": "Koala",
+          "summary": "Miegainā izskata eikaliptu mežu iemītnieks.",
+          "story": [
+            "Austrālijas eikaliptā koala ar spēcīgām kājām satver zaru un atpūšas. Tas ir somainis ar specializētu diētu, kuras pamatā ir eikaliptu lapas.",
+            "Tā kā piemērotas lapas un koki ir būtiski, mežu izzušana vai sadrumstalotība var apgrūtināt koalu dzīvi. Dzīvotņu aizsargāšana un meža fragmentu savienošana var palīdzēt šiem īpašajiem koku iemītniekiem atrast barību un droši pārvietoties."
+          ],
+          "facts": [
+            "Tas ir somainis, nevis lācis.",
+            "Tā uzturu galvenokārt veido eikaliptu lapas."
+          ]
+        },
+        "et": {
+          "title": "Koaala",
+          "summary": "Unise ilmega eukalüptimetsade elanik.",
+          "story": [
+            "Austraalia eukalüptipuul haarab koaala tugevate jäsemetega oksast ja puhkab. Ta on kukkurloom, kelle spetsialiseerunud toitumine põhineb eukalüptilehtedel.",
+            "Sobivad lehed ja puud on hädavajalikud, mistõttu metsade kadumine või killustumine võib koaalade elu raskendada. Elupaikade kaitse ja metsatükkide ühendamine võib aidata neil erilistel puuelanikel toitu leida ja turvaliselt liikuda."
+          ],
+          "facts": [
+            "Ta on kukkurloom, mitte karu.",
+            "Tema toit koosneb peamiselt eukalüpti lehtedest."
           ]
         }
       },
@@ -3072,6 +3336,30 @@ window.CFAAnimalStories = {
             "Kvokos yra žolėdės.",
             "Kvokos jauniklis vystosi motinos sterblėje."
           ]
+        },
+        "lv": {
+          "title": "Kvoka",
+          "summary": "Neliels Austrālijas valabijs ar draudzīga izskata seju.",
+          "story": [
+            "Austrālijas dienvidrietumu salās un kontinentālajā daļā neliels valabijs plūc lapas un zāles. Tā mute var izskatīties smaidīga, taču tā ir sejas forma, nevis apliecinājums, ka dzīvnieks grib tikt aiztikts.",
+            "Kvokas ir savvaļas somaiņi, kam nepieciešama droša dabiska dzīvotne. Satiekot kvoku, mierīgi to vēro, paturi savu ēdienu sev un ļauj tai pašai izvēlēties ceļu."
+          ],
+          "facts": [
+            "Kvokas ir augēdāji.",
+            "Kvokas mazulis attīstās mātes somā."
+          ]
+        },
+        "et": {
+          "title": "Kvokka",
+          "summary": "Sõbraliku ilmega väike Austraalia vallabi.",
+          "story": [
+            "Edela-Austraalia saartel ja mandril sööb väike vallabi lehti ning rohtu. Tema suu võib näida naeratavana, kuid see on näo kuju, mitte lubadus, et loom tahab puudutamist.",
+            "Kvokkad on metsikud kukkurloomad, kes vajavad ohutut looduslikku elupaika. Kui kohtad üht, naudi vaikset vaatlemist, hoia oma toit endale ja lase tal valida oma tee."
+          ],
+          "facts": [
+            "Kvokkad on taimtoidulised.",
+            "Kvokka poeg areneb ema kukrus."
+          ]
         }
       }
     },
@@ -3330,6 +3618,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ant kiekvienos priekinės pėdos jis turi tris nagus.",
             "Didžiąją gyvenimo dalį praleidžia medžiuose."
+          ]
+        },
+        "lv": {
+          "title": "Brūnkakla sliņķis",
+          "summary": "Mierīgs ceļotājs koku galotnēs.",
+          "story": [
+            "Amerikas tropu meža lapotnē sliņķis lēni pārvietojas pa zaru. Izliektie nagi ļauj tam droši karāties pat atpūtā.",
+            "Dzīve koku vainagos piemērota dzīvniekam, kas taupa enerģiju un ēd lapas. Meža fragmentu savienošana ļauj sliņķiem ceļot pa kokiem, nevis šķērsot bīstamu atklātu zemi."
+          ],
+          "facts": [
+            "Tam uz katras priekšējās pēdas ir trīs nagi.",
+            "Tas lielāko dzīves daļu pavada kokos."
+          ]
+        },
+        "et": {
+          "title": "Pruunkurk-laisik",
+          "summary": "Rahulik rändur puulatvades.",
+          "story": [
+            "Troopilise Ameerika metsa lehtede keskel liigub laisik aeglaselt mööda oksa. Tema kõverad küünised lasevad tal kindlalt rippuda isegi puhkuse ajal.",
+            "Elu võras sobib loomale, kes säästab energiat ja sööb lehti. Metsatükkide ühendamine aitab laisikutel liikuda mööda puid, selle asemel et ületada ohtlikke lagedaid alasid."
+          ],
+          "facts": [
+            "Tal on kummalgi eesjalal kolm küünist.",
+            "Ta veedab suure osa elust puudel."
           ]
         }
       }
@@ -3590,6 +3902,30 @@ window.CFAAnimalStories = {
             "Tai mažiausia lapių rūšis.",
             "Ausys padeda ir girdėti, ir vėsinti kūną."
           ]
+        },
+        "lv": {
+          "title": "Feneks",
+          "summary": "Maza tuksneša lapsa ar ievērojamām ausīm.",
+          "story": [
+            "Kad tuksnesis pēc saulrieta atdziest, feneks atstāj savu alu. Milzīgās ausis palīdz saklausīt mazus dzīvniekus un atdot lieko siltumu, bet kažoks pasargā pēdas no karstām smiltīm.",
+            "Feneka dzīvesveids lieliski piemērots Ziemeļāfrikas sausajām ainavām. Tuksneši nav tukša vieta, bet gan dzīvas ekosistēmas, kas pelnījušas aizsardzību. Fenekiem jādzīvo piemērotās savvaļas dzīvotnēs, nevis parastās mājās."
+          ],
+          "facts": [
+            "Tas ir mazākais lapsu sugas pārstāvis.",
+            "Tā ausis palīdz gan dzirdēt, gan atvēsināties."
+          ]
+        },
+        "et": {
+          "title": "Fennek ehk kõrberebane",
+          "summary": "Väike kõrbeloom erakordsete kõrvadega.",
+          "story": [
+            "Kui kõrb pärast päikeseloojangut jahtub, lahkub fennek oma urust. Tohutud kõrvad aitavad tal kuulda väikeloomi ning eraldada liigset soojust, karv kaitseb aga jalgu kuuma liiva eest.",
+            "Fenneki elustiil sobib suurepäraselt Põhja-Aafrika kuivadesse maastikesse. Kõrbed pole tühjad kohad, vaid kaitsmist väärivad elusad ökosüsteemid. Fenneki koht on sobivas looduslikus elupaigas, mitte tavalises kodus."
+          ],
+          "facts": [
+            "See on väikseim rebaseliik.",
+            "Kõrvad aitavad nii kuulda kui ka jahtuda."
+          ]
         }
       }
     },
@@ -3848,6 +4184,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ji daugiausia minta vandens augalais.",
             "Gali bendrauti garsais bei kūno judesiais."
+          ]
+        },
+        "lv": {
+          "title": "Paugurknābja gulbis",
+          "summary": "Graciozs viesis mierīgos ūdeņos.",
+          "story": [
+            "Balts gulbis slīd pār dīķi un tad pastiepj garo kaklu zem ūdens, lai atrastu augus. Neraugoties uz nosaukumu, tas prot šņākt un rūkt.",
+            "Pāris var uzbūvēt ligzdu starp niedrēm un aizsargāt mazuļus. Ievēro cieņpilnu attālumu, netraucē ligzdvietas un paņem atkritumus līdzi. Tīri ūdeņi ir labi gan gulbjiem, gan visai dzīvības kopienai ap tiem."
+          ],
+          "facts": [
+            "Tas pārtiek galvenokārt no ūdensaugiem.",
+            "Tas var sazināties ar skaņām un ķermeņa kustībām."
+          ]
+        },
+        "et": {
+          "title": "Kühmnokk-luik",
+          "summary": "Rahulike veekogude graatsiline külaline.",
+          "story": [
+            "Valge luik liugleb üle tiigi ja sirutab siis oma pika kaela vee alla, et taimi leida. Oma nimest hoolimata võib ta tekitada sisisevaid ja kurguhäälseid helisid.",
+            "Paar võib ehitada pesa pilliroogu ja kaitsta järglasi. Hoia lugupidavat vahemaad, ära häiri pesitsuspaiku ning vii prügi endaga kaasa. Puhtad veekogud on head nii luikedele kui ka kogu neid ümbritsevale elukooslusele."
+          ],
+          "facts": [
+            "Ta toitub peamiselt veetaimedest.",
+            "Ta suhtleb helide ja keha liigutustega."
           ]
         }
       }
@@ -4108,6 +4468,30 @@ window.CFAAnimalStories = {
             "Patino veisimosi plunksnų apdaras ypač spalvingas.",
             "Ji dažnai peri medžio drevėje."
           ]
+        },
+        "lv": {
+          "title": "Mandarīnpīle",
+          "summary": "Ūdensputns dabas krāsainajos svētku tērpos.",
+          "story": [
+            "Klusos meža dīķos mandarīnpīles tēviņš dižojas koši oranžā un krēmkrāsas apspalvojumā, bet mātīte saplūst ar apkārtni maigākās krāsās.",
+            "Šīs pīles bieži ligzdo koku dobumos, tāpēc veselīgi koki pie saldūdens ir īpaši vērtīgi. Vēro putnus, tos netramdot, un ļauj dīķiem un kokiem palikt par viņu mājām."
+          ],
+          "facts": [
+            "Tēviņam ir īpaši krāsains riesta apspalvojums.",
+            "Tā bieži ligzdo koka dobumā."
+          ]
+        },
+        "et": {
+          "title": "Mandariinpart",
+          "summary": "Vesilind, kellel on seljas looduse värvilised piduriided.",
+          "story": [
+            "Vaiksete metsatiikide vahel näitab isane mandariinpart erksat oranži ja kreemjat sulestikku, samas kui emaslind sulandub tagasihoidlikumate värvidega ümbrusse.",
+            "Need pardid pesitsevad sageli puuõõnsustes, mistõttu terved puud magevee lähedal on eriti väärtuslikud. Vaatle linde neid taga ajamata ning lase tiikidel ja puudel jääda nende koduks."
+          ],
+          "facts": [
+            "Isaslinnu sigimisaegne sulestik on eriti värvikas.",
+            "Ta pesitseb sageli puuõõnsuses."
+          ]
         }
       }
     },
@@ -4366,6 +4750,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Ji turi išskirtinę mėlyną kepurėlę.",
             "Dažnai naudojasi medžių drevėmis arba inkilais."
+          ]
+        },
+        "lv": {
+          "title": "Zilzīlīte",
+          "summary": "Mazs zili dzeltens dziedātājs dārzā.",
+          "story": [
+            "Koka malā mazs putns ar zilu cepurīti un dzeltenu krūti meklē barību. Tas veikli pārvietojas pa smalkiem zariņiem un pavasarī var vākt sūnas dobumā paslēptai ligzdai.",
+            "Zilzīlītes apmeklē gan dārzus, gan mežus. Vietējie augi, ligzdošanai piemēroti dobumi un tīrs ūdens var palīdzēt putniem atrast vajadzīgo. Klausies klusi un baudi veselīga dārza daudzās balsis."
+          ],
+          "facts": [
+            "Tai ir raksturīga zila cepurīte.",
+            "Tā bieži izmanto koku dobumus vai būrīšus."
+          ]
+        },
+        "et": {
+          "title": "Sinitihane",
+          "summary": "Tilluke sini-kollane aialaululind.",
+          "story": [
+            "Puu äärel otsib toitu väike sinise pealae ja kollase rinnaga lind. Ta liigub osavalt mööda peenikesi oksi ja võib kevadel koguda sammalt õõnsusse peidetud pesa jaoks.",
+            "Sinitihased külastavad nii aedu kui ka metsi. Kodumaised taimed, pesaõõnsused ja puhas vesi võivad aidata lindudel vajalikku leida. Kuula vaikselt ja naudi terve aia paljusid hääli."
+          ],
+          "facts": [
+            "Tal on eristatav sinine pealagi.",
+            "Sageli kasutab ta puuõõnsusi või pesakaste."
           ]
         }
       }

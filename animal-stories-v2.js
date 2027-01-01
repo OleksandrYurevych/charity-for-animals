@@ -258,6 +258,30 @@ window.CFAAnimalStories2 = {
             "Jo spygliai – pakitę plaukai.",
             "Jis aktyviausias naktį."
           ]
+        },
+        "lv": {
+          "title": "Eiropas ezis",
+          "summary": "Kluss, mazs nakts viesis dārzos.",
+          "story": [
+            "Krēslā mazs ezis pēta nokritušās lapas, meklējot bezmugurkaulniekus. Nobijies tas var saritināties kamolā, atsedzot aizsargājošās adatas.",
+            "Dārzs ar savienotiem zaļiem laukumiem, lapu kaudzītēm un drošām ejām var palīdzēt ežiem pārvietoties. Netraucē tos, bet, ja atrodi ievainotu, sazinies ar savvaļas dzīvnieku glābšanas dienestu."
+          ],
+          "facts": [
+            "Adatas ir pārveidoti matiņi.",
+            "Tas galvenokārt ir aktīvs naktī."
+          ]
+        },
+        "et": {
+          "title": "Harilik siil",
+          "summary": "Aedade väike vaikne öine külaline.",
+          "story": [
+            "Hämaras uurib väike siil langenud lehti selgrootuid otsides. Hirmudes võib ta palliks kerra tõmbuda, paljastades kaitsvad okkad.",
+            "Ühendatud rohealade, lehehunnikute ja ohutute läbipääsudega aed aitab siilidel liikuda. Ära häiri neid ja pöördu vigastatud looma korral metsloomade päästeteenistuse poole."
+          ],
+          "facts": [
+            "Tema okkad on muundunud karvad.",
+            "Ta on aktiivne peamiselt öösel."
+          ]
         }
       }
     },
@@ -516,6 +540,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jos garsusis balsas primena žmogaus juoką.",
             "Veisimosi metu gali padėti vyresni jaunikliai."
+          ]
+        },
+        "lv": {
+          "title": "Smejošā kukabura",
+          "summary": "Putns, kura balss atgādina smieklus.",
+          "story": [
+            "Rītausmā Austrālijas mežā starp kokiem izskan skaļš, smiekliem līdzīgs sauciens. Tas pieder kukaburai – lielai dzenīšu dzimtas pārstāvei.",
+            "Kukaburas var ligzdot koku dobumos, un vecāki pēcnācēji dažkārt palīdz izaudzināt nākamo perējumu. Nobriedušu koku saglabāšana šiem ievērojamajiem putniem nodrošina mājvietas un pulcēšanās vietas."
+          ],
+          "facts": [
+            "Tā slavenais sauciens atgādina cilvēka smieklus.",
+            "Vecāki pēcnācēji var palīdzēt perējuma audzināšanā."
+          ]
+        },
+        "et": {
+          "title": "Naerulind ehk kookaburra",
+          "summary": "Lind, kelle hüüd kõlab naeruna.",
+          "story": [
+            "Koidikul levib Austraalia metsas puude vahel vali naeru meenutav hüüd. See kuulub kookaburrale, suurele jäälindlaste sugukonna esindajale.",
+            "Kookaburrad võivad pesitseda puuõõnsustes ja vanemad pojad aitavad vahel järgmist pesakonda kasvatada. Küpsete puude säilitamine annab neile erakordsetele lindudele kodu ja kogunemiskohti."
+          ],
+          "facts": [
+            "Tema kuulus hüüd meenutab inimese naeru.",
+            "Vanemad järglased võivad aidata tal poegi kasvatada."
           ]
         }
       }
@@ -776,6 +824,30 @@ window.CFAAnimalStories2 = {
             "Suaugę paukščiai turi išskirtinę oranžiškai raudoną krūtinę.",
             "Jauniklių plunksnos rudos ir dėmėtos."
           ]
+        },
+        "lv": {
+          "title": "Sarkanrīklīte",
+          "summary": "Mazs dziedātājs ar oranžsarkanu krūti.",
+          "story": [
+            "Maza sarkanrīklīte sēž uz zara un dzied pāri dārzam. Tā pēta augsni un lapu pakaišus, meklējot tārpus un kukaiņus, un košā krūts padara to viegli atpazīstamu.",
+            "Jaunām sarkanrīklītēm vēl nav oranžsarkanās krūts. Vairošanās sezonā atstāj dzīvžogus un aizsargātus stūrīšus neskartus, lai putni varētu netraucēti ligzdot."
+          ],
+          "facts": [
+            "Pieaugušajiem ir raksturīga oranžsarkana krūts.",
+            "Jaunuļiem apspalvojums ir raibi brūns."
+          ]
+        },
+        "et": {
+          "title": "Punarind",
+          "summary": "Väike oranžpunase rinnaga laulja.",
+          "story": [
+            "Väike punarind istub oksal ja laulab üle aia. Ta uurib mulda ja lehekõdu usside ning putukate otsingul ja ere rind muudab ta kergesti äratuntavaks.",
+            "Noortel punarindadel pole veel oranžpunast rinda. Jäta pesitsusajal hekid ja varjatud nurgad puutumatuks, et linnud saaksid häirimatult pesitseda."
+          ],
+          "facts": [
+            "Täiskasvanutel on iseloomulik oranžpunane rind.",
+            "Noorlindudel on pruun kirju sulestik."
+          ]
         }
       }
     },
@@ -1034,6 +1106,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Suaugę patinai paprastai juodi, jų snapas geltonai oranžinis.",
             "Patelės paprastai rudos."
+          ]
+        },
+        "lv": {
+          "title": "Melnais mežastrazds",
+          "summary": "Pazīstama melodiska vakara balss.",
+          "story": [
+            "Melnais mežastrazds lēkā caur nokritušām lapām, meklējot kukaiņus un tārpus. Tuvojoties krēslai, tēviņš no augstas sēdvietas var dziedāt bagātīgas, plūstošas frāzes.",
+            "Mežastrazdi ēd arī augļus un apmeklē parkus, dārzus un meža malas. Blīvi dzīvžogi un vietējie augļus nesošie krūmi nodrošina patvērumu un barību."
+          ],
+          "facts": [
+            "Pieaugušie tēviņi parasti ir melni ar dzelteni oranžu knābi.",
+            "Mātītes parasti ir brūnas."
+          ]
+        },
+        "et": {
+          "title": "Musträstas",
+          "summary": "Tuttav meloodiline õhtuhääl.",
+          "story": [
+            "Musträstas hüppab langenud lehtede vahel, otsides putukaid ja usse. Hämaruse lähenedes võib isaslind laulda kõrgel istumiskohal rikkalikke voolavaid fraase.",
+            "Musträstad söövad ka vilju ning käivad parkides, aedades ja metsaservades. Tihedad hekid ja vilja kandvad kohalikud põõsad pakuvad varju ja toitu."
+          ],
+          "facts": [
+            "Täiskasvanud isased on enamasti mustad kollakasoranži nokaga.",
+            "Emased on enamasti pruunid."
           ]
         }
       }
@@ -1294,6 +1390,30 @@ window.CFAAnimalStories2 = {
             "Patinų gerklė žvilga rubino spalva.",
             "Jis gali kyboti ore ir skristi atgal."
           ]
+        },
+        "lv": {
+          "title": "Rubīnrīkles kolibri",
+          "summary": "Mazs putniņš, kura spārni šķiet pazūdam.",
+          "story": [
+            "Pie cauruļveida zieda kolibri apstājas gaisā un dzer nektāru. Ātrie spārni ļauj tam lidināties un pat ar apbrīnojamu precizitāti virzīties atpakaļ.",
+            "Tas ķer arī mazus kukaiņus. Vietējo ziedošo augu pilns dārzs var dot barību tā ceļā. Apbrīno šo neparasto lidotāju, to netraucējot."
+          ],
+          "facts": [
+            "Tēviņiem ir zaigojoša rubīnsarkana rīkle.",
+            "Tas spēj lidināties un lidot atpakaļgaitā."
+          ]
+        },
+        "et": {
+          "title": "Rubiinkurgukoolibri",
+          "summary": "Tilluke lind, kelle tiivad näivad kaduvat.",
+          "story": [
+            "Torukujulise õie lähedal peatub koolibri õhus ja joob nektarit. Kiire tiivatöö võimaldab tal hõljuda ja isegi erakordse täpsusega tagurpidi lennata.",
+            "Ta püüab ka väikesi putukaid. Kohalikke õistaimi täis aed võib pakkuda toitu tema teekonnal. Imetle seda haruldast lendajat teda häirimata."
+          ],
+          "facts": [
+            "Isastel on sillerdav rubiinpunane kurgualune.",
+            "Ta suudab hõljuda ja tagurpidi lennata."
+          ]
         }
       }
     },
@@ -1552,6 +1672,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jo natūralūs namai apima Aldabros atolą.",
             "Tai viena didžiausių sausumos vėžlių rūšių."
+          ]
+        },
+        "lv": {
+          "title": "Aldabras milzu bruņurupucis",
+          "summary": "Salas milzenis, kas dzīvo vienmērīgā ritmā.",
+          "story": [
+            "Indijas okeāna atolā milzu bruņurupucis vienmērīgi iet cauri augājam, ganoties. Milzīgās bruņas un izturīgās kājas padara to par atšķirīgu salas iemītnieku.",
+            "Šie bruņurupuči var dzīvot daudzus gadu desmitus un barojoties pārveidot veģetāciju. Salu pasargāšana no dzīvotņu bojāšanas un kaitīgiem ievestiem dzīvniekiem palīdz nodrošināt viņu nākotni."
+          ],
+          "facts": [
+            "Tā dabiskās mājas ietver Aldabras atolu.",
+            "Tā ir viena no lielākajām sauszemes bruņurupuču sugām."
+          ]
+        },
+        "et": {
+          "title": "Aldabra hiidkilpkonn",
+          "summary": "Saarehiiglane, kes võtab elu ühtlases tempos.",
+          "story": [
+            "India ookeani atollil kõnnib hiidkilpkonn rahulikult läbi taimestiku ja sööb taimi. Tema hiiglaslik kilp ning tugevad jalad teevad temast erilise saareelaniku.",
+            "Need kilpkonnad võivad elada aastakümneid ja toitumisel taimestikku muuta. Saarte kaitsmine elupaikade kahjustamise ja kahjulike võõrloomade eest aitab kindlustada nende tulevikku."
+          ],
+          "facts": [
+            "Tema looduslik kodu hõlmab Aldabra atolli.",
+            "Ta on üks suurimaid maismaakilpkonnaliike."
           ]
         }
       }
@@ -1812,6 +1956,30 @@ window.CFAAnimalStories2 = {
             "Tai medžiuose gyvenantis roplys.",
             "Jos mityba daugiausia augalinė."
           ]
+        },
+        "lv": {
+          "title": "Zaļā iguāna",
+          "summary": "Lapas ēdoša ķirzaka, kas atpūšas saulē.",
+          "story": [
+            "Zaļā iguāna atpūšas uz zara virs ūdens, sildoties saulē. Spēcīgie nagi palīdz tai pārvietoties kokos, bet garā aste palīdz noturēt līdzsvaru.",
+            "Tā ēd pārsvarā lapas un citu augu materiālu un labi peld. Nekad nelaid ārā nevēlamu mājas iguānu; tā var ciest vai kaitēt vietējiem savvaļas dzīvniekiem."
+          ],
+          "facts": [
+            "Tas ir kokos dzīvojošs rāpulis.",
+            "Tās uzturs galvenokārt ir augu izcelsmes."
+          ]
+        },
+        "et": {
+          "title": "Roheline iguaan",
+          "summary": "Lehtedest toituv sisalik päikesepaistel puhkamas.",
+          "story": [
+            "Roheline iguaan puhkab vee kohal oksal ja soojendab end päikese käes. Tugevad küünised aitavad tal puudes liikuda, pikk saba aitab tasakaalu hoida.",
+            "Ta sööb enamasti lehti ja muud taimset materjali ning on osav ujuja. Ära kunagi lase soovimatut lemmikiguaani õue vabaks, sest ta võib kannatada või kahjustada kohalikku loodust."
+          ],
+          "facts": [
+            "Ta on puudel elav roomaja.",
+            "Tema toit on peamiselt taimne."
+          ]
         }
       }
     },
@@ -2070,6 +2238,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Klounžuvės gyvena su tam tikrais anemonais šeimininkais.",
             "Jų ryšys yra mutualizmo pavyzdys."
+          ]
+        },
+        "lv": {
+          "title": "Ocellaris klaunzivs",
+          "summary": "Maza zivs ar neparastu draudzību rifā.",
+          "story": [
+            "Starp šūpojošiem jūras anemones taustekļiem oranžbalta klaunzivs atrod patvērumu. Tās aizsarggļotas palīdz tai dzīvot saimnieka tuvumā, neapdedzinoties tāpat kā daudzas citas zivis.",
+            "Zivs un anemone var gūt labumu no savām attiecībām – tas ir mutuālisma piemērs. Veselīgi koraļļu rifi abām nodrošina mājas; sargā okeānu no atkritumiem un nebojā rifus."
+          ],
+          "facts": [
+            "Klaunzivis dzīvo ar noteiktām anemonēm saimniecēm.",
+            "To attiecības ir mutuālisma piemērs."
+          ]
+        },
+        "et": {
+          "title": "Ocellaris-klounkala",
+          "summary": "Väike kala ebatavalise rifisõprusega.",
+          "story": [
+            "Meriroosi õõtsuvate kombitsate vahel leiab oranžvalge klounkala varju. Kaitsev lima aitab tal elada peremeesorganismi lähedal nii, et teda ei kõrvetata nagu paljusid teisi kalu.",
+            "Kala ja meriroos võivad oma suhtest mõlemad kasu saada, mis on mutualismi näide. Terved korallrifid pakuvad mõlemale kodu, seega kaitse merd prügist ja väldi riffide kahjustamist."
+          ],
+          "facts": [
+            "Klounkalad elavad kindlate meriroosiliikide juures.",
+            "Nende suhe on mutualismi näide."
           ]
         }
       }
@@ -2330,6 +2522,30 @@ window.CFAAnimalStories2 = {
             "Ji priklauso chirurgžuvių šeimai.",
             "Gyvena atogrąžų jūrinių rifų buveinėse."
           ]
+        },
+        "lv": {
+          "title": "Karaliskā zilā ķirurgzivs",
+          "summary": "Zilas krāsas šļaksts tropu rifos.",
+          "story": [
+            "Indijas un Klusā okeāna tropu rifos spilgti zila zivs ar tumšiem marķējumiem un dzeltenu asti pārvietojas pa straumi. Karaliskā zilā ķirurgzivs ēd aļģes un citus sīkus barības objektus.",
+            "Koraļļu rifi nodrošina daudzām zivīm vajadzīgās spraugas un vietas. Vislabāk tās apbrīnot cieņpilnos zemūdens video vai atbildīgi pārvaldītā akvārijā; nekad neaiztiec un neizņem savvaļas dzīvniekus no rifiem."
+          ],
+          "facts": [
+            "Tā pieder ķirurgzivju dzimtai.",
+            "Tā dzīvo tropisko jūru rifos."
+          ]
+        },
+        "et": {
+          "title": "Kuninglik sinine kirurgkala",
+          "summary": "Sinine värvilaik troopilistel riffidel.",
+          "story": [
+            "Troopilistel Indo-Vaikse ookeani riffidel liigub erksinine tumedate märkide ja kollase sabaga kala hoovuses. Kuninglik sinine kirurgkala sööb vetikaid ja muud väikest toitu.",
+            "Korallrifid pakuvad paljudele kaladele vajalikke nurki ning õõnsusi. Kõige parem on neid imetleda lugupidava veealuse video või vastutustundlikult majandatud akvaariumi kaudu; ära kunagi puuduta riffide metsloomi ega võta neid kaasa."
+          ],
+          "facts": [
+            "Ta kuulub kirurgkalalaste sugukonda.",
+            "Ta elab troopilistes mereriffide elupaikades."
+          ]
         }
       }
     },
@@ -2588,6 +2804,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Tai bestuburis, o ne žuvis.",
             "Gyvenimo cikle yra polipo ir medūzos stadijos."
+          ]
+        },
+        "lv": {
+          "title": "Mēness medūza",
+          "summary": "Caurspīdīgs zvans straumju varā.",
+          "story": [
+            "Mēness medūza viegli pulsē ar savu caurspīdīgo zvanu ūdenī. Tās taustekļi savāc sīku straumes nestu laupījumu, un želejveidīgo ķermeni pārsvarā veido ūdens.",
+            "Medūzām ir vairāki dzīves posmi, tostarp mazs piestiprināts polips un brīvi peldošs pieaudzis īpatnis. Plastmasas maisi var atgādināt medūzas dzīvniekiem, kas tās ēd, tāpēc jūras pasargāšana no atkritumiem palīdz aizsargāt jūras dzīvību."
+          ],
+          "facts": [
+            "Tā ir bezmugurkaulnieks, nevis zivs.",
+            "Dzīves ciklā ir polipa un medūzas stadijas."
+          ]
+        },
+        "et": {
+          "title": "Meririst",
+          "summary": "Läbipaistev kell tõusude ja mõõnadega triivimas.",
+          "story": [
+            "Meririst pulseerib vees õrnalt oma läbipaistva kellukesega. Tema kombitsad koguvad hoovuse kantud väikest saaki ja sültjas keha koosneb valdavalt veest.",
+            "Meriristil on mitu eluetappi, sh väike kinnitunud polüüp ja vabalt ujuv täiskasvanu. Kilekotid võivad meduuse söövatele loomadele meduusidena paista, mistõttu prügi merest eemal hoidmine aitab mereelustikku kaitsta."
+          ],
+          "facts": [
+            "Ta on selgrootu, mitte kala.",
+            "Tema elutsükkel hõlmab polüübi ja meduusi staadiume."
           ]
         }
       }
@@ -2848,6 +3088,30 @@ window.CFAAnimalStories2 = {
             "Ji yra sociali bitė.",
             "Lanko įvairių rūšių žydinčius augalus."
           ]
+        },
+        "lv": {
+          "title": "Zemes kamene",
+          "summary": "Pūkaina viešņa, kas iedzīvina ziedus.",
+          "story": [
+            "Apaļa, pūkaina kamene apmeklē vienu ziedu pēc otra, meklējot nektāru un ziedputekšņus. Ziedputekšņi pielīp tās ķermenim un var tikt pārnesti uz nākamo ziedu.",
+            "Šīs kamenes var būt svarīgi apputeksnētāji dārzos un lauksaimniecības zemēs. Dažādi vietējie ziedi, kas zied dažādos gadalaikos, ļauj atrast barību; netraucē ligzdas un nesmidzini ziedus ar kaitīgām vielām."
+          ],
+          "facts": [
+            "Tā ir sociāla bite.",
+            "Tā apmeklē daudzu veidu ziedaugus."
+          ]
+        },
+        "et": {
+          "title": "Karukimalane",
+          "summary": "Karvane külaline toob lilledele elu.",
+          "story": [
+            "Ümar karvane kimalane külastab nektarit ja õietolmu otsides üht õit teise järel. Õietolm kleepub tema kehale ning võib kanduda järgmisele õiele.",
+            "Need kimalased võivad olla olulised tolmeldajad aedades ja põllumajandusmaastikel. Hooaja eri aegadel õitsevad kohalikud lilled aitavad neil toitu leida; ära häiri pesi ega pritsi õisi kahjulike kemikaalidega."
+          ],
+          "facts": [
+            "Ta on sotsiaalne mesilane.",
+            "Ta külastab paljusid õistaimi."
+          ]
         }
       }
     },
@@ -3107,6 +3371,30 @@ window.CFAAnimalStories2 = {
             "Ji priklauso varninių šeimai.",
             "Tamsios jos plunksnos gali žvilgėti įvairiomis spalvomis."
           ]
+        },
+        "lv": {
+          "title": "Parastā žagata",
+          "summary": "Zinātkāra melnbalta kaimiņiene.",
+          "story": [
+            "Uz augsta zara žagata ar modrām acīm vēro dārzu. Tās garā aste un kontrastainais apspalvojums ir atpazīstams, bet tumšās spalvas var zaigot zilās un zaļās krāsās.",
+            "Žagatas ir pielāgoties spējīgi visēdāji un vārnu dzimtas locekļi. Tās veido sarežģītas ligzdas un izmanto daudzas dzīvotnes. Vēro viņu darbošanos, neuzskatot putnu par labu vai sliktu: katram ir sava loma dabā."
+          ],
+          "facts": [
+            "Tā pieder vārnu dzimtai.",
+            "Tumšās spalvas var zaigot dažādās krāsās."
+          ]
+        },
+        "et": {
+          "title": "Harakas",
+          "summary": "Uudishimulik mustvalge naaber.",
+          "story": [
+            "Kõrgel oksal jälgib harakas aeda valvsate silmadega. Tema pikk saba ja kontrastne sulestik on kergesti äratuntavad ning tumedad suled võivad sillerdada sinises ja rohelises toonis.",
+            "Harakad on kohanemisvõimelised kõigesööjad ja vareslaste sugukonna liikmed. Nad teevad keerukaid pesi ja kasutavad paljusid elupaiku. Jälgi nende tegemisi, eeldamata, et lind on hea või halb – igaühel on looduses oma roll."
+          ],
+          "facts": [
+            "Ta kuulub vareslaste sugukonda.",
+            "Tema tumedad suled võivad sillerdada värviliselt."
+          ]
         }
       }
     },
@@ -3365,6 +3653,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jis gyvena pietinės Afrikos pakrantėje.",
             "Jo sparnai pritaikyti plaukti."
+          ]
+        },
+        "lv": {
+          "title": "Āfrikas pingvīns",
+          "summary": "Pingvīns, kura mājas ir siltākā zemē.",
+          "story": [
+            "Ne visi pingvīni dzīvo uz ledus. Āfrikas pingvīni dzīvo Āfrikas dienvidu piekrastē, kur aukstās okeāna straumes nodrošina viņu jūras barību. Tie izmanto spārnus kā pleznas, peldot pēc zivīm.",
+            "Tie iznāk krastā atpūsties, mainīt spalvas un vairoties. Ligzdošanas vietu un veselīgu zivju populāciju aizsardzība, okeāna piesārņojuma mazināšana un cieņa pret savvaļas teritorijām var palīdzēt nodrošināt to nākotni."
+          ],
+          "facts": [
+            "Tas dzīvo Āfrikas dienvidu piekrastē.",
+            "Spārni pielāgoti peldēšanai."
+          ]
+        },
+        "et": {
+          "title": "Aafrika pingviin",
+          "summary": "Pingviin, kelle kodu on soojemal maal.",
+          "story": [
+            "Kõik pingviinid ei ela jääl. Aafrika pingviinid elavad Lõuna-Aafrika rannikul, kus külmad ookeanihoovused toetavad nende merelist toitu. Nad kasutavad oma tiibu lestadena, ujudes kalade järel.",
+            "Nad tulevad kaldale puhkama, sulgima ja sigima. Pesitsuspaikade ning tervete kalapopulatsioonide kaitsmine, ookeanireostuse vähendamine ja looduslike alade austamine võib aidata nende tulevikku kindlustada."
+          ],
+          "facts": [
+            "Ta elab Lõuna-Aafrika rannikul.",
+            "Tema tiivad on ujumiseks kohastunud."
           ]
         }
       }

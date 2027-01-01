@@ -248,6 +248,30 @@ window.CFANatureStories = {
             "Saulėgrąžos graižą sudaro daugybė atskirų žiedelių.",
             "Jaunų saulėgrąžų kasdienis judėjimas vadinamas heliotropizmu."
           ]
+        },
+        "lv": {
+          "title": "Saulespuķes mazā saule",
+          "summary": "Viena ziedkopa ir mazu ziedu apkaime.",
+          "story": [
+            "Vasaras rītā cieši aplūko saulespuķi. Tās zeltainā mala šķiet viens zieds, bet tumšajā centrā blīvi sakārtoti simtiem mazu ziediņu. Bites tajos meklē ziedputekšņus un nektāru, vēlāk putni atrod sēklas.",
+            "Jaunas saulespuķes var griezties līdzi dienas gaismai; daudzas nobriedušas galvas nostājas pret austrumiem. Pamēģini vairākas dienas vienā laikā vērot kādu no loga. Ja audzē saulespuķes, izvēlies šķirni, kas ražo ziedputekšņus, un vajadzīgajās vietās atstāj savvaļas dzīvniekiem daļu sēklu galvu."
+          ],
+          "facts": [
+            "Saulespuķes kurvītī ir daudzi atsevišķi ziediņi.",
+            "Jaunas saulespuķes ikdienas kustību sauc par heliotropismu."
+          ]
+        },
+        "et": {
+          "title": "Päevalille väike päike",
+          "summary": "Üks õisik on pisikeste õite naabruskond.",
+          "story": [
+            "Vaata päevalille suvehommikul tähelepanelikult. Tema kuldne äär näib üheainsa õiena, kuid tumedas keskosas paikneb tihedalt sadu pisikesi õisi. Mesilased külastavad neid õietolmu ja nektari pärast, hiljem leiavad linnud seemned.",
+            "Noored päevalilled võivad pöörduda koos päevavalgusega, paljud küpsed õisikud jäävad ida poole. Proovi vaadata üht päevalille aknast samal kellaajal mitme päeva jooksul. Kui kasvatad päevalilli, vali õietolmu tootev sort ja jäta sobival juhul osa seemnepäid metsloomadele."
+          ],
+          "facts": [
+            "Päevalille korvõisik sisaldab mitmeid eraldi õisi.",
+            "Noore päevalille igapäevast liikumist nimetatakse heliotropismiks."
+          ]
         }
       }
     },
@@ -487,6 +511,30 @@ window.CFANatureStories = {
             "Paparčiai yra induočiai augalai.",
             "Dauginasi sporomis, o ne sėklomis."
           ]
+        },
+        "lv": {
+          "title": "Paparde, kas atveras",
+          "summary": "Meža augs ar neparastu augšanas veidu.",
+          "story": [
+            "Uz mitras meža zemsedzes saritināta zaļa papardes lapa var izskatīties kā niecīga spirāle. Augot spirāle atveras platā lapā. Atšķirībā no ziedaugiem papardēm vairoties nevajag ziedus vai sēklas. Daudzu nobriedušu lapu apakšpusē var redzēt sporu veidojošu struktūru kopas.",
+            "Papardēm ir iekšēji audi, kas pārnes ūdeni un barības vielas. Dažas aug uz kokiem, neņemot barību tieši no saimnieka. Lapas fotogrāfija var atklāt sarežģītu rakstu; atstāj savvaļas augus tur, kur tie ir, un vēro tos, nenoplūcot."
+          ],
+          "facts": [
+            "Papardes ir vaskulāri augi.",
+            "Tās vairojas ar sporām, nevis sēklām."
+          ]
+        },
+        "et": {
+          "title": "Sõnajalg, mis rullub lahti",
+          "summary": "Metsataim erakordse kasvamisviisiga.",
+          "story": [
+            "Niiskel metsaalusel võib keerdunud roheline sõnajala leht meenutada tillukest spiraali. Kasvades avaneb keerd laiaks leheks. Erinevalt õistaimedest ei vaja sõnajalad sigimiseks õisi ega seemneid. Paljude täiskasvanud lehtede alumisel küljel võib näha eoseid tootvate struktuuride kogumeid.",
+            "Sõnajalgadel on sisemised koed, mis transpordivad vett ja toitaineid. Mõned kasvavad puudel ilma otse peremeestaimelt toitu võtmata. Lehest tehtud foto võib näidata selle keerukat mustrit. Jäta looduslikud taimed oma kohale ja jälgi neid noppimata."
+          ],
+          "facts": [
+            "Sõnajalad on soontaimed.",
+            "Nad paljunevad seemnete asemel eostega."
+          ]
         }
       }
     },
@@ -725,6 +773,30 @@ window.CFANatureStories = {
           "facts": [
             "Samanos gamina sporas, o ne sėklas.",
             "Jos gali padėti sulaikyti vandenį ir stabilizuoti dirvą."
+          ]
+        },
+        "lv": {
+          "title": "Sūnu miniatūrais mežs",
+          "summary": "Mazie zaļie augi veido savu pasauli.",
+          "story": [
+            "Pēc lietus ar sūnām pārklāts akmens izskatās pēc zaļas samta segas. Aplūkojot tuvāk, sega sastāv no daudziem maziem augiem. Sūnas uzņem mitrumu caur virsmu; atšķirībā no vairuma pazīstamo ziedaugu tām nav specializētu vadaudu, kas ūdeni pārnes lielā attālumā.",
+            "Sūnu pleķītis var noturēt lietus ūdeni, aizsargāt augsni un radīt mitru patvērumu mazām radībām. Tas arī maina izskatu, kļūstot mitrs vai sauss. Sūnas var pētīt ar lupu vai palielinātu fotogrāfiju. Atstāj paklāju neskartu tā mazajiem iemītniekiem."
+          ],
+          "facts": [
+            "Sūnas veido sporas, nevis sēklas.",
+            "Tās var palīdzēt noturēt ūdeni un stabilizēt augsni."
+          ]
+        },
+        "et": {
+          "title": "Pisike samblamets",
+          "summary": "Tillukesed rohelised taimed ehitavad oma maailma.",
+          "story": [
+            "Pärast vihma näeb samblaga kaetud kivi välja nagu roheline samettekk. Lähemalt vaadates koosneb see paljudest väikestest taimedest. Samblad imavad niiskust oma pindade kaudu. Erinevalt enamikust tuttavatest õistaimedest puuduvad neil spetsialiseerunud juhtkoed, mis kannavad vett pikkade vahemaade taha.",
+            "Samblalaik võib hoida vihmavett, kaitsta mulda ning luua väikestele olenditele niiske varjupaiga. See muudab märjaks ja kuivaks saades välimust. Võid uurida sammalt luubi või suurendatud foto abil. Jäta kogu vaip selle tillukestele asukatele alles."
+          ],
+          "facts": [
+            "Samblad toodavad seemnete asemel eoseid.",
+            "Nad võivad aidata vett hoida ja mulda stabiliseerida."
           ]
         }
       }
@@ -971,6 +1043,30 @@ window.CFANatureStories = {
             "Sėklas gali platinti vėjas, vanduo ir gyvūnai.",
             "Dygimo sąlygos skiriasi tarp rūšių."
           ]
+        },
+        "lv": {
+          "title": "Sēklas ceļā",
+          "summary": "Kā augi ceļo bez kājām.",
+          "story": [
+            "Augs nevar iet pāri pļavai, bet tā pēcteči dažkārt izaug tālu prom. Vējš var satvert sēklas mīkstos matiņus vai spārniņus. Putni var pārnēsāt sēklas pēc augļu apēšanas, un ūdens var aiznest dažas sēklas lejup pa straumi. Citas sēklas vienkārši nokrīt blakus mātes augam.",
+            "Kad sēkla nonāk piemērotā vietā, ūdens un pareizā temperatūra var atmodināt daudzas sugas no miera stāvokļa. Pirmā sakne bieži parādās pirms asna. Pamēģini vērot sēklu dīgšanu mitrā traukā, izmantojot pazīstamas drošas sēklas no dārza preču piegādātāja. Neizlaid nepazīstamas sugas savvaļas dzīvotnēs."
+          ],
+          "facts": [
+            "Vējš, ūdens un dzīvnieki var izplatīt sēklas.",
+            "Dīgšanas apstākļi atšķiras starp sugām."
+          ]
+        },
+        "et": {
+          "title": "Seemnete rännak",
+          "summary": "Kuidas taimed liiguvad ilma jalgadeta.",
+          "story": [
+            "Taim ei saa kõndida üle niidu, kuid tema järglased võivad mõnikord kasvada kaugel. Tuul haarab seemne pehmed karvad või tiivad. Linnud võivad pärast viljade söömist seemneid kanda ja vesi mõned seemned allavoolu ujutada. Teised seemned kukuvad lihtsalt emataime kõrvale.",
+            "Kui seeme jõuab sobivasse kohta, võivad vesi ja õige temperatuur äratada paljud liigid puhkeseisundist. Esimene juur ilmub sageli enne võrset. Proovi vaadelda idanemist niiskes anumas, kasutades aianduspoest pärit tuttavaid ohutuid seemneid. Ära lase tundmatuid liike loodusesse."
+          ],
+          "facts": [
+            "Tuul, vesi ja loomad võivad levitada seemneid.",
+            "Idanemistingimused sõltuvad liigist."
+          ]
         }
       }
     },
@@ -1216,6 +1312,30 @@ window.CFANatureStories = {
             "Kelpai yra rudieji dumbliai, o ne sausumos augalai.",
             "Prisitvirtinimo organas įtvirtina dumblius prie kieto paviršiaus."
           ]
+        },
+        "lv": {
+          "title": "Mežs zem viļņiem",
+          "summary": "Brūnaļģu meži ir dzīva zemūdens apkaime.",
+          "story": [
+            "Iedomājies mežu, kas nekad tieši neredz debesis. Garās brūnaļģes šūpojas līdzi okeānam, tiecoties pret gaismu. Brūnaļģe nav koks vai ziedaugs; tās stiprinājuma orgāns pieķeras akmenim, kamēr garās plātnes izplešas ūdenī. Zivis, krabji un jūrasūdri šo dzīvotni izmanto, lai slēptos, barotos un atpūstos.",
+            "Brūnaļģu meži plaukst vēsā piekrastes ūdenī. Silts ūdens, piesārņojums un jūras ežu populāciju pārmaiņas var tos apdraudēt. Mājās noskaties NOAA filmas un ievēro zemūdens iemītnieku dažādās formas. Tīru piekrastes ūdeņu aizsardzība sargā viņu pasauli."
+          ],
+          "facts": [
+            "Kelp ir brūnaļģe, nevis sauszemes augs.",
+            "Stiprinājuma orgāns piestiprina aļģi pie cietas virsmas."
+          ]
+        },
+        "et": {
+          "title": "Mets lainete all",
+          "summary": "Pruunvetikametsad on elavad veealused naabruskonnad.",
+          "story": [
+            "Kujuta ette metsa, mis ei näe kunagi taevast otseselt. Kõrged pruunvetikad õõtsuvad ookeanis, sirutudes valguse poole. Kelp ei ole puu ega õistaim: tema kinnitumisorgan haarab kivist kinni ning pikad lehetaolised moodustised laiuvad vees. Kalad, krabid ja merisaarmad kasutavad seda elupaika varjumiseks, toitumiseks või puhkamiseks.",
+            "Pruunvetikametsad õitsevad ranniku lähedal jahedas vees. Soe vesi, saaste ja merisiilikute populatsioonide muutused võivad neid ohustada. Vaata kodust NOAA filme ja pane tähele veealuste elanike erinevaid kujusid. Puhta rannikuvee kaitsmine aitab kaitsta nende maailma."
+          ],
+          "facts": [
+            "Kelp on pruunvetikas, mitte maismaataim.",
+            "Kinnitumisorgan ankurdab kelbi kõvale pinnale."
+          ]
         }
       }
     },
@@ -1460,6 +1580,30 @@ window.CFANatureStories = {
           "facts": [
             "Koralai yra gyvūnai, o ne augalai.",
             "Koralų išblykštėjimas yra streso, nebūtinai žūties požymis."
+          ]
+        },
+        "lv": {
+          "title": "Dzīvā koraļļu pilsēta",
+          "summary": "Mazi dzīvnieki būvē brīnišķīgas rifu dzīvotnes.",
+          "story": [
+            "Koraļļu rifs izskatās kā akmens dārzs, taču lielu daļu no tā uzbūvējuši dzīvi dzīvnieki. Mazie koraļļu polipi veido cietus kalcija karbonāta skeletus. Daudzu rifu veidojošu sugu iekšienē dzīvo mikroskopiskas aļģes, kas piegādā no saules gaismas iegūto enerģiju, bet korallis nodrošina tām patvērumu.",
+            "Kad ūdens kļūst pārāk silts, saspringtie koraļļi var zaudēt aļģes un kļūt bāli. Ja apstākļi uzlabojas, daži atkopjas. Rifi dod patvērumu zivīm un citiem dzīvniekiem, un var mazināt viļņu spēku krasta tuvumā. Varam palīdzēt, nelaižot ūdenī atkritumus, neaizskarot dzīvos koraļļus un cienot aizsargājamās teritorijas."
+          ],
+          "facts": [
+            "Koraļļi ir dzīvnieki, nevis augi.",
+            "Koraļļu balēšana liecina par stresu, ne obligāti par nāvi."
+          ]
+        },
+        "et": {
+          "title": "Korallide elav linn",
+          "summary": "Tillukesed loomad ehitavad imelisi rifielupaiku.",
+          "story": [
+            "Korallriff näeb välja nagu kivist aed, kuid suure osa sellest on ehitanud elusad loomad. Väikesed korallipolüübid moodustavad kõva kaltsiumkarbonaadist skeleti. Paljudel riffi ehitavatel liikidel annavad koralli sees elavad mikroskoopilised vetikad päikesevalgusest energiat ning korall pakub neile varjulist kodu.",
+            "Kui vesi muutub liiga soojaks, võivad stressis korallid oma vetikad kaotada ja kahvatuda. Tingimuste paranedes osa neist taastub. Rifid pakuvad varju paljudele kaladele ja teistele loomadele ning võivad summutada ranniku lähedal laineid. Me saame aidata, hoides jäätmed veest eemal, vältides elavate korallide puudutamist ja austades kaitsealasid."
+          ],
+          "facts": [
+            "Korallid on loomad, mitte taimed.",
+            "Korallide pleekimine on stressi märk, mitte tingimata surm."
           ]
         }
       }
@@ -1711,6 +1855,30 @@ window.CFANatureStories = {
             "Šlapynės gali sulaikyti potvynio vandenį ir filtruoti nuotėkį.",
             "Daugelis gyvūnų priklauso nuo jų maisto ar prieglobsčio."
           ]
+        },
+        "lv": {
+          "title": "Kur ūdens satiekas ar zemi",
+          "summary": "Mitrāji ir dzīvi dabas sūkļi.",
+          "story": [
+            "Purvs var šķist kluss, bet niedres slēpj veselu dzīvnieku kopienu. Mitrājs saglabā pietiekami daudz mitruma, lai attīstītos īpaši augi un augsne. Daži mitrāji absorbē plūdu ūdeni, palēnina eroziju un aiztur nogulsnes; citi nodrošina zivju mazuļu augšanas vietas vai migrējošu putnu barošanās vietas.",
+            "Ne visi mitrāji izskatās vienādi un nav pastāvīgi applūduši. Mitrāja nosusināšana vai noklāšana ar segumu var iznīcināt vērtīgu dzīvotni. No laipas vai video meklē dažāda veida augāju un ūdeni mīlošus dzīvniekus. Paliec uz atzīmētām takām, lai viņu mājas būtu drošas."
+          ],
+          "facts": [
+            "Mitrāji var aizturēt plūdu ūdeni un filtrēt noteci.",
+            "Daudzi dzīvnieki ir no tiem atkarīgi barības vai patvēruma dēļ."
+          ]
+        },
+        "et": {
+          "title": "Kus vesi kohtub maaga",
+          "summary": "Märgalad on looduse elavad käsnad.",
+          "story": [
+            "Soo võib tunduda vaikne, kuid pilliroog peidab tervet loomade kooslust. Märgala püsib piisavalt niiske, et eripärased taimed ja mullad saaksid kujuneda. Mõned märgalad imavad tulvavett, aeglustavad erosiooni ja püüavad setteid; teised pakuvad kaladele kasvuala või rändlindudele toitumiskohti.",
+            "Kõik märgalad ei näe ühesugused välja ega ole püsivalt üle ujutatud. Märgala kuivendamine või sillutisega katmine võib väärtusliku elupaiga hävitada. Otsi laudteelt või videost erinevat taimestikku ja vett armastavaid loomi. Jää tähistatud radadele, et nende kodu püsiks turvaline."
+          ],
+          "facts": [
+            "Märgalad võivad tulvavett tagasi hoida ja äravooluvett filtreerida.",
+            "Paljud loomad sõltuvad neist toidu või varjupaiga saamiseks."
+          ]
         }
       }
     },
@@ -1960,6 +2128,30 @@ window.CFANatureStories = {
             "Garavimas, kondensacija ir krituliai yra vandens ciklo dalys.",
             "Požeminis vanduo kaupiasi ir juda po Žemės paviršiumi."
           ]
+        },
+        "lv": {
+          "title": "Lietus lāses garais piedzīvojums",
+          "summary": "Ūdens vienmēr pārvietojas pa Zemi.",
+          "story": [
+            "Iedomājies lietus lāsi, kas nokrīt uz lapas. Tā var iesūkties augsnē un tikt uzņemta ar saknēm, nopilēt upē vai iztvaikot gaisā. Ūdens tvaiki atdziest un mākoņos kondensējas pilienos. Vēlāk ūdens var atgriezties zemē lietus vai sniega veidā.",
+            "Daļa ūdens ilgstoši ceļo pazemē, pirms izplūst avotā vai nonāk upē. Cilvēki izmanto ūdeni mājām un lauksaimniecībai, mainot tā kustību un reizēm arī kvalitāti. Mājās var palīdzēt, salabojot noplūdes un neizlejot kanalizācijā kaitīgus šķidrumus. Katra upe sākas ar ūdeni, kas nācis no kādas vietas."
+          ],
+          "facts": [
+            "Iztvaikošana, kondensācija un nokrišņi ir ūdens aprites daļas.",
+            "Gruntsūdens ir pazemē uzkrāts un plūstošs ūdens."
+          ]
+        },
+        "et": {
+          "title": "Vihmapiisa pikk seiklus",
+          "summary": "Vesi on Maal alati liikumises.",
+          "story": [
+            "Kujuta ette vihmapiiska, mis langeb lehele. See võib imbuda mulda ja jõuda juurteni, tilkuda jõkke või aurustuda õhku. Veeaur jahtub ning kondenseerub pilvedes piisakesteks. Hiljem võib vesi naasta maapinnale vihma või lumena.",
+            "Osa veest liigub pikka aega maa all, enne kui allikates pinnale kerkib või jõgedesse siseneb. Inimesed võtavad vett kodude ja põllumajanduse jaoks, muutes selle liikumist ja mõnikord kvaliteeti. Kodus saab aidata, parandades lekked ning hoidudes kahjulike vedelike valamisest kanalisatsiooni. Iga jõgi algab kusagilt saabuvast veest."
+          ],
+          "facts": [
+            "Aurustumine, kondenseerumine ja sademed on veeringe osad.",
+            "Põhjavesi on Maa pinna all talletunud ja liikuv vesi."
+          ]
         }
       }
     },
@@ -2198,6 +2390,30 @@ window.CFANatureStories = {
           "facts": [
             "Kompostas susidaro biologinio irimo metu.",
             "Mikroorganizmams reikia oro ir tinkamos drėgmės."
+          ]
+        },
+        "lv": {
+          "title": "No virtuves pārpalikumiem līdz dārza zemei",
+          "summary": "Kompostēšana vakardienas mizas pārvērš rītdienas dārzā.",
+          "story": [
+            "Banāna miza var izskatīties pēc atkrituma, bet mikroorganismiem tā ir maltīte. Labi izveidotā komposta kaudzē pārtikas pārpalikumi un sausas lapas sadalās ar mitruma un gaisa palīdzību. Ar laiku maisījums kļūst par tumšu, irdenu kompostu, kas var uzlabot augsni un palīdzēt saglabāt ūdeni.",
+            "Sāc mazumiņā: saglabā dārzeņu pārpalikumus un piemērotā tvertnē sajauc tos ar sausām lapām vai parastu sasmalcinātu kartonu. Parastā pagalma kompostā izvairies no gaļas, piena produktiem, taukiem, mājdzīvnieku atkritumiem un plastmasas. Ja tev nav dārza, meklē vietējo savākšanas programmu. Katra no sadzīves atkritumiem paglābta miziņa ir mazs eksperiments vieglākā dzīvesveidā."
+          ],
+          "facts": [
+            "Komposts rodas bioloģiskā sadalīšanās procesā.",
+            "Mikroorganismiem vajag gaisu un atbilstošu mitrumu."
+          ]
+        },
+        "et": {
+          "title": "Köögijääkidest aiamullaks",
+          "summary": "Kompostimine muudab eilse koore homseks aiaks.",
+          "story": [
+            "Banaanikooreke võib tunduda prügina, kuid mikroorganismid näevad selles einet. Hästi tehtud kompostihunnikus lagunevad toidujäätmed ja kuivad lehed niiskuse ja õhu abil. Aja jooksul muutub segu tumedaks, kobedaks kompostiks, mis võib mulda parandada ja vett hoida.",
+            "Alusta väikeselt: kogu köögiviljajääke ning sega need sobivas anumas kuivade lehtede või tavalise hakitud papiga. Tavalises koduaiakompostis väldi liha, piimatooteid, rasva, loomajäätmeid ja plasti. Kui sul pole aeda, otsi kohalikku kogumisprogrammi. Iga olmeprügist säästetud koor on väike säästvama eluviisi katse."
+          ],
+          "facts": [
+            "Kompost tekib bioloogilise lagunemisega.",
+            "Mikroorganismid vajavad õhku ja sobivat niiskust."
           ]
         }
       }
@@ -2444,6 +2660,30 @@ window.CFANatureStories = {
             "Jūrų atliekos gali judėti vandens keliais.",
             "Atliekų prevencija dažnai lengvesnė nei jų šalinimas iš vandenyno."
           ]
+        },
+        "lv": {
+          "title": "Tīra upe sākas mājās",
+          "summary": "Ikdienas izvēles var palīdzēt aizsargāt jūru.",
+          "story": [
+            "Iedomājies papīra iesaiņojumu, ko vējš no ietves iepūš strautā. Ūdens to aiznes upju un, iespējams, jūras virzienā. Cilvēku radītu piesārņojumu okeānos un ūdenstilpēs sauc par jūras atkritumiem; pazaudēti zvejas rīki un plastmasas gabali var sapīties ap dzīvniekiem vai tikt norīti.",
+            "Labākais pirmais solis ir novērst atkritumus: nēsā atkārtoti lietojamu pudeli un maisu, izmanto lietas vēlreiz un šķiro atkritumus saskaņā ar vietējiem noteikumiem. Sabiedrības tīrīšanas talka var palīdzēt, bet nekad pats nesavāc adatas, ķimikālijas vai asus priekšmetus. Ja netiec līdz krastam, uzticamas informācijas izplatīšana vai vietējas talkas organizēšana no mājām arī palīdz."
+          ],
+          "facts": [
+            "Jūras atkritumi var pārvietoties pa ūdensceļiem.",
+            "Atkritumus bieži vieglāk novērst nekā izņemt no okeāna."
+          ]
+        },
+        "et": {
+          "title": "Puhas jõgi algab kodust",
+          "summary": "Igapäevased valikud aitavad merd kaitsta.",
+          "story": [
+            "Kujutle paberümbrist, mille tuul puhub kõnniteelt ojja. Vesi kannab selle jõgede ja võib-olla mere poole. Inimtekkelist prügi ookeanides ja veekogudes nimetatakse mereprügiks; kaotatud kalapüügivahendid ja plastitükid võivad metsloomi takerdada või nende kõhtu sattuda.",
+            "Parim esimene samm on prügi tekkimist ennetada: kanna korduskasutatavat pudelit ja kotti, kasuta asju uuesti ning sorteeri jäätmeid kohalike reeglite järgi. Kogukonna koristustalgud aitavad, aga ära korja ise nõelu, kemikaale ega teravaid esemeid. Kui sa ei pääse randa, aitab kodust ka usaldusväärse teabe jagamine või kohalike koristustalgute korraldamine."
+          ],
+          "facts": [
+            "Mereprügi võib liikuda mööda veeteid.",
+            "Jäätmeid on sageli lihtsam ennetada kui ookeanist eemaldada."
+          ]
         }
       }
     },
@@ -2689,6 +2929,30 @@ window.CFANatureStories = {
             "Lietaus sodai surenka ir filtruoja nuotėkį.",
             "Augalų pasirinkimas ir drenažas priklauso nuo vietos sąlygų."
           ]
+        },
+        "lv": {
+          "title": "Puķu dārzs, kas ķer lietu",
+          "summary": "Lietus dārzi var pasargāt strautus un izdaiļot ielas.",
+          "story": [
+            "Pēc vētras ūdens strauji plūst no jumtiem un bruģētām ielām. Lietus dārzs ir sekla apstādīta vieta, kur daļa ūdens var uzkrāties, palēnināties un izfiltrēties cauri augsnei, nevis steigties tieši kanalizācijā. Ziedi un zāles to var padarīt pievilcīgu gan kukaiņiem, gan cilvēkiem.",
+            "Labi veidotā lietus dārzā izmanto augus, kas piemēroti vietējai augsnei, laikapstākļiem un ūdens apstākļiem. Tam nepieciešama droša vieta un pienācīga drenāža, ne tikai bedre zemē. Vari uzzināt par vietējiem piemēriem un jautāt kvalificētai kopienas dārznieku grupai vai pašvaldībai par piemērotām vietām. Neliels dārzs var būt daudz plašāka tīra ūdens tīkla daļa."
+          ],
+          "facts": [
+            "Lietus dārzi savāc un filtrē noteces ūdeni.",
+            "Augu izvēle un drenāža ir atkarīga no vietējiem apstākļiem."
+          ]
+        },
+        "et": {
+          "title": "Lilleaed, mis püüab vihma",
+          "summary": "Vihmaaiad kaitsevad ojasid ja kaunistavad tänavaid.",
+          "story": [
+            "Pärast tormi voolab vesi katuselt ja sillutatud tänavatelt kiiresti ära. Vihmaaed on madal istutatud ala, kuhu osa veest võib koguneda, aeglustuda ja läbi mulla filtreeruda, selle asemel et otse äravoolu tormata. Lilled ja kõrrelised muudavad selle ligitõmbavaks nii putukatele kui ka inimestele.",
+            "Hästi kavandatud vihmaaias kasutatakse kohaliku mulla, ilma ja veetingimustega sobivaid taimi. See vajab ohutut asukohta ja nõuetekohast drenaaži, mitte ainult auku maas. Võid tutvuda kohalike näidetega ning küsida pädevalt kogukondlikult aiandusrühmalt või omavalitsuselt sobivate kohtade kohta. Väike aed võib olla osa palju suuremast puhta vee võrgustikust."
+          ],
+          "facts": [
+            "Vihmaaiad koguvad ja filtreerivad äravooluvett.",
+            "Taimevalik ja drenaaž sõltuvad kohalikest oludest."
+          ]
         }
       }
     },
@@ -2933,6 +3197,30 @@ window.CFANatureStories = {
           "facts": [
             "Šešėlis ir transpiracija gali sumažinti vietinį karštį.",
             "Miesto medžiai gali suteikti buveinių ir padėti valdyti kritulius."
+          ]
+        },
+        "lv": {
+          "title": "Koki – mūsu klusie pilsētas kaimiņi",
+          "summary": "Lapaina iela var būt vēsāka un patīkamāka.",
+          "story": [
+            "Karstā pēcpusdienā koka ēna piedāvā citu pasauli nekā saules apspīdēta ietve. Lapas noēno virsmas un izdala ūdens tvaiku, kas var palīdzēt atvēsināt apkārtni. Saknes un augsne var absorbēt daļu lietus. Zari dod putniem patvērumu, bet ziedi un sēklas baro savvaļas dzīvniekus.",
+            "Pilsētas kokiem ir vajadzīga vieta, piemērotas sugas, ūdens ieaugšanas laikā un rūpīga kopšana. Veselīgs ielas koks ir vairāk nekā rotājums: tas var padarīt ceļu ērtāku gājējiem, cilvēkiem ratiņkrēslos un transporta gaidītājiem. Atbalsti vietējos stādīšanas projektus, kas sniedz ēnu apkaimēs, kur tā vajadzīga, ar profesionālu plānošanu un rūpēm par esošajiem kokiem."
+          ],
+          "facts": [
+            "Ēna un transpirācija var mazināt lokālo karstumu.",
+            "Pilsētas koki var radīt dzīvotnes un palīdzēt pārvaldīt nokrišņus."
+          ]
+        },
+        "et": {
+          "title": "Puud: meie vaiksed linnanaabrid",
+          "summary": "Leherohke tänav võib olla jahedam ja kutsuvam.",
+          "story": [
+            "Palaval pärastlõunal pakub puu vari hoopis teistsugust maailma kui päikeseline kõnnitee. Lehed varjutavad pindu ja eraldavad veeauru, mis aitab ümbrust jahutada. Juured ja muld võivad imada osa sademetest. Oksad pakuvad lindudele varju ning õied või seemned metsloomadele toitu.",
+            "Linnapuud vajavad ruumi, sobivaid liike, vett juurdumisajal ja hoolikat hooldust. Terve tänavapuu on rohkem kui kaunistus: see võib muuta marsruudi mugavamaks jalakäijatele, ratastooli kasutajatele ja transpordi ootajatele. Toeta kohalikke istutusprojekte, mis pakuvad varju linnaosades, kus seda vajatakse, asjatundliku planeerimise ning olemasolevate puude eest hoolitsemisega."
+          ],
+          "facts": [
+            "Vari ja transpiratsioon võivad vähendada kohalikku kuumust.",
+            "Linnapuud võivad pakkuda elupaiku ja aidata sademeid hallata."
           ]
         }
       }
