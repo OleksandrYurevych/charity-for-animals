@@ -90,6 +90,30 @@ window.CFAAnimalStories2 = {
             "Kolce są zmodyfikowanymi włosami.",
             "Jest aktywny głównie nocą."
           ]
+        },
+        "ro": {
+          "title": "Ariciul european",
+          "summary": "Un mic vizitator tăcut al grădinilor pe timp de noapte.",
+          "story": [
+            "La amurg, un arici mic explorează frunzele căzute în căutarea nevertebratelor. Când se sperie, se poate strânge într-o bilă cu țepii protectori la exterior.",
+            "O grădină cu spații verzi conectate, grămezi de frunze și treceri sigure ajută aricii să se deplaseze. Nu-i deranja și, dacă găsești unul rănit, contactează un centru de salvare a animalelor sălbatice."
+          ],
+          "facts": [
+            "Țepii sunt fire de păr modificate.",
+            "Este activ mai ales noaptea."
+          ]
+        },
+        "es": {
+          "title": "Erizo europeo",
+          "summary": "Un pequeño visitante nocturno y silencioso de los jardines.",
+          "story": [
+            "Al anochecer, un erizo explora hojas caídas en busca de invertebrados. Si se asusta, puede enrollarse en una bola, exponiendo sus púas protectoras.",
+            "Un jardín con espacios verdes conectados, montones de hojas y pasos seguros ayuda a los erizos a desplazarse. No los molestes y, si encuentras uno herido, contacta con un centro de rescate de fauna silvestre."
+          ],
+          "facts": [
+            "Sus púas son pelos modificados.",
+            "Está activo principalmente de noche."
+          ]
         }
       }
     },
@@ -180,6 +204,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jej znany głos przypomina ludzki śmiech.",
             "Starsze potomstwo może pomagać w lęgach."
+          ]
+        },
+        "ro": {
+          "title": "Kookaburra râzătoare",
+          "summary": "Pasărea al cărei glas seamănă cu râsul.",
+          "story": [
+            "În zori, într-o pădure australiană, un strigăt puternic asemănător râsului răsună între copaci. Aparține kookaburrei, o pasăre mare din familia pescărașilor.",
+            "Kookaburrele pot cuibări în scorburi, iar urmașii mai mari ajută uneori la creșterea următorilor pui. Păstrarea arborilor maturi oferă acestor păsări locuințe și locuri de întâlnire."
+          ],
+          "facts": [
+            "Strigătul său cunoscut seamănă cu râsul uman.",
+            "Puii mai mari pot ajuta la reproducere."
+          ]
+        },
+        "es": {
+          "title": "Cucaburra común",
+          "summary": "El ave cuya llamada suena a risa.",
+          "story": [
+            "Al amanecer en un bosque australiano, un fuerte sonido parecido a una carcajada viaja entre los árboles. Pertenece a la cucaburra, un miembro grande de la familia de los martines pescadores.",
+            "Las cucaburras pueden anidar en huecos de árboles y las crías mayores a veces ayudan a criar la siguiente nidada. Conservar árboles maduros les proporciona hogares y lugares de reunión."
+          ],
+          "facts": [
+            "Su conocida llamada recuerda a la risa humana.",
+            "Las crías mayores pueden ayudar en la reproducción."
           ]
         }
       }
@@ -272,6 +320,30 @@ window.CFAAnimalStories2 = {
             "Dorosłe ptaki mają pomarańczowoczerwoną pierś.",
             "Młode mają plamiste brązowe upierzenie."
           ]
+        },
+        "ro": {
+          "title": "Măcăleandru",
+          "summary": "Un mic cântăreț cu piept roșu-portocaliu.",
+          "story": [
+            "Un măcăleandru stă pe o ramură și cântă deasupra grădinii. Caută viermi și insecte în sol și frunze, iar pieptul viu colorat îl face ușor de recunoscut.",
+            "Păsările tinere nu au încă pieptul roșu-portocaliu. Lasă gardurile vii și locurile adăpostite netulburate în perioada de reproducere pentru a permite cuibăritul în liniște."
+          ],
+          "facts": [
+            "Adulții au pieptul roșu-portocaliu distinctiv.",
+            "Juvenilii au penaj brun pestriț."
+          ]
+        },
+        "es": {
+          "title": "Petirrojo europeo",
+          "summary": "Un pequeño cantor con pecho rojo anaranjado.",
+          "story": [
+            "Un petirrojo se posa en una rama y canta sobre el jardín. Explora tierra y hojarasca en busca de lombrices e insectos, y su pecho llamativo facilita reconocerlo.",
+            "Los jóvenes no tienen todavía el pecho rojo anaranjado. Deja intactos los setos y rincones protegidos en época de cría para que puedan anidar sin molestias."
+          ],
+          "facts": [
+            "Los adultos tienen un distintivo pecho rojo anaranjado.",
+            "Los jóvenes tienen plumaje marrón moteado."
+          ]
         }
       }
     },
@@ -362,6 +434,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Dorosłe samce są na ogół czarne z żółtopomarańczowym dziobem.",
             "Samice są zazwyczaj brązowe."
+          ]
+        },
+        "ro": {
+          "title": "Mierlă",
+          "summary": "O voce melodioasă familiară a serii.",
+          "story": [
+            "O mierlă sare printre frunzele căzute în căutarea insectelor și viermilor. Când se apropie amurgul, masculul poate cânta de pe o ramură înaltă, cu fraze fluide și melodioase.",
+            "Mierlele consumă și fructe și frecventează parcurile, grădinile și marginile pădurilor. Gardurile vii dese și arbuștii autohtoni fructiferi le oferă hrană și adăpost."
+          ],
+          "facts": [
+            "Masculii adulți sunt de obicei negri, cu cioc galben-portocaliu.",
+            "Femelele sunt de obicei brune."
+          ]
+        },
+        "es": {
+          "title": "Mirlo común",
+          "summary": "Una voz melodiosa y familiar de la tarde.",
+          "story": [
+            "Un mirlo salta entre hojas caídas buscando insectos y lombrices. Al acercarse el crepúsculo, un macho puede cantar desde una percha alta con frases ricas y fluidas.",
+            "Los mirlos también comen frutos y visitan parques, jardines y bordes de bosque. Los setos densos y arbustos frutales autóctonos les ofrecen refugio y alimento."
+          ],
+          "facts": [
+            "Los machos adultos suelen ser negros con pico amarillo anaranjado.",
+            "Las hembras suelen ser marrones."
           ]
         }
       }
@@ -454,6 +550,30 @@ window.CFAAnimalStories2 = {
             "Samce mają mieniące się rubinowe gardło.",
             "Potrafi zawisać i latać do tyłu."
           ]
+        },
+        "ro": {
+          "title": "Colibri cu gât rubiniu",
+          "summary": "O pasăre minusculă ale cărei aripi aproape dispar.",
+          "story": [
+            "Lângă o floare tubulară, colibriul se oprește în aer și bea nectar. Aripile sale rapide îi permit să zboare pe loc și chiar să se deplaseze înapoi cu precizie remarcabilă.",
+            "Prinde și insecte mici. O grădină plină de plante autohtone cu flori îi poate oferi hrană în călătorie. Admiră acest zburător neobișnuit fără a-l deranja."
+          ],
+          "facts": [
+            "Masculii au gâtul rubiniu irizat.",
+            "Poate plana pe loc și zbura înapoi."
+          ]
+        },
+        "es": {
+          "title": "Colibrí garganta de rubí",
+          "summary": "Una diminuta ave cuyas alas parecen desaparecer.",
+          "story": [
+            "Cerca de una flor tubular, un colibrí se detiene en el aire y bebe néctar. Sus rápidas alas le permiten mantenerse suspendido e incluso desplazarse hacia atrás con notable precisión.",
+            "También captura pequeños insectos. Un jardín lleno de plantas autóctonas con flores puede proporcionarle alimento durante su viaje. Admira esta curiosa ave sin molestarla."
+          ],
+          "facts": [
+            "Los machos tienen garganta de color rubí iridiscente.",
+            "Puede mantenerse suspendido y volar hacia atrás."
+          ]
         }
       }
     },
@@ -544,6 +664,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Naturalny dom obejmuje atol Aldabra.",
             "Jest jednym z największych gatunków żółwi lądowych."
+          ]
+        },
+        "ro": {
+          "title": "Țestoasa gigantică de Aldabra",
+          "summary": "Un uriaș insular care trăiește în ritmul său.",
+          "story": [
+            "Pe un atol din Oceanul Indian, o țestoasă gigantică merge încet printre plante, hrănindu-se cu vegetație. Carapacea enormă și picioarele robuste o fac un locuitor insular aparte.",
+            "Aceste țestoase pot trăi multe decenii și modifică vegetația în timp ce se hrănesc. Protejarea insulelor de degradarea habitatelor și de animale introduse dăunătoare ajută la salvarea viitorului lor."
+          ],
+          "facts": [
+            "Habitatul său natural include atolul Aldabra.",
+            "Este una dintre cele mai mari specii de țestoase terestre."
+          ]
+        },
+        "es": {
+          "title": "Tortuga gigante de Aldabra",
+          "summary": "Una gigante insular que vive a su ritmo.",
+          "story": [
+            "En un atolón del océano Índico, una tortuga gigante avanza tranquilamente entre la vegetación, alimentándose de plantas. Su enorme caparazón y fuertes patas la convierten en una habitante singular.",
+            "Estas tortugas pueden vivir muchas décadas y modifican la vegetación al alimentarse. Proteger las islas contra la degradación del hábitat y animales introducidos dañinos ayuda a salvaguardar su futuro."
+          ],
+          "facts": [
+            "Su hogar natural incluye el atolón de Aldabra.",
+            "Es una de las especies de tortugas terrestres más grandes."
           ]
         }
       }
@@ -636,6 +780,30 @@ window.CFAAnimalStories2 = {
             "To nadrzewny gad.",
             "Jego pokarm jest głównie roślinny."
           ]
+        },
+        "ro": {
+          "title": "Iguana verde",
+          "summary": "O șopârlă erbivoră care se odihnește la soare.",
+          "story": [
+            "O iguană verde stă pe o ramură deasupra apei, încălzindu-se la soare. Ghearele puternice o ajută să se deplaseze prin copaci, iar coada lungă îi menține echilibrul.",
+            "Consumă în principal frunze și alte materiale vegetale și înoată bine. Nu elibera niciodată în natură o iguană de companie nedorită: poate suferi sau dăuna faunei locale."
+          ],
+          "facts": [
+            "Este o reptilă arboricolă.",
+            "Dieta este în principal vegetală."
+          ]
+        },
+        "es": {
+          "title": "Iguana verde",
+          "summary": "Un lagarto de dieta vegetal que descansa al sol.",
+          "story": [
+            "Una iguana verde descansa en una rama sobre el agua, calentándose al sol. Sus fuertes garras le permiten desplazarse por los árboles, y la larga cola contribuye al equilibrio.",
+            "Come principalmente hojas y otros materiales vegetales y nada bien. Nunca abandones una iguana doméstica en la naturaleza: puede sufrir o perjudicar a la fauna local."
+          ],
+          "facts": [
+            "Es un reptil arborícola.",
+            "Su dieta es principalmente vegetal."
+          ]
         }
       }
     },
@@ -726,6 +894,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Błazenki żyją z określonymi gatunkami ukwiałów.",
             "Ich związek jest przykładem mutualizmu."
+          ]
+        },
+        "ro": {
+          "title": "Pește-clovn ocellaris",
+          "summary": "Un pește mic cu o prietenie neobișnuită pe recif.",
+          "story": [
+            "Printre tentaculele mișcătoare ale unei anemone de mare, un pește-clovn portocaliu și alb găsește adăpost. Mucusul protector îl ajută să trăiască lângă gazdă fără înțepături ca multe alte specii de pești.",
+            "Peștele și anemona pot beneficia de relația lor, un exemplu de mutualism. Recifele sănătoase le oferă amândurora o casă, așa că protejează oceanul de deșeuri și nu deteriora recifele."
+          ],
+          "facts": [
+            "Peștii-clovn trăiesc cu anumite anemone-gazdă.",
+            "Relația lor este un exemplu de mutualism."
+          ]
+        },
+        "es": {
+          "title": "Pez payaso ocellaris",
+          "summary": "Un pececito con una amistad insólita en el arrecife.",
+          "story": [
+            "Entre los tentáculos ondulantes de una anémona marina, un pez payaso naranja y blanco encuentra refugio. Su mucosidad protectora le ayuda a vivir junto a su anfitriona sin las picaduras que sufrirían muchos otros peces.",
+            "El pez y la anémona pueden beneficiarse de esta relación, un ejemplo de mutualismo. Los arrecifes sanos proporcionan hogar a ambos: protege el océano de residuos y no dañes los arrecifes."
+          ],
+          "facts": [
+            "Los peces payaso viven con determinadas anémonas anfitrionas.",
+            "Su relación es un ejemplo de mutualismo."
           ]
         }
       }
@@ -818,6 +1010,30 @@ window.CFAAnimalStories2 = {
             "Należy do rodziny pokolcowatych.",
             "Żyje na tropikalnych rafach morskich."
           ]
+        },
+        "ro": {
+          "title": "Peștele chirurg albastru",
+          "summary": "O pată de albastru printre recifele tropicale.",
+          "story": [
+            "În recifele tropicale din regiunea indo-pacifică, un pește albastru intens, cu pete întunecate și coadă galbenă, se mișcă în curent. Peștele chirurg albastru consumă alge și alte alimente mărunte.",
+            "Recifele de corali oferă ascunzătorile de care au nevoie mulți pești. Admiră-i în imagini subacvatice realizate cu respect sau într-un acvariu gestionat responsabil; nu atinge și nu lua animale de recif."
+          ],
+          "facts": [
+            "Aparține familiei peștilor chirurg.",
+            "Trăiește în habitate marine tropicale de recif."
+          ]
+        },
+        "es": {
+          "title": "Pez cirujano azul",
+          "summary": "Un toque de azul entre arrecifes tropicales.",
+          "story": [
+            "En los arrecifes tropicales indopacíficos, un pez azul brillante con marcas oscuras y cola amarilla se mueve por la corriente. Se alimenta de algas y otros pequeños alimentos.",
+            "Los arrecifes ofrecen escondites que muchos peces necesitan. Admíralos mediante filmaciones submarinas respetuosas o en un acuario gestionado de forma responsable; nunca toques ni retires animales silvestres del arrecife."
+          ],
+          "facts": [
+            "Pertenece a la familia de los peces cirujano.",
+            "Vive en hábitats marinos tropicales de arrecife."
+          ]
         }
       }
     },
@@ -908,6 +1124,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "To bezkręgowiec, nie ryba.",
             "Cykl życia obejmuje stadium polipa i meduzy."
+          ]
+        },
+        "ro": {
+          "title": "Meduza lună",
+          "summary": "Un clopot translucid purtat de curenți.",
+          "story": [
+            "O meduză lună își pulsează delicat clopotul transparent prin apă. Tentaculele adună prăzi mărunte aduse de curent, iar corpul gelatinos este format în principal din apă.",
+            "Meduzele lună au mai multe stadii de viață, inclusiv un polip mic fixat și o formă adultă care înoată liber. Pungile de plastic pot semăna cu meduzele pentru animalele care le consumă, așa că mările curate protejează viața marină."
+          ],
+          "facts": [
+            "Este un nevertebrat, nu un pește.",
+            "Ciclul său de viață include stadii de polip și meduză."
+          ]
+        },
+        "es": {
+          "title": "Medusa luna",
+          "summary": "Una campana translúcida a la deriva con las mareas.",
+          "story": [
+            "Una medusa luna pulsa suavemente su campana transparente al desplazarse en el agua. Sus tentáculos recogen pequeñas presas arrastradas por la corriente, y su cuerpo gelatinoso está compuesto principalmente de agua.",
+            "Tiene varias etapas de vida, incluido un pequeño pólipo adherido y una forma adulta nadadora. Las bolsas de plástico pueden parecer medusas a los animales que se las comen, por lo que evitar basura en el mar protege la vida marina."
+          ],
+          "facts": [
+            "Es un invertebrado, no un pez.",
+            "Su ciclo de vida incluye pólipo y medusa."
           ]
         }
       }
@@ -1000,6 +1240,30 @@ window.CFAAnimalStories2 = {
             "To pszczoła społeczna.",
             "Odwiedza wiele gatunków roślin kwitnących."
           ]
+        },
+        "ro": {
+          "title": "Bondarul de pământ",
+          "summary": "Un vizitator pufos care aduce viață florilor.",
+          "story": [
+            "Un bondar rotund și pufos vizitează floare după floare în căutarea nectarului și polenului. Polenul i se lipește de corp și poate fi dus la următoarea floare.",
+            "Acești bondari sunt polenizatori importanți în grădini și pe câmpuri. Diversitatea florilor autohtone care înfloresc în diferite anotimpuri îi ajută să găsească hrană; nu deranja cuiburile și nu pulveriza substanțe nocive pe flori."
+          ],
+          "facts": [
+            "Este o albină socială.",
+            "Vizitează numeroase specii de plante cu flori."
+          ]
+        },
+        "es": {
+          "title": "Abejorro terrestre",
+          "summary": "Un visitante peludo que da vida a las flores.",
+          "story": [
+            "Un abejorro redondo y peludo visita una flor tras otra en busca de néctar y polen. El polen se pega a su cuerpo y puede llegar a la siguiente flor.",
+            "Estos abejorros son importantes polinizadores de jardines y campos. Las flores autóctonas que florecen en diferentes estaciones les ayudan a encontrar alimento; no molestes los nidos ni rocíes las flores con productos dañinos."
+          ],
+          "facts": [
+            "Es una abeja social.",
+            "Visita numerosos tipos de plantas con flores."
+          ]
         }
       }
     },
@@ -1091,6 +1355,30 @@ window.CFAAnimalStories2 = {
             "Należy do rodziny krukowatych.",
             "Ciemne pióra mogą opalizować."
           ]
+        },
+        "ro": {
+          "title": "Coțofană",
+          "summary": "O vecină curioasă, alb-negru.",
+          "story": [
+            "Pe o ramură înaltă, o coțofană privește grădina atent. Coada lungă și penajul contrastant sunt ușor de recunoscut, iar penele întunecate pot avea reflexe albastre și verzi.",
+            "Coțofenele sunt omnivore adaptabile din familia corvidelor. Construiesc cuiburi complexe și folosesc numeroase habitate. Observă-le fără a clasifica păsările drept bune sau rele: fiecare are un rol în natură."
+          ],
+          "facts": [
+            "Aparține familiei corvidelor.",
+            "Penele întunecate pot avea reflexe irizate."
+          ]
+        },
+        "es": {
+          "title": "Urraca común",
+          "summary": "Una vecina curiosa en blanco y negro.",
+          "story": [
+            "En una rama alta, una urraca mira atentamente el jardín. Su cola larga y su plumaje contrastante son reconocibles, y las plumas oscuras pueden brillar en azul y verde.",
+            "Las urracas son omnívoras adaptables de la familia de los córvidos. Construyen nidos complejos y usan muchos hábitats. Observa sus actividades sin pensar que un ave es buena o mala: cada una cumple un papel en la naturaleza."
+          ],
+          "facts": [
+            "Pertenece a la familia de los córvidos.",
+            "Sus plumas oscuras pueden mostrar colores iridiscentes."
+          ]
         }
       }
     },
@@ -1181,6 +1469,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Żyje wzdłuż południowego wybrzeża Afryki.",
             "Skrzydła są przystosowane do pływania."
+          ]
+        },
+        "ro": {
+          "title": "Pinguinul african",
+          "summary": "Un pinguin cu casa într-o regiune mai caldă.",
+          "story": [
+            "Nu toți pinguinii trăiesc pe gheață. Pinguinii africani trăiesc de-a lungul coastei sudice a Africii, unde curenții oceanici reci susțin resursele marine de hrană. Își folosesc aripile ca înotătoare pentru a urmări peștii.",
+            "Ies la țărm pentru odihnă, năpârlire și reproducere. Protejarea locurilor de cuibărit și a populațiilor sănătoase de pești, reducerea poluării oceanului și respectarea zonelor protejate pot ajuta viitorul lor."
+          ],
+          "facts": [
+            "Trăiește de-a lungul coastei sudice a Africii.",
+            "Aripile sunt adaptate pentru înot."
+          ]
+        },
+        "es": {
+          "title": "Pingüino africano",
+          "summary": "Un pingüino cuyo hogar está en una región más cálida.",
+          "story": [
+            "No todos los pingüinos viven en el hielo. Los pingüinos africanos viven a lo largo de la costa del sur de África, donde las corrientes oceánicas frías sustentan su alimento marino. Usan sus alas como aletas para perseguir peces.",
+            "Salen a tierra para descansar, mudar y criar. Proteger las zonas de nidificación y las poblaciones de peces sanas, reducir la contaminación marina y respetar las zonas protegidas ayuda a su futuro."
+          ],
+          "facts": [
+            "Vive en la costa meridional de África.",
+            "Sus alas están adaptadas para nadar."
           ]
         }
       }
