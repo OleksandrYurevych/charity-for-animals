@@ -186,6 +186,18 @@ window.CFAAnimalStories2 = {
             "Bodliny jsou přeměněné chlupy.",
             "Aktivní je především v noci."
           ]
+        },
+        "sk": {
+          "title": "Jež západný",
+          "summary": "Malý tichý nočný návštevník záhrad.",
+          "story": [
+            "Za súmraku malý jež skúma opadané lístie a hľadá bezstavovce. Pri vyľakaní sa môže zvinúť do klbka a vystaviť ochranné pichliače.",
+            "Záhrada s prepojenými zelenými plochami, hromádkami lístia a bezpečnými priechodmi pomáha ježom putovať. Neruš ich a pri nájdení zraneného zvieraťa kontaktuj záchrannú stanicu."
+          ],
+          "facts": [
+            "Pichliače sú premenené chlpy.",
+            "Je aktívny najmä v noci."
+          ]
         }
       }
     },
@@ -372,6 +384,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Jeho známý hlas připomíná lidský smích.",
             "Starší potomci mohou pomáhat při rozmnožování."
+          ]
+        },
+        "sk": {
+          "title": "Kukabura smejivá",
+          "summary": "Vták, ktorého hlas pripomína smiech.",
+          "story": [
+            "Na úsvite v austrálskom lese sa medzi stromami rozlieha hlasný zvuk podobný smiechu. Patrí kukabure, veľkému zástupcovi čeľade rybárikovité.",
+            "Kukabury môžu hniezdiť v dutinách stromov a staršie potomstvo niekedy pomáha vychovávať ďalšie mláďatá. Zachovanie dospelých stromov im poskytuje domovy a miesta stretávania."
+          ],
+          "facts": [
+            "Jej známy hlas pripomína ľudský smiech.",
+            "Staršie potomstvo môže pomáhať pri rozmnožovaní."
           ]
         }
       }
@@ -560,6 +584,18 @@ window.CFAAnimalStories2 = {
             "Dospělí mají nápadnou oranžovočervenou hruď.",
             "Mladí ptáci mají skvrnité hnědé peří."
           ]
+        },
+        "sk": {
+          "title": "Červienka obyčajná",
+          "summary": "Malý spevák s oranžovočervenou hruďou.",
+          "story": [
+            "Malá červienka sedí na konári a spieva nad záhradou. V pôde a lístí hľadá červy a hmyz, jej výrazná hruď uľahčuje rozpoznanie.",
+            "Mladé červienky ešte nemajú oranžovočervenú hruď. Počas hniezdenia nechaj živé ploty a chránené kúty v pokoji, aby vtáky mohli nerušene hniezdiť."
+          ],
+          "facts": [
+            "Dospelé vtáky majú výraznú oranžovočervenú hruď.",
+            "Mladé majú škvrnité hnedé operenie."
+          ]
         }
       }
     },
@@ -746,6 +782,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Dospělí samci jsou většinou černí se žlutooranžovým zobákem.",
             "Samice jsou zpravidla hnědé."
+          ]
+        },
+        "sk": {
+          "title": "Drozd čierny",
+          "summary": "Známy melodický hlas večera.",
+          "story": [
+            "Drozd poskakuje v opadanom lístí a hľadá hmyz a červy. Keď sa blíži súmrak, samec môže z vysokého miesta spievať bohaté plynulé frázy.",
+            "Drozdy jedia aj plody a navštevujú parky, záhrady a okraje lesov. Husté živé ploty a pôvodné plodiace kríky poskytujú úkryt a potravu."
+          ],
+          "facts": [
+            "Dospelé samce sú väčšinou čierne so žltooranžovým zobákom.",
+            "Samice sú spravidla hnedé."
           ]
         }
       }
@@ -934,6 +982,18 @@ window.CFAAnimalStories2 = {
             "Samci mají třpytivé rubínové hrdlo.",
             "Dokáže se vznášet na místě a létat dozadu."
           ]
+        },
+        "sk": {
+          "title": "Kolibrík rubínohrdlý",
+          "summary": "Drobné vtáča, ktorého krídla akoby mizli.",
+          "story": [
+            "Pri rúrkovitom kvete sa kolibrík zastaví vo vzduchu a pije nektár. Rýchle krídla mu umožňujú vznášať sa na mieste a dokonca sa pohybovať dozadu s pozoruhodnou presnosťou.",
+            "Chytá aj drobný hmyz. Záhrada plná pôvodných kvitnúcich rastlín mu môže ponúknuť potravu na cestách. Obdivuj tohto nezvyčajného letca bez rušenia."
+          ],
+          "facts": [
+            "Samce majú lesklé rubínové hrdlo.",
+            "Dokáže sa vznášať na mieste a lietať dozadu."
+          ]
         }
       }
     },
@@ -1120,6 +1180,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Její přirozený domov zahrnuje atol Aldabra.",
             "Patří mezi největší suchozemské želvy."
+          ]
+        },
+        "sk": {
+          "title": "Korytnačka obrovská",
+          "summary": "Ostrovný obor žijúci vlastným tempom.",
+          "story": [
+            "Na atole v Indickom oceáne sa obrovská korytnačka pomaly pohybuje vegetáciou a spása rastliny. Obrovský pancier a silné nohy z nej robia výraznú obyvateľku ostrova.",
+            "Tieto korytnačky môžu žiť mnoho desaťročí a svojím kŕmením meniť vegetáciu. Ochrana ostrovov pred ničením prostredia a škodlivými zavlečenými zvieratami pomáha zabezpečiť ich budúcnosť."
+          ],
+          "facts": [
+            "Jej prirodzený domov zahŕňa atol Aldabra.",
+            "Patrí medzi najväčšie suchozemské korytnačky."
           ]
         }
       }
@@ -1308,6 +1380,18 @@ window.CFAAnimalStories2 = {
             "Je to stromový plaz.",
             "Jeho potrava je převážně rostlinná."
           ]
+        },
+        "sk": {
+          "title": "Leguán zelený",
+          "summary": "Bylinožravá jašterica odpočívajúca na slnku.",
+          "story": [
+            "Leguán zelený odpočíva na konári nad vodou a zohrieva sa na slnku. Silné pazúry mu pomáhajú pohybovať sa po stromoch a dlhý chvost udržiavať rovnováhu.",
+            "Živí sa najmä listami a ďalším rastlinným materiálom a dobre pláva. Nechceného domáceho leguána nikdy nevypúšťaj do prírody: môže trpieť alebo poškodiť miestnu faunu."
+          ],
+          "facts": [
+            "Je to stromový plaz.",
+            "Jeho potrava je prevažne rastlinná."
+          ]
         }
       }
     },
@@ -1494,6 +1578,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Klauni žijí s konkrétními hostitelskými sasankami.",
             "Jejich vztah je příkladem mutualismu."
+          ]
+        },
+        "sk": {
+          "title": "Klaun očkatý",
+          "summary": "Drobná ryba s nezvyčajným útesovým priateľstvom.",
+          "story": [
+            "Medzi vlniacimi sa chápadlami sasanky nachádza oranžovobiely klaun úkryt. Ochranný sliz mu pomáha žiť pri hostiteľovi bez popŕhlenia, ktoré by postihlo mnohé iné ryby.",
+            "Ryba aj sasanka môžu zo svojho vzťahu profitovať; je to príklad mutualizmu. Zdravé koralové útesy poskytujú obom domov, preto chráň oceán pred odpadom a nepoškodzuj útesy."
+          ],
+          "facts": [
+            "Klauny žijú s konkrétnymi hostiteľskými sasankami.",
+            "Ich vzťah je príkladom mutualizmu."
           ]
         }
       }
@@ -1682,6 +1778,18 @@ window.CFAAnimalStories2 = {
             "Patří do čeledi bodlokovitých.",
             "Žije v tropickém mořském útesovém prostředí."
           ]
+        },
+        "sk": {
+          "title": "Bodlok pestrý",
+          "summary": "Záblesk modrej medzi tropickými útesmi.",
+          "story": [
+            "V tropických indo-pacifických útesoch sa prúdom pohybuje jasne modrá ryba s tmavými znakmi a žltým chvostom. Bodlok pestrý sa živí riasami a ďalšou drobnou potravou.",
+            "Koralové útesy poskytujú skrýše, ktoré mnohé ryby potrebujú. Obdivuj ich v ohľaduplných podvodných záberoch alebo zodpovedne spravovanom akváriu; nedotýkaj sa divých útesových zvierat ani ich neodnášaj."
+          ],
+          "facts": [
+            "Patrí do čeľade bodlokovité.",
+            "Žije v tropickom morskom útesovom prostredí."
+          ]
         }
       }
     },
@@ -1868,6 +1976,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Je to bezobratlý živočich, ne ryba.",
             "Životní cyklus zahrnuje stadium polypa a medúzy."
+          ]
+        },
+        "sk": {
+          "title": "Medúza ušatá",
+          "summary": "Priesvitný zvon unášaný prúdom.",
+          "story": [
+            "Medúza ušatá jemne pulzuje priesvitným zvonom vo vode. Chápadlá zachytávajú drobnú korisť nesenú prúdom a rôsolovité telo tvorí prevažne voda.",
+            "Tieto medúzy prechádzajú viacerými životnými štádiami vrátane drobného prisadnutého polypa a voľne plávajúcej dospelej formy. Plastové tašky môžu živočíchom živiacim sa medúzami pripomínať potravu, preto čisté more chráni morský život."
+          ],
+          "facts": [
+            "Je to bezstavovec, nie ryba.",
+            "Životný cyklus zahŕňa štádiá polypa a medúzy."
           ]
         }
       }
@@ -2056,6 +2176,18 @@ window.CFAAnimalStories2 = {
             "Je to společenská včela.",
             "Navštěvuje mnoho druhů kvetoucích rostlin."
           ]
+        },
+        "sk": {
+          "title": "Čmeľ zemný",
+          "summary": "Chlpatý návštevník, ktorý prináša kvetom život.",
+          "story": [
+            "Okrúhly chlpatý čmeľ navštevuje jeden kvet za druhým a hľadá nektár a peľ. Peľ sa zachytáva na jeho tele a môže sa preniesť na ďalší kvet.",
+            "Tieto čmele sú dôležitými opeľovačmi záhrad a polí. Rozmanité pôvodné rastliny kvitnúce v rôznych obdobiach im pomáhajú nachádzať potravu; neruš hniezda ani nestriekaj kvety škodlivými látkami."
+          ],
+          "facts": [
+            "Je to spoločenská včela.",
+            "Navštevuje veľa druhov kvitnúcich rastlín."
+          ]
         }
       }
     },
@@ -2243,6 +2375,18 @@ window.CFAAnimalStories2 = {
             "Patří mezi krkavcovité.",
             "Tmavé peří může mít duhový lesk."
           ]
+        },
+        "sk": {
+          "title": "Straka obyčajná",
+          "summary": "Zvedavá čiernobiela susedka.",
+          "story": [
+            "Na vysokom konári straka pozorne sleduje záhradu. Dlhý chvost a kontrastné operenie sú ľahko rozpoznateľné, tmavé perie sa môže lesknúť modro a zeleno.",
+            "Straky sú prispôsobivé všežravce z čeľade krkavcovité. Stavajú zložité hniezda a využívajú mnoho biotopov. Pozoruj ich bez delenia vtákov na dobré a zlé: každý má v prírode svoju úlohu."
+          ],
+          "facts": [
+            "Patrí do čeľade krkavcovité.",
+            "Tmavé perie môže mať dúhový lesk."
+          ]
         }
       }
     },
@@ -2429,6 +2573,18 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Žije podél jižního pobřeží Afriky.",
             "Křídla jsou uzpůsobena k plavání."
+          ]
+        },
+        "sk": {
+          "title": "Tučniak okuliarnatý",
+          "summary": "Tučniak, ktorého domov je v teplejšom kraji.",
+          "story": [
+            "Nie každý tučniak žije na ľade. Tučniaky okuliarnaté žijú pozdĺž južného pobrežia Afriky, kde studené oceánske prúdy podporujú ich morskú potravu. Krídla používajú ako plutvy pri prenasledovaní rýb.",
+            "Na breh prichádzajú odpočívať, preperovať sa a rozmnožovať. Ochrana hniezdísk a zdravých populácií rýb, znižovanie znečistenia mora a rešpektovanie chránených území pomáhajú ich budúcnosti."
+          ],
+          "facts": [
+            "Žije pozdĺž južného pobrežia Afriky.",
+            "Krídla má prispôsobené plávaniu."
           ]
         }
       }

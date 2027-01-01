@@ -176,6 +176,18 @@ window.CFANatureStories = {
             "Úbor slunečnice obsahuje mnoho jednotlivých květů.",
             "Denní pohyb mladých slunečnic se nazývá heliotropismus."
           ]
+        },
+        "sk": {
+          "title": "Malé slnko slnečnice",
+          "summary": "Jeden kvetný úbor je mestečko drobných kvetov.",
+          "story": [
+            "Pozri sa zblízka na slnečnicu počas letného rána. Zlatistý okraj vyzerá ako jediný kvet, no v tmavom strede sú natlačené stovky drobných kvetov. Včely ich navštevujú kvôli peľu a nektáru a neskôr vtáky objavia semená.",
+            "Mladé slnečnice sa môžu otáčať za denným svetlom; mnoho zrelých úborov zostáva otočených na východ. Skús niekoľko dní pozorovať jednu rastlinu z okna v rovnakom čase. Pri pestovaní vyberaj odrody s peľom a tam, kde je to vhodné, nechaj niektoré úbory so semenami pre divé zvieratá."
+          ],
+          "facts": [
+            "Úbor slnečnice obsahuje mnoho jednotlivých kvetov.",
+            "Denný pohyb mladej slnečnice sa nazýva heliotropizmus."
+          ]
         }
       }
     },
@@ -343,6 +355,18 @@ window.CFANatureStories = {
             "Kapradiny jsou cévnaté rostliny.",
             "Rozmnožují se výtrusy, nikoli semeny."
           ]
+        },
+        "sk": {
+          "title": "Papraď, ktorá sa rozvíja",
+          "summary": "Lesná rastlina s pozoruhodným spôsobom rastu.",
+          "story": [
+            "Na vlhkej lesnej pôde môže zvinutý zelený list paprade vyzerať ako drobná špirála. Ako rastie, zvinutie sa otvára do širokého listu. Na rozdiel od kvitnúcich rastlín paprade na rozmnožovanie nepotrebujú kvety ani semená. Na spodnej strane mnohých zrelých listov možno vidieť skupiny štruktúr tvoriacich výtrusy.",
+            "Paprade majú vnútorné pletivá, ktoré prenášajú vodu a živiny. Niektoré rastú na stromoch bez toho, aby získavali potravu priamo od hostiteľa. Fotografia listu odhalí jeho zložitý vzor; divé rastliny nechaj na mieste a pozoruj ich bez trhania."
+          ],
+          "facts": [
+            "Paprade sú cievnaté rastliny.",
+            "Rozmnožujú sa výtrusmi namiesto semien."
+          ]
         }
       }
     },
@@ -509,6 +533,18 @@ window.CFANatureStories = {
           "facts": [
             "Mechy tvoří výtrusy namísto semen.",
             "Mohou zadržovat vodu a stabilizovat půdu."
+          ]
+        },
+        "sk": {
+          "title": "Miniatúrny les z machu",
+          "summary": "Drobné zelené rastlinky si budujú vlastný svet.",
+          "story": [
+            "Po daždi vyzerá kameň pokrytý machom ako zelená zamatová prikrývka. Pri bližšom pohľade ju tvorí mnoho malých rastliniek. Machy prijímajú vlhkosť povrchom; na rozdiel od väčšiny kvitnúcich rastlín nemajú špecializované vodivé pletivá na prepravu vody na veľké vzdialenosti.",
+            "Machový koberec môže zadržiavať dažďovú vodu, chrániť pôdu a vytvárať vlhký úkryt pre malé tvory. Mení vzhľad podľa toho, či je vlhký alebo suchý. Pozoruj mach lupou alebo zväčšenou fotografiou a nechaj celý koberec neporušený pre jeho malých obyvateľov."
+          ],
+          "facts": [
+            "Machy vytvárajú výtrusy namiesto semien.",
+            "Môžu zadržiavať vodu a stabilizovať pôdu."
           ]
         }
       }
@@ -683,6 +719,18 @@ window.CFANatureStories = {
             "Vítr, voda a živočichové mohou šířit semena.",
             "Podmínky klíčení se mezi druhy liší."
           ]
+        },
+        "sk": {
+          "title": "Semená na cestách",
+          "summary": "Ako rastliny cestujú bez nôh.",
+          "story": [
+            "Rastlina nemôže prejsť cez lúku, no jej potomkovia niekedy rastú ďaleko. Vietor môže zachytiť jemné chĺpky alebo krídelká semien. Vtáky môžu prenášať semená po zjedení plodov a voda niektoré odniesť po prúde. Ďalšie jednoducho spadnú vedľa materskej rastliny.",
+            "Keď semeno dorazí na vhodné miesto, voda a správna teplota môžu mnohé druhy prebudiť z pokoja. Prvý koreň sa často objaví pred výhonkom. Skús pozorovať klíčenie vo vlhkej nádobe s bezpečnými známymi semenami zo záhradníctva. Nevypúšťaj neznáme druhy do voľnej prírody."
+          ],
+          "facts": [
+            "Vietor, voda a živočíchy môžu šíriť semená.",
+            "Podmienky klíčenia sa medzi druhmi líšia."
+          ]
         }
       }
     },
@@ -856,6 +904,18 @@ window.CFANatureStories = {
             "Chaluha je hnědá řasa, ne suchozemská rostlina.",
             "Příchytný útvar ji kotví k tvrdému povrchu."
           ]
+        },
+        "sk": {
+          "title": "Les pod vlnami",
+          "summary": "Lesy chalúh sú živé podmorské susedstvá.",
+          "story": [
+            "Predstav si les, ktorý nikdy priamo nevidí oblohu. Vysoké hnedé riasy sa kolíšu v oceáne a smerujú k svetlu. Chaluha nie je strom ani kvitnúca rastlina; príchytný útvar sa drží skaly a dlhé čepele sa rozprestierajú vo vode. Ryby, kraby a morské vydry využívajú tento biotop na úkryt, potravu a odpočinok.",
+            "Lesy chalúh prospievajú v chladnej vode pri pobreží. Teplá voda, znečistenie a zmeny populácií morských ježkov ich môžu ohroziť. Pozri si doma filmy NOAA a všimni si tvary podmorských obyvateľov. Ochrana čistých pobrežných vôd pomáha chrániť ich svet."
+          ],
+          "facts": [
+            "Chaluha je hnedá riasa, nie suchozemská rastlina.",
+            "Príchytný útvar ju kotví k tvrdému povrchu."
+          ]
         }
       }
     },
@@ -1028,6 +1088,18 @@ window.CFANatureStories = {
           "facts": [
             "Koráli jsou živočichové, ne rostliny.",
             "Bělení korálů je známka stresu, ne nutně smrti."
+          ]
+        },
+        "sk": {
+          "title": "Živé mesto koralov",
+          "summary": "Drobné živočíchy stavajú pozoruhodné útesové biotopy.",
+          "story": [
+            "Koralový útes vyzerá ako kamenná záhrada, ale veľkú časť vybudovali živé živočíchy. Malé polypy tvoria tvrdé kostry z uhličitanu vápenatého. Pri mnohých útesotvorných druhoch mikroskopické riasy v korale poskytujú energiu zo slnečného svetla, zatiaľ čo koral im poskytuje úkryt.",
+            "Keď je voda príliš teplá, stresované koraly môžu stratiť riasy a zblednúť. Ak sa podmienky zlepšia, niektoré sa zotavia. Útesy poskytujú úkryt rybám a ďalším živočíchom a môžu zmierňovať vlny pri pobreží. Pomôžeme, ak nebudeme hádzať odpad do vody, dotýkať sa živých koralov a budeme rešpektovať chránené územia."
+          ],
+          "facts": [
+            "Koraly sú živočíchy, nie rastliny.",
+            "Bielenie koralov je príznakom stresu, nie nevyhnutne smrti."
           ]
         }
       }
@@ -1207,6 +1279,18 @@ window.CFANatureStories = {
             "Mokřady mohou zadržovat povodňovou vodu a filtrovat odtok.",
             "Mnoho živočichů na nich závisí kvůli potravě a úkrytu."
           ]
+        },
+        "sk": {
+          "title": "Kde sa voda stretáva so zemou",
+          "summary": "Mokrade sú živými špongiami prírody.",
+          "story": [
+            "Močiar môže pôsobiť ticho, no trstina skrýva celé spoločenstvo živočíchov. Mokrade zostávajú dostatočne vlhké pre rozvoj určitých rastlín a pôd. Niektoré pohlcujú povodňovú vodu, spomaľujú eróziu a zachytávajú usadeniny; iné poskytujú úkryt mladým rybám alebo potravu sťahovavým vtákom.",
+            "Nie všetky mokrade vyzerajú rovnako ani nie sú trvalo zaplavené. Odvodnenie či spevnenie môže zničiť cenné biotopy. Z lávky alebo vo videu pozoruj rôzne druhy vegetácie a vodomilné zvieratá. Zostaň na označených chodníkoch, aby ich domov zostal bezpečný."
+          ],
+          "facts": [
+            "Mokrade môžu zadržiavať povodňovú vodu a filtrovať odtok.",
+            "Mnohé živočíchy od nich závisia pri získavaní potravy a úkrytu."
+          ]
         }
       }
     },
@@ -1384,6 +1468,18 @@ window.CFANatureStories = {
             "Vypařování, kondenzace a srážky jsou součásti koloběhu vody.",
             "Podzemní voda je voda uložená a pohybující se pod zemským povrchem."
           ]
+        },
+        "sk": {
+          "title": "Dlhé dobrodružstvo dažďovej kvapky",
+          "summary": "Voda sa na Zemi stále pohybuje.",
+          "story": [
+            "Predstav si kvapku dažďa dopadajúcu na list. Môže vsiaknuť do pôdy a byť pohltená koreňmi, odtiecť do rieky alebo sa vypariť do vzduchu. Vodná para sa ochladzuje a kondenzuje na kvapôčky v oblakoch. Neskôr sa voda môže vrátiť na zem ako dážď alebo sneh.",
+            "Časť vody putuje dlho podzemím, až kým nevytryskne v prameňoch alebo nevtečie do riek. Ľudia odoberajú vodu pre domácnosti a poľnohospodárstvo, čím menia jej pohyb a niekedy kvalitu. Doma môže pomôcť oprava únikov a nevylievanie škodlivých tekutín do odpadu. Každá rieka začína vodou, ktorá odniekiaľ pochádza."
+          ],
+          "facts": [
+            "Vyparovanie, kondenzácia a zrážky sú súčasťou kolobehu vody.",
+            "Podzemná voda je voda uložená a pohybujúca sa pod povrchom Zeme."
+          ]
         }
       }
     },
@@ -1550,6 +1646,18 @@ window.CFANatureStories = {
           "facts": [
             "Kompost vzniká biologickým rozkladem.",
             "Mikroorganismy potřebují vzduch a vhodnou vlhkost."
+          ]
+        },
+        "sk": {
+          "title": "Od kuchynských zvyškov k záhradnej pôde",
+          "summary": "Kompostovanie premení včerajšiu šupku na zajtrajšiu záhradu.",
+          "story": [
+            "Banánová šupka môže vyzerať ako odpad, no pre mikroorganizmy je potravou. V dobre založenom komposte sa zvyšky jedla a suché lístie rozkladajú pomocou vlhkosti a vzduchu. Postupne vzniká tmavý drobivý kompost, ktorý môže zlepšiť pôdu a pomôcť zadržať vodu.",
+            "Začni v malom: zbieraj rastlinné zvyšky a zmiešaj ich so suchým lístím alebo obyčajnou drvenou lepenkou vo vhodnej nádobe. Do bežného záhradného kompostu nedávaj mäso, mliečne výrobky, tuky, zvieracie výkaly ani plast. Ak nemáš záhradu, hľadaj miestny zberný program. Každá zachránená šupka je malým pokusom o šetrnejší život."
+          ],
+          "facts": [
+            "Kompost vzniká biologickým rozkladom.",
+            "Mikroorganizmy potrebujú vzduch a vhodnú vlhkosť."
           ]
         }
       }
@@ -1724,6 +1832,18 @@ window.CFANatureStories = {
             "Mořský odpad se může šířit vodními cestami.",
             "Předcházet odpadu je často snazší než jej odstraňovat z oceánu."
           ]
+        },
+        "sk": {
+          "title": "Čistá rieka začína doma",
+          "summary": "Každodenné voľby môžu pomôcť chrániť more.",
+          "story": [
+            "Predstav si papierový obal odviaty z chodníka do potoka. Voda ho nesie do riek a možno až do mora. Ľudský odpad v oceánoch a vodných tokoch sa nazýva morský odpad; stratené rybárske vybavenie a kúsky plastu môžu zachytiť živočíchy alebo byť prehltnuté.",
+            "Najprv predchádzaj odpadu: nos opakovane použiteľnú fľašu a tašku, používaj veci znova a trieď podľa miestnych pravidiel. Spoločné čistenie pomáha, ale nikdy sám nezbieraj ihly, chemikálie ani ostré predmety. Ak sa nedostaneš k brehu, pomáha aj zdieľanie spoľahlivých informácií alebo organizácia miestneho čistenia z domu."
+          ],
+          "facts": [
+            "Morský odpad môže putovať vodnými tokmi.",
+            "Predchádzať odpadu je často ľahšie než ho odstraňovať z oceánu."
+          ]
         }
       }
     },
@@ -1897,6 +2017,18 @@ window.CFANatureStories = {
             "Dešťové zahrady shromažďují a filtrují odtékající vodu.",
             "Výběr rostlin a odvodnění závisí na místních podmínkách."
           ]
+        },
+        "sk": {
+          "title": "Kvetinová záhrada zachytávajúca dážď",
+          "summary": "Dažďové záhrady môžu chrániť potoky a skrášľovať ulice.",
+          "story": [
+            "Po búrke voda rýchlo steká zo striech a spevnených ulíc. Dažďová záhrada je plytká vysadená plocha, kde sa časť vody môže zhromaždiť, spomaliť a filtrovať cez pôdu namiesto okamžitého odtoku do kanalizácie. Kvety a trávy ju môžu urobiť príťažlivou pre hmyz aj ľudí.",
+            "Dobre navrhnutá dažďová záhrada využíva lokálne vhodné rastliny vzhľadom na pôdu, počasie a vodné podmienky. Potrebuje bezpečné miesto a správne odvodnenie, nielen jamu v zemi. Zisti miestne príklady a opýtaj sa kvalifikovanej záhradkárskej skupiny alebo obce na vhodné miesta. Malá záhrada môže byť súčasťou väčšej siete čistej vody."
+          ],
+          "facts": [
+            "Dažďové záhrady zhromažďujú a filtrujú odtok.",
+            "Výber rastlín a odvodnenie závisia od miestnych podmienok."
+          ]
         }
       }
     },
@@ -2069,6 +2201,18 @@ window.CFANatureStories = {
           "facts": [
             "Stín a transpirace mohou snižovat místní teplotu.",
             "Městské stromy poskytují stanoviště a pomáhají hospodařit s dešťovou vodou."
+          ]
+        },
+        "sk": {
+          "title": "Stromy: naši tichí mestskí susedia",
+          "summary": "Zelená ulica môže byť chladnejšia a príjemnejšia.",
+          "story": [
+            "V horúce popoludnie ponúka tieň stromu celkom iný svet než slnečný chodník. Listy tienia povrchy a uvoľňujú vodnú paru, ktorá môže schladiť okolie. Korene a pôda môžu pohltiť časť dažďa. Konáre chránia vtáky a kvety či semená živia divé zvieratá.",
+            "Mestské stromy potrebujú priestor, vhodné druhy, vodu pri zakoreňovaní a starostlivú údržbu. Zdravý pouličný strom je viac ako ozdoba: môže spríjemniť cestu chodcom, ľuďom na vozíku aj čakajúcim na dopravu. Podporuj miestne výsadby poskytujúce tieň v štvrtiach, ktoré ho potrebujú, s odborným plánovaním a starostlivosťou o existujúce stromy."
+          ],
+          "facts": [
+            "Tieň a transpirácia môžu znižovať miestne teplo.",
+            "Mestské stromy poskytujú biotopy a pomáhajú hospodáriť s dažďovou vodou."
           ]
         }
       }

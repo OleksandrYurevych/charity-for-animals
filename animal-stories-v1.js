@@ -178,6 +178,18 @@ window.CFAAnimalStories = {
             "Dlouhý ocas pomáhá udržet rovnováhu.",
             "Žije v drsných horách Střední Asie."
           ]
+        },
+        "sk": {
+          "title": "Irbis vrchovský",
+          "summary": "Tichý pútnik medzi horami.",
+          "story": [
+            "Predstav si zasnežený svah, kde sivá škvrnitá mačka takmer mizne medzi kameňmi. Irbis používa svoj mimoriadne dlhý chvost na udržanie rovnováhy na strmých horských chodníkoch.",
+            "Hustá srsť mu pomáha prežiť chlad vysokých hôr Strednej Ázie. Ochrana prepojených horských biotopov umožňuje týmto plachým mačkám a ďalším divým zvieratám prosperovať."
+          ],
+          "facts": [
+            "Dlhý chvost pomáha udržiavať rovnováhu.",
+            "Žije v drsných horách Strednej Ázie."
+          ]
         }
       },
       "classification": {
@@ -364,6 +376,18 @@ window.CFAAnimalStories = {
             "Srst na tlapkách izoluje od chladu.",
             "Dlouhý ocas pomáhá udržet rovnováhu na stromech."
           ]
+        },
+        "sk": {
+          "title": "Panda červená",
+          "summary": "Malá akrobatka v bambusovom lese.",
+          "story": [
+            "Vysoko v chladnom lese sa panda červená pohybuje po konároch s prekvapivou istotou. Hustá červenkastá srsť a huňatý chvost jej pomáhajú, keď sa horský vzduch ochladí.",
+            "Bambus je dôležitou súčasťou jej potravy. Prepojený les s bambusom jej poskytuje úkryt, jedlo a priestor na pohyb. Obdivuj ju v prírode alebo pri ohľaduplnom pozorovaní, nikdy ako domáceho miláčika."
+          ],
+          "facts": [
+            "Srsť na labkách chráni pred chladom.",
+            "Dlhý chvost pomáha udržať rovnováhu na stromoch."
+          ]
         }
       },
       "classification": {
@@ -546,6 +570,18 @@ window.CFAAnimalStories = {
             "V zimě má tlapky pokryté srstí.",
             "Mnozí jedinci sezónně mění barvu srsti."
           ]
+        },
+        "sk": {
+          "title": "Líška polárna",
+          "summary": "Malá líška oblečená na severskú zimu.",
+          "story": [
+            "V bezlesej tundre kráča malá líška po snehu na labkách pokrytých srsťou. Mnohé polárne líšky majú svetlú zimnú srsť, ktorá v lete zošedne alebo zhnedne.",
+            "Rodiny sa môžu ukrývať v norách využívaných po mnoho generácií. Zmeny v Arktíde ovplyvňujú ich potravu aj prostredie. Pozorovanie z diaľky ich domov nenarúša."
+          ],
+          "facts": [
+            "V zime má labky pokryté srsťou.",
+            "Mnohé jedince sezónne menia farbu srsti."
+          ]
         }
       },
       "classification": {
@@ -727,6 +763,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to největší žijící tučňák.",
             "Členové rodiny se poznávají podle hlasu."
+          ]
+        },
+        "sk": {
+          "title": "Tučniak cisársky",
+          "summary": "Spolu aj v antarktickom chlade.",
+          "story": [
+            "Na antarktickom ľade sa tučniaky cisárske tisnú k sebe, aby si zachovali teplo. Samec drží vajce nad ľadom na nohách pod záhybom kože, kým sa samica vracia do mora za potravou.",
+            "Neskôr sa rodičia navzájom spoznajú a spoznajú aj mláďa podľa hlasu medzi tisíckami vtákov. Stabilný morský ľad je nevyhnutný pre ich rozmnožovanie, preto je meniace sa podnebie dôležitou hrozbou."
+          ],
+          "facts": [
+            "Je to najväčší žijúci tučniak.",
+            "Členovia rodiny sa poznávajú podľa hlasu."
           ]
         }
       },
@@ -914,6 +962,18 @@ window.CFAAnimalStories = {
             "Obličejový závoj pomáhá zachytávat zvuk.",
             "Stavba peří tlumí hluk letu."
           ]
+        },
+        "sk": {
+          "title": "Plamienka driemavá",
+          "summary": "Tichokrídla návštevníčka za súmraku.",
+          "story": [
+            "Za súmraku sa nad lúkou objaví svetlá sova. Srdcovitý tvárový závoj pomáha smerovať zvuk k ušiam a mäkké letky zabezpečujú nezvyčajne tichý let.",
+            "Plamienka vďaka výbornému sluchu nachádza potravu aj pri slabom svetle. Lúky a bezpečné hniezdiská jej pomáhajú prežiť. Keď hniezda nerušíme, dávame týmto nočným susedom priestor na život."
+          ],
+          "facts": [
+            "Tvárový závoj pomáha zachytávať zvuk.",
+            "Stavba peria tlmí hluk letu."
+          ]
         }
       },
       "classification": {
@@ -1095,6 +1155,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to největší známý živočich.",
             "Jeho hlavní potravou je kril."
+          ]
+        },
+        "sk": {
+          "title": "Vráskavec obrovský",
+          "summary": "Obor, ktorý sa živí drobnými oceánskymi živočíchmi.",
+          "story": [
+            "Otvoreným oceánom putuje najväčšie známe zviera v dejinách Zeme. Napriek svojim rozmerom sa vráskavec obrovský živí najmä krilom, ktorý filtruje z morskej vody pomocou kostíc.",
+            "Vráskavce prekonávajú obrovské vzdialenosti a komunikujú hlbokými zvukmi. Ich oceánsky domov je plný vzťahov medzi malými a veľkými tvormi. Čisté moria a bezpečnejšia lodná doprava pomáhajú tohto cicavca chrániť."
+          ],
+          "facts": [
+            "Je to najväčší známy živočích.",
+            "Jeho hlavnou potravou je kril."
           ]
         }
       },
@@ -1282,6 +1354,18 @@ window.CFAAnimalStories = {
             "Dělnice mohou tancem sdělit polohu potravy.",
             "Rostliny opyluje mnoho druhů hmyzu."
           ]
+        },
+        "sk": {
+          "title": "Včela medonosná",
+          "summary": "Drobná tanečnica s mapou kvetov.",
+          "story": [
+            "Keď včelia robotnica objaví sľubné miesto s kvetmi, môže sa vrátiť do kolónie a predviesť tanec. Smer a trvanie pohybov pomáhajú ďalším robotniciam nájsť potravu.",
+            "Pri prelete medzi kvetmi včely prenášajú peľ. Včely medonosné nie sú jedinými opeľovačmi: dôležité sú aj divé včely, motýle a ďalší hmyz. Výsadba miestnych kvetov a obmedzovanie škodlivých pesticídov pomáhajú všetkým."
+          ],
+          "facts": [
+            "Robotnice môžu tancom oznámiť polohu potravy.",
+            "Rastliny opeľuje veľa druhov hmyzu."
+          ]
         }
       },
       "classification": {
@@ -1468,6 +1552,18 @@ window.CFAAnimalStories = {
             "V dospělosti si zachovává vnější žábry.",
             "Je to obojživelník, ne ryba."
           ]
+        },
+        "sk": {
+          "title": "Axolotel mexický",
+          "summary": "Usmievavo vyzerajúci mlok mexických vôd.",
+          "story": [
+            "Predstav si pokojný kanál s mlokom, ktorému po stranách hlavy vyčnievajú perovité žiabre. Na rozdiel od mnohých mlokov si axolotel spravidla zachováva mladistvé vodné znaky aj v dospelosti.",
+            "Jeho pôvodné sladkovodné prostredie pri meste Mexiko sa výrazne zmenšilo. Obnova kanálov a zlepšenie kvality vody sú kľúčové na záchranu divých axolotlov; zvieratá v akváriách zdravú divú populáciu nenahradia."
+          ],
+          "facts": [
+            "V dospelosti si zachováva vonkajšie žiabre.",
+            "Je to obojživelník, nie ryba."
+          ]
         }
       },
       "classification": {
@@ -1649,6 +1745,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Jde o největšího žijícího hlodavce.",
             "Obvykle žije ve skupinách blízko vody."
+          ]
+        },
+        "sk": {
+          "title": "Kapybara močiarna",
+          "summary": "Spoločenská plavkyňa juhoamerických mokradí.",
+          "story": [
+            "Pri rieke v Južnej Amerike sa kapybary pasú v skupine a neskôr vkĺznu do vody. Oči, uši a nozdry majú vysoko na hlave, takže veľká časť tela môže zostať pod vodou.",
+            "Tieto veľké hlodavce potrebujú blízku vodu a vhodné pastviny. Hoci vyzerajú pokojne, sú to divé zvieratá so zložitými sociálnymi potrebami a nárokmi na biotop. Ochrana mokradí chráni ich rodiny aj mnohé ďalšie druhy."
+          ],
+          "facts": [
+            "Je to najväčší žijúci hlodavec.",
+            "Zvyčajne žije v skupinách pri vode."
           ]
         }
       },
@@ -1832,6 +1940,18 @@ window.CFAAnimalStories = {
             "Zadní nohy mají plovací blány.",
             "Jejich hráze mohou vytvořit mokřady."
           ]
+        },
+        "sk": {
+          "title": "Bobor vodný",
+          "summary": "Staviteľ, ktorý utvára rieku.",
+          "story": [
+            "Podvečer nesie bobor konáre k vode. Budovaním hrádzí na vhodných miestach môžu bobry spomaľovať toky a vytvárať mokrade, ktoré slúžia ako úkryt mnohým tvorom.",
+            "Nové jazierka môžu prilákať žaby, hmyz a vtáky. Činnosť bobrov ovplyvňuje aj okolité pozemky, takže ľudia niekedy potrebujú premyslené riešenia spolužitia. Ochrana tokov a priestor pre prirodzené procesy môžu prospievať celým ekosystémom."
+          ],
+          "facts": [
+            "Zadné labky majú plávacie blany.",
+            "Hrádze môžu vytvárať mokrade."
+          ]
         }
       },
       "classification": {
@@ -2013,6 +2133,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Je to vačnatec, ne medvěd.",
             "Jeho potravou jsou zejména listy eukalyptu."
+          ]
+        },
+        "sk": {
+          "title": "Koala medvedíkovitá",
+          "summary": "Ospalo vyzerajúci obyvateľ eukalyptových lesov.",
+          "story": [
+            "Na austrálskom eukalypte koala silnými končatinami objíma konár a odpočíva. Je to vačnatec so špecializovanou stravou založenou na listoch eukalyptu.",
+            "Strata a rozdrobenie lesov sťažujú život koalám, keďže vhodné listy a stromy potrebujú. Ochrana biotopov a opätovné prepájanie lesných plôch im pomáha bezpečne nachádzať potravu a presúvať sa."
+          ],
+          "facts": [
+            "Je to vačnatec, nie medveď.",
+            "Živí sa najmä eukalyptovými listami."
           ]
         }
       },
@@ -2208,6 +2340,18 @@ window.CFAAnimalStories = {
             "Quokky jsou býložravci.",
             "Mládě se vyvíjí v matčině vaku."
           ]
+        },
+        "sk": {
+          "title": "Kvakáč",
+          "summary": "Malý austrálsky klokan s priateľsky vyzerajúcou tvárou.",
+          "story": [
+            "Na ostrovoch a pevnine juhozápadnej Austrálie si malý klokan pochutnáva na listoch a tráve. Jeho papuľka vyzerá, akoby sa usmieval, no ide o tvar tváre, nie pozvanie na dotyk.",
+            "Kvakáče sú divé vačnatce, ktoré potrebujú bezpečné prírodné prostredie. Ak niektorého stretneš, ticho ho pozoruj, nedávaj mu svoje jedlo a nechaj ho vybrať si cestu."
+          ],
+          "facts": [
+            "Kvakáče sú bylinožravce.",
+            "Mláďa sa vyvíja v matkinom vaku."
+          ]
         }
       }
     },
@@ -2394,6 +2538,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Na předních končetinách má po třech drápech.",
             "Velkou část života tráví na stromech."
+          ]
+        },
+        "sk": {
+          "title": "Leňoch trojprstý",
+          "summary": "Pokojný pútnik korunami stromov.",
+          "story": [
+            "Medzi listami amerického tropického lesa sa leňoch pomaly pohybuje po konári. Zahnuté pazúry mu umožňujú bezpečne visieť aj počas odpočinku.",
+            "Život v korunách vyhovuje zvieraťu, ktoré šetrí energiu a živí sa listami. Prepojené lesné plochy pomáhajú leňochom cestovať medzi stromami bez prechádzania nebezpečného otvoreného terénu."
+          ],
+          "facts": [
+            "Na predných končatinách má po tri pazúry.",
+            "Veľkú časť života trávi na stromoch."
           ]
         }
       }
@@ -2582,6 +2738,18 @@ window.CFAAnimalStories = {
             "Je to nejmenší druh lišky.",
             "Uši pomáhají se sluchem i ochlazováním těla."
           ]
+        },
+        "sk": {
+          "title": "Fenek",
+          "summary": "Malá púštna líška s pozoruhodnými ušami.",
+          "story": [
+            "Keď sa púšť po západe slnka ochladí, fenek vychádza z nory. Obrovské uši mu pomáhajú počuť drobné zvieratá a odvádzať prebytočné teplo, srsť chráni labky pred horúcim pieskom.",
+            "Jeho spôsob života je prispôsobený suchým krajinám severnej Afriky. Púšte nie sú prázdne: sú živými ekosystémami hodnými ochrany. Fenek potrebuje vhodné divé prostredie, nie bežnú domácnosť."
+          ],
+          "facts": [
+            "Je to najmenší druh líšky.",
+            "Uši pomáhajú počúvať aj ochladzovať telo."
+          ]
         }
       }
     },
@@ -2768,6 +2936,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Živí se hlavně vodními rostlinami.",
             "Komunikuje zvuky a pohyby těla."
+          ]
+        },
+        "sk": {
+          "title": "Labuť veľká",
+          "summary": "Pôvabná návštevníčka pokojných vôd.",
+          "story": [
+            "Biela labuť kĺže po rybníku a potom ponorí dlhý krk pod hladinu, aby našla rastliny. Napriek anglickému názvu nemá labuť môže syčať a vydávať ďalšie zvuky.",
+            "Pár môže stavať hniezdo v trstine a brániť mláďatá. Udržuj ohľaduplný odstup, neruš hniezdiská a odnášaj svoj odpad. Čisté vody prospievajú labutiam aj všetkému živému okolo nich."
+          ],
+          "facts": [
+            "Živí sa najmä vodnými rastlinami.",
+            "Komunikuje zvukmi a pohybmi tela."
           ]
         }
       }
@@ -2956,6 +3136,18 @@ window.CFAAnimalStories = {
             "Samec má zvlášť pestrý svatební šat.",
             "Často hnízdí v dutině stromu."
           ]
+        },
+        "sk": {
+          "title": "Kačica mandarínska",
+          "summary": "Vodný vták vo sviatočných farbách prírody.",
+          "story": [
+            "Na tichých lesných rybníkoch samec ukazuje výrazné oranžové a krémové perie, zatiaľ čo samica s jemnejšími farbami splýva s okolím.",
+            "Tieto kačice často hniezdia v dutinách stromov, takže zdravé stromy pri sladkej vode sú veľmi cenné. Pozoruj vtáky bez prenasledovania a nechaj rybníky a stromy ich domovom."
+          ],
+          "facts": [
+            "Samec má obzvlášť pestrý svadobný šat.",
+            "Často hniezdi v dutine stromu."
+          ]
         }
       }
     },
@@ -3142,6 +3334,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Má charakteristickou modrou čepičku.",
             "Často využívá dutiny stromů či ptačí budky."
+          ]
+        },
+        "sk": {
+          "title": "Sýkorka belasá",
+          "summary": "Drobná modrožltá speváčka záhrad.",
+          "story": [
+            "Na okraji koruny stromu hľadá malý vták s modrou čiapočkou a žltou hruďou potravu. Obratne sa pohybuje po tenkých konárikoch a na jar môže zbierať mach do hniezda skrytého v dutine.",
+            "Belasé sýkorky navštevujú záhrady aj lesy. Pôvodné rastliny, hniezdne dutiny a čistá voda pomáhajú vtákom nájsť všetko potrebné. Ticho počúvaj mnohé hlasy zdravej záhrady."
+          ],
+          "facts": [
+            "Má charakteristickú modrú čiapočku.",
+            "Často využíva dutiny stromov alebo vtáčie búdky."
           ]
         }
       }
