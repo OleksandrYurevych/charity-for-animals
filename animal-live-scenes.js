@@ -32,7 +32,7 @@ const lang=()=>translated[(document.querySelector('#language')?.value||document.
 let creditsButton,creditsHeading,creditsClose;
 function labels(){
  const t=lang();
- if(creditsButton){creditsButton.textContent='ⓘ '+t[2];creditsHeading.textContent=t[2];creditsClose.textContent='✕';creditsClose.setAttribute('aria-label',t[3]);}
+ if(creditsHeading)creditsHeading.textContent=t[2];
 }
 document.querySelector('#language')?.addEventListener('change',()=>setTimeout(labels,0));
 new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
@@ -82,10 +82,8 @@ portrait.addEventListener?.('change',async()=>{
 });
 function addCredits(){
  const footer=document.querySelector('footer');if(!footer||!scenes.length)return;
- creditsButton=document.createElement('button');creditsButton.className='cfa-scene-credits';creditsButton.type='button';footer.append(creditsButton);
- const dialog=document.createElement('dialog');dialog.className='cfa-scene-credits-dialog';dialog.setAttribute('aria-labelledby','cfa-wildlife-credits-title');
- const head=document.createElement('header');creditsHeading=document.createElement('h2');creditsHeading.id='cfa-wildlife-credits-title';
- creditsClose=document.createElement('button');creditsClose.type='button';head.append(creditsHeading,creditsClose);dialog.append(head);
+ const box=document.createElement('section');box.className='cfa-footer-scene-credits';
+ creditsHeading=document.createElement('h3');creditsHeading.id='cfa-wildlife-credits-title';box.append(creditsHeading);
  const list=document.createElement('ul');
  for(const s of scenes){
    const li=document.createElement('li'),title=document.createElement('strong');title.textContent=s.title||s.id;
@@ -96,7 +94,7 @@ function addCredits(){
    }
    list.append(li);
  }
- dialog.append(list);document.body.append(dialog);creditsButton.addEventListener('click',()=>dialog.showModal());creditsClose.addEventListener('click',()=>dialog.close());labels();
+ box.append(list);(document.getElementById('cfaFooterSceneCredits')||footer).append(box);labels();
 }
 (async()=>{
  try{
