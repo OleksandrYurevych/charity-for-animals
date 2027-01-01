@@ -1,0 +1,37 @@
+/* Lightweight catalogue cards and controls, no CSS/JS animation loops. */
+#filters{display:flex;gap:.45rem;flex-wrap:wrap;margin:0 0 .6rem;align-items:center}
+#filters button{min-height:44px;padding:.55rem .8rem;border-radius:999px;white-space:normal;line-height:1.2}
+.cfa-explorer-tools,.cfa-explorer-pager,.cfa-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;min-width:0}
+.cfa-explorer-tools{padding:.7rem;margin:.65rem 0;border:1px solid #b99a5555;border-radius:15px;background:color-mix(in srgb,var(--panel,#1f3228),transparent 12%)}
+.cfa-chip{font:inherit;font-size:.9rem;font-weight:650;line-height:1.2;min-height:44px;min-width:44px;padding:.53rem .78rem;border:1px solid #b99a5577;border-radius:12px;background:transparent;color:inherit;overflow-wrap:anywhere}
+.cfa-chip:hover,.cfa-chip[aria-pressed=true]{background:#e6cb8d;color:#1d241c;border-color:#f0d99a}
+.cfa-chip:disabled{opacity:.55;cursor:not-allowed}
+.cfa-explorer-tools :focus-visible,.cfa-explorer-pager :focus-visible,#cards :focus-visible,.cfa-story-detail :focus-visible{outline:3px solid #ffd87a;outline-offset:3px}
+.cfa-explorer-status{flex:1 0 100%;font-size:.9rem;min-height:0;color:inherit}
+.cfa-explorer-status:empty{display:none}
+.cfa-motion-choice{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.15rem .5rem;font-size:.85rem;cursor:pointer}
+.cfa-motion-choice input{width:1.2rem;height:1.2rem;accent-color:#e8cc85}
+.cfa-explorer-pager{justify-content:center;margin:1rem 0 2rem;padding:.6rem;border:1px solid #b99a5555;border-radius:14px}
+.cfa-explorer-pager[hidden]{display:none!important}
+.cfa-explorer-pager>span{font-weight:650;min-width:6rem;text-align:center}
+#cards.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1rem;align-items:stretch;scroll-margin-top:90px}
+#cards .cfa-wild-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid #b99a5555;box-shadow:0 6px 18px #0003;background:linear-gradient(160deg,#2c4a37 0%,var(--panel,#1b2d24) 50%);transition:transform .18s ease-out,border-color .18s ease-out}
+#cards .cfa-wild-card .placeholder{position:relative;overflow:hidden;aspect-ratio:4/3;height:auto;min-height:145px;max-height:220px;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 20%,#49674c,#1b3529);font-size:3rem}
+#cards .cfa-wild-card .placeholder img{width:100%;height:100%;object-fit:cover;transition:transform .25s ease-out}
+#cards .cfa-wild-card section{display:flex;flex-direction:column;flex:1;gap:.35rem;padding:.85rem;min-width:0}
+#cards .cfa-wild-card section h2{font-size:clamp(1.07rem,2vw,1.32rem);line-height:1.25;margin:.05rem 0;overflow-wrap:anywhere}
+#cards .cfa-wild-card section p{font-size:.9rem;line-height:1.45;margin:.35rem 0;overflow-wrap:anywhere}
+#cards .cfa-wild-card section small{font-size:.76rem;line-height:1.35}
+#cards .cfa-wild-card .detailOpen{align-self:flex-start;margin-top:auto;min-height:44px}
+#cards .cfa-card-actions{margin-top:.3rem}
+#cards .cfa-wild-card .cfa-source-disclosure{font-size:.78rem}
+.cfa-story-detail{margin-top:1rem;border-top:1px solid #b99a5555;padding-top:.8rem}
+.cfa-story-note,.cfa-taxonomy{font-size:.85rem;opacity:.85}
+.cfa-story-text h3{margin:1rem 0 .4rem}
+.cfa-story-text li{line-height:1.6;margin:.4rem 0}
+.cfa-story-text a{overflow-wrap:anywhere}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){html:not(.cfa-no-card-motion) #cards .cfa-wild-card:hover,html:not(.cfa-no-card-motion) #cards .cfa-wild-card:focus-within{transform:translateY(-3px);border-color:#edcf8b}html:not(.cfa-no-card-motion) #cards .cfa-wild-card:hover .placeholder img{transform:scale(1.035)}}
+@media(prefers-reduced-motion:reduce){#cards .cfa-wild-card,#cards .cfa-wild-card .placeholder img{transition:none!important;animation:none!important;transform:none!important}}
+.cfa-no-card-motion #cards .cfa-wild-card,.cfa-no-card-motion #cards .cfa-wild-card .placeholder img{transition:none!important;animation:none!important;transform:none!important}
+@media(max-width:620px){#filters{gap:.3rem}#filters button{font-size:.78rem;padding:.45rem .65rem}#cards.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}#cards .cfa-wild-card section{padding:.65rem;gap:.25rem}#cards .cfa-wild-card .placeholder{min-height:100px;max-height:155px}#cards .cfa-card-actions .cfa-chip{width:100%;font-size:.8rem}#cards .cfa-wild-card section h2{font-size:1rem}#cards .cfa-wild-card section p{font-size:.82rem}.cfa-explorer-tools{padding:.55rem;gap:.35rem}.cfa-chip{font-size:.82rem}}
+@media(max-width:390px){#cards.grid{grid-template-columns:minmax(0,1fr)}}
