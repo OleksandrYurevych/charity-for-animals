@@ -106,6 +106,18 @@ window.CFAAnimalStories = {
             "Su larga cola le ayuda a mantener el equilibrio.",
             "Vive en montañas abruptas de Asia Central."
           ]
+        },
+        "it": {
+          "title": "Leopardo delle nevi",
+          "summary": "Un viaggiatore silenzioso tra le montagne.",
+          "story": [
+            "Immagina un pendio innevato dove un felino grigio e maculato quasi scompare tra le pietre. Il leopardo delle nevi utilizza la sua straordinaria coda per mantenere l'equilibrio sui ripidi sentieri di montagna.",
+            "Il folto mantello gli permette di sopportare il freddo degli altopiani dell'Asia centrale. Proteggere gli habitat montani collegati aiuta questi felini elusivi e gli altri animali selvatici a prosperare."
+          ],
+          "facts": [
+            "La lunga coda aiuta a mantenere l'equilibrio.",
+            "Vive nelle montagne rocciose dell'Asia centrale."
+          ]
         }
       },
       "classification": {
@@ -220,6 +232,18 @@ window.CFAAnimalStories = {
             "El pelo de sus patas lo aísla del frío.",
             "Su larga cola le ayuda a mantener el equilibrio en los árboles."
           ]
+        },
+        "it": {
+          "title": "Panda rosso",
+          "summary": "Un piccolo acrobata nella foresta di bambù.",
+          "story": [
+            "In alto, in una fresca foresta, un panda rosso si muove sui rami con sorprendente sicurezza. Il folto pelo rossiccio e la coda soffice lo aiutano quando l'aria di montagna si raffredda.",
+            "Il bambù costituisce una parte importante della sua dieta. Una foresta collegata, ricca di alberi e bambù, offre a questo animale timido riparo, cibo e spazio per spostarsi. Ammiralo in natura o osservandolo con rispetto, mai come animale domestico."
+          ],
+          "facts": [
+            "Il pelo sulle zampe protegge dal freddo.",
+            "La lunga coda aiuta a bilanciarsi sugli alberi."
+          ]
         }
       },
       "classification": {
@@ -330,6 +354,18 @@ window.CFAAnimalStories = {
             "Sus patas están cubiertas de pelo en invierno.",
             "Muchos ejemplares cambian de color con las estaciones."
           ]
+        },
+        "it": {
+          "title": "Volpe artica",
+          "summary": "Una piccola volpe vestita per l'inverno del nord.",
+          "story": [
+            "Nella tundra priva di alberi, una piccola volpe cammina sulla neve con le zampe coperte di pelo. Molte volpi artiche sviluppano un mantello invernale chiaro, poi passano al grigio o al marrone in estate.",
+            "Le famiglie possono ripararsi in tane utilizzate per generazioni. I cambiamenti dell'Artico influenzano il cibo e l'habitat da cui dipendono questi animali adattabili. Osservarli a distanza permette di non disturbare le loro dimore."
+          ],
+          "facts": [
+            "D'inverno le zampe sono ricoperte di pelo.",
+            "Molti individui cambiano colore del mantello con le stagioni."
+          ]
         }
       },
       "classification": {
@@ -439,6 +475,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Es el pingüino vivo más grande.",
             "Reconocen a los miembros de su familia por sus voces."
+          ]
+        },
+        "it": {
+          "title": "Pinguino imperatore",
+          "summary": "Insieme anche nel freddo antartico.",
+          "story": [
+            "Sul ghiaccio antartico i pinguini imperatore si stringono per conservare il calore. Il padre tiene l'uovo al caldo sopra i piedi, riparato da una piega della pelle, mentre la madre torna in mare per nutrirsi.",
+            "In seguito i genitori si riconoscono e riconoscono il pulcino attraverso i richiami tra migliaia di uccelli. Il ghiaccio marino stabile è fondamentale per la riproduzione, perciò il cambiamento climatico è una preoccupazione importante."
+          ],
+          "facts": [
+            "È il più grande pinguino vivente.",
+            "I membri della famiglia si riconoscono attraverso i richiami."
           ]
         }
       },
@@ -554,6 +602,18 @@ window.CFAAnimalStories = {
             "Su disco facial ayuda a recoger sonidos.",
             "La estructura de sus plumas reduce el ruido del vuelo."
           ]
+        },
+        "it": {
+          "title": "Barbagianni",
+          "summary": "Il visitatore dalle ali silenziose al crepuscolo.",
+          "story": [
+            "Al tramonto, un gufo dal piumaggio chiaro compare sopra un prato. Il disco facciale a forma di cuore aiuta a dirigere il suono verso le orecchie, mentre le morbide penne rendono ogni battito d'ali insolitamente silenzioso.",
+            "Il barbagianni trova il cibo grazie all'udito straordinario anche con poca luce. Prati e luoghi sicuri per nidificare lo aiutano a sopravvivere. Evitando di disturbare i nidi diamo a questi vicini notturni spazio per vivere."
+          ],
+          "facts": [
+            "Il disco facciale aiuta a raccogliere i suoni.",
+            "La struttura delle penne attenua il rumore del volo."
+          ]
         }
       },
       "classification": {
@@ -663,6 +723,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Es el animal más grande conocido.",
             "Su alimento principal es el kril."
+          ]
+        },
+        "it": {
+          "title": "Balenottera azzurra",
+          "summary": "Una gigante che si nutre di minuscoli animali oceanici.",
+          "story": [
+            "Nell'oceano aperto si sposta il più grande animale conosciuto nella storia della Terra. Nonostante le dimensioni straordinarie, la balenottera azzurra si nutre soprattutto di krill, filtrandolo dall'acqua con i fanoni.",
+            "Le balenottere azzurre percorrono distanze immense e comunicano con suoni profondi. Il loro oceano è pieno di legami fra creature piccole e grandi. Mantenere puliti i mari e rendere più sicura la navigazione aiuta a proteggere questo straordinario mammifero."
+          ],
+          "facts": [
+            "È il più grande animale conosciuto.",
+            "Si nutre principalmente di krill."
           ]
         }
       },
@@ -778,6 +850,18 @@ window.CFAAnimalStories = {
             "Las obreras pueden comunicar la ubicación del alimento mediante danzas.",
             "Muchos tipos de insectos polinizan plantas."
           ]
+        },
+        "it": {
+          "title": "Ape mellifera",
+          "summary": "La piccola danzatrice con una mappa dei fiori.",
+          "story": [
+            "Quando un'ape operaia scopre una zona ricca di fiori, può tornare nella colonia ed eseguire una danza. La direzione e la durata del movimento aiutano le altre operaie a trovare il cibo.",
+            "Spostandosi tra i fiori, le api trasportano il polline. Le api mellifere non sono le sole impollinatrici: contano anche api selvatiche, farfalle e altri insetti. Piantare fiori adatti al luogo e limitare i pesticidi dannosi aiuta tutti."
+          ],
+          "facts": [
+            "Le operaie possono comunicare la posizione del cibo danzando.",
+            "Molti tipi di insetti impollinano le piante."
+          ]
         }
       },
       "classification": {
@@ -892,6 +976,18 @@ window.CFAAnimalStories = {
             "Conserva branquias externas en la edad adulta.",
             "Es un anfibio, no un pez."
           ]
+        },
+        "it": {
+          "title": "Axolotl",
+          "summary": "Una salamandra dall'aspetto sorridente delle acque messicane.",
+          "story": [
+            "Immagina un canale tranquillo con una salamandra dotata di branchie piumose ai lati della testa. A differenza di molte salamandre, l'axolotl di solito conserva le caratteristiche acquatiche giovanili anche da adulto.",
+            "Il suo habitat originario d'acqua dolce nei pressi di Città del Messico si è molto ridotto. Ripristinare i canali e migliorare la qualità dell'acqua è essenziale per salvare gli axolotl selvatici; quelli in acquario non sostituiscono una popolazione selvatica sana."
+          ],
+          "facts": [
+            "Conserva branchie esterne da adulto.",
+            "È un anfibio, non un pesce."
+          ]
         }
       },
       "classification": {
@@ -1001,6 +1097,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Es el roedor vivo más grande.",
             "Suele vivir en grupos cerca del agua."
+          ]
+        },
+        "it": {
+          "title": "Capibara",
+          "summary": "Una nuotatrice socievole delle zone umide sudamericane.",
+          "story": [
+            "Accanto a un fiume del Sud America, i capibara pascolano in gruppo prima di scivolare in acqua. Occhi, orecchie e narici si trovano in alto sulla testa, permettendo a gran parte del corpo di restare sommersa.",
+            "Questi grandi roditori dipendono dall'acqua vicina e da aree adatte al pascolo. Anche se sembrano tranquilli, sono animali selvatici con esigenze sociali e ambientali complesse. Proteggendo le zone umide, proteggiamo le loro famiglie e molte altre specie."
+          ],
+          "facts": [
+            "È il più grande roditore vivente.",
+            "Vive di solito in gruppi vicino all'acqua."
           ]
         }
       },
@@ -1112,6 +1220,18 @@ window.CFAAnimalStories = {
             "Tiene las patas traseras palmeadas.",
             "Sus presas pueden formar humedales."
           ]
+        },
+        "it": {
+          "title": "Castoro europeo",
+          "summary": "Un ingegnere che contribuisce a modellare il fiume.",
+          "story": [
+            "Al calare della sera, un castoro trasporta rami verso l'acqua. Costruendo dighe dove le condizioni sono adatte, i castori possono rallentare i torrenti e creare zone umide che offrono riparo a molti esseri viventi.",
+            "I nuovi stagni possono attirare rane, insetti e uccelli. L'attività dei castori può influire anche sui terreni vicini, perciò a volte occorre trovare modi ponderati di convivere. Proteggere i corsi d'acqua e dare spazio ai processi naturali può giovare a interi ecosistemi."
+          ],
+          "facts": [
+            "Le zampe posteriori sono palmate.",
+            "Le dighe possono creare zone umide."
+          ]
         }
       },
       "classification": {
@@ -1221,6 +1341,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Es un marsupial, no un oso.",
             "Su dieta se compone principalmente de hojas de eucalipto."
+          ]
+        },
+        "it": {
+          "title": "Koala",
+          "summary": "Un abitante dall'aspetto assonnato delle foreste di eucalipto.",
+          "story": [
+            "Su un eucalipto australiano, un koala afferra un ramo con le forti zampe e riposa. È un marsupiale con una dieta specializzata a base di foglie di eucalipto.",
+            "Poiché alberi e foglie adatti sono essenziali, la perdita o la frammentazione dei boschi rende difficile la vita dei koala. Proteggere gli habitat e ricollegare le aree forestali aiuta questi straordinari abitanti degli alberi a trovare cibo e spostarsi in sicurezza."
+          ],
+          "facts": [
+            "È un marsupiale, non un orso.",
+            "Si nutre soprattutto di foglie di eucalipto."
           ]
         }
       },
@@ -1344,6 +1476,18 @@ window.CFAAnimalStories = {
             "Es herbívora.",
             "Su cría se desarrolla en la bolsa de la madre."
           ]
+        },
+        "it": {
+          "title": "Quokka",
+          "summary": "Un piccolo wallaby australiano dal musetto amichevole.",
+          "story": [
+            "Sulle isole e sul continente dell'Australia sudoccidentale, un piccolo wallaby si nutre di foglie ed erbe. La bocca sembra sorridere, ma è la forma del muso, non un invito a toccarlo.",
+            "I quokka sono marsupiali selvatici che hanno bisogno di habitat naturali sicuri. Se ne incontri uno, osservalo tranquillamente, non offrirgli il tuo cibo e lascia che scelga dove andare."
+          ],
+          "facts": [
+            "Il quokka è erbivoro.",
+            "Il piccolo si sviluppa nel marsupio della madre."
+          ]
         }
       }
     },
@@ -1458,6 +1602,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Tiene tres garras en cada extremidad delantera.",
             "Pasa gran parte de su vida en los árboles."
+          ]
+        },
+        "it": {
+          "title": "Bradipo dalla gola bruna",
+          "summary": "Un tranquillo viaggiatore tra le chiome.",
+          "story": [
+            "Tra le foglie di una foresta tropicale americana, un bradipo si muove lentamente lungo un ramo. Gli artigli ricurvi gli permettono di restare sospeso in sicurezza anche mentre riposa.",
+            "La vita tra le chiome è adatta a un animale che conserva energia e si nutre di foglie. Collegare le aree forestali aiuta i bradipi a muoversi sugli alberi senza attraversare pericolosi spazi aperti."
+          ],
+          "facts": [
+            "Ha tre artigli su ogni zampa anteriore.",
+            "Trascorre gran parte della vita sugli alberi."
           ]
         }
       }
@@ -1574,6 +1730,18 @@ window.CFAAnimalStories = {
             "Es la especie de zorro más pequeña.",
             "Sus orejas le ayudan a oír y a refrescarse."
           ]
+        },
+        "it": {
+          "title": "Fennec",
+          "summary": "Una piccola volpe del deserto dalle orecchie straordinarie.",
+          "story": [
+            "Quando il deserto si raffredda dopo il tramonto, un fennec esce dalla tana. Le enormi orecchie lo aiutano a sentire i piccoli animali e a disperdere il calore, mentre il pelo protegge le zampe sulla sabbia calda.",
+            "Il suo modo di vivere è adatto ai paesaggi aridi dell'Africa settentrionale. I deserti non sono vuoti: sono ecosistemi vivi da proteggere. I fennec hanno bisogno di ambienti naturali adatti, non di abitazioni comuni."
+          ],
+          "facts": [
+            "È la specie di volpe più piccola.",
+            "Le orecchie lo aiutano a sentire e raffreddarsi."
+          ]
         }
       }
     },
@@ -1688,6 +1856,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Se alimenta principalmente de vegetación acuática.",
             "Se comunica mediante sonidos y movimientos del cuerpo."
+          ]
+        },
+        "it": {
+          "title": "Cigno reale",
+          "summary": "Un visitatore aggraziato delle acque tranquille.",
+          "story": [
+            "Un cigno bianco scivola su uno stagno, poi allunga il lungo collo sott'acqua in cerca di piante. Nonostante sia chiamato anche cigno muto, può emettere sibili e altri suoni.",
+            "Una coppia può costruire il nido tra le canne e difendere i pulcini. Mantieni una distanza rispettosa, non disturbare i nidi e porta via i rifiuti. Le acque pulite fanno bene ai cigni e a tutta la comunità vivente intorno a loro."
+          ],
+          "facts": [
+            "Si nutre soprattutto di vegetazione acquatica.",
+            "Comunica con suoni e movimenti del corpo."
           ]
         }
       }
@@ -1804,6 +1984,18 @@ window.CFAAnimalStories = {
             "El macho tiene un plumaje nupcial especialmente colorido.",
             "Suele anidar en huecos de árboles."
           ]
+        },
+        "it": {
+          "title": "Anatra mandarina",
+          "summary": "Un uccello acquatico nei colori festosi della natura.",
+          "story": [
+            "Sui tranquilli stagni circondati da alberi, il maschio dell'anatra mandarina mostra un vistoso piumaggio arancione e crema, mentre la femmina si confonde con l'ambiente grazie a colori più delicati.",
+            "Queste anatre nidificano spesso nelle cavità degli alberi, quindi gli alberi sani vicino all'acqua dolce sono particolarmente preziosi. Osservale senza inseguirle e lascia che stagni e alberi restino la loro casa."
+          ],
+          "facts": [
+            "Il maschio ha un piumaggio nuziale particolarmente colorato.",
+            "Nidifica spesso nella cavità di un albero."
+          ]
         }
       }
     },
@@ -1918,6 +2110,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Tiene un distintivo capirote azul.",
             "Utiliza a menudo huecos de árboles o cajas nido."
+          ]
+        },
+        "it": {
+          "title": "Cinciarella",
+          "summary": "Una minuscola cantante blu e gialla del giardino.",
+          "story": [
+            "Sul bordo della chioma di un albero, un piccolo uccello con il cappuccio azzurro e il petto giallo cerca cibo. Si muove abilmente tra i rametti e in primavera può raccogliere muschio per un nido nascosto in una cavità.",
+            "Le cinciarelle frequentano giardini e boschi. Piante autoctone, cavità per nidificare e acqua pulita aiutano gli uccelli a trovare ciò di cui hanno bisogno. Ascolta in silenzio e godi delle numerose voci di un giardino in salute."
+          ],
+          "facts": [
+            "Ha un caratteristico cappuccio azzurro.",
+            "Utilizza spesso cavità degli alberi o cassette nido."
           ]
         }
       }
