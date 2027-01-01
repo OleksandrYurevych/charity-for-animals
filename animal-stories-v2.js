@@ -306,6 +306,30 @@ window.CFAAnimalStories2 = {
             "Τα αγκάθια του είναι τροποποιημένες τρίχες.",
             "Είναι κυρίως νυκτόβιος."
           ]
+        },
+        "hu": {
+          "title": "Európai sün",
+          "summary": "A kertek csendes kis éjszakai látogatója.",
+          "story": [
+            "Alkonyatkor egy kis sün a lehullott levelek között gerinctelen állatokat keres. Ha megijed, gömbölyűre húzódik össze, és védőtüskéi kifelé állnak.",
+            "Összefüggő zöldterületek, levélkupacok és biztonságos átjárók segíthetik a sünöket a kertben való közlekedésben. Ne zavard őket, és sérült sün esetén fordulj vadállatmentő szolgálathoz."
+          ],
+          "facts": [
+            "Tüskéi módosult szőrszálak.",
+            "Főként éjszaka aktív."
+          ]
+        },
+        "bg": {
+          "title": "Европейски таралеж",
+          "summary": "Тих малък нощен посетител на градините.",
+          "story": [
+            "По здрач таралеж проучва опадалите листа в търсене на безгръбначни. Когато се изплаши, може да се свие на кълбо, показвайки защитните си бодли.",
+            "Градина със свързани зелени пространства, купчини листа и безопасни проходи помага на таралежите да се движат. Не ги безпокойте и при ранено животно се обърнете към спасителна служба за диви животни."
+          ],
+          "facts": [
+            "Бодлите му са видоизменени косми.",
+            "Активен е предимно нощем."
+          ]
         }
       }
     },
@@ -612,6 +636,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Το περίφημο κάλεσμά της μοιάζει με ανθρώπινο γέλιο.",
             "Η ανατροφή των μικρών μπορεί να γίνεται με τη βοήθεια των μεγαλύτερων απογόνων."
+          ]
+        },
+        "hu": {
+          "title": "Kacagójancsi",
+          "summary": "Madár, amelynek hangja nevetéshez hasonlít.",
+          "story": [
+            "Hajnalban egy ausztrál erdőben nevetésre emlékeztető hangos kiáltás halad a fák között. A jégmadárfélék családjába tartozó nagy testű kacagójancsitól ered.",
+            "A kacagójancsik faodúkban fészkelhetnek, és az idősebb utódok néha segítenek felnevelni a következő fészekaljat. Az idős fák megőrzése otthont és gyülekezőhelyet biztosít e rendkívüli madarak számára."
+          ],
+          "facts": [
+            "Híres hangja emberi nevetéshez hasonlít.",
+            "Az idősebb utódok segíthetik a szaporodást."
+          ]
+        },
+        "bg": {
+          "title": "Смееща се кукабара",
+          "summary": "Птицата, чийто глас звучи като смях.",
+          "story": [
+            "На разсъмване в австралийска гора между дърветата се разнася силен вик, приличащ на смях. Той принадлежи на кукабарата, едър представител на семейство Земеродни рибарчета.",
+            "Кукабарите могат да гнездят в хралупи, а по-старите им малки понякога помагат за отглеждането на следващото люпило. Опазването на зрелите дървета осигурява на тези забележителни птици домове и места за събиране."
+          ],
+          "facts": [
+            "Известният ѝ вик прилича на човешки смях.",
+            "По-големите малки могат да помагат при отглеждането на следващото поколение."
           ]
         }
       }
@@ -920,6 +968,30 @@ window.CFAAnimalStories2 = {
             "Οι ενήλικοι έχουν χαρακτηριστικό πορτοκαλοκόκκινο στήθος.",
             "Τα νεαρά έχουν καφέ στικτό φτέρωμα."
           ]
+        },
+        "hu": {
+          "title": "Vörösbegy",
+          "summary": "Kis énekes narancsvörös mellel.",
+          "story": [
+            "A kis vörösbegy egy ágon ülve énekel a kertben. A talajban és az avarban férgeket és rovarokat keres, élénk melléről pedig könnyű felismerni.",
+            "A fiatal vörösbegyeknek még nincs narancsvörös mellük. A költési időben hagyd érintetlenül a sövényeket és a védett zugokat, hogy zavartalanul fészkelhessenek."
+          ],
+          "facts": [
+            "A felnőttek jellegzetes narancsvörös mellűek.",
+            "A fiatalok tollazata foltos barna."
+          ]
+        },
+        "bg": {
+          "title": "Червеногръдка",
+          "summary": "Малък певец с оранжево-червени гърди.",
+          "story": [
+            "Малка червеногръдка седи на клон и пее из градината. Търси червеи и насекоми в почвата и опадалите листа, а ярките ѝ гърди я правят лесно разпознаваема.",
+            "Младите червеногръдки още нямат оранжево-червени гърди. Оставяйте живите плетове и защитените кътчета непокътнати през размножителния сезон, за да могат птиците да гнездят спокойно."
+          ],
+          "facts": [
+            "Възрастните имат характерни оранжево-червени гърди.",
+            "Младите имат петнисто кафяво оперение."
+          ]
         }
       }
     },
@@ -1226,6 +1298,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Τα ενήλικα αρσενικά είναι γενικά μαύρα με κιτρινοπορτοκαλί ράμφος.",
             "Τα θηλυκά είναι γενικά καφέ."
+          ]
+        },
+        "hu": {
+          "title": "Fekete rigó",
+          "summary": "Ismerős dallamos esti hang.",
+          "story": [
+            "A fekete rigó a lehullott levelek között ugrálva rovarokat és férgeket keres. Alkonyat közeledtével a hím magas ülőhelyéről gazdag, folyamatos dallamokat énekelhet.",
+            "A fekete rigók gyümölcsöt is esznek, és parkokat, kerteket, erdőszéleket látogatnak. A sűrű sövények és termést hozó őshonos bokrok menedéket és élelmet nyújtanak."
+          ],
+          "facts": [
+            "A felnőtt hímek általában feketék, sárgásnarancs csőrrel.",
+            "A tojók általában barnák."
+          ]
+        },
+        "bg": {
+          "title": "Кос",
+          "summary": "Познат мелодичен глас на вечерта.",
+          "story": [
+            "Кос подскача сред опадалите листа в търсене на насекоми и червеи. Към здрач мъжкият може да пее от високо място богата, плавна поредица от мелодични фрази.",
+            "Косовете ядат и плодове и посещават паркове, градини и горски окрайнини. Гъстите живи плетове и местните плододаващи храсти осигуряват подслон и храна."
+          ],
+          "facts": [
+            "Възрастните мъжки обикновено са черни с жълто-оранжев клюн.",
+            "Женските обикновено са кафяви."
           ]
         }
       }
@@ -1534,6 +1630,30 @@ window.CFAAnimalStories2 = {
             "Τα αρσενικά έχουν ιριδίζοντα ρουμπινί λαιμό.",
             "Μπορεί να αιωρείται και να πετά προς τα πίσω."
           ]
+        },
+        "hu": {
+          "title": "Rubintorkú kolibri",
+          "summary": "Apró madár szinte eltűnő szárnyakkal.",
+          "story": [
+            "Egy csöves virág mellett a kolibri a levegőben megállva nektárt iszik. Gyors szárnycsapásai lehetővé teszik a lebegést, sőt a rendkívül pontos hátrafelé repülést is.",
+            "Apró rovarokat is fog. Az őshonos virágos növényekkel teli kert utazása során táplálékot biztosíthat. Csodáld ezt a különleges röpülőt anélkül, hogy zavarnád."
+          ],
+          "facts": [
+            "A hímek torka irizáló rubinvörös.",
+            "Képes lebegni és hátrafelé repülni."
+          ]
+        },
+        "bg": {
+          "title": "Рубиногърло колибри",
+          "summary": "Миниатюрна птица с крила, които сякаш изчезват.",
+          "story": [
+            "Край тръбесто цвете колибри спира във въздуха и пие нектар. Бързите му крила позволяват да се задържа на място и дори да лети назад с удивителна точност.",
+            "То лови и дребни насекоми. Градина с местни цъфтящи растения може да осигури храна по пътя му. Възхищавайте се на този необикновен летец, без да го безпокоите."
+          ],
+          "facts": [
+            "Мъжките имат преливащо рубинено гърло.",
+            "Може да се задържа във въздуха и да лети назад."
+          ]
         }
       }
     },
@@ -1840,6 +1960,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Η φυσική του κατοικία περιλαμβάνει την ατόλη Αλντάμπρα.",
             "Είναι ένα από τα μεγαλύτερα είδη χερσαίων χελωνών."
+          ]
+        },
+        "hu": {
+          "title": "Aldabrai óriásteknős",
+          "summary": "Szigeti óriás, amely egyenletes tempóban él.",
+          "story": [
+            "Egy indiai-óceáni atollon óriásteknős sétál egyenletesen a növényzetben, növényeket legelve. Hatalmas páncélja és erős lábai jellegzetes szigetlakóvá teszik.",
+            "E teknősök évtizedekig élhetnek, és táplálkozásukkal alakítják a növényzetet. A szigetek élőhelyeinek és káros betelepített állatokkal szembeni védelme hozzájárul jövőjük biztosításához."
+          ],
+          "facts": [
+            "Őshonos élőhelyéhez tartozik az Aldabra-atoll.",
+            "Az egyik legnagyobb szárazföldi teknősfaj."
+          ]
+        },
+        "bg": {
+          "title": "Алдабрска гигантска костенурка",
+          "summary": "Островен гигант с равномерен ритъм на живот.",
+          "story": [
+            "На атол в Индийския океан гигантска костенурка върви бавно сред растителността и пасе растения. Огромната ѝ черупка и здравите крака я правят отличителен островен обитател.",
+            "Тези костенурки могат да живеят много десетилетия и да променят растителността чрез храненето си. Опазването на островите от увреждане на местообитанията и вредни внесени животни помага да защитим бъдещето им."
+          ],
+          "facts": [
+            "Естественият ѝ ареал включва атола Алдабра.",
+            "Тя е един от най-големите видове сухоземни костенурки."
           ]
         }
       }
@@ -2148,6 +2292,30 @@ window.CFAAnimalStories2 = {
             "Είναι δενδρόβιο ερπετό.",
             "Η διατροφή του είναι κυρίως φυτικής προέλευσης."
           ]
+        },
+        "hu": {
+          "title": "Zöld leguán",
+          "summary": "Levelekkel táplálkozó gyík a napsütésben.",
+          "story": [
+            "A zöld leguán víz fölé nyúló ágon pihen és melegszik a napon. Erős karmai segítik a fákon haladást, hosszú farka pedig az egyensúlyozást.",
+            "Főként leveleket és más növényi anyagokat fogyaszt, és jól úszik. Soha ne engedj szabadon egy megunt házi kedvenc leguánt; szenvedhet, vagy károsíthatja a helyi élővilágot."
+          ],
+          "facts": [
+            "Fákon élő hüllő.",
+            "Tápláléka főként növényi eredetű."
+          ]
+        },
+        "bg": {
+          "title": "Зелена игуана",
+          "summary": "Гущер, който яде листа и почива на слънце.",
+          "story": [
+            "Зелена игуана почива на клон над водата и се топли на слънце. Силните ѝ нокти помагат да се движи по дърветата, а дългата опашка поддържа равновесието.",
+            "Тя яде предимно листа и други растителни части и е добър плувец. Никога не пускайте нежелана домашна игуана навън; тя може да пострада или да навреди на местната дива природа."
+          ],
+          "facts": [
+            "Дървесно влечуго.",
+            "Храната ѝ е предимно растителна."
+          ]
         }
       }
     },
@@ -2454,6 +2622,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Τα ψάρια κλόουν ζουν με συγκεκριμένες ανεμώνες ξενιστές.",
             "Η σχέση τους είναι παράδειγμα αμοιβαιότητας."
+          ]
+        },
+        "hu": {
+          "title": "Közönséges bohóchal",
+          "summary": "Kis hal szokatlan zátonybeli barátsággal.",
+          "story": [
+            "A tengeri rózsa hullámzó tapogatói között egy narancsszínű-fehér bohóchal talál menedéket. Védő nyálkarétege segít, hogy gazdája közelében éljen anélkül, hogy más halakhoz hasonlóan megcsípnék.",
+            "A hal és a tengeri rózsa kölcsönösen előnyös kapcsolatban élhet, ami a mutualizmus példája. Az egészséges korallzátonyok mindkettőjüknek otthont nyújtanak; óvd az óceánt a hulladéktól, és ne rongáld a zátonyokat."
+          ],
+          "facts": [
+            "A bohóchalak meghatározott gazda-tengeri rózsákkal élnek.",
+            "Kapcsolatuk a mutualizmus példája."
+          ]
+        },
+        "bg": {
+          "title": "Обикновена риба клоун",
+          "summary": "Малка риба с необичайно приятелство на рифа.",
+          "story": [
+            "Сред люлеещите се пипала на морска анемония оранжево-бяла риба клоун намира убежище. Защитната ѝ слуз помага да живее до гостоприемника, без да бъде ужилена като много други риби.",
+            "Рибата и анемонията могат да извличат взаимна полза от връзката си, пример за мутуализъм. Здравите коралови рифове осигуряват дом и на двете, затова пазете океана от отпадъци и не повреждайте рифовете."
+          ],
+          "facts": [
+            "Рибите клоуни живеят с определени видове анемонии.",
+            "Връзката им е пример за мутуализъм."
           ]
         }
       }
@@ -2762,6 +2954,30 @@ window.CFAAnimalStories2 = {
             "Ανήκει στην οικογένεια των χειρουργόψαρων.",
             "Ζει σε τροπικά θαλάσσια ενδιαιτήματα υφάλων."
           ]
+        },
+        "hu": {
+          "title": "Palettás doktorhal",
+          "summary": "Egy kék színfolt a trópusi zátonyok között.",
+          "story": [
+            "Az Indo-csendes-óceáni térség trópusi zátonyain élénkkék, sötét mintázatú, sárga farkú hal halad az áramlásban. A palettás doktorhal algákkal és más apró táplálékokkal táplálkozik.",
+            "A korallzátonyok biztosítják a sok hal számára szükséges zugokat és tereket. Kíméletesen készült víz alatti felvételeken vagy felelősen működtetett akváriumban csodáld meg őket; soha ne érintsd meg és ne távolítsd el a zátony élőlényeit."
+          ],
+          "facts": [
+            "A doktorhalfélék családjába tartozik.",
+            "Trópusi tengeri zátonyokon él."
+          ]
+        },
+        "bg": {
+          "title": "Синя риба хирург",
+          "summary": "Син цветен акцент сред тропическите рифове.",
+          "story": [
+            "В тропическите рифове на Индо-Тихоокеанския регион яркосиня риба с тъмна шарка и жълта опашка се движи в течението. Синята риба хирург се храни с водорасли и друга дребна храна.",
+            "Кораловите рифове осигуряват кътчета и пространства, необходими на много риби. Най-добре им се възхищавайте чрез ненатрапчиви подводни кадри или отговорно управляван аквариум; никога не докосвайте и не отстранявайте обитатели на рифа."
+          ],
+          "facts": [
+            "Принадлежи към семейство Риби хирурзи.",
+            "Живее в тропически морски рифове."
+          ]
         }
       }
     },
@@ -3068,6 +3284,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Είναι ασπόνδυλο, όχι ψάρι.",
             "Ο κύκλος ζωής του περιλαμβάνει στάδια πολύποδα και μέδουσας."
+          ]
+        },
+        "hu": {
+          "title": "Füles medúza",
+          "summary": "Áttetsző harang, amely a dagállyal sodródik.",
+          "story": [
+            "A füles medúza finoman pulzáló áttetsző harangjával halad a vízben. Tapogatói az áramlással sodródó apró zsákmányt gyűjtik össze, kocsonyás teste pedig nagyrészt víz.",
+            "A füles medúzának több fejlődési szakasza van, köztük apró, rögzült polip és szabadon úszó kifejlett medúza. A műanyag zacskók medúzának tűnhetnek az őket fogyasztó állatok számára, így a szemét távol tartása a tengertől védi a tengeri élővilágot."
+          ],
+          "facts": [
+            "Gerinctelen állat, nem hal.",
+            "Életciklusában polip- és medúzaszakasz szerepel."
+          ]
+        },
+        "bg": {
+          "title": "Ушата медуза",
+          "summary": "Прозрачна камбанка, носеща се с приливите.",
+          "story": [
+            "Ушата медуза леко пулсира с прозрачната си камбанка във водата. Пипалата ѝ улавят дребна плячка, носена от течението, а желеподобното ѝ тяло се състои главно от вода.",
+            "Ушатите медузи имат няколко жизнени стадия, включително малък прикрепен полип и свободно плуващ възрастен индивид. Пластмасовите торбички могат да приличат на медузи за животните, които се хранят с тях, затова предпазването на морето от отпадъци опазва морския живот."
+          ],
+          "facts": [
+            "Тя е безгръбначно животно, а не риба.",
+            "Жизненият ѝ цикъл включва стадии на полип и медуза."
           ]
         }
       }
@@ -3376,6 +3616,30 @@ window.CFAAnimalStories2 = {
             "Είναι κοινωνική μέλισσα.",
             "Επισκέπτεται πολλά είδη ανθοφόρων φυτών."
           ]
+        },
+        "hu": {
+          "title": "Földi poszméh",
+          "summary": "Szőrös látogató, amely életet hoz a virágokhoz.",
+          "story": [
+            "Egy kerek, szőrös poszméh virágról virágra jár nektárt és virágport keresve. A virágpor a testére tapad, és eljuthat a következő virágra.",
+            "Ezek a poszméhek fontos beporzók lehetnek a kertekben és szántókon. A különböző évszakokban virágzó őshonos növények sokfélesége táplálékot biztosít számukra; ne zavard fészkeiket, és ne permetezd a virágokat káros szerekkel."
+          ],
+          "facts": [
+            "Társas életmódú méh.",
+            "Sokféle virágos növényt látogat."
+          ]
+        },
+        "bg": {
+          "title": "Земна пчела",
+          "summary": "Пухкав посетител, който носи живот на цветята.",
+          "story": [
+            "Кръгла, пухкава земна пчела посещава цвете след цвете в търсене на нектар и прашец. Прашецът полепва по тялото ѝ и може да бъде пренесен на следващия цвят.",
+            "Тези земни пчели могат да бъдат важни опрашители в градините и земеделските площи. Разнообразие от местни цветя, цъфтящи през различни сезони, им осигурява храна; не безпокойте гнездата им и не пръскайте цветята с вредни химикали."
+          ],
+          "facts": [
+            "Това е социална пчела.",
+            "Посещава много видове цъфтящи растения."
+          ]
         }
       }
     },
@@ -3683,6 +3947,30 @@ window.CFAAnimalStories2 = {
             "Ανήκει στην οικογένεια των κορακοειδών.",
             "Τα σκούρα φτερά της μπορεί να δείχνουν ιριδίζοντα χρώματα."
           ]
+        },
+        "hu": {
+          "title": "Szarka",
+          "summary": "Kíváncsi fekete-fehér szomszéd.",
+          "story": [
+            "Egy magas ágon ülő szarka éber szemmel figyeli a kertet. Hosszú farka és kontrasztos tollazata könnyen felismerhető, sötét tollai pedig kék és zöld fényben csilloghatnak.",
+            "A szarkák jól alkalmazkodó mindenevők, a varjúfélék családjába tartoznak. Összetett fészket építenek és sokféle élőhelyet használnak. Figyeld őket anélkül, hogy jónak vagy rossznak ítélnéd meg a madarat: mindegyiknek megvan a szerepe a természetben."
+          ],
+          "facts": [
+            "A varjúfélék családjába tartozik.",
+            "Sötét tollai irizáló színeket mutathatnak."
+          ]
+        },
+        "bg": {
+          "title": "Сврака",
+          "summary": "Любопитен черно-бял съсед.",
+          "story": [
+            "От висок клон сврака наблюдава градината с бдителни очи. Дългата ѝ опашка и контрастното оперение са лесно разпознаваеми, а тъмните пера могат да преливат в синьо и зелено.",
+            "Свраките са приспособими всеядни птици от семейство Вранови. Правят сложни гнезда и използват разнообразни местообитания. Наблюдавайте ги, без да приемате, че птицата е добра или лоша: всяка има роля в природата."
+          ],
+          "facts": [
+            "Принадлежи към семейство Вранови.",
+            "Тъмните ѝ пера могат да показват преливащи цветове."
+          ]
         }
       }
     },
@@ -3989,6 +4277,30 @@ window.CFAAnimalStories2 = {
           "facts": [
             "Ζει στις ακτές της νότιας Αφρικής.",
             "Τα φτερά του είναι προσαρμοσμένα για κολύμβηση."
+          ]
+        },
+        "hu": {
+          "title": "Pápaszemes pingvin",
+          "summary": "Pingvin, amely melegebb vidéken él.",
+          "story": [
+            "Nem minden pingvin él jégen. A pápaszemes pingvinek Afrika déli partvidékén élnek, ahol hideg óceáni áramlatok biztosítják tengeri táplálékuk alapját. Szárnyukat uszonyként használva úsznak a halak után.",
+            "A szárazföldre pihenni, vedleni és szaporodni jönnek. A fészkelőhelyek és az egészséges halállomány védelme, az óceáni szennyezés csökkentése és a vadon élő állatok területeinek tiszteletben tartása segítheti jövőjüket."
+          ],
+          "facts": [
+            "Afrika déli partvidékén él.",
+            "Szárnyai az úszáshoz alkalmazkodtak."
+          ]
+        },
+        "bg": {
+          "title": "Африкански пингвин",
+          "summary": "Пингвин, който живее в по-топла земя.",
+          "story": [
+            "Не всички пингвини живеят върху лед. Африканските пингвини обитават южните брегове на Африка, където студените океански течения поддържат морската им храна. Използват крилата си като плавници, за да плуват след рибите.",
+            "Излизат на сушата, за да почиват, сменят перата си и се размножават. Опазването на местата за гнездене и здравите рибни популации, намаляването на замърсяването и уважението към дивите местообитания могат да помогнат за бъдещето им."
+          ],
+          "facts": [
+            "Живее по южните брегове на Африка.",
+            "Крилата му са приспособени за плуване."
           ]
         }
       }

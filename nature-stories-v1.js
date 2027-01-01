@@ -296,6 +296,30 @@ window.CFANatureStories = {
             "Το κεφάλι του ηλίανθου περιέχει πολλά ξεχωριστά ανθίδια.",
             "Η καθημερινή κίνηση ενός νεαρού ηλίανθου ονομάζεται ηλιοτροπισμός."
           ]
+        },
+        "hu": {
+          "title": "A napraforgó kis napja",
+          "summary": "Egy virágzat apró virágok szomszédsága.",
+          "story": [
+            "Nézz meg közelről egy napraforgót egy nyári reggelen. Aranyszínű pereme egyetlen virágnak tűnik, de a sötét középen több száz apró virág zsúfolódik össze. A méhek virágporért és nektárért látogatják, később a madarak fedezik fel magvait.",
+            "A fiatal napraforgók követhetik a napfényt; számos kifejlett virágzat végül kelet felé fordul. Figyelj meg egyet az ablakból ugyanabban az órában több napon át. Ha napraforgót termesztesz, válassz pollent termelő fajtát, és ahol megfelelő, hagyj néhány magvas fejet a vadállatoknak."
+          ],
+          "facts": [
+            "A napraforgó virágzata sok egyedi virágot tartalmaz.",
+            "A fiatal napraforgók napi mozgását heliotropizmusnak nevezik."
+          ]
+        },
+        "bg": {
+          "title": "Малкото слънце на слънчогледа",
+          "summary": "Едно съцветие е квартал от безброй малки цветя.",
+          "story": [
+            "Вгледайте се в слънчоглед през лятна утрин. Златистият му венец изглежда като един цвят, но в тъмния център са сгъстени стотици дребни цветчета. Пчелите ги посещават за прашец и нектар, а по-късно птиците откриват семената.",
+            "Младите слънчогледи могат да се обръщат със слънчевата светлина; много зрели съцветия остават насочени на изток. Опитайте да наблюдавате едно от прозореца по едно и също време няколко дни. Ако отглеждате слънчогледи, изберете сорт, даващ прашец, и при подходящи условия оставете някои семенни глави за дивите животни."
+          ],
+          "facts": [
+            "Съцветието на слънчогледа съдържа много отделни цветчета.",
+            "Ежедневното движение на младия слънчоглед се нарича хелиотропизъм."
+          ]
         }
       }
     },
@@ -583,6 +607,30 @@ window.CFANatureStories = {
             "Οι φτέρες είναι αγγειώδη φυτά.",
             "Αναπαράγονται με σπόρια αντί για σπόρους."
           ]
+        },
+        "hu": {
+          "title": "A kibontakozó páfrány",
+          "summary": "Erdei növény rendkívüli növekedési móddal.",
+          "story": [
+            "Nedves erdőtalajon az összetekeredett zöld páfránylevél apró spirálnak tűnhet. Növekedés közben a tekercs széles levéllé nyílik. A virágos növényekkel ellentétben a páfrányoknak nincs szükségük virágra vagy magra a szaporodáshoz. Sok érett levél fonákján spóratermő képletek csoportjait láthatod.",
+            "A páfrányok belső szövetei vizet és tápanyagokat szállítanak. Némelyik fákon él anélkül, hogy közvetlenül azokból venne fel táplálékot. A levélről készült fénykép feltárhatja bonyolult mintázatát; hagyd helyükön a vadon élő növényeket, és szedés nélkül figyeld meg őket."
+          ],
+          "facts": [
+            "A páfrányok edényes növények.",
+            "Magok helyett spórákkal szaporodnak."
+          ]
+        },
+        "bg": {
+          "title": "Папратта, която се разгъва",
+          "summary": "Горско растение със забележителен начин на растеж.",
+          "story": [
+            "На влажния горски под навитият зелен лист на папрат може да изглежда като миниатюрна спирала. Докато расте, спиралата се разгръща в широк лист. За разлика от цъфтящите растения, папратите не се нуждаят от цветове или семена, за да се размножават. По долната страна на много зрели листа ще видите групи от спорообразуващи структури.",
+            "Папратите имат вътрешни тъкани, които пренасят вода и хранителни вещества. Някои растат по дърветата, без да получават храна пряко от гостоприемника. Снимка на лист може да разкрие сложния му рисунък; оставяйте дивите растения по местата им и ги наблюдавайте, без да ги късате."
+          ],
+          "facts": [
+            "Папратите са съдови растения.",
+            "Размножават се чрез спори вместо семена."
+          ]
         }
       }
     },
@@ -869,6 +917,30 @@ window.CFANatureStories = {
           "facts": [
             "Τα βρύα παράγουν σπόρια αντί για σπόρους.",
             "Μπορούν να βοηθούν στη συγκράτηση νερού και στη σταθεροποίηση του εδάφους."
+          ]
+        },
+        "hu": {
+          "title": "Miniatűr mohaerdő",
+          "summary": "Apró zöld növények saját világot építenek.",
+          "story": [
+            "Eső után a mohával borított szikla bársonyos zöld takarónak tűnik. Közelebbről nézve a takarót sok apró növény alkotja. A mohák felületükön veszik fel a nedvességet; a legtöbb ismert virágos növénnyel ellentétben nem rendelkeznek a vizet nagy távolságra szállító speciális edényszövetekkel.",
+            "Egy mohafolt visszatarthatja az esővizet, védheti a talajt és nedves menedéket nyújthat apró élőlényeknek. Megjelenése is változik, amikor nedves vagy száraz lesz. Tanulmányozhatod nagyítóval vagy kinagyított fényképen. Hagyd érintetlenül az egész szőnyeget apró lakói számára."
+          ],
+          "facts": [
+            "A mohák magok helyett spórákat termelnek.",
+            "Segíthetnek visszatartani a vizet és stabilizálni a talajt."
+          ]
+        },
+        "bg": {
+          "title": "Миниатюрна гора от мъх",
+          "summary": "Малки зелени растения изграждат свой собствен свят.",
+          "story": [
+            "След дъжд покрита с мъх скала изглежда като кадифено зелено одеяло. Отблизо се вижда, че одеялото се състои от много дребни растения. Мъховете поемат влага през повърхността си; за разлика от повечето познати цъфтящи растения, нямат специализирани проводящи тъкани, които пренасят вода на големи разстояния.",
+            "Петно мъх може да задържа дъждовна вода, да защитава почвата и да създава влажно убежище за малки същества. То променя вида си, когато се намокри или изсъхне. Можете да изследвате мъха с лупа или увеличена снимка. Оставете целия килим непокътнат за миниатюрните му обитатели."
+          ],
+          "facts": [
+            "Мъховете образуват спори, а не семена.",
+            "Могат да задържат вода и да укрепват почвата."
           ]
         }
       }
@@ -1163,6 +1235,30 @@ window.CFANatureStories = {
             "Ο άνεμος, το νερό και τα ζώα μπορούν να διασπείρουν σπόρους.",
             "Οι συνθήκες βλάστησης διαφέρουν ανά είδος."
           ]
+        },
+        "hu": {
+          "title": "Utazó magvak",
+          "summary": "Hogyan utaznak a növények lábak nélkül.",
+          "story": [
+            "A növény nem tud átsétálni a réten, utódai mégis néha messze nőnek. A szél felkaphatja a mag puha szőreit vagy szárnyait. A madarak gyümölcsevés után elvihetik a magokat, a víz egyes magokat lefelé sodorhat. Más magvak egyszerűen az anyanövény mellé hullanak.",
+            "Ha egy mag megfelelő helyre kerül, a víz és a megfelelő hőmérséklet sok fajnál megszüntetheti a nyugalmi állapotot. Az első gyökér gyakran a hajtás előtt jelenik meg. Figyeld a mag csírázását nedves edényben, kertészeti üzletből származó ismert és biztonságos magokkal. Ismeretlen fajokat ne juttass a vad élőhelyekre."
+          ],
+          "facts": [
+            "A szél, a víz és az állatok terjeszthetik a magokat.",
+            "A csírázás feltételei fajonként eltérnek."
+          ]
+        },
+        "bg": {
+          "title": "Семена на пътешествие",
+          "summary": "Как растенията пътуват без крака.",
+          "story": [
+            "Растението не може да прекоси ливадата пеша, но потомците му понякога растат надалеч. Вятърът може да понесе меките власинки или крилца на семето. Птиците могат да пренасят семена след ядене на плодове, а водата да отнесе някои надолу по течението. Други просто падат до родителското растение.",
+            "Когато семето достигне подходящо място, водата и правилната температура могат да събудят много видове от покоя. Първият корен често се появява преди кълна. Опитайте да наблюдавате покълване във влажен съд с познати, безопасни семена от градински магазин. Не въвеждайте непознати видове в диви местообитания."
+          ],
+          "facts": [
+            "Вятърът, водата и животните могат да разпространяват семена.",
+            "Условията за покълване са различни при различните видове."
+          ]
         }
       }
     },
@@ -1456,6 +1552,30 @@ window.CFANatureStories = {
             "Τα κέλπ είναι καφέ φύκια, όχι χερσαία φυτά.",
             "Το όργανο πρόσφυσης αγκυρώνει το φύκι σε σκληρή επιφάνεια."
           ]
+        },
+        "hu": {
+          "title": "Erdő a hullámok alatt",
+          "summary": "A tengeri moszaterdő élő víz alatti közösség.",
+          "story": [
+            "Képzelj el egy erdőt, amely sohasem látja közvetlenül az eget. A magas barna algák az óceánnal együtt ringanak, a fény felé nyújtózva. A tengeri moszat nem fa vagy virágos növény; rögzítőképlete a sziklát fogja, hosszú lemezei pedig szétterülnek a vízben. Halak, rákok és tengeri vidrák rejtőznek, táplálkoznak vagy pihennek itt.",
+            "A moszaterdők a partok közeli hűvös vizekben virágoznak. Meleg víz, szennyezés és a tengeri sünök állományának változása fenyegetheti őket. Nézd meg otthon a NOAA filmjeit, és figyeld a víz alatti lakók különböző formáit. A tiszta parti vizek védelme óvja világukat."
+          ],
+          "facts": [
+            "A tengeri moszat barna alga, nem szárazföldi növény.",
+            "Rögzítőképlete kemény felülethez erősíti."
+          ]
+        },
+        "bg": {
+          "title": "Гора под вълните",
+          "summary": "Горите от ламинарии са жив подводен квартал.",
+          "story": [
+            "Представете си гора, която никога не вижда пряко небето. Високи кафяви водорасли се люлеят в океана и се протягат към светлината. Ламинарията не е дърво или цъфтящо растение; прикрепващата ѝ част захваща скалата, а дългите пластини се разстилат във водата. Риби, раци и морски видри използват това местообитание за укритие, храна или почивка.",
+            "Горите от ламинарии процъфтяват в хладни крайбрежни води. Топлата вода, замърсяването и промените в популациите на морски таралежи могат да ги застрашат. Разгледайте филмите на NOAA от дома си и забележете различните форми на подводните обитатели. Опазването на чистите крайбрежни води защитава техния свят."
+          ],
+          "facts": [
+            "Ламинарията е кафяво водорасло, не сухоземно растение.",
+            "Прикрепващата част я закрепва към твърда повърхност."
+          ]
         }
       }
     },
@@ -1748,6 +1868,30 @@ window.CFANatureStories = {
           "facts": [
             "Τα κοράλλια είναι ζώα, όχι φυτά.",
             "Η λεύκανση των κοραλλιών είναι ένδειξη στρες, όχι αναγκαστικά θανάτου."
+          ]
+        },
+        "hu": {
+          "title": "A korallok élő városa",
+          "summary": "Apró állatok rendkívüli zátonyélőhelyeket építenek.",
+          "story": [
+            "A korallzátony kőből készült kertnek látszik, pedig nagy részét élő állatok építették. Az apró korallpolipok kemény kalcium-karbonát vázat hoznak létre. Számos zátonyépítő fajban a korall belsejében élő mikroszkopikus algák napfényből biztosítanak energiát, a korall pedig védett otthont kínál nekik.",
+            "Ha túl meleg a víz, a stressznek kitett korallok elveszíthetik algáikat és kifehéredhetnek. Kedvezőbb körülmények között egyesek felépülnek. A zátonyok sok halnak és más állatnak nyújtanak menedéket, és a part közelében csillapíthatják a hullámokat. Segíthetünk, ha nem engedünk hulladékot a vízbe, nem érintjük meg az élő korallokat, és tiszteletben tartjuk a védett területeket."
+          ],
+          "facts": [
+            "A korallok állatok, nem növények.",
+            "A korallfehéredés stressz jele, nem feltétlenül halál."
+          ]
+        },
+        "bg": {
+          "title": "Живият град на коралите",
+          "summary": "Миниатюрни животни строят забележителни рифови местообитания.",
+          "story": [
+            "Кораловият риф прилича на градина от камък, но голяма част от него е построена от живи животни. Малките коралови полипи създават твърди скелети от калциев карбонат. При много рифообразуващи видове микроскопични водорасли, живеещи в корала, осигуряват енергия от слънчевата светлина, а коралът им предлага защитен дом.",
+            "Когато водата стане твърде топла, стресираните корали могат да загубят водораслите си и да избледнеят. При подобряване на условията някои се възстановяват. Рифовете дават убежище на много риби и други животни и могат да смекчат вълните близо до брега. Можем да помогнем, като не замърсяваме водата, не докосваме живите корали и уважаваме защитените зони."
+          ],
+          "facts": [
+            "Коралите са животни, не растения.",
+            "Избелването на коралите е признак на стрес, не непременно смърт."
           ]
         }
       }
@@ -2047,6 +2191,30 @@ window.CFANatureStories = {
             "Οι υγρότοποι μπορούν να συγκρατούν πλημμυρικά νερά και να φιλτράρουν απορροές.",
             "Πολλά ζώα βασίζονται σε αυτούς για τροφή ή καταφύγιο."
           ]
+        },
+        "hu": {
+          "title": "Ahol a víz találkozik a szárazfölddel",
+          "summary": "A vizes élőhelyek a természet élő szivacsai.",
+          "story": [
+            "Egy mocsár csendesnek tűnhet, de a nádas egész állatközösséget rejt. A vizes élőhely elég nedves marad ahhoz, hogy jellegzetes növények és talajok fejlődjenek ki. Némelyik elnyeli az árvizet, lassítja az eróziót és felfogja az üledéket; mások halivadékok nevelőhelyei vagy vonuló madarak táplálkozóhelyei.",
+            "Nem minden vizes élőhely néz ki egyformán, és nem mindegyiket borítja állandóan víz. Lezárásuk, lecsapolásuk vagy burkolásuk értékes élőhelyet tüntethet el. Pallóútról vagy videón figyeld meg a különböző növényzetet és vízkedvelő állatokat. Maradj a kijelölt ösvényeken, hogy otthonuk biztonságban legyen."
+          ],
+          "facts": [
+            "A vizes élőhelyek visszatarthatják az árvizet és megszűrhetik a lefolyó vizet.",
+            "Sok állat függ tőlük táplálék vagy menedék miatt."
+          ]
+        },
+        "bg": {
+          "title": "Където водата среща сушата",
+          "summary": "Влажните зони са живата гъба на природата.",
+          "story": [
+            "Едно блато може да изглежда тихо, но тръстиките крият цяла общност животни. Влажната зона остава достатъчно мокра, за да се развият характерни растения и почви. Някои влажни зони поглъщат наводнения, забавят ерозията и задържат утайки; други са развъдници за риба или места за хранене на мигриращи птици.",
+            "Не всички влажни зони изглеждат еднакво и не всички са постоянно залети. Отводняването или асфалтирането им може да унищожи ценно местообитание. От дървена пътека или във видео потърсете различни видове растителност и водолюбиви животни. Оставайте на обозначените пътеки, за да бъде домът им безопасен."
+          ],
+          "facts": [
+            "Влажните зони могат да задържат наводнения и да филтрират оттичащата се вода.",
+            "Много животни разчитат на тях за храна или убежище."
+          ]
         }
       }
     },
@@ -2344,6 +2512,30 @@ window.CFANatureStories = {
             "Η εξάτμιση, η συμπύκνωση και τα κατακρημνίσματα είναι μέρη του κύκλου του νερού.",
             "Τα υπόγεια νερά είναι νερό που αποθηκεύεται και κινείται κάτω από την επιφάνεια της Γης."
           ]
+        },
+        "hu": {
+          "title": "Egy esőcsepp hosszú kalandja",
+          "summary": "A víz állandó mozgásban van a Földön.",
+          "story": [
+            "Képzelj el egy levélre hulló esőcseppet. Beszivároghat a talajba, és felszívhatják a gyökerek, egy folyóba csöpöghet, vagy elpárologhat a levegőbe. A vízgőz lehűl és cseppekké kondenzálódik a felhőkben. Később esőként vagy hóként visszatérhet a felszínre.",
+            "Némely víz hosszú ideig a föld alatt halad, mielőtt forrásként előtör vagy folyóba jut. Az emberek háztartási és mezőgazdasági célokra vesznek vizet, megváltoztatva mozgását és néha minőségét. Otthon segíthet a szivárgások javítása és a káros folyadékok lefolyóba öntésének elkerülése. Minden folyó valahonnan érkező vízzel kezdődik."
+          ],
+          "facts": [
+            "A párolgás, a kondenzáció és a csapadék a víz körforgásának részei.",
+            "A felszín alatti víz a Föld felszíne alatt tárolódó és mozgó víz."
+          ]
+        },
+        "bg": {
+          "title": "Дългото приключение на една дъждовна капка",
+          "summary": "Водата постоянно се движи през Земята.",
+          "story": [
+            "Представете си капка дъжд, падаща върху листо. Тя може да попие в почвата и да бъде погълната от корените, да се оттече в река или да се изпари във въздуха. Водните пари се охлаждат и кондензират в капчици в облаците. По-късно водата може да се върне на земята като дъжд или сняг.",
+            "Част от водата пътува дълго под земята, преди да излезе в извори или да попадне в реки. Хората черпят вода за домакинствата и земеделието, променяйки движението и понякога качеството ѝ. У дома можем да помогнем, като поправяме течове и не изливаме вредни течности в канализацията. Всяка река започва с вода, дошла отнякъде."
+          ],
+          "facts": [
+            "Изпарението, кондензацията и валежите са части от кръговрата на водата.",
+            "Подземните води са вода, съхранявана и движеща се под земната повърхност."
+          ]
         }
       }
     },
@@ -2630,6 +2822,30 @@ window.CFANatureStories = {
           "facts": [
             "Το κομπόστ δημιουργείται μέσω βιολογικής αποσύνθεσης.",
             "Οι μικροοργανισμοί χρειάζονται αέρα και κατάλληλη υγρασία."
+          ]
+        },
+        "hu": {
+          "title": "Konyhai maradékból kerti talaj",
+          "summary": "A komposztálás a tegnapi héjat a holnap kertjévé alakítja.",
+          "story": [
+            "Egy banánhéj szemétnek tűnhet, a mikroorganizmusok számára azonban táplálék. Egy jól kialakított komposzthalomban a konyhai maradékok és száraz levelek nedvesség és levegő segítségével lebomlanak. Idővel a keverék sötét, morzsalékos komposzttá válik, amely javíthatja a talajt és vízmegtartó képességét.",
+            "Kezdd kicsiben: gyűjts zöldségmaradékot, és egy megfelelő edényben keverd száraz levelekkel vagy egyszerű, aprított kartonnal. A hagyományos kerti komposztba ne tegyél húst, tejterméket, zsiradékot, állati ürüléket vagy műanyagot. Ha nincs kerted, keress helyi gyűjtési programot. Minden vegyes hulladéktól megmentett héj kis kísérlet a kíméletesebb életre."
+          ],
+          "facts": [
+            "A komposzt biológiai lebomlással keletkezik.",
+            "A mikroorganizmusoknak levegőre és megfelelő nedvességre van szükségük."
+          ]
+        },
+        "bg": {
+          "title": "От кухненски остатъци до градинска почва",
+          "summary": "Компостирането превръща вчерашната обелка в утрешната градина.",
+          "story": [
+            "Банановата обелка изглежда като отпадък, но за микроорганизмите е храна. В добре направена компостна купчина хранителните остатъци и сухите листа се разграждат с помощта на влага и въздух. С времето сместа става тъмен, ронлив компост, който може да подобри почвата и да помогне да задържа вода.",
+            "Започнете с малко: събирайте зеленчукови остатъци и ги комбинирайте със сухи листа или обикновен накъсан картон в подходящ съд. Избягвайте месо, млечни продукти, мазнини, животински изпражнения и пластмаси в обичайния дворен компост. Ако нямате градина, потърсете местна програма за събиране. Всяка обелка, спасена от общия боклук, е малък опит за по-щадящ живот."
+          ],
+          "facts": [
+            "Компостът се образува чрез биологично разграждане.",
+            "Микроорганизмите се нуждаят от въздух и подходяща влага."
           ]
         }
       }
@@ -2924,6 +3140,30 @@ window.CFANatureStories = {
             "Τα θαλάσσια απορρίμματα μπορούν να κινούνται μέσω των υδάτων.",
             "Η πρόληψη των αποβλήτων είναι συχνά ευκολότερη από την αφαίρεσή τους από τον ωκεανό."
           ]
+        },
+        "hu": {
+          "title": "A tiszta folyó otthon kezdődik",
+          "summary": "A napi döntések segíthetnek megóvni a tengert.",
+          "story": [
+            "Képzelj el egy papírcsomagolást, amelyet a szél a járdáról egy patakba fúj. A víz folyók és esetleg a tenger felé viszi. Az óceánokban és vízfolyásokban található emberi eredetű hulladékot tengeri hulladéknak nevezzük; az elveszett halászeszközökbe és műanyagdarabokba az állatok belegabalyodhatnak, vagy lenyelhetik őket.",
+            "A legjobb első lépés a hulladék megelőzése: használj újratölthető palackot és többször használható táskát, használd újra, amit lehet, és válogasd a hulladékot a helyi szabályok szerint. Egy közösségi takarítás segíthet, de tűket, vegyszereket vagy éles tárgyakat sose szedj fel magad. Ha nem juthatsz el a partra, megbízható információk megosztásával vagy helyi takarítás otthoni szervezésével is segíthetsz."
+          ],
+          "facts": [
+            "A tengeri hulladék vízfolyásokon keresztül terjedhet.",
+            "A hulladék megelőzése gyakran könnyebb, mint eltávolítása az óceánból."
+          ]
+        },
+        "bg": {
+          "title": "Чистата река започва у дома",
+          "summary": "Ежедневните решения могат да помогнат за опазване на морето.",
+          "story": [
+            "Представете си хартиена опаковка, отвята от тротоара в поток. Водата я носи към реките и вероятно към морето. Създадените от хората отпадъци в океаните и водните пътища се наричат морски отпадъци; изгубени риболовни принадлежности и пластмасови парчета могат да оплетат диви животни или да бъдат погълнати от тях.",
+            "Най-добрата първа стъпка е предотвратяването на отпадъци: носете бутилка и торба за многократна употреба, използвайте отново каквото можете и сортирайте отпадъците според местните правила. Общностно почистване може да помогне, но никога не събирайте сами игли, химикали или остри предмети. Ако не можете да стигнете до брега, споделянето на надеждна информация или организирането на местно почистване от дома също има значение."
+          ],
+          "facts": [
+            "Морските отпадъци могат да се пренасят по водните пътища.",
+            "Предотвратяването на отпадъците често е по-лесно от премахването им от океана."
+          ]
         }
       }
     },
@@ -3217,6 +3457,30 @@ window.CFANatureStories = {
             "Οι κήποι βροχής συλλέγουν και φιλτράρουν νερά απορροής.",
             "Η επιλογή των φυτών και η αποστράγγιση εξαρτώνται από τις τοπικές συνθήκες."
           ]
+        },
+        "hu": {
+          "title": "Esőt gyűjtő virágoskert",
+          "summary": "Az esőkertek óvhatják a patakokat és szépíthetik az utcákat.",
+          "story": [
+            "Vihar után a víz lezúdul a tetőkről és a burkolt utcákról. Az esőkert sekély, növényekkel beültetett terület, ahol a víz egy része összegyűlhet, lelassulhat és átszűrődhet a talajon, ahelyett, hogy közvetlenül a csatornába rohanna. Virágok és füvek vonzóvá tehetik a rovarok és emberek számára is.",
+            "A jól megtervezett esőkert a helyi talajhoz, időjáráshoz és vízviszonyokhoz illő növényeket használ. Biztonságos helyre és megfelelő vízelvezetésre van szüksége, nem csupán egy gödörre. Ismerj meg helyi példákat, és kérdezz meg egy hozzáértő közösségi kertészeti csoportot vagy önkormányzatot a megfelelő helyszínekről. Egy kis kert egy jóval nagyobb tisztavíz-hálózat része lehet."
+          ],
+          "facts": [
+            "Az esőkertek összegyűjtik és megszűrik a lefolyó vizet.",
+            "A növényválasztás és a vízelvezetés a helyi körülményektől függ."
+          ]
+        },
+        "bg": {
+          "title": "Цветна градина, която улавя дъжда",
+          "summary": "Дъждовните градини могат да пазят потоците и да украсяват улиците.",
+          "story": [
+            "След буря водата бързо се стича от покривите и настланите улици. Дъждовна градина е плитка засадена площ, където част от водата може да се събере, да забави движението си и да се филтрира през почвата, вместо направо да потече в канализацията. Цветята и тревите я правят привлекателна както за насекомите, така и за хората.",
+            "Добре проектираната дъждовна градина използва растения, подходящи за местната почва, климат и водни условия. Нуждае се от безопасно място и правилно отводняване, а не просто от дупка в земята. Можете да проучите местни примери и да попитате компетентна общностна градинарска група или общината за подходящи места. Малката градина може да бъде част от много по-голяма мрежа за чиста вода."
+          ],
+          "facts": [
+            "Дъждовните градини събират и филтрират оттичащата се вода.",
+            "Изборът на растения и отводняването зависят от местните условия."
+          ]
         }
       }
     },
@@ -3509,6 +3773,30 @@ window.CFANatureStories = {
           "facts": [
             "Η σκιά και η διαπνοή μπορούν να μειώσουν την τοπική ζέστη.",
             "Τα αστικά δέντρα μπορούν να παρέχουν ενδιαιτήματα και να βοηθούν στη διαχείριση της βροχής."
+          ]
+        },
+        "hu": {
+          "title": "Fák: csendes városi szomszédaink",
+          "summary": "Egy lombos utca hűvösebb és kellemesebb lehet.",
+          "story": [
+            "Forró délutánon egy fa árnyéka más világot kínál, mint a napsütötte járda. A levelek árnyékolják a felületeket és vízgőzt bocsátanak ki, ami hűtheti a környezetet. A gyökerek és a talaj az esővíz egy részét felszívhatják. Az ágak menedéket adnak a madaraknak, a virágok és magvak pedig táplálékot a vadállatoknak.",
+            "A városi fáknak térre, megfelelő fajokra, a megeredés idején vízre és gondos karbantartásra van szükségük. Egy egészséges utcai fa több mint dísz: kellemesebbé teheti az utat a gyalogosoknak, kerekesszékkel közlekedőknek és a közösségi közlekedésre váróknak. Támogasd a megfelelő városrészeknek árnyékot nyújtó helyi faültetési projekteket, szakértő tervezéssel és a meglévő fák gondozásával."
+          ],
+          "facts": [
+            "Az árnyékolás és a párologtatás csökkentheti a helyi hőséget.",
+            "A városi fák élőhelyet biztosíthatnak és segíthetnek kezelni a csapadékot."
+          ]
+        },
+        "bg": {
+          "title": "Дърветата: нашите тихи градски съседи",
+          "summary": "Зелената улица може да е по-прохладна и по-приветлива.",
+          "story": [
+            "В горещ следобед сянката на дърво предлага различен свят от огрения тротоар. Листата засенчват повърхностите и отделят водни пари, което може да охлади околността. Корените и почвата могат да погълнат част от валежите. Клоните приютяват птици, а цветовете или семената хранят дивите животни.",
+            "Градските дървета се нуждаят от пространство, подходящи видове, вода при прихващането и внимателна поддръжка. Здравото улично дърво е повече от украса: то може да направи маршрута по-удобен за пешеходци, хора с инвалидни колички и чакащи транспорт. Подкрепяйте местни проекти за засаждане, които осигуряват сянка в кварталите, където е нужна, с експертно планиране и грижа за съществуващите дървета."
+          ],
+          "facts": [
+            "Сянката и транспирацията могат да намалят местната горещина.",
+            "Градските дървета осигуряват местообитание и помагат за управление на валежите."
           ]
         }
       }

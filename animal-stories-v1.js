@@ -298,6 +298,30 @@ window.CFAAnimalStories = {
             "Η μακριά ουρά βοηθά στην ισορροπία.",
             "Ζει στα κακοτράχαλα βουνά της Κεντρικής Ασίας."
           ]
+        },
+        "hu": {
+          "title": "Hópárduc",
+          "summary": "Csendes vándor a hegyek között.",
+          "story": [
+            "Képzelj el egy havas hegyoldalt, ahol egy szürke, foltos macska szinte eltűnik a kövek között. A hópárduc rendkívüli farkát egyensúlyozó rúdként használja a meredek hegyi ösvényeken.",
+            "Vastag bundája segít átvészelni Közép-Ázsia hideg magashegységeinek időjárását. Az összefüggő hegyi élőhelyek védelme lehetővé teszi, hogy ezek a rejtőzködő macskák és a körülöttük élő vadállatok fennmaradjanak."
+          ],
+          "facts": [
+            "Hosszú farka segíti az egyensúlyozást.",
+            "Közép-Ázsia zord hegyvidékein él."
+          ]
+        },
+        "bg": {
+          "title": "Снежен леопард",
+          "summary": "Тих пътешественик сред планините.",
+          "story": [
+            "Представете си заснежен склон, където сива петниста котка почти изчезва сред камъните. Снежният леопард използва необикновената си опашка като прът за равновесие по стръмните планински пътеки.",
+            "Гъстата му козина помага да преживее студа във високите планини на Централна Азия. Опазването на свързаните планински местообитания позволява на тези потайни котки и дивите животни около тях да процъфтяват."
+          ],
+          "facts": [
+            "Дългата опашка помага за равновесието.",
+            "Живее в суровите планини на Централна Азия."
+          ]
         }
       },
       "classification": {
@@ -604,6 +628,30 @@ window.CFAAnimalStories = {
             "Τα τριχωτά πόδια του βοηθούν στη θερμομόνωση.",
             "Η μακριά ουρά βοηθά να ισορροπεί στα δέντρα."
           ]
+        },
+        "hu": {
+          "title": "Vörös panda",
+          "summary": "Kis akrobata a bambuszerdőben.",
+          "story": [
+            "A hűvös hegyi erdőben a vörös panda bámulatos magabiztossággal mozog az ágakon. Vastag vöröses bundája és bozontos farka jól jön, amikor lehűl a hegyi levegő.",
+            "A bambusz fontos része táplálékának. A fákkal és bambusszal összefüggő erdő menedéket, élelmet és mozgásteret biztosít ennek a félénk állatnak. A vadonban vagy kíméletes megfigyelés útján csodáld meg, soha ne háziállatként."
+          ],
+          "facts": [
+            "Szőrös talpa védi a hidegtől.",
+            "Hosszú farka segíti az egyensúlyozást a fákon."
+          ]
+        },
+        "bg": {
+          "title": "Червена панда",
+          "summary": "Малък акробат в бамбуковата гора.",
+          "story": [
+            "Високо в прохладната гора червената панда се движи по клоните с удивителна увереност. Гъстата ѝ червеникава козина и пухкава опашка са полезни, когато планинският въздух застудее.",
+            "Бамбукът е важна част от храната ѝ. Гората с непрекъснати участъци от дървета и бамбук осигурява на това срамежливо животно подслон, храна и пространство за движение. Възхищавайте му се в дивата природа или чрез ненатрапчиво наблюдение, никога като домашен любимец."
+          ],
+          "facts": [
+            "Окосмените лапи предпазват от студ.",
+            "Дългата опашка помага за равновесие по дърветата."
+          ]
         }
       },
       "classification": {
@@ -906,6 +954,30 @@ window.CFAAnimalStories = {
             "Τον χειμώνα η γούνα καλύπτει τις πατούσες της.",
             "Πολλά άτομα αλλάζουν χρώμα τριχώματος ανά εποχή."
           ]
+        },
+        "hu": {
+          "title": "Sarki róka",
+          "summary": "Kis róka északi téli öltözékben.",
+          "story": [
+            "A fátlan tundrán egy kis róka szőrrel fedett lábával jár a havon. Sok sarki róka világos téli bundát növeszt, amely nyárra szürkére vagy barnára változik.",
+            "A családok több nemzedék óta használt kotorékokban kereshetnek menedéket. A változó Északi-sarkvidék hatással van e jól alkalmazkodó állatok táplálékára és élőhelyére. Távolról figyeld őket, hogy otthonuk háborítatlan maradjon."
+          ],
+          "facts": [
+            "Télen szőr fedi a talpát.",
+            "Sok egyed bundaszíne évszakonként változik."
+          ]
+        },
+        "bg": {
+          "title": "Полярна лисица",
+          "summary": "Малка лисица, облечена за северната зима.",
+          "story": [
+            "В безлесната тундра малка лисица може да върви по снега с покрити с козина лапи. Много полярни лисици имат светла зимна козина, която през лятото става сива или кафява.",
+            "Семействата могат да намират убежище в бърлоги, използвани от много поколения. Променящата се Арктика засяга храната и местообитанията, от които зависят тези приспособими животни. Наблюдаването отдалече оставя домовете им необезпокоявани."
+          ],
+          "facts": [
+            "През зимата лапите са покрити с козина.",
+            "Много индивиди променят цвета на козината си според сезона."
+          ]
         }
       },
       "classification": {
@@ -1207,6 +1279,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Οι αυτοκρατορικοί πιγκουίνοι είναι οι μεγαλύτεροι ζωντανοί πιγκουίνοι.",
             "Αναγνωρίζουν τα μέλη της οικογένειάς τους από ατομικές φωνές."
+          ]
+        },
+        "hu": {
+          "title": "Császárpingvin",
+          "summary": "Együtt, még az antarktiszi hidegben is.",
+          "story": [
+            "Az antarktiszi jégen a császárpingvinek szorosan összebújnak, hogy megőrizzék a meleget. Az apa a jég fölött, a lábán, bőrredő alatt tartja melegen a tojást, míg az anya táplálkozni tér vissza a tengerbe.",
+            "Később a szülők több ezer madár között hangjukról ismerik fel egymást és fiókájukat. A stabil tengeri jég létfontosságú a szaporodási ciklusukhoz, ezért a változó éghajlat komoly aggodalomra ad okot."
+          ],
+          "facts": [
+            "A császárpingvin a legnagyobb ma élő pingvin.",
+            "Egyedi hívóhangjukról ismerik fel családtagjaikat."
+          ]
+        },
+        "bg": {
+          "title": "Императорски пингвин",
+          "summary": "Заедно дори в антарктическия студ.",
+          "story": [
+            "Върху антарктическия лед императорските пингвини се притискат един до друг, за да запазят топлината си. Бащата държи яйцето топло върху краката си над леда, под кожна гънка, докато майката се връща в морето да се храни.",
+            "По-късно родителите разпознават един друг и малкото си по гласовете сред хиляди птици. Стабилният морски лед е жизненоважен за размножителния им цикъл, затова изменението на климата е сериозна грижа."
+          ],
+          "facts": [
+            "Императорският пингвин е най-големият съвременен пингвин.",
+            "Разпознават членовете на семейството си по индивидуалните гласове."
           ]
         }
       },
@@ -1514,6 +1610,30 @@ window.CFAAnimalStories = {
             "Το πρόσωπό της βοηθά στη συλλογή ήχου.",
             "Η δομή των φτερών μειώνει τον θόρυβο της πτήσης."
           ]
+        },
+        "hu": {
+          "title": "Gyöngybagoly",
+          "summary": "A halk szárnyú alkonyati látogató.",
+          "story": [
+            "Alkonyatkor egy világos bagoly jelenik meg a rét fölött. Szív alakú arca segít a hangot a füléhez irányítani, puha evezőtollai pedig szokatlanul halkká teszik a szárnycsapásokat.",
+            "Rendkívüli hallásának köszönhetően gyenge fényben is megtalálja a táplálékot. A rétek és biztonságos fészkelőhelyek segítik fennmaradását. Ha nem zavarjuk szükségtelenül a fészkeket, teret adunk e csendes éjszakai szomszédoknak."
+          ],
+          "facts": [
+            "Arca segít összegyűjteni a hangot.",
+            "Tollainak szerkezete csökkenti a repülés zaját."
+          ]
+        },
+        "bg": {
+          "title": "Забулена сова",
+          "summary": "Тихокрил посетител по здрач.",
+          "story": [
+            "При здрач светла сова се появява над ливадата. Сърцевидното ѝ лице насочва звука към ушите, а меките махови пера правят всеки удар на крилата необичайно тих.",
+            "С изключителния си слух совата намира храна дори при слаба светлина. Ливадите и безопасните места за гнездене помагат за оцеляването ѝ. Като избягваме излишното безпокойство около гнездата, даваме пространство на тези нощни съседи."
+          ],
+          "facts": [
+            "Лицето ѝ помага да събира звука.",
+            "Структурата на перата намалява шума при полет."
+          ]
         }
       },
       "classification": {
@@ -1815,6 +1935,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Είναι το μεγαλύτερο γνωστό ζώο.",
             "Η κύρια τροφή της είναι το κριλ."
+          ]
+        },
+        "hu": {
+          "title": "Kék bálna",
+          "summary": "Óriás, amely apró tengeri állatokkal táplálkozik.",
+          "story": [
+            "A nyílt óceánon halad a Földön valaha élt legnagyobb ismert állat. Rendkívüli mérete ellenére a kék bálna főként krillel táplálkozik, amelyet sziláival szűr ki a tengervízből.",
+            "A kék bálnák óriási távolságokat járnak be, és mély hangokkal kommunikálnak. Óceáni otthonukban számtalan kapcsolat köti össze az apró és hatalmas élőlényeket. A tengerek tisztán tartása és a hajózás biztonságosabbá tétele védi ezt a rendkívüli emlőst."
+          ],
+          "facts": [
+            "A legnagyobb ismert állat.",
+            "Fő tápláléka a krill."
+          ]
+        },
+        "bg": {
+          "title": "Син кит",
+          "summary": "Гигант, който се храни с миниатюрни океански животни.",
+          "story": [
+            "През открития океан се движи най-голямото известно животно, живяло някога на Земята. Въпреки огромните си размери синият кит се храни предимно с крил, който филтрира от морската вода с баленовите си пластини.",
+            "Сините китове изминават огромни разстояния и общуват с дълбоки звуци. Океанският им дом е изпълнен с връзки между малки и големи същества. Чистите морета и по-безопасното корабоплаване помагат да опазим този забележителен бозайник."
+          ],
+          "facts": [
+            "Той е най-голямото известно животно.",
+            "Основната му храна е крил."
           ]
         }
       },
@@ -2122,6 +2266,30 @@ window.CFAAnimalStories = {
             "Οι εργάτριες μπορούν να μεταδίδουν τοποθεσίες με χορό.",
             "Πολλά είδη εντόμων επικονιάζουν φυτά."
           ]
+        },
+        "hu": {
+          "title": "Nyugati mézelő méh",
+          "summary": "Apró táncos virágok térképével.",
+          "story": [
+            "Amikor egy dolgozó méh ígéretes virágos helyre bukkan, visszatérhet a családhoz, és táncot járhat. Mozgásának iránya és időtartama segít a többi dolgozónak megtalálni a táplálékot.",
+            "A méhek virágról virágra járva virágport szállítanak. Nem a mézelő méhek az egyetlen beporzók: a vadméhek, lepkék és más rovarok is fontosak. A helyi környezetbe illő virágok ültetése és a káros növényvédő szerek korlátozása mindegyiküket segíti."
+          ],
+          "facts": [
+            "A dolgozók tánccal közölhetik a táplálék helyét.",
+            "Sokféle rovar porozza be a növényeket."
+          ]
+        },
+        "bg": {
+          "title": "Западна медоносна пчела",
+          "summary": "Малък танцьор с карта на цветята.",
+          "story": [
+            "Когато пчела работничка открие обещаващо място с цветя, може да се върне в семейството и да изпълни танц. Посоката и продължителността на движенията ѝ помагат на другите работнички да намерят храната.",
+            "Докато се движат между цветовете, пчелите пренасят прашец. Медоносните пчели не са единствените опрашители: дивите пчели, пеперудите и други насекоми също са важни. Засаждането на подходящи местни цветя и ограничаването на вредните пестициди помагат на всички тях."
+          ],
+          "facts": [
+            "Работничките могат да съобщават местоположението на храна чрез танц.",
+            "Много видове насекоми опрашват растенията."
+          ]
         }
       },
       "classification": {
@@ -2428,6 +2596,30 @@ window.CFAAnimalStories = {
             "Διατηρεί εξωτερικά βράγχια ως ενήλικο.",
             "Είναι αμφίβιο, όχι ψάρι."
           ]
+        },
+        "hu": {
+          "title": "Axolotl",
+          "summary": "Mosolygósnak látszó szalamandra a mexikói vizekben.",
+          "story": [
+            "Képzelj el egy csendes csatornát egy szalamandrával, amelynek fejéből kétoldalt tollszerű kopoltyúk nyúlnak ki. Sok más szalamandrával ellentétben az axolotl felnőttkorban is általában megtartja fiatalkori vízi tulajdonságait.",
+            "Mexikóváros környéki eredeti édesvízi élőhelye nagymértékben megfogyatkozott. A csatornák helyreállítása és a vízminőség javítása kulcsfontosságú a vadon élő axolotlok megmentésében; az akváriumi állatok nem pótolhatják az egészséges vad populációt."
+          ],
+          "facts": [
+            "Felnőttként is megtartja külső kopoltyúit.",
+            "Kétéltű, nem hal."
+          ]
+        },
+        "bg": {
+          "title": "Аксолотъл",
+          "summary": "Усмихнат на вид саламандър от мексиканските води.",
+          "story": [
+            "Представете си тих канал със саламандър, чиито перести хриле излизат отстрани на главата му. За разлика от много саламандри, аксолотълът обикновено запазва младежките си водни особености и в зряла възраст.",
+            "Първоначалното му сладководно местообитание около град Мексико е силно намаляло. Възстановяването на каналите и подобряването на качеството на водата са ключови за спасяването на дивите аксолотли; аквариумните животни не могат да заменят здрава дива популация."
+          ],
+          "facts": [
+            "Запазва външните си хриле като възрастен.",
+            "Той е земноводно, а не риба."
+          ]
         }
       },
       "classification": {
@@ -2729,6 +2921,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Είναι το μεγαλύτερο ζωντανό τρωκτικό.",
             "Ζει συνήθως σε κοινωνικές ομάδες κοντά στο νερό."
+          ]
+        },
+        "hu": {
+          "title": "Vízidisznó",
+          "summary": "Társas úszó Dél-Amerika vizes élőhelyein.",
+          "story": [
+            "Egy dél-amerikai folyó mellett a vízidisznók csoportosan legelnek, majd a vízbe csúsznak. Szemük, fülük és orrnyílásuk magasan helyezkedik el a fejen, így testük nagy része a víz alatt maradhat.",
+            "Ezek a nagy rágcsálók a közeli víztől és megfelelő legelőterületektől függenek. Bár nyugodtnak tűnhetnek, összetett társas és élőhelyi igényű vadállatok. A vizes élőhelyek védelme az ő családjaikat és számtalan más fajt is véd."
+          ],
+          "facts": [
+            "A legnagyobb ma élő rágcsáló.",
+            "Gyakran társas csoportokban él víz közelében."
+          ]
+        },
+        "bg": {
+          "title": "Капибара",
+          "summary": "Общителен плувец от влажните зони на Южна Америка.",
+          "story": [
+            "Край река в Южна Америка капибарите пасат в група, преди да се плъзнат във водата. Очите, ушите и ноздрите им са разположени високо на главата, така че голяма част от тялото може да остане потопена.",
+            "Тези големи гризачи зависят от близка вода и подходящи места за паша. Макар да изглеждат спокойни, те са диви животни със сложни социални и екологични потребности. Опазването на влажните зони защитава семействата им и безброй други видове."
+          ],
+          "facts": [
+            "Това е най-големият съвременен гризач.",
+            "Обикновено живее в социални групи близо до вода."
           ]
         }
       },
@@ -3032,6 +3248,30 @@ window.CFAAnimalStories = {
             "Οι κάστορες έχουν νηκτικές μεμβράνες στα πίσω πόδια.",
             "Τα φράγματά τους μπορούν να δημιουργήσουν υγροτόπους."
           ]
+        },
+        "hu": {
+          "title": "Eurázsiai hód",
+          "summary": "Mérnök, amely a folyót formálja.",
+          "story": [
+            "Alkonyatkor egy hód ágakat visz a vízhez. Megfelelő körülmények között gátakat építve a hódok lassíthatják a patakokat, és számos élőlénynek menedéket adó vizes területeket alakíthatnak ki.",
+            "Az új tavak békákat, rovarokat és madarakat vonzhatnak. A hódok a környező földterületekre is hatással lehetnek, ezért néha átgondolt együttélési megoldásokra van szükség. A vízfolyások védelme és a természetes folyamatoknak hagyott tér egész ökoszisztémáknak kedvezhet."
+          ],
+          "facts": [
+            "Hátsó lábán úszóhártyák vannak.",
+            "Gátjai vizes élőhelyeket hozhatnak létre."
+          ]
+        },
+        "bg": {
+          "title": "Европейски бобър",
+          "summary": "Инженер, който оформя реката.",
+          "story": [
+            "Привечер бобър носи клони към водата. Изграждайки бентове при подходящи условия, бобрите могат да забавят течението на потоците и да създават влажни места, които стават убежище за много организми.",
+            "Новите водоеми могат да привлекат жаби, насекоми и птици. Дейността на бобрите може да засегне и съседни земи, затова понякога са нужни обмислени начини за съжителство. Опазването на потоците и осигуряването на пространство за естествените процеси може да е от полза за цели екосистеми."
+          ],
+          "facts": [
+            "Бобрите имат плавателни ципи на задните лапи.",
+            "Бентовете им могат да създават влажни зони."
+          ]
         }
       },
       "classification": {
@@ -3333,6 +3573,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Είναι μαρσιποφόρο, όχι αρκούδα.",
             "Η διατροφή του αποτελείται κυρίως από φύλλα ευκαλύπτου."
+          ]
+        },
+        "hu": {
+          "title": "Koala",
+          "summary": "Álmosnak látszó lakó az eukaliptuszerdőkben.",
+          "story": [
+            "Egy ausztrál eukaliptuszfán a koala erős végtagjaival fogja az ágat és pihen. Erszényes emlős, amely speciális táplálkozása során főként eukaliptuszlevelet eszik.",
+            "Mivel a megfelelő levelek és fák létfontosságúak, az erdők elvesztése vagy feldarabolódása megnehezítheti a koalák életét. Az élőhelyek védelme és az erdőfoltok összekapcsolása segít ezeknek a rendkívüli falakóknak táplálékot találni és biztonságosan közlekedni."
+          ],
+          "facts": [
+            "Erszényes, nem medve.",
+            "Főként eukaliptuszleveleket eszik."
+          ]
+        },
+        "bg": {
+          "title": "Коала",
+          "summary": "Сънлив на вид обитател на евкалиптовите гори.",
+          "story": [
+            "В австралийско евкалиптово дърво коала обхваща клон със силните си крайници и почива. Тя е торбест бозайник със специализиран хранителен режим, основан на евкалиптови листа.",
+            "Тъй като подходящите листа и дървета са жизненоважни, загубата или раздробяването на горите може да затрудни живота на коалите. Опазването на местообитанията и свързването на горските участъци помагат на тези забележителни дървесни обитатели да намират храна и да се движат безопасно."
+          ],
+          "facts": [
+            "Тя е торбест бозайник, а не мечка.",
+            "Храната ѝ се състои главно от евкалиптови листа."
           ]
         }
       },
@@ -3648,6 +3912,30 @@ window.CFAAnimalStories = {
             "Τα κουόκα είναι φυτοφάγα.",
             "Το μικρό κουόκα αναπτύσσεται στον μάρσιπο της μητέρας του."
           ]
+        },
+        "hu": {
+          "title": "Kurtafarkú kenguru (kvokka)",
+          "summary": "Kis ausztrál wallaby barátságosnak tűnő arccal.",
+          "story": [
+            "Délnyugat-Ausztrália szigetein és szárazföldjén egy kis kenguru leveleket és füvet eszik. Szája úgy festhet, mintha mosolyogna, de ez csak arcának formája, nem jelenti azt, hogy érintésre vágyik.",
+            "A kvokkák vadon élő erszényesek, biztonságos természetes élőhelyre van szükségük. Ha találkozol eggyel, figyeld csendben, ne etesd, és hagyd, hogy maga válassza meg útját."
+          ],
+          "facts": [
+            "A kvokkák növényevők.",
+            "A kölyök anyja erszényében fejlődik."
+          ]
+        },
+        "bg": {
+          "title": "Куока",
+          "summary": "Малко австралийско кенгуру с дружелюбно на вид лице.",
+          "story": [
+            "На островите и континента в Югозападна Австралия малко кенгуру се храни с листа и треви. Устата му изглежда сякаш се усмихва, но това е формата на лицето, а не покана да го докосвате.",
+            "Куоките са диви торбести бозайници, които се нуждаят от безопасно естествено местообитание. Ако срещнете куока, наблюдавайте я спокойно, не ѝ давайте храна и я оставете сама да избере накъде да тръгне."
+          ],
+          "facts": [
+            "Куоките са растителноядни.",
+            "Малкото се развива в торбата на майката."
+          ]
         }
       }
     },
@@ -3954,6 +4242,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Έχει τρία νύχια σε κάθε μπροστινό πόδι.",
             "Περνά μεγάλο μέρος της ζωής του στα δέντρα."
+          ]
+        },
+        "hu": {
+          "title": "Barnatorkú lajhár",
+          "summary": "Békés vándor a lombkoronában.",
+          "story": [
+            "A trópusi amerikai erdő lombjában egy lajhár lassan halad az ágon. Görbe karmai lehetővé teszik, hogy pihenés közben is biztosan függeszkedjen.",
+            "A lombkoronában való élet jól illik az energiájával takarékoskodó, levelekkel táplálkozó állathoz. Az erdőfoltok összekapcsolása segít, hogy a lajhárok veszélyes nyílt területek átszelése helyett a fákon közlekedjenek."
+          ],
+          "facts": [
+            "Mindkét mellső lábán három karom van.",
+            "Élete nagy részét fákon tölti."
+          ]
+        },
+        "bg": {
+          "title": "Кафявогърл ленивец",
+          "summary": "Мирен пътешественик из короните на дърветата.",
+          "story": [
+            "Сред листата на тропическа американска гора ленивец се движи бавно по клон. Извитите му нокти му позволяват да виси стабилно дори когато си почива.",
+            "Животът в короните подхожда на животно, което пести енергия и яде листа. Свързването на горските участъци помага на ленивците да се придвижват по дърветата, вместо да пресичат опасни открити места."
+          ],
+          "facts": [
+            "На всеки преден крак има три нокътя.",
+            "Прекарва голяма част от живота си по дърветата."
           ]
         }
       }
@@ -4262,6 +4574,30 @@ window.CFAAnimalStories = {
             "Είναι το μικρότερο είδος αλεπούς.",
             "Τα αυτιά του βοηθούν τόσο την ακοή όσο και την ψύξη του."
           ]
+        },
+        "hu": {
+          "title": "Sivatagi róka",
+          "summary": "Apró sivatagi róka rendkívüli fülekkel.",
+          "story": [
+            "Napnyugta után, ahogy lehűl a sivatag, a fennek elhagyja kotorékját. Hatalmas fülei segítenek meghallani a kis állatokat és leadni a felesleges hőt, míg bundája védi talpát a forró homoktól.",
+            "A fennek életmódja tökéletesen illik Észak-Afrika száraz tájaihoz. A sivatagok nem üres helyek, hanem védelmet érdemlő élő ökoszisztémák. A fenneknek megfelelő vad élőhelyen van a helye, nem hétköznapi otthonokban."
+          ],
+          "facts": [
+            "A legkisebb rókafaj.",
+            "Fülei a hallást és a hűtést egyaránt segítik."
+          ]
+        },
+        "bg": {
+          "title": "Фенек",
+          "summary": "Малка пустинна лисица със забележителни уши.",
+          "story": [
+            "Когато пустинята се охлажда след залез, фенекът напуска бърлогата си. Огромните му уши помагат да чува дребни животни и да отдава излишната топлина, а козината предпазва лапите му на горещия пясък.",
+            "Начинът на живот на фенека е отлично приспособен към сухите пейзажи на Северна Африка. Пустините не са празни места, а живи екосистеми, заслужаващи защита. Фенеците принадлежат на подходящи диви местообитания, не на обикновени домове."
+          ],
+          "facts": [
+            "Това е най-малкият вид лисица.",
+            "Ушите помагат и за слуха, и за охлаждането."
+          ]
         }
       }
     },
@@ -4568,6 +4904,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Τρέφεται κυρίως με υδρόβια βλάστηση.",
             "Μπορεί να επικοινωνεί με ήχους και κινήσεις του σώματος."
+          ]
+        },
+        "hu": {
+          "title": "Bütykös hattyú",
+          "summary": "A csendes vizek kecses látogatója.",
+          "story": [
+            "Egy fehér hattyú siklik a tavon, majd hosszú nyakával a víz alá nyúl, hogy növényeket találjon. Angol elnevezése ellenére, amely némát jelent, sziszegő és morgó hangokat is kiadhat.",
+            "Egy pár fészket rakhat a nádasban és védelmezheti fiókáit. Tarts tiszteletteljes távolságot, ne zavard a fészkelőhelyeket, és vidd haza a szemetet. A tiszta vizek a hattyúknak és a körülöttük élő egész közösségnek kedveznek."
+          ],
+          "facts": [
+            "Főként vízinövényekkel táplálkozik.",
+            "Hangokkal és testmozdulatokkal kommunikálhat."
+          ]
+        },
+        "bg": {
+          "title": "Ням лебед",
+          "summary": "Грациозен гост на спокойните водоеми.",
+          "story": [
+            "Бял лебед се плъзга по езерце, после потапя дългата си шия под водата в търсене на растения. Въпреки името си може да издава съскащи и грухтящи звуци.",
+            "Двойка може да изгради гнездо сред тръстиките и да защитава малките. Спазвайте почтително разстояние, не безпокойте местата за гнездене и отнасяйте отпадъците си. Чистите води са полезни за лебедите и цялата общност от живи същества около тях."
+          ],
+          "facts": [
+            "Храни се главно с водна растителност.",
+            "Може да общува със звуци и движения на тялото."
           ]
         }
       }
@@ -4876,6 +5236,30 @@ window.CFAAnimalStories = {
             "Το αρσενικό έχει ιδιαίτερα πολύχρωμο αναπαραγωγικό φτέρωμα.",
             "Φωλιάζει συχνά σε κοιλότητα δέντρου."
           ]
+        },
+        "hu": {
+          "title": "Mandarinréce",
+          "summary": "A természet színes ünnepi ruhájába öltözött vízimadár.",
+          "story": [
+            "Csendes erdei tavakon a mandarinréce gácsérja élénk narancsszínű és krémszínű tollazatot mutat, a tojó pedig visszafogottabb színeivel beleolvad környezetébe.",
+            "E récék gyakran faodúban fészkelnek, ezért az édesvíz közelében lévő egészséges fák különösen értékesek. Figyeld a madarakat üldözés nélkül, és hagyd, hogy a tavak és a fák az otthonuk maradjanak."
+          ],
+          "facts": [
+            "A hím nászruhája különösen színes.",
+            "Gyakran faodúban fészkel."
+          ]
+        },
+        "bg": {
+          "title": "Мандаринова патица",
+          "summary": "Водна птица с пъстро празнично облекло на природата.",
+          "story": [
+            "Сред тихи горски езера мъжката мандаринова патица демонстрира ярко оранжево и кремаво оперение, а женската се слива с околността с по-меки цветове.",
+            "Тези патици често гнездят в хралупи, затова здравите дървета край сладки води са особено ценни. Наблюдавайте птиците, без да ги преследвате, и оставете езерата и дърветата да бъдат техен дом."
+          ],
+          "facts": [
+            "Мъжкият има особено пъстро брачно оперение.",
+            "Често гнезди в хралупа на дърво."
+          ]
         }
       }
     },
@@ -5182,6 +5566,30 @@ window.CFAAnimalStories = {
           "facts": [
             "Έχει χαρακτηριστικό μπλε σκούφο.",
             "Συχνά χρησιμοποιεί τρύπες δέντρων ή τεχνητές φωλιές."
+          ]
+        },
+        "hu": {
+          "title": "Kék cinege",
+          "summary": "Kis kék-sárga énekesmadár a kertben.",
+          "story": [
+            "Egy fa szélén kék sapkás, sárga mellű kis madár keres táplálékot. Ügyesen mozog a vékony ágakon, tavasszal pedig mohát gyűjthet az odúban rejtőző fészkéhez.",
+            "A kék cinegék kerteket és erdőket is felkeresnek. Az őshonos növények, fészkelésre alkalmas üregek és tiszta víz segítik a madarakat szükségleteik kielégítésében. Hallgasd csendben egy egészséges kert sokféle hangját."
+          ],
+          "facts": [
+            "Jellegzetes kék fejtetővel rendelkezik.",
+            "Gyakran faodút vagy mesterséges fészekodút használ."
+          ]
+        },
+        "bg": {
+          "title": "Син синигер",
+          "summary": "Малка синьо-жълта пойна птица в градината.",
+          "story": [
+            "В края на короната на едно дърво малка птица със синя шапчица и жълти гърди търси храна. Тя се движи умело по тънките клони, а през пролетта може да събира мъх за гнездо, скрито в хралупа.",
+            "Сините синигери посещават както градини, така и гори. Местните растения, хралупите за гнездене и чистата вода помагат на птиците да намират необходимото. Слушайте тихо и се радвайте на многото гласове на здравата градина."
+          ],
+          "facts": [
+            "Има отличителна синя шапчица.",
+            "Често използва хралупи или кутии за гнездене."
           ]
         }
       }
