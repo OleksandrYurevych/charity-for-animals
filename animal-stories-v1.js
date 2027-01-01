@@ -142,6 +142,18 @@ window.CFAAnimalStories = {
             "Der lange Schwanz hilft beim Gleichgewicht.",
             "Er lebt in felsigen Gebirgen Zentralasiens."
           ]
+        },
+        "pt": {
+          "title": "Leopardo-das-neves",
+          "summary": "Um viajante silencioso entre montanhas.",
+          "story": [
+            "Imagina uma encosta nevada onde um felino cinzento e malhado quase desaparece entre as pedras. O leopardo-das-neves utiliza a sua extraordinária cauda como ajuda para se equilibrar nos trilhos íngremes.",
+            "A pelagem espessa ajuda-o a suportar o frio das montanhas altas da Ásia Central. Proteger habitats montanhosos ligados entre si ajuda estes felinos discretos e outros animais selvagens a prosperar."
+          ],
+          "facts": [
+            "A cauda comprida ajuda no equilíbrio.",
+            "Vive em montanhas rochosas da Ásia Central."
+          ]
         }
       },
       "classification": {
@@ -292,6 +304,18 @@ window.CFAAnimalStories = {
             "Das Fell an seinen Pfoten schützt vor Kälte.",
             "Der lange Schwanz hilft beim Balancieren auf Bäumen."
           ]
+        },
+        "pt": {
+          "title": "Panda-vermelho",
+          "summary": "Um pequeno acrobata na floresta de bambu.",
+          "story": [
+            "No alto de uma floresta fresca, o panda-vermelho move-se pelos ramos com uma confiança surpreendente. A pelagem ruiva e espessa e a cauda felpuda são úteis quando o ar das montanhas arrefece.",
+            "O bambu é uma parte importante da sua alimentação. Uma floresta contínua com árvores e bambu oferece abrigo, alimento e espaço para se deslocar. Admira-o na natureza ou através de observação respeitosa, nunca como animal de estimação."
+          ],
+          "facts": [
+            "O pelo das patas protege do frio.",
+            "A cauda longa ajuda-o a equilibrar-se nas árvores."
+          ]
         }
       },
       "classification": {
@@ -438,6 +462,18 @@ window.CFAAnimalStories = {
             "Im Winter sind seine Pfoten dicht behaart.",
             "Viele Tiere wechseln saisonal die Fellfarbe."
           ]
+        },
+        "pt": {
+          "title": "Raposa-do-ártico",
+          "summary": "Uma pequena raposa vestida para o inverno do norte.",
+          "story": [
+            "Na tundra sem árvores, uma pequena raposa consegue caminhar sobre a neve com as patas cobertas de pelo. Muitas raposas-do-ártico desenvolvem um pelo claro no inverno, que fica cinzento ou castanho no verão.",
+            "As famílias podem abrigar-se em tocas utilizadas durante gerações. As mudanças no Ártico afetam o alimento e o habitat de que dependem estes animais adaptáveis. Observá-los à distância deixa as suas casas em paz."
+          ],
+          "facts": [
+            "As patas são cobertas de pelo no inverno.",
+            "Muitos indivíduos mudam a cor do pelo consoante a estação."
+          ]
         }
       },
       "classification": {
@@ -583,6 +619,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Er ist der größte lebende Pinguin.",
             "Familienmitglieder erkennen einander an ihren Rufen."
+          ]
+        },
+        "pt": {
+          "title": "Pinguim-imperador",
+          "summary": "Juntos, mesmo no frio da Antártida.",
+          "story": [
+            "Sobre o gelo antártico, os pinguins-imperadores juntam-se para conservar o calor. O pai mantém o ovo quente sobre os pés, protegido por uma dobra da pele, enquanto a mãe regressa ao mar para se alimentar.",
+            "Mais tarde, os pais reconhecem-se e reconhecem a cria pelos chamamentos no meio de milhares de aves. O gelo marinho estável é essencial para o seu ciclo de reprodução, tornando as alterações climáticas uma preocupação importante."
+          ],
+          "facts": [
+            "É o maior pinguim vivo.",
+            "Os membros da família reconhecem-se pelos chamamentos individuais."
           ]
         }
       },
@@ -734,6 +782,18 @@ window.CFAAnimalStories = {
             "Ihr Gesichtsschleier hilft beim Sammeln von Geräuschen.",
             "Die Federstruktur verringert Fluggeräusche."
           ]
+        },
+        "pt": {
+          "title": "Coruja-das-torres",
+          "summary": "A visitante de asas silenciosas ao anoitecer.",
+          "story": [
+            "Ao anoitecer, uma coruja clara surge sobre um prado. O disco facial em forma de coração ajuda a orientar o som para os ouvidos, e as penas macias tornam cada batimento de asas invulgarmente silencioso.",
+            "A coruja encontra alimento graças à extraordinária audição mesmo quando há pouca luz. Prados e locais seguros para nidificar ajudam-na a sobreviver. Não perturbar os ninhos dá a estes vizinhos noturnos espaço para viver."
+          ],
+          "facts": [
+            "O disco facial ajuda a captar sons.",
+            "A estrutura das penas reduz o ruído do voo."
+          ]
         }
       },
       "classification": {
@@ -879,6 +939,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Er ist das größte bekannte Tier.",
             "Seine Hauptnahrung ist Krill."
+          ]
+        },
+        "pt": {
+          "title": "Baleia-azul",
+          "summary": "Uma gigante que se alimenta de minúsculos animais oceânicos.",
+          "story": [
+            "Pelo oceano aberto desloca-se o maior animal conhecido da história da Terra. Apesar do tamanho extraordinário, a baleia-azul alimenta-se sobretudo de krill, que filtra da água com as barbas.",
+            "As baleias-azuis percorrem enormes distâncias e comunicam através de sons graves. O oceano delas está cheio de ligações entre criaturas pequenas e grandes. Manter os mares limpos e tornar a navegação mais segura ajuda a proteger este mamífero notável."
+          ],
+          "facts": [
+            "É o maior animal conhecido.",
+            "Alimenta-se principalmente de krill."
           ]
         }
       },
@@ -1030,6 +1102,18 @@ window.CFAAnimalStories = {
             "Arbeiterinnen können Futterorte durch Tanzen mitteilen.",
             "Viele Insektenarten bestäuben Pflanzen."
           ]
+        },
+        "pt": {
+          "title": "Abelha-melífera",
+          "summary": "Uma pequena dançarina com um mapa de flores.",
+          "story": [
+            "Quando uma abelha operária descobre um local promissor com flores, pode regressar à colónia e executar uma dança. A direção e a duração dos movimentos ajudam as restantes operárias a encontrar o alimento.",
+            "Ao passar de flor em flor, as abelhas transportam pólen. As abelhas-melíferas não são as únicas polinizadoras: abelhas selvagens, borboletas e outros insetos também são importantes. Plantar flores adequadas ao lugar e limitar pesticidas nocivos ajuda todos eles."
+          ],
+          "facts": [
+            "As operárias podem comunicar a localização do alimento dançando.",
+            "Muitos tipos de insetos polinizam plantas."
+          ]
         }
       },
       "classification": {
@@ -1180,6 +1264,18 @@ window.CFAAnimalStories = {
             "Er behält als Erwachsener äußere Kiemen.",
             "Er ist ein Amphibium, kein Fisch."
           ]
+        },
+        "pt": {
+          "title": "Axolote",
+          "summary": "Uma salamandra de aparência sorridente das águas mexicanas.",
+          "story": [
+            "Imagina um canal tranquilo com uma salamandra cujas brânquias plumosas se estendem pelos lados da cabeça. Ao contrário de muitas salamandras, o axolote conserva geralmente as características aquáticas juvenis na vida adulta.",
+            "O seu habitat doce original perto da Cidade do México diminuiu muito. Recuperar os canais e melhorar a qualidade da água é essencial para salvar os axolotes selvagens; os que vivem em aquários não substituem uma população selvagem saudável."
+          ],
+          "facts": [
+            "Mantém brânquias externas na idade adulta.",
+            "É um anfíbio, não um peixe."
+          ]
         }
       },
       "classification": {
@@ -1325,6 +1421,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Es ist das größte lebende Nagetier.",
             "Es lebt häufig in Gruppen in Wassernähe."
+          ]
+        },
+        "pt": {
+          "title": "Capivara",
+          "summary": "Uma nadadora sociável das zonas húmidas da América do Sul.",
+          "story": [
+            "Junto a um rio sul-americano, as capivaras pastam em grupo antes de deslizarem para a água. Os olhos, orelhas e narinas situam-se no topo da cabeça, permitindo que grande parte do corpo fique submersa.",
+            "Estes grandes roedores dependem da proximidade da água e de zonas adequadas para pastar. Apesar do aspeto calmo, são animais selvagens com necessidades sociais e de habitat complexas. Proteger as zonas húmidas protege as suas famílias e inúmeras outras espécies."
+          ],
+          "facts": [
+            "É o maior roedor vivo.",
+            "Vive normalmente em grupos perto da água."
           ]
         }
       },
@@ -1472,6 +1580,18 @@ window.CFAAnimalStories = {
             "Seine Hinterfüße haben Schwimmhäute.",
             "Seine Dämme können Feuchtgebiete schaffen."
           ]
+        },
+        "pt": {
+          "title": "Castor-europeu",
+          "summary": "Um engenheiro que ajuda a moldar o rio.",
+          "story": [
+            "Ao cair da noite, um castor transporta ramos para a água. Construindo diques onde as condições são adequadas, os castores podem abrandar os cursos de água e criar zonas húmidas que abrigam muitos seres vivos.",
+            "As lagoas novas podem atrair rãs, insetos e aves. A atividade dos castores também pode afetar os terrenos vizinhos, pelo que por vezes são necessárias soluções ponderadas de convivência. Proteger os cursos de água e dar espaço aos processos naturais pode beneficiar ecossistemas inteiros."
+          ],
+          "facts": [
+            "As patas traseiras têm membranas natatórias.",
+            "Os seus diques podem criar zonas húmidas."
+          ]
         }
       },
       "classification": {
@@ -1617,6 +1737,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Er ist ein Beuteltier, kein Bär.",
             "Er ernährt sich vorwiegend von Eukalyptusblättern."
+          ]
+        },
+        "pt": {
+          "title": "Coala",
+          "summary": "Um habitante sonolento das florestas de eucaliptos.",
+          "story": [
+            "Num eucalipto australiano, um coala agarra um ramo com os membros fortes e descansa. É um marsupial com uma alimentação especializada à base de folhas de eucalipto.",
+            "Como as folhas e árvores adequadas são essenciais, a perda ou fragmentação dos bosques pode dificultar a vida dos coalas. Proteger habitats e ligar novamente parcelas de floresta ajuda estes moradores das árvores a encontrar alimento e deslocar-se em segurança."
+          ],
+          "facts": [
+            "É um marsupial, não um urso.",
+            "Alimenta-se principalmente de folhas de eucalipto."
           ]
         }
       },
@@ -1776,6 +1908,18 @@ window.CFAAnimalStories = {
             "Quokkas sind Pflanzenfresser.",
             "Das Junge entwickelt sich im Beutel der Mutter."
           ]
+        },
+        "pt": {
+          "title": "Quokka",
+          "summary": "Um pequeno wallaby australiano de focinho simpático.",
+          "story": [
+            "Nas ilhas e no continente do sudoeste da Austrália, um pequeno wallaby come folhas e ervas. A boca parece sorrir, mas é a forma da cara, não um convite para lhe tocar.",
+            "Os quokkas são marsupiais selvagens que precisam de habitats naturais seguros. Se encontrares um, observa-o tranquilamente, não lhe dês a tua comida e deixa-o escolher para onde ir."
+          ],
+          "facts": [
+            "Os quokkas são herbívoros.",
+            "A cria desenvolve-se na bolsa da mãe."
+          ]
         }
       }
     },
@@ -1926,6 +2070,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Es hat an jedem Vorderfuß drei Krallen.",
             "Es verbringt einen großen Teil seines Lebens in Bäumen."
+          ]
+        },
+        "pt": {
+          "title": "Preguiça-de-garganta-castanha",
+          "summary": "Uma viajante tranquila pelas copas das árvores.",
+          "story": [
+            "Entre as folhas de uma floresta tropical americana, uma preguiça move-se lentamente ao longo de um ramo. As garras curvas permitem-lhe permanecer suspensa em segurança mesmo durante o repouso.",
+            "A vida nas copas é adequada a um animal que poupa energia e come folhas. Ligar fragmentos de floresta ajuda as preguiças a deslocarem-se pelas árvores, sem atravessar terrenos abertos perigosos."
+          ],
+          "facts": [
+            "Tem três garras em cada pata dianteira.",
+            "Passa grande parte da vida nas árvores."
           ]
         }
       }
@@ -2078,6 +2234,18 @@ window.CFAAnimalStories = {
             "Er ist die kleinste Fuchsart.",
             "Seine Ohren helfen beim Hören und Abkühlen."
           ]
+        },
+        "pt": {
+          "title": "Feneco",
+          "summary": "Uma pequena raposa do deserto com orelhas extraordinárias.",
+          "story": [
+            "Quando o deserto arrefece após o pôr do sol, um feneco sai da toca. As enormes orelhas ajudam-no a ouvir pequenos animais e a libertar o excesso de calor, enquanto o pelo protege as patas na areia quente.",
+            "O seu modo de vida adapta-se às paisagens áridas do Norte de África. Os desertos não são vazios: são ecossistemas vivos que merecem proteção. Os fenecos precisam de habitats naturais adequados, não de casas comuns."
+          ],
+          "facts": [
+            "É a espécie de raposa mais pequena.",
+            "As orelhas ajudam a ouvir e a arrefecer o corpo."
+          ]
         }
       }
     },
@@ -2228,6 +2396,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Er frisst vorwiegend Wasserpflanzen.",
             "Er verständigt sich durch Laute und Körperbewegungen."
+          ]
+        },
+        "pt": {
+          "title": "Cisne-branco",
+          "summary": "Um visitante gracioso das águas tranquilas.",
+          "story": [
+            "Um cisne branco desliza por um lago, depois mergulha o pescoço comprido para encontrar plantas. Apesar de também ser conhecido como cisne-mudo, consegue emitir silvos e outros sons.",
+            "Um casal pode construir um ninho entre juncos e defender as crias. Mantém uma distância respeitosa, não perturbes os ninhos e leva o lixo contigo. As águas limpas beneficiam os cisnes e todos os seres vivos à sua volta."
+          ],
+          "facts": [
+            "Alimenta-se principalmente de vegetação aquática.",
+            "Comunica através de sons e movimentos do corpo."
           ]
         }
       }
@@ -2380,6 +2560,18 @@ window.CFAAnimalStories = {
             "Das Männchen trägt ein besonders farbenfrohes Prachtkleid.",
             "Sie brütet oft in Baumhöhlen."
           ]
+        },
+        "pt": {
+          "title": "Pato-mandarim",
+          "summary": "Uma ave aquática vestida com as cores festivas da natureza.",
+          "story": [
+            "Em lagoas tranquilas entre árvores, o macho do pato-mandarim apresenta uma plumagem laranja e creme muito viva, enquanto a fêmea se confunde com o meio graças a cores mais suaves.",
+            "Estas aves nidificam muitas vezes em cavidades das árvores, pelo que as árvores saudáveis perto da água doce são especialmente valiosas. Observa as aves sem as perseguir e deixa as lagoas e árvores continuarem a ser a sua casa."
+          ],
+          "facts": [
+            "O macho tem uma plumagem nupcial especialmente colorida.",
+            "Nidifica frequentemente em cavidades das árvores."
+          ]
         }
       }
     },
@@ -2530,6 +2722,18 @@ window.CFAAnimalStories = {
           "facts": [
             "Sie hat eine charakteristische blaue Kappe.",
             "Sie nutzt häufig Baumhöhlen oder Nistkästen."
+          ]
+        },
+        "pt": {
+          "title": "Chapim-azul",
+          "summary": "Uma pequena cantora azul e amarela do jardim.",
+          "story": [
+            "Na extremidade da copa de uma árvore, uma pequena ave com barrete azul e peito amarelo procura alimento. Desloca-se habilmente por ramos finos e, na primavera, pode recolher musgo para um ninho escondido numa cavidade.",
+            "Os chapins-azuis visitam jardins e bosques. Plantas nativas, cavidades de nidificação e água limpa ajudam as aves a encontrar o que precisam. Escuta em silêncio e aprecia as muitas vozes de um jardim saudável."
+          ],
+          "facts": [
+            "Tem um barrete azul característico.",
+            "Utiliza muitas vezes cavidades de árvores ou caixas-ninho."
           ]
         }
       }

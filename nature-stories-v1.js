@@ -140,6 +140,18 @@ window.CFANatureStories = {
             "Ein Blütenkorb enthält viele einzelne Blüten.",
             "Die tägliche Bewegung junger Sonnenblumen heißt Heliotropismus."
           ]
+        },
+        "pt": {
+          "title": "O pequeno sol do girassol",
+          "summary": "Uma inflorescência é uma vizinhança de flores minúsculas.",
+          "story": [
+            "Observa de perto um girassol numa manhã de verão. A borda dourada parece uma única flor, mas no centro escuro juntam-se centenas de pequenas flores. As abelhas visitam-nas em busca de pólen e néctar, e mais tarde as aves descobrem as sementes.",
+            "Os girassóis jovens podem acompanhar a luz do dia; muitas cabeças maduras ficam voltadas para leste. Tenta observar uma planta da janela à mesma hora durante vários dias. Se cultivares girassóis, escolhe variedades que produzam pólen e, quando adequado, deixa algumas cabeças com sementes para a fauna selvagem."
+          ],
+          "facts": [
+            "Uma cabeça de girassol contém muitas flores individuais.",
+            "O movimento diário do girassol jovem chama-se heliotropismo."
+          ]
         }
       }
     },
@@ -271,6 +283,18 @@ window.CFANatureStories = {
             "Farne sind Gefäßpflanzen.",
             "Sie vermehren sich durch Sporen statt Samen."
           ]
+        },
+        "pt": {
+          "title": "O feto que se desenrola",
+          "summary": "Uma planta da floresta com uma forma notável de crescer.",
+          "story": [
+            "No chão húmido da floresta, uma fronde verde enrolada de feto pode parecer uma pequena espiral. À medida que cresce, a espiral abre-se numa folha larga. Ao contrário das plantas com flor, os fetos não precisam de flores nem sementes para se reproduzir. Na face inferior de muitas frondes maduras podem ver-se grupos de estruturas que produzem esporos.",
+            "Os fetos têm tecidos internos que transportam água e nutrientes. Alguns crescem nas árvores sem obter alimento diretamente dos hospedeiros. Uma fotografia da fronde revela o seu desenho intrincado; deixa as plantas selvagens no lugar e observa-as sem as colher."
+          ],
+          "facts": [
+            "Os fetos são plantas vasculares.",
+            "Reproduzem-se por esporos e não por sementes."
+          ]
         }
       }
     },
@@ -401,6 +425,18 @@ window.CFANatureStories = {
           "facts": [
             "Moose bilden Sporen statt Samen.",
             "Sie können Wasser speichern und den Boden stabilisieren."
+          ]
+        },
+        "pt": {
+          "title": "Uma floresta em miniatura de musgo",
+          "summary": "Minúsculas plantas verdes constroem o seu próprio mundo.",
+          "story": [
+            "Depois da chuva, uma rocha coberta de musgo parece um cobertor de veludo verde. Visto de perto, o cobertor é feito de muitas pequenas plantas. Os musgos absorvem humidade pelas superfícies; ao contrário da maioria das plantas com flor, não têm tecidos vasculares especializados no transporte de água a longas distâncias.",
+            "Um tapete de musgo pode reter a água da chuva, proteger o solo e criar um abrigo húmido para pequenas criaturas. O seu aspeto muda quando se molha ou seca. Estuda-o com uma lupa ou uma fotografia ampliada e deixa o tapete intacto para os seus pequenos moradores."
+          ],
+          "facts": [
+            "Os musgos produzem esporos em vez de sementes.",
+            "Podem reter água e estabilizar o solo."
           ]
         }
       }
@@ -539,6 +575,18 @@ window.CFANatureStories = {
             "Wind, Wasser und Tiere können Samen verbreiten.",
             "Die Keimbedingungen unterscheiden sich je nach Art."
           ]
+        },
+        "pt": {
+          "title": "Sementes em viagem",
+          "summary": "Como as plantas viajam sem pernas.",
+          "story": [
+            "Uma planta não pode caminhar por um prado, mas os seus descendentes crescem às vezes muito longe. O vento pode transportar os pelos suaves ou as asas das sementes. As aves podem levar sementes após comerem frutos e a água pode levar algumas rio abaixo. Outras caem simplesmente junto da planta-mãe.",
+            "Quando uma semente chega a um local adequado, a água e a temperatura certa podem despertar muitas espécies da dormência. A primeira raiz surge frequentemente antes do rebento. Observa a germinação num recipiente húmido, com sementes conhecidas e seguras de um fornecedor de jardinagem. Não libertes espécies desconhecidas em habitats selvagens."
+          ],
+          "facts": [
+            "Vento, água e animais podem dispersar sementes.",
+            "As condições de germinação variam entre espécies."
+          ]
         }
       }
     },
@@ -676,6 +724,18 @@ window.CFANatureStories = {
             "Seetang ist eine Braunalge, keine Landpflanze.",
             "Ein Haftorgan verankert ihn auf hartem Untergrund."
           ]
+        },
+        "pt": {
+          "title": "Uma floresta sob as ondas",
+          "summary": "As florestas de algas castanhas são vizinhanças submarinas vivas.",
+          "story": [
+            "Imagina uma floresta que nunca vê diretamente o céu. Altas algas castanhas balançam no oceano, estendendo-se em direção à luz. O kelp não é uma árvore ou planta com flor; o seu órgão de fixação agarra-se à rocha, enquanto lâminas longas se estendem pela água. Peixes, caranguejos e lontras-marinhas utilizam o habitat para se esconder, comer ou repousar.",
+            "As florestas de kelp prosperam em águas frescas junto à costa. Água quente, poluição e alterações nas populações de ouriços-do-mar podem ameaçá-las. Explora os filmes da NOAA em casa e observa as formas dos habitantes submarinos. Proteger as águas costeiras limpas ajuda a proteger o seu mundo."
+          ],
+          "facts": [
+            "O kelp é uma alga castanha, não uma planta terrestre.",
+            "Um órgão de fixação ancora a alga numa superfície dura."
+          ]
         }
       }
     },
@@ -812,6 +872,18 @@ window.CFANatureStories = {
           "facts": [
             "Korallen sind Tiere, keine Pflanzen.",
             "Korallenbleiche ist ein Zeichen von Stress, nicht unbedingt Tod."
+          ]
+        },
+        "pt": {
+          "title": "A cidade viva dos corais",
+          "summary": "Animais minúsculos constroem habitats de recife notáveis.",
+          "story": [
+            "Um recife de coral parece um jardim de pedra, mas grande parte foi construído por animais vivos. Pequenos pólipos de coral criam esqueletos duros de carbonato de cálcio. Em muitas espécies construtoras de recifes, algas microscópicas que vivem no interior do coral fornecem energia da luz do sol, enquanto o coral lhes oferece abrigo.",
+            "Quando a água fica demasiado quente, corais em sofrimento podem perder as algas e ficar pálidos. Se as condições melhorarem, alguns recuperam. Os recifes abrigam muitos peixes e outros animais e podem suavizar as ondas perto da costa. Podemos ajudar mantendo resíduos fora da água, não tocando nos corais vivos e respeitando as áreas protegidas."
+          ],
+          "facts": [
+            "Os corais são animais, não plantas.",
+            "O branqueamento indica stress, não necessariamente morte."
           ]
         }
       }
@@ -955,6 +1027,18 @@ window.CFANatureStories = {
             "Feuchtgebiete können Hochwasser zurückhalten und abfließendes Wasser filtern.",
             "Viele Tiere sind auf sie als Nahrungsquelle oder Schutz angewiesen."
           ]
+        },
+        "pt": {
+          "title": "Onde a água encontra a terra",
+          "summary": "As zonas húmidas são esponjas vivas da natureza.",
+          "story": [
+            "Um pântano pode parecer calmo, mas os juncos escondem toda uma comunidade de animais. Uma zona húmida permanece suficientemente molhada para que determinadas plantas e solos se desenvolvam. Algumas absorvem cheias, abrandam a erosão e retêm sedimentos; outras oferecem locais de crescimento a peixes jovens ou de alimentação a aves migratórias.",
+            "Nem todas as zonas húmidas são iguais ou estão permanentemente inundadas. Drenar ou pavimentar pode eliminar habitats valiosos. De um passadiço ou num vídeo, procura diferentes tipos de vegetação e animais que gostam de água. Fica nos percursos marcados para preservar a sua casa."
+          ],
+          "facts": [
+            "As zonas húmidas podem reter águas de cheias e filtrar o escoamento.",
+            "Muitos animais dependem delas para alimento ou abrigo."
+          ]
         }
       }
     },
@@ -1096,6 +1180,18 @@ window.CFANatureStories = {
             "Verdunstung, Kondensation und Niederschlag gehören zum Wasserkreislauf.",
             "Grundwasser ist Wasser, das unter der Erdoberfläche gespeichert ist und sich bewegt."
           ]
+        },
+        "pt": {
+          "title": "A longa aventura de uma gota de chuva",
+          "summary": "A água está sempre em movimento pela Terra.",
+          "story": [
+            "Imagina uma gota de chuva que cai numa folha. Pode infiltrar-se no solo e ser absorvida pelas raízes, cair num rio ou evaporar-se no ar. O vapor de água arrefece e condensa-se em pequenas gotas nas nuvens. Mais tarde, a água pode regressar ao solo como chuva ou neve.",
+            "Parte da água percorre o subsolo durante muito tempo antes de sair em nascentes ou entrar nos rios. As pessoas usam água nas casas e na agricultura, alterando o seu movimento e por vezes a qualidade. Em casa, reparar fugas e não deitar líquidos nocivos pelos esgotos pode ajudar. Cada rio começa com água que vem de algum lugar."
+          ],
+          "facts": [
+            "Evaporação, condensação e precipitação fazem parte do ciclo da água.",
+            "A água subterrânea é armazenada e move-se abaixo da superfície da Terra."
+          ]
         }
       }
     },
@@ -1226,6 +1322,18 @@ window.CFANatureStories = {
           "facts": [
             "Kompost entsteht durch biologischen Abbau.",
             "Mikroorganismen brauchen Luft und geeignete Feuchtigkeit."
+          ]
+        },
+        "pt": {
+          "title": "Dos restos de cozinha à terra do jardim",
+          "summary": "A compostagem transforma a casca de ontem no jardim de amanhã.",
+          "story": [
+            "Uma casca de banana pode parecer lixo, mas é uma refeição para os microrganismos. Num composto bem preparado, restos de alimentos e folhas secas decompõem-se com a ajuda da humidade e do ar. Com o tempo, a mistura transforma-se em composto escuro e esfarelado que pode melhorar o solo e ajudá-lo a reter água.",
+            "Começa com pouco: guarda restos de vegetais e combina-os com folhas secas ou cartão simples triturado num recipiente adequado. Evita carne, lacticínios, gorduras, dejetos de animais e plásticos no composto comum do jardim. Se não tens jardim, procura um programa de recolha local. Cada casca separada do lixo é uma pequena experiência de vida mais sustentável."
+          ],
+          "facts": [
+            "O composto resulta da decomposição biológica.",
+            "Os microrganismos precisam de ar e humidade adequada."
           ]
         }
       }
@@ -1364,6 +1472,18 @@ window.CFANatureStories = {
             "Meeresmüll kann durch Gewässer weitertransportiert werden.",
             "Abfall zu vermeiden ist oft einfacher, als ihn aus dem Meer zu entfernen."
           ]
+        },
+        "pt": {
+          "title": "Um rio limpo começa em casa",
+          "summary": "As escolhas diárias podem ajudar a proteger o mar.",
+          "story": [
+            "Imagina um invólucro de papel arrastado pelo vento do passeio para um riacho. A água transporta-o para os rios e talvez para o mar. O lixo humano nos oceanos e cursos de água chama-se lixo marinho; utensílios de pesca perdidos e pedaços de plástico podem prender ou ser engolidos pelos animais.",
+            "O melhor primeiro passo é prevenir o lixo: leva uma garrafa e um saco reutilizáveis, reutiliza o que puderes e separa resíduos segundo as regras locais. Uma limpeza comunitária pode ajudar, mas nunca apanhes sozinho agulhas, produtos químicos ou objetos cortantes. Se não consegues chegar à margem, partilhar informação fiável ou organizar uma ação local de limpeza a partir de casa também faz a diferença."
+          ],
+          "facts": [
+            "O lixo marinho pode deslocar-se através de cursos de água.",
+            "Prevenir resíduos é muitas vezes mais fácil do que retirá-los do oceano."
+          ]
         }
       }
     },
@@ -1501,6 +1621,18 @@ window.CFANatureStories = {
             "Regengärten sammeln und filtern abfließendes Wasser.",
             "Pflanzenauswahl und Entwässerung hängen von den örtlichen Bedingungen ab."
           ]
+        },
+        "pt": {
+          "title": "Um jardim de flores que apanha chuva",
+          "summary": "Os jardins de chuva podem proteger riachos e embelezar ruas.",
+          "story": [
+            "Depois de uma tempestade, a água corre rapidamente dos telhados e ruas pavimentadas. Um jardim de chuva é uma zona plantada pouco profunda onde parte da água se pode juntar, abrandar e filtrar através do solo, em vez de ir diretamente para o esgoto. Flores e ervas podem atrair insetos e pessoas.",
+            "Um jardim de chuva bem projetado usa plantas adequadas ao solo, clima e condições hídricas locais. Precisa de uma localização segura e drenagem correta, não apenas de um buraco. Procura exemplos locais e pergunta a um grupo de jardinagem qualificado ou ao município quais os locais adequados. Um jardim pequeno pode fazer parte de uma rede de água limpa muito maior."
+          ],
+          "facts": [
+            "Os jardins de chuva recolhem e filtram o escoamento.",
+            "A seleção das plantas e a drenagem dependem das condições locais."
+          ]
         }
       }
     },
@@ -1637,6 +1769,18 @@ window.CFANatureStories = {
           "facts": [
             "Schatten und Transpiration können die örtliche Hitze verringern.",
             "Stadtbäume schaffen Lebensraum und helfen beim Regenwassermanagement."
+          ]
+        },
+        "pt": {
+          "title": "Árvores: as nossas vizinhas silenciosas da cidade",
+          "summary": "Uma rua arborizada pode ser mais fresca e acolhedora.",
+          "story": [
+            "Numa tarde quente, a sombra de uma árvore oferece um mundo diferente do passeio ao sol. As folhas sombreiam superfícies e libertam vapor de água, o que pode arrefecer o ambiente. Raízes e solo podem absorver parte da chuva. Os ramos abrigam aves e as flores ou sementes alimentam animais selvagens.",
+            "As árvores urbanas precisam de espaço, espécies adequadas, água durante o estabelecimento e manutenção cuidadosa. Uma árvore saudável na rua é mais do que decoração: pode tornar o percurso mais confortável para peões, utilizadores de cadeira de rodas e pessoas à espera de transporte. Apoia projetos locais de plantação que ofereçam sombra aos bairros que precisam, com planeamento especializado e cuidados às árvores existentes."
+          ],
+          "facts": [
+            "Sombra e transpiração podem reduzir o calor local.",
+            "As árvores urbanas proporcionam habitat e ajudam a gerir a chuva."
           ]
         }
       }
