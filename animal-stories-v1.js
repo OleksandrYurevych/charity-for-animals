@@ -1,0 +1,972 @@
+/* Light of the Sun — Charity for Animals: original natural history stories, source and image credits included. */
+window.CFAAnimalStories = {
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "animal-panthera-uncia",
+      "scientific": "Panthera uncia",
+      "category": "Mammals",
+      "icon": "🐆",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Irbis4.JPG/960px-Irbis4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "author": "Irbis1983",
+        "provider": "Wikimedia",
+        "file": "Irbis4.JPG",
+        "credit": "Irbis1983 · Public domain · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Snow leopard",
+          "url": "https://animaldiversity.org/accounts/Uncia_uncia/"
+        },
+        {
+          "label": "Snow Leopard Trust",
+          "url": "https://snowleopard.org/about/media/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Snow Leopard Trust: learning videos",
+          "url": "https://snowleopard.org/snow-leopard-facts/resources/",
+          "source": "Snow Leopard Trust"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Snow leopard",
+          "summary": "A quiet traveller among the mountains.",
+          "story": [
+            "Imagine a snowy slope where a grey, spotted cat almost disappears among the stones. The snow leopard uses its extraordinary tail like a balancing pole on steep mountain trails.",
+            "Its thick coat helps it survive the cold Central Asian highlands. Protecting connected mountain habitats allows these elusive cats and the wild animals around them to thrive."
+          ],
+          "facts": [
+            "A long tail helps with balance.",
+            "It lives in rugged mountains across Central Asia."
+          ]
+        },
+        "uk": {
+          "title": "Сніговий барс",
+          "summary": "Тихий мандрівник серед гір.",
+          "story": [
+            "Уяви засніжений схил, де сіра плямиста кішка майже зникає серед каміння. Сніговий барс долає круті гірські стежки, використовуючи довгий хвіст для рівноваги.",
+            "Густе хутро допомагає йому переживати холод у високогір’ях Центральної Азії. Збереження сполучених природних територій дає цим потайливим кішкам і сусіднім диким тваринам простір для життя."
+          ],
+          "facts": [
+            "Довгий хвіст допомагає тримати рівновагу.",
+            "Мешкає у скелястих горах Центральної Азії."
+          ]
+        },
+        "ru": {
+          "title": "Снежный барс",
+          "summary": "Тихий путешественник среди гор.",
+          "story": [
+            "Представь заснеженный склон, где серая пятнистая кошка почти исчезает среди камней. Снежный барс преодолевает крутые горные тропы, используя длинный хвост для равновесия.",
+            "Густая шерсть помогает ему переносить холод высокогорий Центральной Азии. Сохранение связанных природных территорий даёт этим скрытным кошкам и другим диким животным пространство для жизни."
+          ],
+          "facts": [
+            "Длинный хвост помогает сохранять равновесие.",
+            "Обитает в скалистых горах Центральной Азии."
+          ]
+        },
+        "pl": {
+          "title": "Pantera śnieżna",
+          "summary": "Cicha wędrowniczka wśród gór.",
+          "story": [
+            "Wyobraź sobie ośnieżony stok, na którym szary, cętkowany kot niemal znika pośród kamieni. Pantera śnieżna przemierza strome ścieżki, wykorzystując długi ogon do utrzymania równowagi.",
+            "Gęste futro pomaga jej przetrwać chłód wysokich gór Azji Środkowej. Ochrona połączonych siedlisk daje tym skrytym kotom i innym dzikim zwierzętom przestrzeń do życia."
+          ],
+          "facts": [
+            "Długi ogon ułatwia zachowanie równowagi.",
+            "Żyje w skalistych górach Azji Środkowej."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae",
+        "species": "Panthera uncia"
+      }
+    },
+    {
+      "id": "animal-ailurus-fulgens",
+      "scientific": "Ailurus fulgens",
+      "category": "Mammals",
+      "icon": "🦊",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Red_Panda_%2824986761703%29.jpg/960px-Red_Panda_%2824986761703%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Mathias Appel",
+        "provider": "Wikimedia",
+        "file": "Red_Panda_(24986761703).jpg",
+        "credit": "Mathias Appel · CC0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Red panda",
+          "url": "https://animaldiversity.org/accounts/Ailurus_fulgens/"
+        },
+        {
+          "label": "Smithsonian National Zoo: red panda facts",
+          "url": "https://nationalzoo.si.edu/animals/news/meet-red-pandas-asa-and-chris-anne"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Red pandas exploring snow",
+          "url": "https://nationalzoo.si.edu/news/snow-day-smithsonians-national-zoo",
+          "source": "Smithsonian National Zoo"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Red panda",
+          "summary": "A little acrobat in the bamboo forest.",
+          "story": [
+            "High in a cool forest, a red panda moves along the branches with astonishing confidence. Its thick reddish fur and fluffy tail are useful when the mountain air turns cold.",
+            "Bamboo is an important part of its diet. A forest connected by trees and bamboo gives this shy animal shelter, food and room to travel. Admire it in the wild or through respectful observation, never as a pet."
+          ],
+          "facts": [
+            "Its furry feet help insulate it.",
+            "A long tail helps it balance in trees."
+          ]
+        },
+        "uk": {
+          "title": "Мала панда",
+          "summary": "Маленька акробатка бамбукового лісу.",
+          "story": [
+            "Високо в прохолодному лісі мала панда напрочуд упевнено крокує гілками. Густе руде хутро й пухнастий хвіст стають у пригоді, коли гірське повітря холоне.",
+            "Бамбук є важливою частиною її раціону. Суцільний ліс із деревами й бамбуком дає цій сором’язливій тварині укриття, їжу та простір для мандрів. Милуйся нею в природі або за допомогою спостереження, але не тримай як домашнього улюбленця."
+          ],
+          "facts": [
+            "Хутро на лапах захищає від холоду.",
+            "Довгий хвіст допомагає балансувати на деревах."
+          ]
+        },
+        "ru": {
+          "title": "Малая панда",
+          "summary": "Маленькая акробатка бамбукового леса.",
+          "story": [
+            "Высоко в прохладном лесу малая панда удивительно уверенно шагает по веткам. Густая рыжая шерсть и пушистый хвост пригождаются, когда горный воздух становится холодным.",
+            "Бамбук составляет важную часть её рациона. Сплошной лес с деревьями и бамбуком даёт этому скрытному зверьку укрытие, пищу и пространство для путешествий. Любуйся им в природе или наблюдай издалека, но не держи как питомца."
+          ],
+          "facts": [
+            "Шерсть на лапах защищает от холода.",
+            "Длинный хвост помогает балансировать на деревьях."
+          ]
+        },
+        "pl": {
+          "title": "Panda mała",
+          "summary": "Mała akrobatka bambusowego lasu.",
+          "story": [
+            "Wysoko w chłodnym lesie panda mała porusza się po gałęziach z niezwykłą pewnością. Gęste rude futro i puszysty ogon przydają się, gdy górskie powietrze staje się zimne.",
+            "Bambus jest ważną częścią jej diety. Połączone siedliska leśne pełne bambusa dają jej schronienie, pokarm i miejsce do wędrówek. Podziwiaj ją z szacunkiem, nie traktuj jako zwierzęcia domowego."
+          ],
+          "facts": [
+            "Futro na łapach chroni przed zimnem.",
+            "Długi ogon pomaga zachować równowagę na drzewach."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Ailuridae",
+        "species": "Ailurus fulgens"
+      }
+    },
+    {
+      "id": "animal-vulpes-lagopus",
+      "scientific": "Vulpes lagopus",
+      "category": "Mammals",
+      "icon": "🦊",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg/960px-Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped_3).jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Jonatan Pie (unsplash.com/@r3dmax)",
+        "provider": "Wikimedia",
+        "file": "Vulpes_lagopus_in_Iceland_(cropped_3).jpg",
+        "credit": "Jonatan Pie (unsplash.com/@r3dmax) · CC0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Arctic fox",
+          "url": "https://animaldiversity.org/accounts/Vulpes_lagopus/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Arctic fox cubs emerge from their den",
+          "url": "https://www.youtube.com/watch?v=X6G1RB3ELPg",
+          "source": "BBC Earth"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Arctic fox",
+          "summary": "A small fox dressed for the northern winter.",
+          "story": [
+            "On the treeless tundra, a small fox can walk over snow with fur-covered feet. Many Arctic foxes grow a pale winter coat, then change to grey or brown when summer arrives.",
+            "Families may shelter in dens used by many generations. A changing Arctic affects the food and habitat that these adaptable animals depend on. Watching from a distance leaves their homes undisturbed."
+          ],
+          "facts": [
+            "Fur covers its feet in winter.",
+            "Many individuals change coat colour seasonally."
+          ]
+        },
+        "uk": {
+          "title": "Песець",
+          "summary": "Маленька лисиця у зимовому вбранні.",
+          "story": [
+            "У безлісій тундрі маленька лисиця ходить по снігу на вкритих хутром лапках. Багато песців узимку мають світлу шубку, а влітку змінюють її на сіру або буру.",
+            "Родини можуть жити в норах, якими користувалися численні покоління. Зміни в Арктиці впливають на їжу й середовище, від яких залежать ці пристосовані до холоду тварини. Спостереження здалеку допомагає не порушувати їхній спокій."
+          ],
+          "facts": [
+            "Узимку лапи вкриті хутром.",
+            "Багато особин сезонно змінюють забарвлення."
+          ]
+        },
+        "ru": {
+          "title": "Песец",
+          "summary": "Маленькая лисица в зимнем наряде.",
+          "story": [
+            "В безлесной тундре маленькая лисица ходит по снегу на покрытых шерстью лапках. У многих песцов зимой светлая шубка, а летом она становится серой или бурой.",
+            "Семьи могут укрываться в норах, которыми пользовались многие поколения. Изменения в Арктике влияют на пищу и среду обитания этих приспособленных к холоду животных. Наблюдение издалека помогает не нарушать их покой."
+          ],
+          "facts": [
+            "Зимой лапы покрыты шерстью.",
+            "Многие особи меняют окраску по сезонам."
+          ]
+        },
+        "pl": {
+          "title": "Lis polarny",
+          "summary": "Mały lis ubrany na północną zimę.",
+          "story": [
+            "W bezleśnej tundrze mały lis wędruje po śniegu na łapach pokrytych futrem. Wiele lisów polarnych ma jasną zimową sierść, która latem staje się szara lub brązowa.",
+            "Rodziny mogą chronić się w norach używanych przez pokolenia. Zmiany w Arktyce wpływają na pokarm i siedliska tych przystosowanych do zimna zwierząt. Obserwowanie z daleka pozwala zachować ich spokój."
+          ],
+          "facts": [
+            "Zimą jego łapy okrywa futro.",
+            "Wiele osobników zmienia barwę sierści sezonowo."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Canidae",
+        "species": "Vulpes lagopus"
+      }
+    },
+    {
+      "id": "animal-aptenodytes-forsteri",
+      "scientific": "Aptenodytes forsteri",
+      "category": "Birds",
+      "icon": "🐧",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Ian Duffy from UK",
+        "provider": "Wikimedia",
+        "file": "Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+        "credit": "Ian Duffy from UK · CC BY 2.0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Emperor penguin",
+          "url": "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Curious emperor penguins on camera",
+          "url": "https://www.antarctica.gov.au/news/2018/penguin-selfie-offers-birds-eye-view/",
+          "source": "Australian Antarctic Program"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Emperor penguin",
+          "summary": "Together, even in the Antarctic cold.",
+          "story": [
+            "On Antarctic ice, emperor penguins gather close together to conserve heat. A father keeps an egg warm above the ice on his feet, sheltered beneath a fold of skin, while the mother returns to sea to feed.",
+            "Later the parents recognise one another and their chick through calls among thousands of birds. Stable sea ice is crucial to their breeding cycle, making the changing climate an important concern."
+          ],
+          "facts": [
+            "Emperor penguins are the largest living penguins.",
+            "They recognise family members through individual calls."
+          ]
+        },
+        "uk": {
+          "title": "Імператорський пінгвін",
+          "summary": "Разом навіть серед антарктичного холоду.",
+          "story": [
+            "На антарктичній кризі імператорські пінгвіни туляться одне до одного, щоб зберегти тепло. Батько тримає яйце над льодом на лапах під складкою шкіри, поки мати повертається до моря по їжу.",
+            "Пізніше серед тисяч птахів батьки впізнають одне одного й пташеня за голосом. Стійка морська крига необхідна для їхнього розмноження, тому зміни клімату мають велике значення."
+          ],
+          "facts": [
+            "Це найбільший сучасний вид пінгвінів.",
+            "Члени родини впізнають одне одного за голосом."
+          ]
+        },
+        "ru": {
+          "title": "Императорский пингвин",
+          "summary": "Вместе даже в антарктическом холоде.",
+          "story": [
+            "На антарктическом льду императорские пингвины тесно собираются, чтобы сохранить тепло. Отец держит яйцо над льдом на лапах под складкой кожи, пока мать возвращается в море за пищей.",
+            "Позднее среди тысяч птиц родители узнают друг друга и птенца по голосу. Устойчивый морской лёд необходим для их размножения, поэтому изменение климата имеет большое значение."
+          ],
+          "facts": [
+            "Это самый крупный современный пингвин.",
+            "Члены семьи узнают друг друга по голосу."
+          ]
+        },
+        "pl": {
+          "title": "Pingwin cesarski",
+          "summary": "Razem nawet w antarktycznym chłodzie.",
+          "story": [
+            "Na antarktycznym lodzie pingwiny cesarskie tulą się do siebie, aby zachować ciepło. Samiec trzyma jajo nad lodem na stopach pod fałdem skóry, podczas gdy samica wraca do morza po pokarm.",
+            "Później rodzice rozpoznają siebie nawzajem i pisklę po głosach wśród tysięcy ptaków. Stabilny lód morski jest kluczowy dla ich rozrodu, dlatego zmiany klimatu mają duże znaczenie."
+          ],
+          "facts": [
+            "To największy żyjący gatunek pingwina.",
+            "Członkowie rodziny rozpoznają się po głosach."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Sphenisciformes",
+        "family": "Spheniscidae",
+        "species": "Aptenodytes forsteri"
+      }
+    },
+    {
+      "id": "animal-tyto-alba",
+      "scientific": "Tyto alba",
+      "category": "Birds",
+      "icon": "🦉",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Western_Barn_Owl_-_Tyto_alba.jpg/960px-Western_Barn_Owl_-_Tyto_alba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Western_Barn_Owl_-_Tyto_alba.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Иван Везенковић",
+        "provider": "Wikimedia",
+        "file": "File:Western Barn Owl - Tyto alba.jpg",
+        "credit": "Иван Везенковић · CC BY-SA 4.0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Barn owl",
+          "url": "https://animaldiversity.org/accounts/Tyto_alba/"
+        },
+        {
+          "label": "PBS Nature: Owl Power",
+          "url": "https://www.pbs.org/wnet/nature/owl-power/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Barn owl in slow motion",
+          "url": "https://www.youtube.com/watch?v=hlKo42iPslg",
+          "source": "BBC Earth"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Barn owl",
+          "summary": "The soft-winged visitor at twilight.",
+          "story": [
+            "At dusk a pale owl emerges over a meadow. Its heart-shaped face helps direct sound toward its ears, and its soft flight feathers make each wingbeat unusually quiet.",
+            "An owl finds food with remarkable hearing even when the light is poor. Meadows and safe nest sites help it survive. By avoiding unnecessary disturbance around nests, we can give these nighttime neighbours room to live."
+          ],
+          "facts": [
+            "Its face helps collect sound.",
+            "Its feather structure reduces flight noise."
+          ]
+        },
+        "uk": {
+          "title": "Сипуха",
+          "summary": "Тихокрила гостя сутінків.",
+          "story": [
+            "У сутінках над лукою з’являється світла сова. Її лицевий диск у формі серця допомагає спрямовувати звук до вух, а м’які махові пера роблять політ надзвичайно тихим.",
+            "Навіть у слабкому освітленні сипуха знаходить їжу завдяки чудовому слуху. Луки й безпечні місця для гніздування допомагають їй виживати. Не турбуючи гнізда, ми даємо цим нічним сусідам простір для життя."
+          ],
+          "facts": [
+            "Лицевий диск допомагає збирати звуки.",
+            "Будова пір’я приглушує шум польоту."
+          ]
+        },
+        "ru": {
+          "title": "Сипуха",
+          "summary": "Тихокрылая гостья сумерек.",
+          "story": [
+            "В сумерках над лугом появляется светлая сова. Её лицевой диск в форме сердца помогает направлять звук к ушам, а мягкие маховые перья делают полёт необычайно тихим.",
+            "Даже при слабом освещении сипуха находит пищу благодаря замечательному слуху. Луга и безопасные места для гнездования помогают ей выживать. Не тревожа гнёзда, мы даём этим ночным соседям пространство для жизни."
+          ],
+          "facts": [
+            "Лицевой диск помогает собирать звуки.",
+            "Строение перьев приглушает шум полёта."
+          ]
+        },
+        "pl": {
+          "title": "Płomykówka",
+          "summary": "Cichoskrzydła gościni o zmierzchu.",
+          "story": [
+            "O zmierzchu nad łąką pojawia się jasna sowa. Jej sercowata szlara pomaga kierować dźwięki do uszu, a miękkie lotki sprawiają, że lot jest wyjątkowo cichy.",
+            "Płomykówka odnajduje pokarm dzięki znakomitemu słuchowi nawet przy słabym świetle. Łąki i bezpieczne miejsca gniazdowania pomagają jej przetrwać. Nie zakłócając spokoju gniazd, dajemy tym nocnym sąsiadom miejsce do życia."
+          ],
+          "facts": [
+            "Szlara pomaga zbierać dźwięki.",
+            "Budowa piór tłumi odgłosy lotu."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Aves",
+        "order": "Strigiformes",
+        "family": "Tytonidae",
+        "species": "Tyto alba"
+      }
+    },
+    {
+      "id": "animal-balaenoptera-musculus",
+      "scientific": "Balaenoptera musculus",
+      "category": "Mammals",
+      "icon": "🐋",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "author": "NOAA Photo Library",
+        "provider": "Wikimedia",
+        "file": "Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+        "credit": "NOAA Photo Library · Public domain · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Blue whale",
+          "url": "https://animaldiversity.org/accounts/Balaenoptera_musculus/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Blue Whale — Blue Planet",
+          "url": "https://www.youtube.com/watch?v=1fzT6ifrhL8",
+          "source": "BBC Studios"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Blue whale",
+          "summary": "A giant that feeds on tiny ocean animals.",
+          "story": [
+            "Across the open ocean moves the largest animal known to have lived on Earth. Despite this extraordinary size, the blue whale feeds mainly on krill, which it filters from seawater with baleen plates.",
+            "Blue whales travel vast distances and communicate using deep calls. Their ocean home is full of connections between small and large creatures. Keeping the seas clean and making shipping safer helps protect this remarkable mammal."
+          ],
+          "facts": [
+            "It is the largest known animal.",
+            "Its main food is krill."
+          ]
+        },
+        "uk": {
+          "title": "Синій кит",
+          "summary": "Велетень, що живиться крихітними мешканцями океану.",
+          "story": [
+            "Відкритим океаном мандрує найбільша відома тварина за всю історію Землі. Попри неймовірні розміри, синій кит живиться переважно крилем, проціджуючи морську воду крізь китовий вус.",
+            "Сині кити долають величезні відстані й спілкуються низькими звуками. Їхня домівка повна зв’язків між малими й великими істотами. Чистота морів і безпечніше судноплавство допомагають захищати цього дивовижного ссавця."
+          ],
+          "facts": [
+            "Це найбільша відома тварина.",
+            "Основна їжа — криль."
+          ]
+        },
+        "ru": {
+          "title": "Синий кит",
+          "summary": "Великан, питающийся крошечными обитателями океана.",
+          "story": [
+            "По открытому океану путешествует крупнейшее известное животное за всю историю Земли. Несмотря на невероятные размеры, синий кит питается главным образом крилем, процеживая морскую воду через китовый ус.",
+            "Синие киты преодолевают огромные расстояния и общаются низкими звуками. Их дом полон связей между маленькими и большими существами. Чистота морей и более безопасное судоходство помогают защитить этого удивительного млекопитающего."
+          ],
+          "facts": [
+            "Это крупнейшее известное животное.",
+            "Главная пища — криль."
+          ]
+        },
+        "pl": {
+          "title": "Płetwal błękitny",
+          "summary": "Olbrzym żywiący się maleńkimi mieszkańcami oceanu.",
+          "story": [
+            "Przez otwarty ocean wędruje największe znane zwierzę w historii Ziemi. Pomimo niezwykłych rozmiarów płetwal błękitny żywi się przede wszystkim krylem, odcedzając go z wody za pomocą fiszbin.",
+            "Płetwale pokonują ogromne odległości i porozumiewają się głębokimi dźwiękami. Ich oceaniczny dom jest pełen powiązań między małymi i dużymi istotami. Czyste morza i bezpieczniejsza żegluga pomagają chronić tego niezwykłego ssaka."
+          ],
+          "facts": [
+            "To największe znane zwierzę.",
+            "Jego głównym pokarmem jest kryl."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Cetartiodactyla",
+        "family": "Balaenopteridae",
+        "species": "Balaenoptera musculus"
+      }
+    },
+    {
+      "id": "animal-apis-mellifera",
+      "scientific": "Apis mellifera",
+      "category": "Insects",
+      "icon": "🐝",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/960px-Apis_mellifera_Western_honey_bee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "author": "Andreas Trepte",
+        "provider": "Wikimedia",
+        "file": "Apis_mellifera_Western_honey_bee.jpg",
+        "credit": "Andreas Trepte · CC BY-SA 2.5 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Western honey bee",
+          "url": "https://animaldiversity.org/accounts/Apis_mellifera/"
+        },
+        {
+          "label": "Arizona State University: waggle dance",
+          "url": "https://askabiologist.asu.edu/listen-watch/waggle-dance"
+        }
+      ],
+      "videos": [
+        {
+          "title": "How honey bees communicate",
+          "url": "https://askabiologist.asu.edu/listen-watch/waggle-dance",
+          "source": "Arizona State University"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Western honey bee",
+          "summary": "The tiny dancer with a map of flowers.",
+          "story": [
+            "When a worker bee discovers a promising patch of flowers, she can return to the colony and perform a dance. The direction and duration of her movement help other workers find the food.",
+            "As bees move between blossoms, they transport pollen. Honey bees are not the only pollinators: wild bees, butterflies and other insects matter too. Planting locally appropriate flowers and limiting harmful pesticides helps them all."
+          ],
+          "facts": [
+            "Workers can communicate locations by dancing.",
+            "Many kinds of insects pollinate plants."
+          ]
+        },
+        "uk": {
+          "title": "Медоносна бджола",
+          "summary": "Крихітна танцівниця з картою квітів.",
+          "story": [
+            "Коли робоча бджола знаходить багату на нектар ділянку квітів, вона може повернутися до колонії та виконати танець. Напрямок і тривалість руху допомагають іншим робочим бджолам знайти їжу.",
+            "Перелітаючи між квітами, бджоли переносять пилок. Медоносні бджоли не єдині запилювачі: дикі бджоли, метелики та інші комахи теж важливі. Місцеві квіткові рослини й обмеження шкідливих пестицидів допомагають усім їм."
+          ],
+          "facts": [
+            "Робочі бджоли можуть повідомляти місце їжі танцем.",
+            "Рослини запилюють різні види комах."
+          ]
+        },
+        "ru": {
+          "title": "Медоносная пчела",
+          "summary": "Крошечная танцовщица с картой цветов.",
+          "story": [
+            "Когда рабочая пчела находит участок цветов, богатых нектаром, она может вернуться в колонию и исполнить танец. Направление и длительность движений помогают другим рабочим пчёлам найти пищу.",
+            "Перелетая между цветами, пчёлы переносят пыльцу. Медоносные пчёлы не единственные опылители: дикие пчёлы, бабочки и другие насекомые тоже важны. Местные цветущие растения и ограничение вредных пестицидов помогают всем им."
+          ],
+          "facts": [
+            "Рабочие пчёлы могут сообщать о расположении пищи танцем.",
+            "Растения опыляют разные виды насекомых."
+          ]
+        },
+        "pl": {
+          "title": "Pszczoła miodna",
+          "summary": "Maleńka tancerka z mapą kwiatów.",
+          "story": [
+            "Gdy robotnica znajduje obiecujące skupisko kwiatów, może wrócić do kolonii i wykonać taniec. Kierunek i czas trwania ruchu pomagają pozostałym robotnicom odnaleźć pokarm.",
+            "Przelatując między kwiatami, pszczoły przenoszą pyłek. Pszczoły miodne nie są jedynymi zapylaczami: dzikie pszczoły, motyle i inne owady też są ważne. Sadzenie rodzimych kwiatów i ograniczanie szkodliwych pestycydów pomaga im wszystkim."
+          ],
+          "facts": [
+            "Robotnice mogą wskazywać położenie pokarmu tańcem.",
+            "Rośliny zapylają różne gatunki owadów."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Insecta",
+        "order": "Hymenoptera",
+        "family": "Apidae",
+        "species": "Apis mellifera"
+      }
+    },
+    {
+      "id": "animal-ambystoma-mexicanum",
+      "scientific": "Ambystoma mexicanum",
+      "category": "Amphibians",
+      "icon": "🦎",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Axolotl_ganz.jpg/960px-Axolotl_ganz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "LoKiLeCh",
+        "provider": "Wikimedia",
+        "file": "Axolotl_ganz.jpg",
+        "credit": "LoKiLeCh · CC BY-SA 3.0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Axolotl",
+          "url": "https://animaldiversity.org/accounts/Ambystoma_mexicanum/"
+        },
+        {
+          "label": "San Diego Zoo: Axolotl",
+          "url": "https://animals.sandiegozoo.org/animals/axolotl"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Can we save Mexico City's axolotls?",
+          "url": "https://www.pbs.org/video/can-we-save-mexico-citys-famous-axolotls-joqstp/",
+          "source": "PBS"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Axolotl",
+          "summary": "A smiling-looking salamander of Mexican waterways.",
+          "story": [
+            "Picture a quiet canal with a salamander whose feathery gills extend from the sides of its head. Unlike many salamanders, an axolotl generally keeps its youthful aquatic features into adulthood.",
+            "Its original freshwater habitat around Mexico City has been greatly reduced. Restoring canals and improving water quality are central to saving wild axolotls; the animals found in aquariums cannot replace a healthy wild population."
+          ],
+          "facts": [
+            "It retains external gills as an adult.",
+            "It is an amphibian, not a fish."
+          ]
+        },
+        "uk": {
+          "title": "Аксолотль",
+          "summary": "Саламандра мексиканських водойм із начебто усмішкою.",
+          "story": [
+            "Уяви тихий канал і саламандру з пухнастими зовнішніми зябрами по боках голови. На відміну від багатьох саламандр аксолотль зазвичай зберігає юнацькі водні ознаки навіть у дорослому віці.",
+            "Його природне прісноводне середовище поблизу Мехіко значно скоротилося. Відновлення каналів і покращення якості води важливі для порятунку диких аксолотлів; мешканці акваріумів не замінять здорову дику популяцію."
+          ],
+          "facts": [
+            "У дорослому віці зберігає зовнішні зябра.",
+            "Це земноводне, а не риба."
+          ]
+        },
+        "ru": {
+          "title": "Аксолотль",
+          "summary": "Саламандра мексиканских водоёмов с улыбчивым видом.",
+          "story": [
+            "Представь тихий канал и саламандру с пушистыми наружными жабрами по бокам головы. В отличие от многих саламандр аксолотль обычно сохраняет ювенильные водные признаки даже во взрослом возрасте.",
+            "Его природная пресноводная среда около Мехико сильно сократилась. Восстановление каналов и улучшение качества воды важны для спасения диких аксолотлей; обитатели аквариумов не заменят здоровую дикую популяцию."
+          ],
+          "facts": [
+            "Во взрослом возрасте сохраняет наружные жабры.",
+            "Это земноводное, а не рыба."
+          ]
+        },
+        "pl": {
+          "title": "Aksolotl meksykański",
+          "summary": "Salamandra meksykańskich wód, która wygląda, jakby się uśmiechała.",
+          "story": [
+            "Wyobraź sobie spokojny kanał i salamandrę z pierzastymi skrzelami po bokach głowy. W przeciwieństwie do wielu salamander aksolotl zwykle zachowuje młodociane cechy wodne w dorosłym życiu.",
+            "Jego naturalne siedlisko słodkowodne w okolicach miasta Meksyk znacznie się skurczyło. Odtwarzanie kanałów i poprawa jakości wody są kluczowe dla dzikich aksolotli; zwierzęta akwariowe nie zastąpią zdrowej dzikiej populacji."
+          ],
+          "facts": [
+            "Zachowuje zewnętrzne skrzela w dorosłym życiu.",
+            "To płaz, a nie ryba."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Amphibia",
+        "order": "Caudata",
+        "family": "Ambystomatidae",
+        "species": "Ambystoma mexicanum"
+      }
+    },
+    {
+      "id": "animal-hydrochoerus-hydrochaeris",
+      "scientific": "Hydrochoerus hydrochaeris",
+      "category": "Mammals",
+      "icon": "🐹",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Capybaracropped.jpg/960px-Capybaracropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Giles Laurent",
+        "provider": "Wikimedia",
+        "file": "Capybaracropped.jpg",
+        "credit": "Giles Laurent · CC BY-SA 4.0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Capybara",
+          "url": "https://animaldiversity.org/accounts/Hydrochoerus_hydrochaeris/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Capybara goes for a swim",
+          "url": "https://www.youtube.com/watch?v=7nNm8L9m8jg",
+          "source": "San Diego Zoo"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Capybara",
+          "summary": "A social swimmer of South American wetlands.",
+          "story": [
+            "Beside a river in South America, capybaras graze in a group before slipping into the water. Their eyes, ears and nostrils are positioned high on the head, allowing much of the body to remain underwater.",
+            "These large rodents depend on nearby water and suitable grazing areas. Even though they can look calm, they are wild animals with complex social and habitat needs. Protecting wetlands protects their families as well as countless other species."
+          ],
+          "facts": [
+            "It is the largest living rodent.",
+            "It commonly lives in social groups near water."
+          ]
+        },
+        "uk": {
+          "title": "Капібара",
+          "summary": "Товариська плавчиня південноамериканських боліт.",
+          "story": [
+            "На березі південноамериканської річки капібари пасуться гуртом, а потім ковзають у воду. Їхні очі, вуха й ніздрі розташовані високо на голові, тож більша частина тіла може залишатися під водою.",
+            "Ці великі гризуни залежать від близької води й придатних пасовищ. Хоч вони здаються спокійними, це дикі тварини зі складними соціальними та природними потребами. Захищаючи болота, ми захищаємо їхні родини й безліч інших видів."
+          ],
+          "facts": [
+            "Це найбільший сучасний гризун.",
+            "Зазвичай живе групами поблизу води."
+          ]
+        },
+        "ru": {
+          "title": "Капибара",
+          "summary": "Общительная пловчиха южноамериканских болот.",
+          "story": [
+            "На берегу южноамериканской реки капибары пасутся группой, а потом скользят в воду. Их глаза, уши и ноздри расположены высоко на голове, поэтому большая часть тела может оставаться под водой.",
+            "Эти крупные грызуны зависят от близости воды и подходящих пастбищ. Хотя они кажутся спокойными, это дикие животные со сложными социальными и природными потребностями. Защищая болота, мы защищаем их семьи и множество других видов."
+          ],
+          "facts": [
+            "Это крупнейший современный грызун.",
+            "Обычно живёт группами около воды."
+          ]
+        },
+        "pl": {
+          "title": "Kapibara wielka",
+          "summary": "Towarzyska pływaczka południowoamerykańskich mokradeł.",
+          "story": [
+            "Nad rzeką w Ameryce Południowej kapibary pasą się w grupie, a następnie wsuwają do wody. Ich oczy, uszy i nozdrza są wysoko na głowie, więc znaczna część ciała może pozostawać zanurzona.",
+            "Te duże gryzonie potrzebują pobliskiej wody i odpowiednich terenów do żerowania. Choć wyglądają spokojnie, są dzikimi zwierzętami o złożonych potrzebach społecznych i siedliskowych. Chroniąc mokradła, chronimy ich rodziny i wiele innych gatunków."
+          ],
+          "facts": [
+            "To największy żyjący gryzoń.",
+            "Zwykle żyje w grupach w pobliżu wody."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Caviidae",
+        "species": "Hydrochoerus hydrochaeris"
+      }
+    },
+    {
+      "id": "animal-castor-fiber",
+      "scientific": "Castor fiber",
+      "category": "Mammals",
+      "icon": "🦫",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Beaver_pho34.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Per Harald Olsen",
+        "provider": "Wikimedia",
+        "file": "Beaver_pho34.jpg",
+        "credit": "Per Harald Olsen · CC BY-SA 3.0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: European beaver",
+          "url": "https://animaldiversity.org/accounts/Castor_fiber/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Beavers creating diverse habitat (North American example)",
+          "url": "https://www.usgs.gov/media/videos/bob-beaver",
+          "source": "US Geological Survey"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Eurasian beaver",
+          "summary": "An engineer that helps shape the river.",
+          "story": [
+            "A beaver carries branches toward the water as evening falls. By building dams where conditions suit them, beavers can slow streams and create wet areas that become shelter for many living things.",
+            "New ponds can attract frogs, insects and birds. Beaver activity can also affect nearby land, so people sometimes need thoughtful ways to coexist. Protecting streams and making room for natural processes can benefit entire ecosystems."
+          ],
+          "facts": [
+            "Beavers have webbed hind feet.",
+            "Their dams can create wetlands."
+          ]
+        },
+        "uk": {
+          "title": "Бобер європейський",
+          "summary": "Інженер, який допомагає формувати річку.",
+          "story": [
+            "Надвечір бобер тягне гілки до води. Будуючи греблі там, де є відповідні умови, бобри можуть уповільнювати потоки й створювати вологі ділянки, що стають прихистком для багатьох живих істот.",
+            "Нові ставки можуть приваблювати жаб, комах і птахів. Діяльність бобрів також впливає на прилеглі землі, тому людям іноді потрібні продумані способи співіснування. Захист потоків і простір для природних процесів корисні для цілих екосистем."
+          ],
+          "facts": [
+            "На задніх лапах є плавальні перетинки.",
+            "Греблі можуть утворювати водно-болотні угіддя."
+          ]
+        },
+        "ru": {
+          "title": "Европейский бобр",
+          "summary": "Инженер, помогающий формировать реку.",
+          "story": [
+            "К вечеру бобр тащит ветки к воде. Строя плотины там, где условия подходят, бобры могут замедлять потоки и создавать влажные участки, становящиеся убежищем для многих живых существ.",
+            "Новые пруды могут привлекать лягушек, насекомых и птиц. Деятельность бобров также влияет на соседние земли, поэтому людям иногда нужны продуманные способы сосуществования. Защита ручьёв и пространство для природных процессов полезны для целых экосистем."
+          ],
+          "facts": [
+            "На задних лапах есть плавательные перепонки.",
+            "Плотины могут создавать водно-болотные угодья."
+          ]
+        },
+        "pl": {
+          "title": "Bóbr europejski",
+          "summary": "Inżynier, który pomaga kształtować rzekę.",
+          "story": [
+            "O zmierzchu bóbr niesie gałęzie w stronę wody. Budując tamy w odpowiednich miejscach, bobry mogą spowalniać nurt i tworzyć mokradła, będące schronieniem wielu organizmów.",
+            "Nowe stawy mogą przyciągać żaby, owady i ptaki. Działalność bobrów wpływa również na sąsiednie tereny, dlatego czasem potrzebne są przemyślane sposoby współistnienia z nimi. Ochrona strumieni i miejsce na naturalne procesy służą całym ekosystemom."
+          ],
+          "facts": [
+            "Tylne łapy mają błony pławne.",
+            "Tamy mogą tworzyć mokradła."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Castoridae",
+        "species": "Castor fiber"
+      }
+    },
+    {
+      "id": "animal-phascolarctos-cinereus",
+      "scientific": "Phascolarctos cinereus",
+      "category": "Mammals",
+      "icon": "🐨",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/960px-Koala_climbing_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Diliff",
+        "provider": "Wikimedia",
+        "file": "Koala_climbing_tree.jpg",
+        "credit": "Diliff · CC BY-SA 3.0 · Wikimedia"
+      },
+      "sources": [
+        {
+          "label": "Animal Diversity Web: Koala",
+          "url": "https://animaldiversity.org/accounts/Phascolarctos_cinereus/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Koala live cam (daylight hours)",
+          "url": "https://zoo.sandiegozoo.org/cams/koala-cam",
+          "source": "San Diego Zoo"
+        }
+      ],
+      "locales": {
+        "en": {
+          "title": "Koala",
+          "summary": "A sleepy-looking resident of eucalyptus forests.",
+          "story": [
+            "In an Australian gum tree, a koala grips a branch with strong limbs and rests. It is a marsupial with a specialised diet based on eucalyptus leaves.",
+            "Because suitable leaves and trees are essential, losing or fragmenting woodland can make life difficult for koalas. Protecting habitat and reconnecting patches of forest can help these remarkable tree dwellers find food and move safely."
+          ],
+          "facts": [
+            "It is a marsupial, not a bear.",
+            "Its diet consists mainly of eucalyptus leaves."
+          ]
+        },
+        "uk": {
+          "title": "Коала",
+          "summary": "Сонний на вигляд мешканець евкаліптових лісів.",
+          "story": [
+            "На австралійському евкаліпті коала обхоплює гілку міцними лапами й відпочиває. Це сумчастий ссавець зі спеціалізованим раціоном з листя евкаліпта.",
+            "Оскільки придатне листя й дерева необхідні для життя, втрата або поділ лісів ускладнюють життя коал. Збереження середовища та відновлення зв’язків між лісовими ділянками допомагають цим дивовижним мешканцям дерев знаходити їжу й безпечно пересуватися."
+          ],
+          "facts": [
+            "Це сумчаста тварина, а не ведмідь.",
+            "Живиться переважно листям евкаліпта."
+          ]
+        },
+        "ru": {
+          "title": "Коала",
+          "summary": "Сонный на вид обитатель эвкалиптовых лесов.",
+          "story": [
+            "На австралийском эвкалипте коала обхватывает ветку крепкими лапами и отдыхает. Это сумчатое млекопитающее со специализированным рационом из листьев эвкалипта.",
+            "Поскольку подходящие листья и деревья необходимы для жизни, потеря или разделение лесов затрудняют жизнь коал. Сохранение среды и восстановление связей между лесными участками помогают этим удивительным древесным обитателям находить пищу и безопасно передвигаться."
+          ],
+          "facts": [
+            "Это сумчатое животное, а не медведь.",
+            "Питается преимущественно листьями эвкалипта."
+          ]
+        },
+        "pl": {
+          "title": "Koala",
+          "summary": "Senny z wyglądu mieszkaniec lasów eukaliptusowych.",
+          "story": [
+            "Na australijskim eukaliptusie koala mocno obejmuje gałąź i odpoczywa. To torbacz o wyspecjalizowanej diecie opartej na liściach eukaliptusa.",
+            "Ponieważ odpowiednie liście i drzewa są niezbędne, utrata lub fragmentacja lasów utrudnia życie koalom. Ochrona siedlisk i ponowne łączenie płatów lasu pomaga tym niezwykłym mieszkańcom drzew znaleźć pożywienie i bezpiecznie się przemieszczać."
+          ],
+          "facts": [
+            "To torbacz, a nie niedźwiedź.",
+            "Żywi się głównie liśćmi eukaliptusa."
+          ]
+        }
+      },
+      "classification": {
+        "kingdom": "Animalia",
+        "class": "Mammalia",
+        "order": "Diprotodontia",
+        "family": "Phascolarctidae",
+        "species": "Phascolarctos cinereus"
+      }
+    }
+  ]
+};
