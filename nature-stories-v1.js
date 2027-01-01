@@ -92,6 +92,18 @@ window.CFANatureStories = {
             "Un capitul conține multe flori individuale.",
             "Mișcarea zilnică a unei plante tinere se numește heliotropism."
           ]
+        },
+        "es": {
+          "title": "El pequeño sol del girasol",
+          "summary": "Una inflorescencia es un barrio de flores diminutas.",
+          "story": [
+            "Observa de cerca un girasol una mañana de verano. Su borde dorado parece una sola flor, pero en el centro oscuro se agrupan cientos de pequeñas flores. Las abejas acuden en busca de polen y néctar, y más tarde las aves descubren las semillas.",
+            "Los girasoles jóvenes pueden girar siguiendo la luz del día, y muchas cabezas maduras quedan orientadas hacia el este. Intenta observar una desde la ventana a la misma hora durante varios días. Si cultivas girasoles, elige variedades que produzcan polen y, cuando sea adecuado, deja algunas cabezas con semillas para la fauna."
+          ],
+          "facts": [
+            "Una cabeza de girasol contiene numerosas flores individuales.",
+            "El movimiento diario de un girasol joven se llama heliotropismo."
+          ]
         }
       }
     },
@@ -175,6 +187,18 @@ window.CFANatureStories = {
             "Ferigile sunt plante vasculare.",
             "Se reproduc prin spori, nu prin semințe."
           ]
+        },
+        "es": {
+          "title": "El helecho que se despliega",
+          "summary": "Una planta del bosque con una fascinante forma de crecer.",
+          "story": [
+            "En el suelo húmedo del bosque, una fronda verde de helecho puede parecer una pequeña espiral. A medida que crece, se abre hasta formar una hoja ancha. A diferencia de las plantas con flores, los helechos no necesitan flores ni semillas para reproducirse. En el envés de muchas frondas maduras se observan agrupaciones de estructuras que producen esporas.",
+            "Los helechos tienen tejidos internos que transportan agua y nutrientes. Algunos crecen sobre árboles sin obtener alimento directamente de ellos. Una fotografía de una fronda puede revelar su complejo dibujo; deja las plantas silvestres en su lugar y obsérvalas sin arrancarlas."
+          ],
+          "facts": [
+            "Los helechos son plantas vasculares.",
+            "Se reproducen mediante esporas en lugar de semillas."
+          ]
         }
       }
     },
@@ -257,6 +281,18 @@ window.CFANatureStories = {
           "facts": [
             "Mușchii produc spori, nu semințe.",
             "Pot reține apa și stabiliza solul."
+          ]
+        },
+        "es": {
+          "title": "Un bosque en miniatura de musgo",
+          "summary": "Diminutas plantas verdes construyen su propio mundo.",
+          "story": [
+            "Después de la lluvia, una roca cubierta de musgo parece una manta de terciopelo verde. Al mirar de cerca, se ve que la manta está formada por muchas plantas pequeñas. Los musgos absorben humedad por su superficie y, a diferencia de la mayoría de las plantas con flores, carecen de tejidos vasculares especializados para transportar agua a largas distancias.",
+            "Un tapiz de musgo puede retener agua, proteger el suelo y ofrecer refugio húmedo a pequeñas criaturas. Su aspecto cambia al humedecerse o secarse. Observa el musgo con una lupa o una fotografía ampliada y deja todo el tapiz intacto para sus diminutos habitantes."
+          ],
+          "facts": [
+            "Los musgos producen esporas en lugar de semillas.",
+            "Pueden retener agua y estabilizar el suelo."
           ]
         }
       }
@@ -347,6 +383,18 @@ window.CFANatureStories = {
             "Vântul, apa și animalele pot răspândi semințe.",
             "Condițiile de germinare diferă între specii."
           ]
+        },
+        "es": {
+          "title": "Semillas viajeras",
+          "summary": "Cómo viajan las plantas sin pies.",
+          "story": [
+            "Una planta no puede caminar por una pradera, pero sus descendientes crecen a veces muy lejos. El viento puede arrastrar pelos suaves o alas de las semillas. Las aves pueden transportar semillas después de comer frutos y el agua puede llevar algunas río abajo. Otras caen simplemente junto a la planta madre.",
+            "Cuando una semilla llega a un lugar adecuado, el agua y la temperatura apropiada pueden despertar del letargo a muchas especies. La primera raíz suele aparecer antes del brote. Observa la germinación en un recipiente húmedo con semillas seguras y conocidas de un proveedor de jardinería. No introduzcas especies desconocidas en hábitats silvestres."
+          ],
+          "facts": [
+            "El viento, el agua y los animales pueden dispersar semillas.",
+            "Las condiciones de germinación varían entre especies."
+          ]
         }
       }
     },
@@ -436,6 +484,18 @@ window.CFANatureStories = {
             "Kelpul este o algă brună, nu o plantă terestră.",
             "Structura de fixare ancorează alga de o suprafață dură."
           ]
+        },
+        "es": {
+          "title": "Un bosque bajo las olas",
+          "summary": "Los bosques de algas pardas son barrios submarinos llenos de vida.",
+          "story": [
+            "Imagina un bosque que nunca ve el cielo directamente. Altas algas pardas se balancean en el océano y se estiran hacia la luz. El kelp no es un árbol ni una planta con flores; su estructura de fijación se aferra a la roca y sus largas láminas se extienden por el agua. Peces, cangrejos y nutrias marinas usan este hábitat para esconderse, comer o descansar.",
+            "Los bosques de kelp prosperan en aguas frías cerca de la costa. El agua cálida, la contaminación y cambios en las poblaciones de erizos de mar pueden amenazarlos. Explora las películas de NOAA desde casa y fíjate en las formas de los habitantes submarinos. Proteger las aguas costeras limpias ayuda a conservar su mundo."
+          ],
+          "facts": [
+            "El kelp es un alga parda, no una planta terrestre.",
+            "Su estructura de fijación lo ancla a una superficie dura."
+          ]
         }
       }
     },
@@ -524,6 +584,18 @@ window.CFANatureStories = {
           "facts": [
             "Coralii sunt animale, nu plante.",
             "Albirea coralilor indică stres, nu neapărat moartea."
+          ]
+        },
+        "es": {
+          "title": "La ciudad viva de coral",
+          "summary": "Animales diminutos construyen hábitats extraordinarios.",
+          "story": [
+            "Un arrecife de coral parece un jardín de piedra, pero gran parte de él fue construido por animales vivos. Los pequeños pólipos forman esqueletos duros de carbonato de calcio. En muchas especies constructoras de arrecifes, algas microscópicas dentro del coral proporcionan energía de la luz solar y el coral les ofrece refugio.",
+            "Cuando el agua se calienta demasiado, los corales estresados pueden perder las algas y volverse pálidos. Si mejoran las condiciones, algunos se recuperan. Los arrecifes refugian numerosos peces y otros animales y pueden suavizar las olas cerca de la costa. Podemos ayudar evitando residuos en el agua, no tocando coral vivo y respetando las áreas protegidas."
+          ],
+          "facts": [
+            "Los corales son animales, no plantas.",
+            "El blanqueamiento del coral es una señal de estrés, no necesariamente de muerte."
           ]
         }
       }
@@ -619,6 +691,18 @@ window.CFANatureStories = {
             "Zonele umede pot reține apele inundațiilor și filtra scurgerile.",
             "Multe animale depind de ele pentru hrană sau adăpost."
           ]
+        },
+        "es": {
+          "title": "Donde el agua se encuentra con la tierra",
+          "summary": "Los humedales son las esponjas vivas de la naturaleza.",
+          "story": [
+            "Una marisma puede parecer tranquila, pero los juncos esconden toda una comunidad de animales. Un humedal permanece lo bastante húmedo para que se desarrollen determinadas plantas y suelos. Algunos humedales absorben agua de inundaciones, frenan la erosión y retienen sedimentos; otros sirven de criadero para peces o zona de alimentación para aves migratorias.",
+            "No todos los humedales son iguales ni están inundados permanentemente. Drenarlos o pavimentarlos puede eliminar hábitats valiosos. Desde una pasarela o un vídeo, busca distintos tipos de vegetación y animales acuáticos. Mantente en las rutas señalizadas para que su hogar siga estando seguro."
+          ],
+          "facts": [
+            "Los humedales pueden retener agua de inundaciones y filtrar la escorrentía.",
+            "Muchos animales dependen de ellos para obtener alimento o refugio."
+          ]
         }
       }
     },
@@ -712,6 +796,18 @@ window.CFANatureStories = {
             "Evaporarea, condensarea și precipitațiile fac parte din circuitul apei.",
             "Apa subterană este apa stocată și în mișcare sub suprafața Pământului."
           ]
+        },
+        "es": {
+          "title": "La larga aventura de una gota de lluvia",
+          "summary": "El agua siempre se mueve por la Tierra.",
+          "story": [
+            "Imagina una gota de lluvia que cae sobre una hoja. Puede infiltrarse en el suelo y ser absorbida por las raíces, gotear hacia un río o evaporarse en el aire. El vapor de agua se enfría y se condensa en gotitas dentro de las nubes. Después, el agua puede volver al suelo como lluvia o nieve.",
+            "Parte del agua viaja bajo tierra durante mucho tiempo antes de salir por manantiales o llegar a los ríos. Las personas extraen agua para los hogares y la agricultura, cambiando su movimiento y a veces su calidad. En casa, reparar las fugas y no verter líquidos dañinos por los desagües puede ayudar. Todo río comienza con agua procedente de algún lugar."
+          ],
+          "facts": [
+            "La evaporación, la condensación y la precipitación forman parte del ciclo del agua.",
+            "El agua subterránea se almacena y circula bajo la superficie terrestre."
+          ]
         }
       }
     },
@@ -794,6 +890,18 @@ window.CFANatureStories = {
           "facts": [
             "Compostul rezultă din descompunere biologică.",
             "Microorganismele au nevoie de aer și umezeală potrivită."
+          ]
+        },
+        "es": {
+          "title": "De los restos de cocina a la tierra del jardín",
+          "summary": "El compostaje convierte la piel de ayer en el jardín de mañana.",
+          "story": [
+            "Una piel de plátano puede parecer basura, pero para los microorganismos es comida. En un compost bien preparado, los restos de alimentos y las hojas secas se descomponen con ayuda de la humedad y el aire. Con el tiempo, la mezcla se transforma en un compost oscuro y desmenuzable que puede mejorar el suelo y retener agua.",
+            "Empieza poco a poco: guarda restos de vegetales y mézclalos con hojas secas o cartón simple triturado en un recipiente adecuado. Evita carne, lácteos, grasas, excrementos de mascotas y plásticos en el compost habitual del jardín. Si no tienes jardín, busca un programa local de recogida. Cada piel que no acaba en la basura es un pequeño ensayo de una vida más sostenible."
+          ],
+          "facts": [
+            "El compost se forma por descomposición biológica.",
+            "Los microorganismos necesitan aire y humedad adecuada."
           ]
         }
       }
@@ -884,6 +992,18 @@ window.CFANatureStories = {
             "Deșeurile marine se pot deplasa prin cursurile de apă.",
             "Prevenirea deșeurilor este adesea mai ușoară decât îndepărtarea lor din ocean."
           ]
+        },
+        "es": {
+          "title": "Un río limpio comienza en casa",
+          "summary": "Las decisiones cotidianas pueden ayudar a proteger el mar.",
+          "story": [
+            "Imagina un envoltorio que el viento lleva de la acera a un arroyo. El agua lo transporta hacia los ríos y posiblemente hasta el mar. Los residuos humanos en los océanos y vías fluviales se llaman basura marina; las artes de pesca perdidas y los trozos de plástico pueden atrapar animales o ser ingeridos por ellos.",
+            "El mejor primer paso es evitar los residuos: lleva botellas y bolsas reutilizables, reutiliza lo que puedas y separa los residuos conforme a las normas locales. Una limpieza comunitaria ayuda, pero no recojas por tu cuenta agujas, productos químicos ni objetos afilados. Si no puedes llegar a la costa, compartir información fiable u organizar una limpieza local desde casa también importa."
+          ],
+          "facts": [
+            "La basura marina puede desplazarse por vías fluviales.",
+            "Prevenir residuos suele ser más fácil que retirarlos del océano."
+          ]
         }
       }
     },
@@ -973,6 +1093,18 @@ window.CFANatureStories = {
             "Grădinile de ploaie colectează și filtrează apa scursă.",
             "Alegerea plantelor și drenajul depind de condițiile locale."
           ]
+        },
+        "es": {
+          "title": "Un jardín de flores que recoge la lluvia",
+          "summary": "Los jardines de lluvia pueden proteger arroyos y embellecer calles.",
+          "story": [
+            "Tras una tormenta, el agua fluye rápidamente desde tejados y calles pavimentadas. Un jardín de lluvia es una zona plantada y poco profunda donde parte del agua puede acumularse, ralentizarse y filtrarse por el suelo en lugar de ir directamente al desagüe. Las flores y hierbas pueden atraer tanto a insectos como a personas.",
+            "Un buen jardín de lluvia utiliza plantas adecuadas al suelo, clima y condiciones hídricas del lugar. Necesita una ubicación segura y drenaje apropiado, no solo un hoyo. Infórmate sobre ejemplos locales y consulta a un grupo de jardinería cualificado o al municipio sobre lugares adecuados. Un jardín pequeño puede formar parte de una red de agua limpia mucho mayor."
+          ],
+          "facts": [
+            "Los jardines de lluvia recogen y filtran la escorrentía.",
+            "Las plantas y el drenaje dependen de las condiciones locales."
+          ]
         }
       }
     },
@@ -1061,6 +1193,18 @@ window.CFANatureStories = {
           "facts": [
             "Umbra și transpirația pot reduce căldura locală.",
             "Arborii urbani pot oferi habitate și ajuta la gestionarea ploii."
+          ]
+        },
+        "es": {
+          "title": "Árboles: nuestros vecinos urbanos silenciosos",
+          "summary": "Una calle arbolada puede ser más fresca y acogedora.",
+          "story": [
+            "En una tarde calurosa, la sombra de un árbol ofrece un mundo distinto al pavimento soleado. Las hojas dan sombra y liberan vapor de agua, lo que puede refrescar el entorno. Las raíces y el suelo pueden absorber parte de la lluvia. Las ramas albergan aves y las flores o semillas alimentan a la fauna.",
+            "Los árboles urbanos necesitan espacio, especies apropiadas, agua durante el establecimiento y un mantenimiento cuidadoso. Un árbol sano no es solo decoración: puede hacer el camino más cómodo para peatones, personas en silla de ruedas y quienes esperan transporte. Apoya proyectos de plantación que aporten sombra donde se necesita, con planificación experta y cuidado de los árboles existentes."
+          ],
+          "facts": [
+            "La sombra y la transpiración pueden reducir el calor local.",
+            "Los árboles urbanos proporcionan hábitat y ayudan a gestionar las lluvias."
           ]
         }
       }
